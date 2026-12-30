@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "prep",
+    "grade": "الصف الأول الإعدادي",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+    "bookFilename": "English_Prep1_T1.pdf",
+    "bookPages": 113,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Life in a Digital World",
+      "lessons": [
+        {
+          "title": "A Day in My Digital Life (Vocabulary & Reading)",
+          "page": 13,
+          "summary": "Digital devices, screen time balance, smart boards, laptops, and healthy online habits.",
+          "questions": [
+            {
+              "question": "Which device is used in modern classrooms so teachers and students can write and show interactive lessons?",
+              "choices": [
+                "A washing machine",
+                "A toaster",
+                "A smart board",
+                "A bicycle"
+              ],
+              "correctIndex": 2,
+              "explanation": "A smart board is an interactive digital display commonly used in modern classrooms.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "A Day in My Digital Life (Vocabulary & Reading)",
+                "page": 14
+              },
+              "id": "af-m1_term1_s3-u1-l1-q01"
+            },
+            {
+              "question": "What does the phrase 'screen time' refer to?",
+              "choices": [
+                "The size of a computer monitor",
+                "The amount of time a person spends looking at electronic screens",
+                "The price of a new tablet",
+                "The battery life of a laptop"
+              ],
+              "correctIndex": 1,
+              "explanation": "Screen time means how long you spend using devices like phones, tablets, laptops, or TVs.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "A Day in My Digital Life (Vocabulary & Reading)",
+                "page": 15
+              },
+              "id": "af-m1_term1_s3-u1-l1-q02"
+            },
+            {
+              "question": "Why is it recommended to enable 'night mode' on a tablet in the evening?",
+              "choices": [
+                "To protect your eyes and reduce bright blue light",
+                "To print documents faster",
+                "To turn off the internet connection",
+                "To delete old files automatically"
+              ],
+              "correctIndex": 0,
+              "explanation": "Night mode lowers brightness and warms screen colors to reduce eye strain at night.",
+              "difficulty": "medium",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "A Day in My Digital Life (Vocabulary & Reading)",
+                "page": 17
+              },
+              "id": "af-m1_term1_s3-u1-l1-q03"
+            },
+            {
+              "question": "Choose the correct Present Simple sentence describing Tarek's daily digital routine:",
+              "choices": [
+                "Tarek use his laptop to do his homework every afternoon.",
+                "Tarek using his laptop to do his homework every afternoon.",
+                "Tarek is use his laptop to do his homework every afternoon.",
+                "Tarek uses his laptop to do his homework every afternoon."
+              ],
+              "correctIndex": 3,
+              "explanation": "With singular third-person subjects like 'Tarek', Present Simple takes '-s' (uses).",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "A Day in My Digital Life (Vocabulary & Reading)",
+                "page": 19
+              },
+              "id": "af-m1_term1_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Staying Safe Online & Present Continuous",
+          "page": 22,
+          "summary": "Using technology responsibly, protecting personal data, and describing actions happening now.",
+          "questions": [
+            {
+              "question": "Which habit helps you stay safe when using social media or websites?",
+              "choices": [
+                "Click every unknown link in messages",
+                "Never share your password or private address with strangers",
+                "Post your home phone number publicly",
+                "Use '1234' as your password for every site"
+              ],
+              "correctIndex": 1,
+              "explanation": "Keeping passwords and personal information private is essential for online safety.",
+              "difficulty": "easy",
+              "skill": "Digital Citizenship",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "Staying Safe Online & Present Continuous",
+                "page": 23
+              },
+              "id": "af-m1_term1_s3-u1-l2-q01"
+            },
+            {
+              "question": "Complete the sentence: 'Look! Salma _____ a video call with her cousin right now.'",
+              "choices": [
+                "makes",
+                "is making",
+                "made",
+                "make"
+              ],
+              "correctIndex": 1,
+              "explanation": "The word 'Look!' and 'right now' indicate an action happening now, requiring Present Continuous (is making).",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "Staying Safe Online & Present Continuous",
+                "page": 25
+              },
+              "id": "af-m1_term1_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which peripheral device lets others hear your voice during an online lesson?",
+              "choices": [
+                "A printer",
+                "A monitor",
+                "A microphone",
+                "A keyboard"
+              ],
+              "correctIndex": 2,
+              "explanation": "A microphone captures your voice as audio input for calls and recordings.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "Staying Safe Online & Present Continuous",
+                "page": 24
+              },
+              "id": "af-m1_term1_s3-u1-l2-q03"
+            },
+            {
+              "question": "Which sentence shows a balanced digital lifestyle?",
+              "choices": [
+                "I stare at my phone screen until 3 a.m. every school night.",
+                "I never speak to my family because I play games all day.",
+                "I study online for an hour, then I take a break and play football outside.",
+                "I skip meals whenever I watch videos."
+              ],
+              "correctIndex": 2,
+              "explanation": "Balancing screen use with rest and physical activity keeps body and mind healthy.",
+              "difficulty": "hard",
+              "skill": "Critical Thinking",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 1: Life in a Digital World",
+                "lesson": "Staying Safe Online & Present Continuous",
+                "page": 26
+              },
+              "id": "af-m1_term1_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Units 2–3: Learning to Learn & Role Models",
+      "lessons": [
+        {
+          "title": "Learning Styles and Study Techniques (Unit 2)",
+          "page": 28,
+          "summary": "Visual, auditory, and kinesthetic learners; mind maps, organizing notes, and effective study plans.",
+          "questions": [
+            {
+              "question": "How does a 'visual learner' usually learn best?",
+              "choices": [
+                "By never writing anything down",
+                "By studying only in complete darkness",
+                "By using diagrams, charts, colors, and mind maps",
+                "By avoiding all pictures and charts"
+              ],
+              "correctIndex": 2,
+              "explanation": "Visual learners understand and remember information best through images, maps, and visual aids.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Learning Styles and Study Techniques (Unit 2)",
+                "page": 29
+              },
+              "id": "af-m1_term1_s3-u2-l1-q01"
+            },
+            {
+              "question": "What is a 'mind map' used for when studying?",
+              "choices": [
+                "Recording music tracks",
+                "Repairing a broken keyboard",
+                "Organizing main ideas and related details visually around a central topic",
+                "Measuring the distance between two cities"
+              ],
+              "correctIndex": 2,
+              "explanation": "Mind maps connect a central concept to branches of subtopics to aid memory and planning.",
+              "difficulty": "medium",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Learning Styles and Study Techniques (Unit 2)",
+                "page": 32
+              },
+              "id": "af-m1_term1_s3-u2-l1-q02"
+            },
+            {
+              "question": "A student who learns best through hands-on experiments and movement is a _____ learner.",
+              "choices": [
+                "negative",
+                "invisible",
+                "kinesthetic",
+                "unfair"
+              ],
+              "correctIndex": 2,
+              "explanation": "Kinesthetic learners learn most effectively by doing physical activities and practical tasks.",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Learning Styles and Study Techniques (Unit 2)",
+                "page": 34
+              },
+              "id": "af-m1_term1_s3-u2-l1-q03"
+            },
+            {
+              "question": "Choose the correct modal verb for study advice: 'You _____ review your notes regularly before exams.'",
+              "choices": [
+                "mustn't",
+                "wouldn't",
+                "should",
+                "can't"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Should' is used to give positive, helpful advice.",
+              "difficulty": "easy",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Learning Styles and Study Techniques (Unit 2)",
+                "page": 36
+              },
+              "id": "af-m1_term1_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Inspiring Role Models (Unit 3)",
+          "page": 41,
+          "summary": "Qualities of role models, overcoming challenges, and using the Past Simple tense.",
+          "questions": [
+            {
+              "question": "What does the word 'inspire' mean in the context of role models?",
+              "choices": [
+                "To motivate and encourage others to do great things",
+                "To break an important rule",
+                "To hide information from teammates",
+                "To give up when facing a problem"
+              ],
+              "correctIndex": 0,
+              "explanation": "Role models inspire us by motivating us through their courage, kindness, and hard work.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Inspiring Role Models (Unit 3)",
+                "page": 42
+              },
+              "id": "af-m1_term1_s3-u2-l2-q01"
+            },
+            {
+              "question": "Complete the sentence in the Past Simple: 'Last year, the young athlete _____ from her injury and won a trophy.'",
+              "choices": [
+                "is recovering",
+                "recovers",
+                "recover",
+                "recovered"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Last year' signals a completed past action, so we use the Past Simple verb 'recovered'.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Inspiring Role Models (Unit 3)",
+                "page": 46
+              },
+              "id": "af-m1_term1_s3-u2-l2-q02"
+            },
+            {
+              "question": "Which quality makes a person a true role model in their community?",
+              "choices": [
+                "Refusing to help anyone in need",
+                "Showing respect, responsibility, and perseverance to overcome difficulties",
+                "Boasting without working hard",
+                "Being unfair to younger students"
+              ],
+              "correctIndex": 1,
+              "explanation": "True role models lead by example through respect, responsibility, and determination.",
+              "difficulty": "medium",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Inspiring Role Models (Unit 3)",
+                "page": 48
+              },
+              "id": "af-m1_term1_s3-u2-l2-q03"
+            },
+            {
+              "question": "Choose the correct negative Past Simple form: 'He _____ stop training even when the task was hard.'",
+              "choices": [
+                "wasn't",
+                "didn't",
+                "don't",
+                "doesn't"
+              ],
+              "correctIndex": 1,
+              "explanation": "In the Past Simple, negative sentences with action verbs use 'didn't + base verb'.",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 2–3: Learning to Learn & Role Models",
+                "lesson": "Inspiring Role Models (Unit 3)",
+                "page": 50
+              },
+              "id": "af-m1_term1_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Units 4–5: Smart Choices & Future Dreams",
+      "lessons": [
+        {
+          "title": "Making Smart Choices (Unit 4)",
+          "page": 59,
+          "summary": "Problem-solving, weighing risks and outcomes, and first conditional / advice expressions.",
+          "questions": [
+            {
+              "question": "Before making an important decision, what does a wise person consider first?",
+              "choices": [
+                "The possible outcomes and risks of each choice",
+                "Rumors from people they do not know",
+                "Only what is easiest without thinking ahead",
+                "Ignoring every piece of advice"
+              ],
+              "correctIndex": 0,
+              "explanation": "Smart decision-making involves thinking carefully about consequences and outcomes.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Making Smart Choices (Unit 4)",
+                "page": 60
+              },
+              "id": "af-m1_term1_s3-u3-l1-q01"
+            },
+            {
+              "question": "What does the word 'outcome' mean?",
+              "choices": [
+                "The beginning of a story",
+                "A sports stadium",
+                "A type of computer speaker",
+                "The final result of an action or decision"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Outcome' refers to the result or effect that follows a choice or event.",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Making Smart Choices (Unit 4)",
+                "page": 62
+              },
+              "id": "af-m1_term1_s3-u3-l1-q02"
+            },
+            {
+              "question": "Complete the First Conditional sentence: 'If you plan your time wisely, you _____ better results.'",
+              "choices": [
+                "getting",
+                "will get",
+                "were getting",
+                "got"
+              ],
+              "correctIndex": 1,
+              "explanation": "First Conditional uses 'If + Present Simple, will + base verb' for likely future results.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Making Smart Choices (Unit 4)",
+                "page": 65
+              },
+              "id": "af-m1_term1_s3-u3-l1-q03"
+            },
+            {
+              "question": "Which phrase best describes 'problem-solving'?",
+              "choices": [
+                "Avoiding all challenging tasks",
+                "Copying someone else's work",
+                "Creating more arguments in a team",
+                "Finding effective solutions to difficult situations"
+              ],
+              "correctIndex": 3,
+              "explanation": "Problem-solving is the skill of analyzing an issue and finding a workable solution.",
+              "difficulty": "hard",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Making Smart Choices (Unit 4)",
+                "page": 68
+              },
+              "id": "af-m1_term1_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Future Dreams and Professions (Unit 5)",
+          "page": 73,
+          "summary": "Talents, passion, future professions, and expressing plans with 'going to' and 'will'.",
+          "questions": [
+            {
+              "question": "Which word refers to a job that needs special education, training, and skills?",
+              "choices": [
+                "Screen",
+                "Injury",
+                "Trophy",
+                "Profession"
+              ],
+              "correctIndex": 3,
+              "explanation": "A profession is a career requiring specialized training and qualifications, like medicine or engineering.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Future Dreams and Professions (Unit 5)",
+                "page": 74
+              },
+              "id": "af-m1_term1_s3-u3-l2-q01"
+            },
+            {
+              "question": "Complete the sentence for a decided future plan: 'Nadia _____ study renewable energy at university.'",
+              "choices": [
+                "is going to",
+                "are going to",
+                "going to",
+                "was going"
+              ],
+              "correctIndex": 0,
+              "explanation": "We use 'be (is/am/are) + going to + base verb' for future plans and intentions.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Future Dreams and Professions (Unit 5)",
+                "page": 78
+              },
+              "id": "af-m1_term1_s3-u3-l2-q02"
+            },
+            {
+              "question": "Why are both 'passion' and 'training' important for achieving future dreams?",
+              "choices": [
+                "Training is unnecessary if you have passion",
+                "Neither helps you reach a goal",
+                "Passion replaces hard work completely",
+                "Passion gives motivation, while training builds the skills needed for success"
+              ],
+              "correctIndex": 3,
+              "explanation": "Combining love for what you do with regular practice and training leads to real achievement.",
+              "difficulty": "medium",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Future Dreams and Professions (Unit 5)",
+                "page": 80
+              },
+              "id": "af-m1_term1_s3-u3-l2-q03"
+            },
+            {
+              "question": "Choose the correct question about someone's future dream:",
+              "choices": [
+                "What you are going to be when you grow up?",
+                "What is you going to be when you grow up?",
+                "What are you going to be when you grow up?",
+                "What do you going to be when you grow up?"
+              ],
+              "correctIndex": 2,
+              "explanation": "Questions with 'going to' place 'are/is/am' before the subject: 'What are you going to be...?'",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Units 4–5: Smart Choices & Future Dreams",
+                "lesson": "Future Dreams and Professions (Unit 5)",
+                "page": 82
+              },
+              "id": "af-m1_term1_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Global Citizens",
+      "lessons": [
+        {
+          "title": "Rights, Responsibilities, and Volunteering",
+          "page": 87,
+          "summary": "Being a responsible global citizen, volunteering, respecting diversity, and protecting the planet.",
+          "questions": [
+            {
+              "question": "What does a 'volunteer' do?",
+              "choices": [
+                "Works only for personal profit",
+                "Refuses to participate in school clean-ups",
+                "Helps others or the community willingly without asking for payment",
+                "Charges high fees for every small favor"
+              ],
+              "correctIndex": 2,
+              "explanation": "Volunteering means freely offering your time and effort to benefit others or the environment.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Rights, Responsibilities, and Volunteering",
+                "page": 88
+              },
+              "id": "af-m1_term1_s3-u4-l1-q01"
+            },
+            {
+              "question": "Which action shows that you are a responsible global citizen?",
+              "choices": [
+                "Disrespecting other cultures",
+                "Wasting electricity in empty rooms",
+                "Using reusable bottles and reducing plastic waste",
+                "Throwing litter into rivers and parks"
+              ],
+              "correctIndex": 2,
+              "explanation": "Reducing waste and using reusable items helps protect our shared environment.",
+              "difficulty": "easy",
+              "skill": "Global Citizenship",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Rights, Responsibilities, and Volunteering",
+                "page": 91
+              },
+              "id": "af-m1_term1_s3-u4-l1-q02"
+            },
+            {
+              "question": "What does 'reduce' mean in environmental protection?",
+              "choices": [
+                "To increase pollution levels",
+                "To make the amount of waste or energy used smaller",
+                "To throw away usable items",
+                "To buy twice as much plastic"
+              ],
+              "correctIndex": 1,
+              "explanation": "To reduce means to lower consumption and cut down on waste.",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Rights, Responsibilities, and Volunteering",
+                "page": 93
+              },
+              "id": "af-m1_term1_s3-u4-l1-q03"
+            },
+            {
+              "question": "Choose the correct word: 'Every citizen has both _____ and responsibilities in society.'",
+              "choices": [
+                "screens",
+                "webcams",
+                "trophies",
+                "rights"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rights and responsibilities go hand in hand for every member of a community.",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Rights, Responsibilities, and Volunteering",
+                "page": 95
+              },
+              "id": "af-m1_term1_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unity, Respect, and Language Review",
+          "page": 97,
+          "summary": "Working together in unity, respecting rules, and consolidating term grammar.",
+          "questions": [
+            {
+              "question": "Why is 'unity' important in a school or community?",
+              "choices": [
+                "It makes teamwork impossible",
+                "It encourages unfair behavior",
+                "People achieve stronger positive change when they work together",
+                "Unity prevents anyone from sharing ideas"
+              ],
+              "correctIndex": 2,
+              "explanation": "Unity brings people together around shared goals and mutual respect.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Unity, Respect, and Language Review",
+                "page": 98
+              },
+              "id": "af-m1_term1_s3-u4-l2-q01"
+            },
+            {
+              "question": "Choose the correct sentence using 'must' for an important rule:",
+              "choices": [
+                "We must respecting school rules and treat everyone with kindness.",
+                "We must respect school rules and treat everyone with kindness.",
+                "We must respected school rules and treat everyone with kindness.",
+                "We must to respect school rules and treat everyone with kindness."
+              ],
+              "correctIndex": 1,
+              "explanation": "Modal verbs like 'must' are always followed directly by the base form of the verb.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Unity, Respect, and Language Review",
+                "page": 101
+              },
+              "id": "af-m1_term1_s3-u4-l2-q02"
+            },
+            {
+              "question": "Which word is the opposite of 'positive'?",
+              "choices": [
+                "Responsible",
+                "Powerful",
+                "Proud",
+                "Negative"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Negative' is the antonym of 'positive'.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Unity, Respect, and Language Review",
+                "page": 103
+              },
+              "id": "af-m1_term1_s3-u4-l2-q03"
+            },
+            {
+              "question": "Complete the sentence: 'While we _____ the park yesterday, many neighbors joined us.'",
+              "choices": [
+                "clean",
+                "cleaned",
+                "will clean",
+                "were cleaning"
+              ],
+              "correctIndex": 3,
+              "explanation": "Past Continuous ('were cleaning') describes an ongoing past action interrupted or joined by another past event.",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الإعدادي (English_Prep1_T1.pdf)",
+                "unit": "Unit 6: Global Citizens",
+                "lesson": "Unity, Respect, and Language Review",
+                "page": 105
+              },
+              "id": "af-m1_term1_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

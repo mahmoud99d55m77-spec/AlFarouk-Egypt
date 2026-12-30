@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 4 — الرابع الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+    "bookFilename": "Math-Primary4-Term2.pdf",
+    "bookPages": 136,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Fractions (Unit 9)",
+      "lessons": [
+        {
+          "title": "Concept 9.1: Unit Fractions, Decomposing, and Mixed Numbers",
+          "page": 6,
+          "summary": "Building fractions from unit fractions, decomposing fractions, converting improper fractions and mixed numbers.",
+          "questions": [
+            {
+              "question": "How many unit fractions of 1/8 compose the fraction 5/8?",
+              "choices": [
+                "1",
+                "5",
+                "13",
+                "8"
+              ],
+              "correctIndex": 1,
+              "explanation": "5/8 = 1/8 + 1/8 + 1/8 + 1/8 + 1/8, which is 5 unit fractions of 1/8. (خمسة أثمان تتكون من 5 كسور وحدة.)",
+              "difficulty": "easy",
+              "skill": "Unit Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.1: Unit Fractions, Decomposing, and Mixed Numbers",
+                "page": 6
+              },
+              "id": "af-pl4_term2_s2-u1-l1-q01"
+            },
+            {
+              "question": "Convert the improper fraction 11/4 into a mixed number:",
+              "choices": [
+                "2 1/4",
+                "2 3/4",
+                "3 1/4",
+                "1 3/4"
+              ],
+              "correctIndex": 1,
+              "explanation": "11 ÷ 4 = 2 remainder 3, so 11/4 = 2 3/4. (11/4 = 2 و3/4.)",
+              "difficulty": "medium",
+              "skill": "Improper Fractions to Mixed Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.1: Unit Fractions, Decomposing, and Mixed Numbers",
+                "page": 10
+              },
+              "id": "af-pl4_term2_s2-u1-l1-q02"
+            },
+            {
+              "question": "Add the mixed numbers: 2 3/5 + 1 4/5 =",
+              "choices": [
+                "3 2/5",
+                "3 7/10",
+                "4 2/5",
+                "4 1/5"
+              ],
+              "correctIndex": 2,
+              "explanation": "Whole numbers: 2+1=3; fractions: 3/5+4/5 = 7/5 = 1 2/5; total = 4 2/5. (المجموع 3 + 7/5 = 4 و2/5.)",
+              "difficulty": "hard",
+              "skill": "Adding Mixed Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.1: Unit Fractions, Decomposing, and Mixed Numbers",
+                "page": 15
+              },
+              "id": "af-pl4_term2_s2-u1-l1-q03"
+            },
+            {
+              "question": "Subtract: 3 - 1 2/7 =",
+              "choices": [
+                "2 2/7",
+                "2 5/7",
+                "1 5/7",
+                "1 2/7"
+              ],
+              "correctIndex": 2,
+              "explanation": "Rewrite 3 as 2 7/7; then (2 - 1) + (7/7 - 2/7) = 1 5/7. (نعيد كتابة 3 كـ 2 و7/7 ثم نطرح = 1 و5/7.)",
+              "difficulty": "hard",
+              "skill": "Subtracting Mixed Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.1: Unit Fractions, Decomposing, and Mixed Numbers",
+                "page": 18
+              },
+              "id": "af-pl4_term2_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Concept 9.2: Equivalent Fractions, Comparing, and Multiplying by Whole Numbers",
+          "page": 22,
+          "summary": "Finding equivalent fractions, comparing with benchmarks (0, 1/2, 1), and multiplying a fraction by a whole number.",
+          "questions": [
+            {
+              "question": "Which fraction is GREATER than 1/2?",
+              "choices": [
+                "2/5",
+                "3/8",
+                "5/8",
+                "4/10"
+              ],
+              "correctIndex": 2,
+              "explanation": "Half of 8 is 4, so 5/8 > 4/8 = 1/2. (5/8 أكبر من النصف.)",
+              "difficulty": "easy",
+              "skill": "Benchmark Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.2: Equivalent Fractions, Comparing, and Multiplying by Whole Numbers",
+                "page": 24
+              },
+              "id": "af-pl4_term2_s2-u1-l2-q01"
+            },
+            {
+              "question": "Multiply: 4 × 2/9 =",
+              "choices": [
+                "6/9",
+                "8/9",
+                "8/36",
+                "2/36"
+              ],
+              "correctIndex": 1,
+              "explanation": "Multiply the whole number by the numerator and keep the denominator: (4 × 2)/9 = 8/9. (4 × 2/9 = 8/9.)",
+              "difficulty": "easy",
+              "skill": "Multiplying Fractions by Whole Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.2: Equivalent Fractions, Comparing, and Multiplying by Whole Numbers",
+                "page": 32
+              },
+              "id": "af-pl4_term2_s2-u1-l2-q02"
+            },
+            {
+              "question": "Which fraction is EQUIVALENT to 3/4?",
+              "choices": [
+                "10/12",
+                "8/12",
+                "9/12",
+                "6/12"
+              ],
+              "correctIndex": 2,
+              "explanation": "Multiply numerator and denominator by 3: (3×3)/(4×3) = 9/12. (3/4 = 9/12.)",
+              "difficulty": "medium",
+              "skill": "Equivalent Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.2: Equivalent Fractions, Comparing, and Multiplying by Whole Numbers",
+                "page": 28
+              },
+              "id": "af-pl4_term2_s2-u1-l2-q03"
+            },
+            {
+              "question": "Hana walks 3/5 km to school every morning. How far does she walk in 5 mornings?",
+              "choices": [
+                "8/5 km",
+                "15/25 km",
+                "3 km",
+                "2 3/5 km"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 3/5 = 15/5 = 3 km. (5 × 3/5 = 15/5 = 3 كم.)",
+              "difficulty": "medium",
+              "skill": "Fraction Multiplication Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Fractions (Unit 9)",
+                "lesson": "Concept 9.2: Equivalent Fractions, Comparing, and Multiplying by Whole Numbers",
+                "page": 35
+              },
+              "id": "af-pl4_term2_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Decimals (Unit 10)",
+      "lessons": [
+        {
+          "title": "Concept 10.1: Exploring Tenths, Hundredths, and Decimal Forms",
+          "page": 39,
+          "summary": "Reading and writing decimals to hundredths in standard, word, unit, and expanded forms.",
+          "questions": [
+            {
+              "question": "What is the VALUE of the digit 6 in the decimal number 4.36?",
+              "choices": [
+                "6",
+                "0.6",
+                "0.06",
+                "60"
+              ],
+              "correctIndex": 2,
+              "explanation": "The digit 6 is in the hundredths place, so its value is 0.06 (6 hundredths). (الرقم 6 في خانة الأجزاء من مائة = 0.06.)",
+              "difficulty": "easy",
+              "skill": "Decimal Place Value",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concept 10.1: Exploring Tenths, Hundredths, and Decimal Forms",
+                "page": 43
+              },
+              "id": "af-pl4_term2_s2-u2-l1-q01"
+            },
+            {
+              "question": "Write 'five and seven hundredths' in standard decimal form:",
+              "choices": [
+                "50.7",
+                "5.07",
+                "5.70",
+                "5.7"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 ones, 0 tenths, 7 hundredths = 5.07. (خمسة وسبعة أجزاء من مائة = 5.07.)",
+              "difficulty": "medium",
+              "skill": "Decimal Word to Standard Form",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concept 10.1: Exploring Tenths, Hundredths, and Decimal Forms",
+                "page": 46
+              },
+              "id": "af-pl4_term2_s2-u2-l1-q02"
+            },
+            {
+              "question": "How many hundredths are equal to 0.4 (four tenths)?",
+              "choices": [
+                "40 hundredths",
+                "400 hundredths",
+                "0.4 hundredths",
+                "4 hundredths"
+              ],
+              "correctIndex": 0,
+              "explanation": "0.4 = 0.40 = 40/100 (40 hundredths). (4 أجزاء من عشرة تساوي 40 جزءاً من مائة.)",
+              "difficulty": "easy",
+              "skill": "Tenths & Hundredths Equivalence",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concept 10.1: Exploring Tenths, Hundredths, and Decimal Forms",
+                "page": 41
+              },
+              "id": "af-pl4_term2_s2-u2-l1-q03"
+            },
+            {
+              "question": "Which expanded form equals 12.85?",
+              "choices": [
+                "10 + 2 + 0.08 + 0.5",
+                "12 + 8 + 5",
+                "1 + 2 + 0.8 + 0.5",
+                "10 + 2 + 0.8 + 0.05"
+              ],
+              "correctIndex": 3,
+              "explanation": "12.85 = 10 + 2 + 0.8 + 0.05. (الصيغة الممتدة للعدد 12.85.)",
+              "difficulty": "medium",
+              "skill": "Decimal Expanded Form",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concept 10.1: Exploring Tenths, Hundredths, and Decimal Forms",
+                "page": 47
+              },
+              "id": "af-pl4_term2_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Concepts 10.2–10.3: Decimals, Fractions, Comparing, and Adding",
+          "page": 50,
+          "summary": "Converting between fractions (tenths/hundredths) and decimals, comparing decimals, and adding tenths/hundredths.",
+          "questions": [
+            {
+              "question": "Convert 37/100 into a decimal:",
+              "choices": [
+                "3.7",
+                "0.37",
+                "37.0",
+                "0.037"
+              ],
+              "correctIndex": 1,
+              "explanation": "37 hundredths = 0.37. (37/100 = 0.37.)",
+              "difficulty": "easy",
+              "skill": "Fraction to Decimal",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concepts 10.2–10.3: Decimals, Fractions, Comparing, and Adding",
+                "page": 50
+              },
+              "id": "af-pl4_term2_s2-u2-l2-q01"
+            },
+            {
+              "question": "Which decimal comparison is TRUE?",
+              "choices": [
+                "0.7 > 0.68",
+                "0.45 > 0.5",
+                "0.30 < 0.3",
+                "0.6 < 0.59"
+              ],
+              "correctIndex": 0,
+              "explanation": "Compare tenths first: 0.7 = 0.70, and 0.70 > 0.68. (0.70 أكبر من 0.68.)",
+              "difficulty": "medium",
+              "skill": "Comparing Decimals",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concepts 10.2–10.3: Decimals, Fractions, Comparing, and Adding",
+                "page": 58
+              },
+              "id": "af-pl4_term2_s2-u2-l2-q02"
+            },
+            {
+              "question": "Add: 3/10 + 25/100 =",
+              "choices": [
+                "28/100",
+                "28/110",
+                "325/100",
+                "55/100"
+              ],
+              "correctIndex": 3,
+              "explanation": "Convert 3/10 = 30/100, then 30/100 + 25/100 = 55/100 (or 0.55). (30/100 + 25/100 = 55/100.)",
+              "difficulty": "hard",
+              "skill": "Adding Tenths and Hundredths",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concepts 10.2–10.3: Decimals, Fractions, Comparing, and Adding",
+                "page": 62
+              },
+              "id": "af-pl4_term2_s2-u2-l2-q03"
+            },
+            {
+              "question": "Ali ran 0.8 km on Saturday and 0.35 km on Sunday. How far did he run in all?",
+              "choices": [
+                "0.835 km",
+                "1.05 km",
+                "0.43 km",
+                "1.15 km"
+              ],
+              "correctIndex": 3,
+              "explanation": "0.80 + 0.35 = 1.15 km. (0.80 + 0.35 = 1.15 كم.)",
+              "difficulty": "hard",
+              "skill": "Decimal Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 2: Decimals (Unit 10)",
+                "lesson": "Concepts 10.2–10.3: Decimals, Fractions, Comparing, and Adding",
+                "page": 65
+              },
+              "id": "af-pl4_term2_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+      "lessons": [
+        {
+          "title": "Unit 11: Line Plots and Double Bar Graphs",
+          "page": 70,
+          "summary": "Representing fractional data on line plots and comparing two data sets with double bar graphs.",
+          "questions": [
+            {
+              "question": "Which type of graph is BEST for comparing the scores of Boys and Girls across 4 different subjects side by side?",
+              "choices": [
+                "A single tally mark",
+                "A double bar graph",
+                "A pie slice",
+                "A clock face"
+              ],
+              "correctIndex": 1,
+              "explanation": "A double bar graph compares two related groups across the same categories. (التمثيل بالأعمدة المزدوجة يقارن مجموعتين معاً.)",
+              "difficulty": "easy",
+              "skill": "Choosing Graph Types",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 11: Line Plots and Double Bar Graphs",
+                "page": 74
+              },
+              "id": "af-pl4_term2_s2-u3-l1-q01"
+            },
+            {
+              "question": "On a line plot of ribbon lengths, there are 3 X's above 1/4 m and 2 X's above 3/4 m. How many ribbons were measured in total?",
+              "choices": [
+                "5 ribbons",
+                "6 ribbons",
+                "3 ribbons",
+                "4 ribbons"
+              ],
+              "correctIndex": 0,
+              "explanation": "Each X represents 1 data point: 3 + 2 = 5 ribbons. (عدد علامات X يساوي 5 شرائط.)",
+              "difficulty": "easy",
+              "skill": "Reading Line Plots",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 11: Line Plots and Double Bar Graphs",
+                "page": 78
+              },
+              "id": "af-pl4_term2_s2-u3-l1-q02"
+            },
+            {
+              "question": "In the same line plot (3 ribbons of 1/4 m and 2 ribbons of 3/4 m), what is the TOTAL length of all 5 ribbons combined?",
+              "choices": [
+                "1 1/4 m",
+                "2 m",
+                "3 m",
+                "2 1/4 m"
+              ],
+              "correctIndex": 3,
+              "explanation": "(3 × 1/4) + (2 × 3/4) = 3/4 + 6/4 = 9/4 = 2 1/4 m. (3/4 + 6/4 = 9/4 = 2 و1/4 متر.)",
+              "difficulty": "hard",
+              "skill": "Line Plot Calculations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 11: Line Plots and Double Bar Graphs",
+                "page": 80
+              },
+              "id": "af-pl4_term2_s2-u3-l1-q03"
+            },
+            {
+              "question": "What MUST every double bar graph include so the reader knows which color represents which group?",
+              "choices": [
+                "A compass",
+                "A fraction bar",
+                "A key (legend)",
+                "A protractor"
+              ],
+              "correctIndex": 2,
+              "explanation": "A key (legend) identifies what each bar color stands for. (المفتاح يوضح دلالة كل لون.)",
+              "difficulty": "medium",
+              "skill": "Graph Elements",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 11: Line Plots and Double Bar Graphs",
+                "page": 76
+              },
+              "id": "af-pl4_term2_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 12: Lines, Rays, Parallel/Perpendicular, and Symmetry",
+          "page": 86,
+          "summary": "Identifying points, lines, rays, segments, parallel/perpendicular lines, and lines of symmetry.",
+          "questions": [
+            {
+              "question": "Which geometric figure has ONE endpoint and extends endlessly in ONE direction?",
+              "choices": [
+                "Straight line",
+                "Line segment",
+                "Ray",
+                "Point"
+              ],
+              "correctIndex": 2,
+              "explanation": "A ray starts at one endpoint and continues forever in one direction. (الشعاع له نقطة بداية ويمتد إلى ما لا نهاية في اتجاه واحد.)",
+              "difficulty": "easy",
+              "skill": "Basic Geometric Figures",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 12: Lines, Rays, Parallel/Perpendicular, and Symmetry",
+                "page": 88
+              },
+              "id": "af-pl4_term2_s2-u3-l2-q01"
+            },
+            {
+              "question": "Two lines in the same plane that NEVER intersect, like train tracks, are called:",
+              "choices": [
+                "Parallel lines",
+                "Curved lines",
+                "Intersecting lines",
+                "Perpendicular lines"
+              ],
+              "correctIndex": 0,
+              "explanation": "Parallel lines stay the same distance apart and never cross. (المستقيمان المتوازيان لا يتقاطعان أبداً.)",
+              "difficulty": "easy",
+              "skill": "Parallel & Perpendicular",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 12: Lines, Rays, Parallel/Perpendicular, and Symmetry",
+                "page": 92
+              },
+              "id": "af-pl4_term2_s2-u3-l2-q02"
+            },
+            {
+              "question": "Lines that cross each other forming four 90° right angles are called:",
+              "choices": [
+                "Parallel lines",
+                "Perpendicular lines",
+                "Rays",
+                "Symmetry lines"
+              ],
+              "correctIndex": 1,
+              "explanation": "Perpendicular lines intersect at right (90°) angles. (المستقيمان المتعامدان يصنعان زوايا قائمة 90°.)",
+              "difficulty": "medium",
+              "skill": "Perpendicular Lines",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 12: Lines, Rays, Parallel/Perpendicular, and Symmetry",
+                "page": 94
+              },
+              "id": "af-pl4_term2_s2-u3-l2-q03"
+            },
+            {
+              "question": "How many lines of symmetry does a SQUARE have?",
+              "choices": [
+                "4",
+                "2",
+                "1",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "A square has 4 lines of symmetry: 1 vertical, 1 horizontal, and 2 diagonal. (للمربع 4 خطوط تماثل.)",
+              "difficulty": "hard",
+              "skill": "Lines of Symmetry",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Data Graphing and Geometry Basics (Units 11–12)",
+                "lesson": "Unit 12: Lines, Rays, Parallel/Perpendicular, and Symmetry",
+                "page": 100
+              },
+              "id": "af-pl4_term2_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+      "lessons": [
+        {
+          "title": "Concept 13.1: Angles of a Circle and Angle Types",
+          "page": 108,
+          "summary": "Understanding 360° in a circle and classifying right, acute, obtuse, and straight angles.",
+          "questions": [
+            {
+              "question": "How many degrees are in ONE full rotation around a circle?",
+              "choices": [
+                "270°",
+                "180°",
+                "360°",
+                "90°"
+              ],
+              "correctIndex": 2,
+              "explanation": "A full circle measures 360 degrees. (الدائرة الكاملة 360 درجة.)",
+              "difficulty": "easy",
+              "skill": "Degrees in a Circle",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.1: Angles of a Circle and Angle Types",
+                "page": 109
+              },
+              "id": "af-pl4_term2_s2-u4-l1-q01"
+            },
+            {
+              "question": "An angle measuring 125° is greater than 90° and less than 180°. What type of angle is it?",
+              "choices": [
+                "Right angle",
+                "Acute angle",
+                "Straight angle",
+                "Obtuse angle"
+              ],
+              "correctIndex": 3,
+              "explanation": "Angles between 90° and 180° are obtuse angles. (الزاوية المنفرجة بين 90° و180°.)",
+              "difficulty": "easy",
+              "skill": "Classifying Angles",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.1: Angles of a Circle and Angle Types",
+                "page": 114
+              },
+              "id": "af-pl4_term2_s2-u4-l1-q02"
+            },
+            {
+              "question": "What is the measure of the angle formed by 1/4 of a full circle?",
+              "choices": [
+                "90°",
+                "270°",
+                "180°",
+                "45°"
+              ],
+              "correctIndex": 0,
+              "explanation": "1/4 of 360° = 360° ÷ 4 = 90° (a right angle). (ربع الدائرة = 90° زاوية قائمة.)",
+              "difficulty": "medium",
+              "skill": "Fractional Turns of a Circle",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.1: Angles of a Circle and Angle Types",
+                "page": 111
+              },
+              "id": "af-pl4_term2_s2-u4-l1-q03"
+            },
+            {
+              "question": "An angle measures 180° and forms a straight line. What is it called?",
+              "choices": [
+                "Acute angle",
+                "Straight angle",
+                "Obtuse angle",
+                "Right angle"
+              ],
+              "correctIndex": 1,
+              "explanation": "A 180° angle is a straight angle (half a circle). (الزاوية المستقيمة قياسها 180°.)",
+              "difficulty": "medium",
+              "skill": "Straight Angle",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.1: Angles of a Circle and Angle Types",
+                "page": 116
+              },
+              "id": "af-pl4_term2_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Concept 13.2: Measuring Angles & Classifying Triangles",
+          "page": 122,
+          "summary": "Using a protractor accurately and classifying triangles by side lengths and angle measures.",
+          "questions": [
+            {
+              "question": "Which geometric tool is used to measure and draw angles in degrees?",
+              "choices": [
+                "Protractor",
+                "Balance scale",
+                "Compass",
+                "Graduated cylinder"
+              ],
+              "correctIndex": 0,
+              "explanation": "A protractor measures angles from 0° to 180°. (المنقلة تُستخدم لقياس ورسم الزوايا.)",
+              "difficulty": "easy",
+              "skill": "Geometric Tools",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.2: Measuring Angles & Classifying Triangles",
+                "page": 123
+              },
+              "id": "af-pl4_term2_s2-u4-l2-q01"
+            },
+            {
+              "question": "A triangle has side lengths 6 cm, 6 cm, and 6 cm. How is it classified by its SIDES?",
+              "choices": [
+                "Isosceles triangle",
+                "Equilateral triangle",
+                "Obtuse triangle",
+                "Scalene triangle"
+              ],
+              "correctIndex": 1,
+              "explanation": "All 3 sides are equal, so it is an equilateral triangle. (مثلث متساوي الأضلاع = equilateral.)",
+              "difficulty": "easy",
+              "skill": "Triangles by Sides",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.2: Measuring Angles & Classifying Triangles",
+                "page": 134
+              },
+              "id": "af-pl4_term2_s2-u4-l2-q02"
+            },
+            {
+              "question": "A triangle has side lengths 5 cm, 5 cm, and 8 cm. How is it classified by its SIDES?",
+              "choices": [
+                "Isosceles",
+                "Equilateral",
+                "Right",
+                "Scalene"
+              ],
+              "correctIndex": 0,
+              "explanation": "A triangle with exactly 2 equal sides is an isosceles triangle. (مثلث متساوي الساقين = isosceles.)",
+              "difficulty": "medium",
+              "skill": "Triangles by Sides",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.2: Measuring Angles & Classifying Triangles",
+                "page": 135
+              },
+              "id": "af-pl4_term2_s2-u4-l2-q03"
+            },
+            {
+              "question": "A triangle has angles measuring 90°, 45°, and 45°. How is it classified by its ANGLES?",
+              "choices": [
+                "Obtuse triangle",
+                "Acute triangle",
+                "Right triangle",
+                "Equilateral triangle"
+              ],
+              "correctIndex": 2,
+              "explanation": "Because it contains one 90° right angle, it is a right triangle. (مثلث قائم الزاوية لأن به زاوية 90°.)",
+              "difficulty": "hard",
+              "skill": "Triangles by Angles",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 4 — الرابع الابتدائي لغات (Math-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Angles and Classifying Triangles (Unit 13)",
+                "lesson": "Concept 13.2: Measuring Angles & Classifying Triangles",
+                "page": 135
+              },
+              "id": "af-pl4_term2_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

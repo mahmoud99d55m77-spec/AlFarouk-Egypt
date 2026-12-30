@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "prep",
+    "grade": "الصف الثاني الإعدادي",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+    "bookFilename": "English_prep2_Tr2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 7: My School Life & Rules",
+      "lessons": [
+        {
+          "title": "School Rules and My School Day",
+          "page": 10,
+          "summary": "Classroom and school rules, daily schedules, modal verbs (must / mustn't / have to / allowed to).",
+          "questions": [
+            {
+              "question": "Which sentence correctly expresses a school rule using 'allowed to'?",
+              "choices": [
+                "Students not allowed use mobile phones during exams.",
+                "Students don't allowed to use mobile phones during exams.",
+                "Students are not allowed to use mobile phones during exams.",
+                "Students are not allow to use mobile phones during exams."
+              ],
+              "correctIndex": 2,
+              "explanation": "The passive structure 'be (not) allowed to + base verb' expresses permission or prohibition.",
+              "difficulty": "easy",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "School Rules and My School Day",
+                "page": 12
+              },
+              "id": "af-m2_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "Why do schools set clear rules such as arriving on time and listening when others speak?",
+              "choices": [
+                "To make students feel uncomfortable",
+                "To stop students from asking questions",
+                "To create a safe, respectful, and productive learning environment for everyone",
+                "To cancel break time every day"
+              ],
+              "correctIndex": 2,
+              "explanation": "Fair school rules maintain order, safety, and mutual respect in classrooms.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "School Rules and My School Day",
+                "page": 11
+              },
+              "id": "af-m2_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "Complete the dialogue about a school schedule: 'What time _____ our first science lesson start?'",
+              "choices": [
+                "are",
+                "does",
+                "do",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "We use Present Simple ('does ... start') for fixed timetables and daily school schedules.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "School Rules and My School Day",
+                "page": 14
+              },
+              "id": "af-m2_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "What is the best structure for writing 'My School Report'?",
+              "choices": [
+                "An introduction about your school, details on favorite subjects and activities, and suggestions for improvement",
+                "Only a list of TV shows",
+                "A single sentence repeating the title",
+                "Random single words with no punctuation"
+              ],
+              "correctIndex": 0,
+              "explanation": "A well-organized school report covers achievements, subjects, activities, and constructive reflection.",
+              "difficulty": "hard",
+              "skill": "Writing Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "School Rules and My School Day",
+                "page": 18
+              },
+              "id": "af-m2_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Teamwork and Respect at School",
+          "page": 20,
+          "summary": "Role-play, cooperating in group projects, asking politely, and Present Continuous for arrangements.",
+          "questions": [
+            {
+              "question": "Which expression is the most polite way to ask a teacher to explain a point again?",
+              "choices": [
+                "I don't care, stop talking.",
+                "Say that again right now!",
+                "Excuse me, could you please explain that step once more?",
+                "You didn't explain it, repeat!"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Could you please...?' is polite and respectful classroom language.",
+              "difficulty": "easy",
+              "skill": "Speaking & Functions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "Teamwork and Respect at School",
+                "page": 21
+              },
+              "id": "af-m2_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "Complete the sentence for a fixed school arrangement next week: 'Our class _____ the Science Museum on Tuesday morning.'",
+              "choices": [
+                "visited",
+                "was visiting",
+                "is visiting",
+                "visits to"
+              ],
+              "correctIndex": 2,
+              "explanation": "Present Continuous ('is visiting') is used for definite, arranged future plans.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "Teamwork and Respect at School",
+                "page": 23
+              },
+              "id": "af-m2_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "During a role-play or pair activity, what makes communication successful?",
+              "choices": [
+                "Listening carefully, taking turns, and encouraging your partner",
+                "Reading silently without looking up",
+                "Interrupting your partner continuously",
+                "Refusing to speak in English"
+              ],
+              "correctIndex": 0,
+              "explanation": "Active listening and turn-taking build fluency and confidence in speaking.",
+              "difficulty": "medium",
+              "skill": "Communication Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "Teamwork and Respect at School",
+                "page": 22
+              },
+              "id": "af-m2_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Choose the correct tag question: 'We have to bring our notebooks to class, _____?'",
+              "choices": [
+                "don't we",
+                "aren't we",
+                "haven't we",
+                "didn't we"
+              ],
+              "correctIndex": 0,
+              "explanation": "With 'have to' as a main verb in Present Simple, the question tag uses 'don't we?'.",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 7: My School Life & Rules",
+                "lesson": "Teamwork and Respect at School",
+                "page": 24
+              },
+              "id": "af-m2_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Units 8–9: Smart Learning & Jobs and Skills",
+      "lessons": [
+        {
+          "title": "Smart Learning Strategies (Unit 8)",
+          "page": 28,
+          "summary": "Learning efficiently with digital resources, critical thinking, and 'if / when' clauses.",
+          "questions": [
+            {
+              "question": "What does 'smart learning' mean for preparatory students?",
+              "choices": [
+                "Combining clear study goals, active note-taking, and reliable digital tools to understand deeply",
+                "Memorizing pages without understanding their meaning",
+                "Studying only ten minutes before the test",
+                "Copying answers from a friend"
+              ],
+              "correctIndex": 0,
+              "explanation": "Smart learning focuses on understanding, organizing knowledge, and using technology wisely.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Smart Learning Strategies (Unit 8)",
+                "page": 29
+              },
+              "id": "af-m2_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "Complete the Zero Conditional sentence about study habits: 'If you revise a lesson the same day, you _____ it much better.'",
+              "choices": [
+                "remembering",
+                "remembered",
+                "would remember",
+                "remember"
+              ],
+              "correctIndex": 3,
+              "explanation": "Zero Conditional ('If + Present Simple, Present Simple') states general truths and habits.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Smart Learning Strategies (Unit 8)",
+                "page": 33
+              },
+              "id": "af-m2_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "Which skill helps you tell the difference between a verified fact and an online rumor?",
+              "choices": [
+                "Ignoring all evidence",
+                "Sharing posts without reading them",
+                "Critical thinking and fact-checking",
+                "Guessing randomly"
+              ],
+              "correctIndex": 2,
+              "explanation": "Critical thinking enables students to evaluate sources and verify information accurately.",
+              "difficulty": "easy",
+              "skill": "Life Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Smart Learning Strategies (Unit 8)",
+                "page": 35
+              },
+              "id": "af-m2_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Choose the correct infinitive of purpose: 'Salma uses flashcards _____ new English vocabulary quickly.'",
+              "choices": [
+                "for learn",
+                "learned",
+                "to learn",
+                "learning"
+              ],
+              "correctIndex": 2,
+              "explanation": "We use 'to + base verb' (to learn) to express purpose.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Smart Learning Strategies (Unit 8)",
+                "page": 37
+              },
+              "id": "af-m2_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Future Jobs and Essential Skills (Unit 9)",
+          "page": 44,
+          "summary": "Modern careers, soft and technical skills, job interviews, and modal verbs of ability/possibility.",
+          "questions": [
+            {
+              "question": "Which set represents important 'soft skills' that employers value in almost every job?",
+              "choices": [
+                "Communication, teamwork, time management, and problem-solving",
+                "Ignoring customer feedback",
+                "Refusing to learn new tools",
+                "Being late and avoiding teammates"
+              ],
+              "correctIndex": 0,
+              "explanation": "Soft skills like teamwork, communication, and adaptability are vital across all professions.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Future Jobs and Essential Skills (Unit 9)",
+                "page": 46
+              },
+              "id": "af-m2_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "Which career combines coding, data analysis, and artificial intelligence to solve modern problems?",
+              "choices": [
+                "A medieval knight",
+                "A lighthouse keeper from 1800",
+                "A chariot driver",
+                "A software or AI engineer"
+              ],
+              "correctIndex": 3,
+              "explanation": "Software and AI engineering are fast-growing technology careers in Egypt and worldwide.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Future Jobs and Essential Skills (Unit 9)",
+                "page": 48
+              },
+              "id": "af-m2_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "Complete the sentence with the correct verb pattern: 'Youssef is very good at _____ complex math puzzles.'",
+              "choices": [
+                "to solve",
+                "solving",
+                "solve",
+                "solved"
+              ],
+              "correctIndex": 1,
+              "explanation": "After prepositions such as 'good at', we always use the gerund ('verb + -ing': solving).",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Future Jobs and Essential Skills (Unit 9)",
+                "page": 51
+              },
+              "id": "af-m2_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Choose the correct Second Conditional sentence for an imaginary career wish: 'If I _____ a marine biologist, I would study coral reefs in the Red Sea.'",
+              "choices": [
+                "have been",
+                "were",
+                "will be",
+                "am"
+              ],
+              "correctIndex": 1,
+              "explanation": "Second Conditional ('If + Past Simple (were), would + base verb') expresses an imaginary present/future situation.",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 8–9: Smart Learning & Jobs and Skills",
+                "lesson": "Future Jobs and Essential Skills (Unit 9)",
+                "page": 53
+              },
+              "id": "af-m2_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Units 10–11: Our Environment & Modern Life",
+      "lessons": [
+        {
+          "title": "Protecting Our Planet & Sustainability (Unit 10)",
+          "page": 60,
+          "summary": "Climate action, renewable energy, recycling, and Passive Voice in Present & Future.",
+          "questions": [
+            {
+              "question": "What does 'sustainability' mean in environmental protection?",
+              "choices": [
+                "Increasing plastic waste in oceans",
+                "Using up all natural resources as fast as possible",
+                "Meeting our needs today without harming the ability of future generations to meet theirs",
+                "Cutting down forests without replanting"
+              ],
+              "correctIndex": 2,
+              "explanation": "Sustainability balances economic progress with long-term environmental care.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Protecting Our Planet & Sustainability (Unit 10)",
+                "page": 62
+              },
+              "id": "af-m2_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "Choose the correct Future Passive sentence: 'More solar power stations _____ built in Egypt over the next decade.'",
+              "choices": [
+                "are been",
+                "will be",
+                "will",
+                "were being"
+              ],
+              "correctIndex": 1,
+              "explanation": "Future Simple Passive uses 'will be + past participle' (will be built).",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Protecting Our Planet & Sustainability (Unit 10)",
+                "page": 66
+              },
+              "id": "af-m2_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "How does planting trees in cities help combat climate change?",
+              "choices": [
+                "Trees increase air pollution",
+                "Trees produce harmful smoke",
+                "Trees absorb carbon dioxide, release oxygen, and provide cooling shade",
+                "Trees block all rainfall"
+              ],
+              "correctIndex": 2,
+              "explanation": "Urban trees act as natural carbon sinks and lower city temperatures.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Protecting Our Planet & Sustainability (Unit 10)",
+                "page": 64
+              },
+              "id": "af-m2_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "Choose the sentence with the correct phrasal verb meaning 'to stop using or reduce':",
+              "choices": [
+                "We must cut up on single-use plastics to keep our beaches clean.",
+                "We must cut over on single-use plastics to keep our beaches clean.",
+                "We must cut off in single-use plastics to keep our beaches clean.",
+                "We must cut down on single-use plastics to keep our beaches clean."
+              ],
+              "correctIndex": 3,
+              "explanation": "'Cut down on' is a phrasal verb meaning to reduce the amount of something used.",
+              "difficulty": "hard",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Protecting Our Planet & Sustainability (Unit 10)",
+                "page": 68
+              },
+              "id": "af-m2_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Modern Life, Communication, and Wellbeing (Unit 11)",
+          "page": 75,
+          "summary": "Balancing modern conveniences with healthy routines, reported speech basics, and quantifiers.",
+          "questions": [
+            {
+              "question": "Choose the correct quantifier with an uncountable noun: 'We should not spend _____ time sitting without exercise.'",
+              "choices": [
+                "too much",
+                "several",
+                "too many",
+                "a few"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Time' is uncountable here, so we use 'too much' (not 'too many' or 'a few').",
+              "difficulty": "easy",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Modern Life, Communication, and Wellbeing (Unit 11)",
+                "page": 78
+              },
+              "id": "af-m2_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "How do you change this direct sentence into Reported Speech: Ali said, 'I enjoy reading science magazines.'",
+              "choices": [
+                "Ali said that he enjoyed reading science magazines.",
+                "Ali said that he enjoying reading science magazines.",
+                "Ali said that he will enjoyed reading science magazines.",
+                "Ali said that I enjoy reading science magazines."
+              ],
+              "correctIndex": 0,
+              "explanation": "In Reported Speech after 'said', Present Simple ('enjoy') backshifts to Past Simple ('enjoyed') and 'I' changes to 'he'.",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Modern Life, Communication, and Wellbeing (Unit 11)",
+                "page": 81
+              },
+              "id": "af-m2_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "Which habit supports both physical and mental wellbeing in modern life?",
+              "choices": [
+                "Skipping breakfast and drinking only soda",
+                "Getting enough sleep, eating balanced meals, exercising, and connecting with family",
+                "Checking notifications every minute at midnight",
+                "Never going outdoors"
+              ],
+              "correctIndex": 1,
+              "explanation": "Healthy sleep, nutrition, physical activity, and real-world relationships sustain wellbeing.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Modern Life, Communication, and Wellbeing (Unit 11)",
+                "page": 76
+              },
+              "id": "af-m2_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Complete the sentence with 'enough': 'Is the classroom bright _____ for everyone to read comfortably?'",
+              "choices": [
+                "enough",
+                "too",
+                "many",
+                "much"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Enough' comes after adjectives ('bright enough') and before nouns ('enough light').",
+              "difficulty": "medium",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Units 10–11: Our Environment & Modern Life",
+                "lesson": "Modern Life, Communication, and Wellbeing (Unit 11)",
+                "page": 83
+              },
+              "id": "af-m2_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 12: Our Future & Comprehensive Review",
+      "lessons": [
+        {
+          "title": "Shaping Tomorrow's World",
+          "page": 88,
+          "summary": "Goals, citizenship, innovation, future forms ('will' / 'going to' / Present Continuous).",
+          "questions": [
+            {
+              "question": "Which future form is best for a spontaneous decision made at the moment of speaking: 'This bag looks heavy. I _____ help you carry it!'",
+              "choices": [
+                "have",
+                "am going to be",
+                "was going to",
+                "will"
+              ],
+              "correctIndex": 3,
+              "explanation": "We use 'will + base verb' for quick offers and decisions made right now.",
+              "difficulty": "easy",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Shaping Tomorrow's World",
+                "page": 91
+              },
+              "id": "af-m2_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "What qualities will help Egyptian youth lead a bright future?",
+              "choices": [
+                "Working without ethical standards",
+                "Avoiding new knowledge after graduation",
+                "Ignoring environmental challenges",
+                "Lifelong learning, creativity, digital literacy, integrity, and love of country"
+              ],
+              "correctIndex": 3,
+              "explanation": "Combining strong ethics with modern skills prepares youth to build a prosperous future.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Shaping Tomorrow's World",
+                "page": 90
+              },
+              "id": "af-m2_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "Complete the sentence with the correct preposition: 'We are all proud _____ Egypt's ancient heritage and modern achievements.'",
+              "choices": [
+                "at",
+                "of",
+                "on",
+                "for"
+              ],
+              "correctIndex": 1,
+              "explanation": "The adjective 'proud' is always followed by the preposition 'of' ('proud of').",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Shaping Tomorrow's World",
+                "page": 93
+              },
+              "id": "af-m2_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Choose the correct sentence using 'unless' (meaning 'if not'):",
+              "choices": [
+                "We will protect our rivers unless we clean them.",
+                "We won't protect our rivers unless everyone doesn't stop throwing waste.",
+                "We won't protect our rivers unless everyone stops throwing waste into them.",
+                "Unless we protect our rivers, so they stay clean."
+              ],
+              "correctIndex": 2,
+              "explanation": "'Unless' already carries a negative meaning ('if ... not'), so it is followed by an affirmative verb.",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Shaping Tomorrow's World",
+                "page": 95
+              },
+              "id": "af-m2_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Term 2 Integrated Grammar & Writing Review",
+          "page": 99,
+          "summary": "Consolidating conditionals, passive voice, reported speech, and paragraph coherence.",
+          "questions": [
+            {
+              "question": "Identify the grammatically correct sentence combining Past Perfect and Past Simple:",
+              "choices": [
+                "By the time the guests arrive, the students had prepared the whole exhibition.",
+                "By the time the guests had arrived, the students prepared the whole exhibition.",
+                "By the time the guests arrived, the students have prepared the whole exhibition.",
+                "By the time the guests arrived, the students had prepared the whole exhibition."
+              ],
+              "correctIndex": 3,
+              "explanation": "Past Perfect ('had prepared') expresses the earlier action completed before another past action ('arrived').",
+              "difficulty": "hard",
+              "skill": "Grammar Review",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Term 2 Integrated Grammar & Writing Review",
+                "page": 101
+              },
+              "id": "af-m2_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "Choose the correct Reported Speech for a polite request: The teacher told us, 'Please check your spelling.'",
+              "choices": [
+                "The teacher asked us checking our spelling.",
+                "The teacher asked us check our spelling.",
+                "The teacher asked us to check our spelling.",
+                "The teacher asked us that check your spelling."
+              ],
+              "correctIndex": 2,
+              "explanation": "Reported requests use 'asked/told + object + to + base verb' ('asked us to check').",
+              "difficulty": "medium",
+              "skill": "Grammar Review",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Term 2 Integrated Grammar & Writing Review",
+                "page": 103
+              },
+              "id": "af-m2_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Which linking word correctly adds a second supporting idea in an essay?",
+              "choices": [
+                "However",
+                "Although",
+                "On the other hand",
+                "Furthermore / In addition"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Furthermore' and 'In addition' add supporting arguments, whereas 'However' and 'Although' show contrast.",
+              "difficulty": "easy",
+              "skill": "Writing Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Term 2 Integrated Grammar & Writing Review",
+                "page": 105
+              },
+              "id": "af-m2_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "Choose the correct sentence using 'neither ... nor':",
+              "choices": [
+                "Neither Omar nor Karim didn't forget to bring his science project.",
+                "Either Omar nor Karim forgot to bring his science project.",
+                "Neither Omar nor Karim forgot to bring his science project.",
+                "Neither Omar or Karim forgot to bring his science project."
+              ],
+              "correctIndex": 2,
+              "explanation": "'Neither' always pairs with 'nor', and because it is already negative, it takes an affirmative verb ('forgot').",
+              "difficulty": "medium",
+              "skill": "Grammar Review",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الإعدادي (English_prep2_Tr2.pdf)",
+                "unit": "Unit 12: Our Future & Comprehensive Review",
+                "lesson": "Term 2 Integrated Grammar & Writing Review",
+                "page": 107
+              },
+              "id": "af-m2_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

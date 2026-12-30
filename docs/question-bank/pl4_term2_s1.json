@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 4 — الرابع الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+    "bookFilename": "English-Primary4-Term2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+      "lessons": [
+        {
+          "title": "Unit 1: Different Environments & Past Simple",
+          "page": 10,
+          "summary": "Describing environments (oasis, desert, village, city, forest), regular/irregular Past Simple, and silent k/l.",
+          "questions": [
+            {
+              "question": "A green area in the middle of the desert with fresh water wells and palm trees is called an ______.",
+              "choices": [
+                "oasis",
+                "elevator",
+                "ocean",
+                "office"
+              ],
+              "correctIndex": 0,
+              "explanation": "An oasis has underground water springs or wells that allow farming in the desert. (الواحة في الصحراء = oasis.)",
+              "difficulty": "easy",
+              "skill": "Environment Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 1: Different Environments & Past Simple",
+                "page": 11
+              },
+              "id": "af-pl4_term2_s1-u1-l1-q01"
+            },
+            {
+              "question": "Choose the correct Past Simple sentence using an IRREGULAR verb:",
+              "choices": [
+                "Last week, we go to Siwa Oasis.",
+                "Last week, we went to Siwa Oasis.",
+                "Last week, we going to Siwa Oasis.",
+                "Last week, we goed to Siwa Oasis."
+              ],
+              "correctIndex": 1,
+              "explanation": "The irregular past simple form of 'go' is 'went'. (الماضي الشاذ من go هو went.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Past Simple",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 1: Different Environments & Past Simple",
+                "page": 15
+              },
+              "id": "af-pl4_term2_s1-u1-l1-q02"
+            },
+            {
+              "question": "In the old Egyptian village, people ______ crops and ______ chickens.",
+              "choices": [
+                "decorated / clapped",
+                "recycled / typed",
+                "whispered / carved",
+                "farmed / raised"
+              ],
+              "correctIndex": 3,
+              "explanation": "Farmers farmed crops and raised farm animals (regular -ed past verbs). (زرعوا المحاصيل وربّوا الدجاج.)",
+              "difficulty": "easy",
+              "skill": "Regular Past Verbs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 1: Different Environments & Past Simple",
+                "page": 13
+              },
+              "id": "af-pl4_term2_s1-u1-l1-q03"
+            },
+            {
+              "question": "In which word is the letter 'k' SILENT?",
+              "choices": [
+                "knee",
+                "kind",
+                "kite",
+                "kitchen"
+              ],
+              "correctIndex": 0,
+              "explanation": "In 'knee' (and 'know', 'knife'), the initial 'k' is silent. (حرف k صامت في كلمة knee.)",
+              "difficulty": "hard",
+              "skill": "Phonics — Silent Letters (k, l)",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 1: Different Environments & Past Simple",
+                "page": 18
+              },
+              "id": "af-pl4_term2_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2: Our World, Our Responsibility",
+          "page": 24,
+          "summary": "Practicing the 3Rs (reduce, reuse, recycle), fighting pollution, and using conjunctions.",
+          "questions": [
+            {
+              "question": "Using a reusable cloth ______ instead of single-use plastic bags helps reduce waste.",
+              "choices": [
+                "candle",
+                "tote bag",
+                "coral",
+                "ribbon"
+              ],
+              "correctIndex": 1,
+              "explanation": "A cloth tote bag can be reused many times to cut down plastic pollution. (حقيبة قماشية قابلة لإعادة الاستخدام = tote bag.)",
+              "difficulty": "easy",
+              "skill": "Eco-Friendly Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 2: Our World, Our Responsibility",
+                "page": 25
+              },
+              "id": "af-pl4_term2_s1-u1-l2-q01"
+            },
+            {
+              "question": "Turning old paper and plastic bottles into new products is called ______.",
+              "choices": [
+                "littering",
+                "polluting",
+                "recycling",
+                "running out"
+              ],
+              "correctIndex": 2,
+              "explanation": "Recycling processes used materials into brand-new items. (إعادة التدوير = recycling.)",
+              "difficulty": "easy",
+              "skill": "The 3Rs Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 2: Our World, Our Responsibility",
+                "page": 26
+              },
+              "id": "af-pl4_term2_s1-u1-l2-q02"
+            },
+            {
+              "question": "Join the sentences with the best conjunction: 'We must use water wisely ______ natural resources can run out.'",
+              "choices": [
+                "but",
+                "because",
+                "neither",
+                "or"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Because' introduces the reason why we must save water. (لأن = because للسبب.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Conjunctions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 2: Our World, Our Responsibility",
+                "page": 31
+              },
+              "id": "af-pl4_term2_s1-u1-l2-q03"
+            },
+            {
+              "question": "Which action shows 'going green' at school?",
+              "choices": [
+                "Sorting paper into recycling bins and planting trees",
+                "Leaving classroom lights on all day",
+                "Wasting clean water",
+                "Dropping litter beside the bin"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Going green' means choosing eco-friendly habits that protect our planet. (حماية البيئة = going green.)",
+              "difficulty": "hard",
+              "skill": "Environmental Awareness",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 1: Different Environments & Our Responsibility (Units 1–2)",
+                "lesson": "Unit 2: Our World, Our Responsibility",
+                "page": 34
+              },
+              "id": "af-pl4_term2_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: What's in the Package? (Unit 3)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Food Packaging & Partitives",
+          "page": 42,
+          "summary": "Using packaging expressions (a carton of, a bar of, a pack of, a bottle of, a slice of, a piece of).",
+          "questions": [
+            {
+              "question": "Choose the correct packaging phrase for milk or orange juice:",
+              "choices": [
+                "a pair of milk",
+                "a carton of milk",
+                "a slice of milk",
+                "a bar of milk"
+              ],
+              "correctIndex": 1,
+              "explanation": "Milk and juice are commonly sold in cartons ('a carton of milk'). (علبة حليب = a carton of milk.)",
+              "difficulty": "easy",
+              "skill": "Food Packaging",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 1: Food Packaging & Partitives",
+                "page": 42
+              },
+              "id": "af-pl4_term2_s1-u2-l1-q01"
+            },
+            {
+              "question": "Omar wants to eat one thin piece cut from a pizza or cake. He asks for a ______ of pizza.",
+              "choices": [
+                "bottle",
+                "carton",
+                "bar",
+                "slice"
+              ],
+              "correctIndex": 3,
+              "explanation": "Pizza, bread, and cake are served in slices ('a slice of pizza'). (شريحة بيتزا = a slice of pizza.)",
+              "difficulty": "easy",
+              "skill": "Partitives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 1: Food Packaging & Partitives",
+                "page": 44
+              },
+              "id": "af-pl4_term2_s1-u2-l1-q02"
+            },
+            {
+              "question": "Which packaging expression goes naturally with chocolate or soap?",
+              "choices": [
+                "a slice of water",
+                "a bar of chocolate",
+                "a bottle of chocolate",
+                "a carton of chocolate"
+              ],
+              "correctIndex": 1,
+              "explanation": "Chocolate and soap come in solid bars ('a bar of chocolate'). (لوح شوكولاتة = a bar of chocolate.)",
+              "difficulty": "medium",
+              "skill": "Collocations",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 1: Food Packaging & Partitives",
+                "page": 45
+              },
+              "id": "af-pl4_term2_s1-u2-l1-q03"
+            },
+            {
+              "question": "In which word is the letter 'b' SILENT?",
+              "choices": [
+                "bin",
+                "bottle",
+                "bread",
+                "climb"
+              ],
+              "correctIndex": 3,
+              "explanation": "In 'climb' (like 'comb' and 'thumb'), the final 'b' after 'm' is silent. (حرف b صامت في climb.)",
+              "difficulty": "hard",
+              "skill": "Phonics — Silent Letters (b, w)",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 1: Food Packaging & Partitives",
+                "page": 48
+              },
+              "id": "af-pl4_term2_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Countable and Uncountable Nouns",
+          "page": 50,
+          "summary": "Distinguishing countable vs. uncountable food nouns and using a/an, some, and any.",
+          "questions": [
+            {
+              "question": "Which noun is UNCOUNTABLE in English?",
+              "choices": [
+                "bottle",
+                "sandwich",
+                "water",
+                "apple"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Water' is a liquid and cannot be counted directly without a container ('a bottle of water'). (الماء اسم غير معدود.)",
+              "difficulty": "easy",
+              "skill": "Countable vs. Uncountable",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 2: Countable and Uncountable Nouns",
+                "page": 50
+              },
+              "id": "af-pl4_term2_s1-u2-l2-q01"
+            },
+            {
+              "question": "Complete the question: 'Do we have ______ healthy vegetables for the picnic?'",
+              "choices": [
+                "much",
+                "a",
+                "an",
+                "any"
+              ],
+              "correctIndex": 3,
+              "explanation": "We use 'any' in questions and negatives with plural countable or uncountable nouns. (نستخدم any في السؤال والنفي.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Some / Any",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 2: Countable and Uncountable Nouns",
+                "page": 52
+              },
+              "id": "af-pl4_term2_s1-u2-l2-q02"
+            },
+            {
+              "question": "Choose the grammatically CORRECT sentence:",
+              "choices": [
+                "I ate a rice for lunch.",
+                "There is some juice in the bottle.",
+                "There are some waters on the table.",
+                "There is three apples in the bag."
+              ],
+              "correctIndex": 1,
+              "explanation": "Uncountable nouns like 'juice' take singular verb 'is' and 'some'. (الأسماء غير المعدودة تعامل معاملة المفرد: There is some juice.)",
+              "difficulty": "hard",
+              "skill": "Subject–Verb Agreement",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 2: Countable and Uncountable Nouns",
+                "page": 54
+              },
+              "id": "af-pl4_term2_s1-u2-l2-q03"
+            },
+            {
+              "question": "Food remaining after a meal that we save carefully instead of wasting is called ______.",
+              "choices": [
+                "leftovers",
+                "fireworks",
+                "corals",
+                "wells"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Leftovers' are uneaten food saved to eat later. (بقايا الطعام المحفوظة = leftovers.)",
+              "difficulty": "medium",
+              "skill": "Food Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 2: What's in the Package? (Unit 3)",
+                "lesson": "Lesson 2: Countable and Uncountable Nouns",
+                "page": 56
+              },
+              "id": "af-pl4_term2_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Let's Celebrate! (Unit 4)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Celebrations and Descriptive Adjectives",
+          "page": 62,
+          "summary": "Talking about celebrations (gifts, fireworks, ribbons, candles, guests) and using adjectives.",
+          "questions": [
+            {
+              "question": "For the festival, the children hung ______ ribbons and lit colorful ______ on the cake.",
+              "choices": [
+                "noisy / bins",
+                "salty / wells",
+                "shiny / candles",
+                "plastic / deserts"
+              ],
+              "correctIndex": 2,
+              "explanation": "Shiny ribbons decorate rooms and candles go on birthday cakes. (شرائط لامعة وشموع.)",
+              "difficulty": "easy",
+              "skill": "Celebration Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 1: Celebrations and Descriptive Adjectives",
+                "page": 63
+              },
+              "id": "af-pl4_term2_s1-u3-l1-q01"
+            },
+            {
+              "question": "At night during national celebrations, bright ______ light up the sky.",
+              "choices": [
+                "tote bags",
+                "fireworks",
+                "ferries",
+                "leftovers"
+              ],
+              "correctIndex": 1,
+              "explanation": "Fireworks burst in colorful patterns in the night sky. (الألعاب النارية = fireworks.)",
+              "difficulty": "easy",
+              "skill": "Celebration Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 1: Celebrations and Descriptive Adjectives",
+                "page": 65
+              },
+              "id": "af-pl4_term2_s1-u3-l1-q02"
+            },
+            {
+              "question": "During Eid, Egyptian families visit relatives, eat special food, and ______ gifts.",
+              "choices": [
+                "exchange",
+                "climb",
+                "pollute",
+                "litter"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Exchange gifts' means giving and receiving presents with each other. (يتبادل الهدايا = exchange gifts.)",
+              "difficulty": "medium",
+              "skill": "Festival Collocations",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 1: Celebrations and Descriptive Adjectives",
+                "page": 67
+              },
+              "id": "af-pl4_term2_s1-u3-l1-q03"
+            },
+            {
+              "question": "Choose the sentence where the adjective describes the guests clearly:",
+              "choices": [
+                "Cheerful the clapped guests.",
+                "The guests clapped cheerful music.",
+                "The clapped guests cheerful.",
+                "The cheerful guests clapped loudly for the music."
+              ],
+              "correctIndex": 3,
+              "explanation": "The adjective 'cheerful' comes right before the noun 'guests'. (الصفة تسبق الاسم: cheerful guests.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Adjectives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 1: Celebrations and Descriptive Adjectives",
+                "page": 70
+              },
+              "id": "af-pl4_term2_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Final -s Pronunciation & Blog Writing",
+          "page": 72,
+          "summary": "Pronouncing plural -s (/s/, /z/, /ɪz/) and writing clear blog entries about celebrations.",
+          "questions": [
+            {
+              "question": "In which plural word is the final '-s' pronounced as /ɪz/ (an extra syllable)?",
+              "choices": [
+                "dogs",
+                "boxes",
+                "cats",
+                "cups"
+              ],
+              "correctIndex": 1,
+              "explanation": "Words ending in /s/, /z/, /ʃ/, /tʃ/, or /ks/ (like 'box' → 'boxes') add the /ɪz/ syllable. (في boxes تُنطق es كمقطع إضافي /ɪz/.)",
+              "difficulty": "hard",
+              "skill": "Phonics — Plural -s Sounds",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 2: Final -s Pronunciation & Blog Writing",
+                "page": 73
+              },
+              "id": "af-pl4_term2_s1-u3-l2-q01"
+            },
+            {
+              "question": "In which plural word is the final '-s' pronounced as /s/?",
+              "choices": [
+                "games",
+                "ribbons",
+                "gifts",
+                "candles"
+              ],
+              "correctIndex": 2,
+              "explanation": "After the voiceless sound /t/ in 'gift', '-s' is pronounced /s/. (بعد صوت t غير المهموس يُنطق s كـ /s/.)",
+              "difficulty": "hard",
+              "skill": "Phonics — Plural -s Sounds",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 2: Final -s Pronunciation & Blog Writing",
+                "page": 74
+              },
+              "id": "af-pl4_term2_s1-u3-l2-q02"
+            },
+            {
+              "question": "Before the guests arrived, Nadia ______ the party giveaways in bright paper.",
+              "choices": [
+                "snorkeled",
+                "farmed",
+                "wrapped",
+                "reduced"
+              ],
+              "correctIndex": 2,
+              "explanation": "We wrap gifts or giveaways in decorative paper. (غلّفت الهدايا = wrapped.)",
+              "difficulty": "medium",
+              "skill": "Celebration Verbs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 2: Final -s Pronunciation & Blog Writing",
+                "page": 76
+              },
+              "id": "af-pl4_term2_s1-u3-l2-q03"
+            },
+            {
+              "question": "What makes a celebration blog post interesting for readers?",
+              "choices": [
+                "Writing only one random word",
+                "Clear title, vivid adjectives, and describing what happened in order",
+                "Repeating the same word ten times",
+                "Using no punctuation"
+              ],
+              "correctIndex": 1,
+              "explanation": "A great blog entry uses a catchy title, descriptive details, and clear sequencing. (المدونة الجيدة لها عنوان جذاب ووصف مرتب.)",
+              "difficulty": "easy",
+              "skill": "Blog Writing Skills",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Let's Celebrate! (Unit 4)",
+                "lesson": "Lesson 2: Final -s Pronunciation & Blog Writing",
+                "page": 78
+              },
+              "id": "af-pl4_term2_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+      "lessons": [
+        {
+          "title": "Unit 5: Exploring Wonders in Egypt & Should / Shouldn't",
+          "page": 84,
+          "summary": "Exploring Egyptian tourist wonders (Red Sea corals, Sinai, Suez Canal) and giving advice with should/shouldn't.",
+          "questions": [
+            {
+              "question": "Tourists love ______ in the Red Sea to see colorful fish and coral reefs.",
+              "choices": [
+                "snorkeling",
+                "recycling",
+                "wrapping",
+                "farming"
+              ],
+              "correctIndex": 0,
+              "explanation": "Snorkeling lets swimmers view marine life and corals near the water surface. (الغطس السطحي = snorkeling.)",
+              "difficulty": "easy",
+              "skill": "Tourism Activities",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 5: Exploring Wonders in Egypt & Should / Shouldn't",
+                "page": 86
+              },
+              "id": "af-pl4_term2_s1-u4-l1-q01"
+            },
+            {
+              "question": "Complete the travel advice: 'You ______ touch coral reefs because they are delicate living things.'",
+              "choices": [
+                "shouldn't",
+                "can",
+                "should",
+                "must"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Shouldn't' gives negative advice against harming nature. (لا يجب أن تلمس الشعاب المرجانية = shouldn't.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Should / Shouldn't",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 5: Exploring Wonders in Egypt & Should / Shouldn't",
+                "page": 89
+              },
+              "id": "af-pl4_term2_s1-u4-l1-q02"
+            },
+            {
+              "question": "Which famous Egyptian waterway connects the Mediterranean Sea and the Red Sea?",
+              "choices": [
+                "The Corniche",
+                "Siwa Well",
+                "The Suez Canal",
+                "Khan El Khalili"
+              ],
+              "correctIndex": 2,
+              "explanation": "The Suez Canal is Egypt's vital international shipping waterway. (قناة السويس تربط البحرين المتوسط والأحمر.)",
+              "difficulty": "easy",
+              "skill": "Egyptian Geography",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 5: Exploring Wonders in Egypt & Should / Shouldn't",
+                "page": 92
+              },
+              "id": "af-pl4_term2_s1-u4-l1-q03"
+            },
+            {
+              "question": "Which pair of words both have the /ɔɪ/ vowel sound (oi / oy)?",
+              "choices": [
+                "sand and wind",
+                "sea and sun",
+                "boat and kite",
+                "enjoy and coin"
+              ],
+              "correctIndex": 3,
+              "explanation": "Both 'enjoy' (oy) and 'coin' (oi) share the /ɔɪ/ diphthong sound. (كلتا الكلمتين بهما صوت oi/oy.)",
+              "difficulty": "hard",
+              "skill": "Phonics — oi / oy",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 5: Exploring Wonders in Egypt & Should / Shouldn't",
+                "page": 94
+              },
+              "id": "af-pl4_term2_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6: Story Time — The Lost Kite",
+          "page": 98,
+          "summary": "Analyzing characters, setting, problem, solution, and the moral of kindness in 'The Lost Kite'.",
+          "questions": [
+            {
+              "question": "In 'The Lost Kite', what caused the boy's kite to fly away across the village fields?",
+              "choices": [
+                "A submarine",
+                "A heavy rainstorm inside a house",
+                "A coral reef",
+                "A strong wind"
+              ],
+              "correctIndex": 3,
+              "explanation": "A gust of wind carried the kite away over the palm trees and fields. (الرياح القوية حملت الطائرة الورقية.)",
+              "difficulty": "easy",
+              "skill": "Story Plot",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 6: Story Time — The Lost Kite",
+                "page": 99
+              },
+              "id": "af-pl4_term2_s1-u4-l2-q01"
+            },
+            {
+              "question": "In a story, what is the 'problem'?",
+              "choices": [
+                "The page number",
+                "The last sentence of the glossary",
+                "A difficulty or challenge that the main character needs to solve",
+                "The author's full name"
+              ],
+              "correctIndex": 2,
+              "explanation": "The problem (conflict) drives the events of a story until a solution is found. (المشكلة هي التحدي الذي يواجه البطل.)",
+              "difficulty": "medium",
+              "skill": "Story Structure",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 6: Story Time — The Lost Kite",
+                "page": 103
+              },
+              "id": "af-pl4_term2_s1-u4-l2-q02"
+            },
+            {
+              "question": "When neighbors helped search near the palm trees and returned the kite, what value did they show?",
+              "choices": [
+                "Greed",
+                "Kindness and helpfulness",
+                "Anger",
+                "Carelessness"
+              ],
+              "correctIndex": 1,
+              "explanation": "Helping someone recover something precious demonstrates kindness. (اللطف ومساعدة الآخرين = kindness.)",
+              "difficulty": "easy",
+              "skill": "Story Moral",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 6: Story Time — The Lost Kite",
+                "page": 107
+              },
+              "id": "af-pl4_term2_s1-u4-l2-q03"
+            },
+            {
+              "question": "Which sentence correctly summarizes how a story's moral helps readers?",
+              "choices": [
+                "It lists random numbers.",
+                "It describes only the weather.",
+                "It tells us to ignore other people.",
+                "It teaches a positive lesson we can practice in our own lives."
+              ],
+              "correctIndex": 3,
+              "explanation": "A moral connects the story's lesson to real-life behavior. (المغزى يعلمنا سلوكاً إيجابياً لحياتنا.)",
+              "difficulty": "hard",
+              "skill": "Reading Analysis",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 4 — الرابع الابتدائي لغات (English-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Wonders in Egypt & Story Time: The Lost Kite (Units 5–6)",
+                "lesson": "Unit 6: Story Time — The Lost Kite",
+                "page": 110
+              },
+              "id": "af-pl4_term2_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

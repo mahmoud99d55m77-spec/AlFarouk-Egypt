@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 4 — الرابع الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Science (العلوم لغات)",
+    "core": true,
+    "sourceBook": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+    "bookFilename": "Science-Primary4-Term2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+      "lessons": [
+        {
+          "title": "Concept 3.1: Devices, Energy Chains, and Conservation of Energy",
+          "page": 11,
+          "summary": "Tracing input and output energy in devices (Mars rover Curiosity, hair dryer, solar cell) and conservation of energy.",
+          "questions": [
+            {
+              "question": "How does the Mars Rover 'Curiosity' get energy on the surface of Mars?",
+              "choices": [
+                "By plugging into a wall socket",
+                "From river waterfalls",
+                "By burning wood on Mars",
+                "From solar panels and long-term batteries that convert energy into electrical and kinetic energy"
+              ],
+              "correctIndex": 3,
+              "explanation": "Space rovers use solar panels/batteries to produce electrical energy, which powers kinetic and thermal functions. (عربة المريخ تعتمد على الطاقة الشمسية والبطاريات.)",
+              "difficulty": "medium",
+              "skill": "Spacecraft Energy",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.1: Devices, Energy Chains, and Conservation of Energy",
+                "page": 13
+              },
+              "id": "af-pl4_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "What is the energy transformation in a hair dryer?",
+              "choices": [
+                "Electrical energy → Thermal, sound, and kinetic energy",
+                "Sound energy → Electrical energy",
+                "Light energy → Chemical energy",
+                "Chemical energy → Nuclear energy"
+              ],
+              "correctIndex": 0,
+              "explanation": "A hair dryer takes electrical energy as input and outputs thermal (heat), kinetic (blowing air), and sound energy. (مجفف الشعر يحول الطاقة الكهربائية إلى حرارية وحركية وصوتية.)",
+              "difficulty": "easy",
+              "skill": "Energy Transformations",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.1: Devices, Energy Chains, and Conservation of Energy",
+                "page": 18
+              },
+              "id": "af-pl4_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "According to the Law of Conservation of Energy, energy:",
+              "choices": [
+                "Cannot be created or destroyed, only transformed from one form to another",
+                "Can be created out of nothing",
+                "Is destroyed whenever a device turns off",
+                "Exists only in batteries"
+              ],
+              "correctIndex": 0,
+              "explanation": "Energy always changes form rather than appearing from nothing or disappearing. (قانون بقاء الطاقة: الطاقة لا تفنى ولا تُستحدث من عدم بل تتحول من صورة لأخرى.)",
+              "difficulty": "medium",
+              "skill": "Law of Conservation of Energy",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.1: Devices, Energy Chains, and Conservation of Energy",
+                "page": 22
+              },
+              "id": "af-pl4_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "In an energy chain for riding a bicycle after eating an apple, what is the ORIGINAL source of energy?",
+              "choices": [
+                "The Sun's light energy, stored as chemical energy in the apple",
+                "Friction in the wheels",
+                "Sound energy from the bicycle bell",
+                "Electrical energy from a dam"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plants convert solar light into chemical energy in food; humans convert that chemical energy into kinetic energy. (الشمس هي المصدر الأصلي لمعظم سلاسل الطاقة.)",
+              "difficulty": "hard",
+              "skill": "Energy Chains",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.1: Devices, Energy Chains, and Conservation of Energy",
+                "page": 25
+              },
+              "id": "af-pl4_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Concept 3.2: About Fuels (Biofuels vs. Fossil Fuels)",
+          "page": 29,
+          "summary": "Comparing renewable biofuels and nonrenewable fossil fuels (coal, oil, natural gas) and pollution effects.",
+          "questions": [
+            {
+              "question": "Which of the following is a RENEWABLE BIOFUEL made from living plants?",
+              "choices": [
+                "Wood and ethanol from corn",
+                "Crude oil",
+                "Coal",
+                "Natural gas"
+              ],
+              "correctIndex": 0,
+              "explanation": "Biofuels come from plants that can be regrown continuously, such as wood, charcoal, and corn ethanol. (الوقود الحيوي مثل الخشب متجدد لأنه من النباتات.)",
+              "difficulty": "easy",
+              "skill": "Biofuels vs. Fossil Fuels",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.2: About Fuels (Biofuels vs. Fossil Fuels)",
+                "page": 31
+              },
+              "id": "af-pl4_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "How were fossil fuels like oil and natural gas formed underground?",
+              "choices": [
+                "By mixing glass and water",
+                "By freezing rainwater overnight",
+                "From wind blowing over sand dunes",
+                "From ancient marine organisms buried under layers of sediment under high heat and pressure for millions of years"
+              ],
+              "correctIndex": 3,
+              "explanation": "Oil and natural gas formed over millions of years from decomposed ancient sea organisms under extreme heat and pressure. (النفط والغاز الطبيعي تكونا من بقايا كائنات بحرية على مدى ملايين السنين.)",
+              "difficulty": "medium",
+              "skill": "Fossil Fuel Formation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.2: About Fuels (Biofuels vs. Fossil Fuels)",
+                "page": 34
+              },
+              "id": "af-pl4_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "Why are coal, oil, and natural gas classified as NONRENEWABLE resources?",
+              "choices": [
+                "Because they form in one day",
+                "Because they cannot burn",
+                "Because they come from wind",
+                "Because they are consumed much faster than nature can form them"
+              ],
+              "correctIndex": 3,
+              "explanation": "Fossil fuels take millions of years to form, so once used up they cannot be quickly replaced. (الوقود الحفري غير متجدد لأن استهلاكه أسرع بكثير من تكوّنه.)",
+              "difficulty": "easy",
+              "skill": "Nonrenewable Resources",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.2: About Fuels (Biofuels vs. Fossil Fuels)",
+                "page": 36
+              },
+              "id": "af-pl4_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "What environmental problem occurs when carbon dioxide from burning fossil fuels dissolves in rainwater?",
+              "choices": [
+                "Faster photosynthesis everywhere",
+                "Stronger coral reefs",
+                "Acid rain, which harms trees, soil, and stone buildings",
+                "Cleaner drinking water"
+              ],
+              "correctIndex": 2,
+              "explanation": "Excess CO2 combines with atmospheric water to form carbonic acid (acid rain) and increases global warming. (الأمطار الحمضية تضر الأشجار والتربة والمباني.)",
+              "difficulty": "hard",
+              "skill": "Pollution & Acid Rain",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Energy and Fuels — Devices & Fuels (Concepts 3.1–3.2)",
+                "lesson": "Concept 3.2: About Fuels (Biofuels vs. Fossil Fuels)",
+                "page": 43
+              },
+              "id": "af-pl4_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Solar Energy and Wind Energy",
+          "page": 48,
+          "summary": "Using solar panels, greenhouses, solar water heaters, and wind turbines for clean energy.",
+          "questions": [
+            {
+              "question": "What energy transformation takes place inside a solar panel?",
+              "choices": [
+                "Sound energy → Thermal energy",
+                "Kinetic energy → Chemical energy",
+                "Solar (light) energy → Electrical energy",
+                "Electrical energy → Wind energy"
+              ],
+              "correctIndex": 2,
+              "explanation": "Solar cells (photovoltaic panels) convert sunlight directly into electrical energy. (الألواح الشمسية تحول الطاقة الضوئية إلى كهربائية.)",
+              "difficulty": "easy",
+              "skill": "Solar Panels",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 1: Solar Energy and Wind Energy",
+                "page": 50
+              },
+              "id": "af-pl4_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "Why do farmers use glass greenhouses in cold seasons?",
+              "choices": [
+                "Greenhouses create wind storms",
+                "Greenhouses freeze the soil",
+                "Glass blocks all sunlight",
+                "Glass allows sunlight in and traps radiant heat inside so warm-climate crops can grow"
+              ],
+              "correctIndex": 3,
+              "explanation": "A greenhouse lets solar light enter and retains heat energy inside. (الصوبة الزراعية تسمح بدخول الضوء وتحتفظ بالحرارة.)",
+              "difficulty": "medium",
+              "skill": "Solar Thermal Energy",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 1: Solar Energy and Wind Energy",
+                "page": 51
+              },
+              "id": "af-pl4_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "In a modern wind turbine, moving air spins the blades. What turns that kinetic energy into electricity?",
+              "choices": [
+                "A water hose",
+                "A generator",
+                "A magnifying glass",
+                "A coal stove"
+              ],
+              "correctIndex": 1,
+              "explanation": "The spinning rotor drives a generator that converts kinetic energy into electrical energy. (المولّد يحول الطاقة الحركية إلى كهربائية.)",
+              "difficulty": "medium",
+              "skill": "Wind Turbines",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 1: Solar Energy and Wind Energy",
+                "page": 54
+              },
+              "id": "af-pl4_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Compare modern wind turbines with old windmills. What is one major difference?",
+              "choices": [
+                "Old windmills used nuclear power",
+                "Modern turbines cannot spin",
+                "Modern wind turbines have fewer blades, are taller, and generate electricity instead of only grinding grain",
+                "Old windmills were made of solar panels"
+              ],
+              "correctIndex": 2,
+              "explanation": "Old windmills ground grain mechanically, whereas modern tall turbines drive electrical generators. (التوربينات الحديثة تولد الكهرباء بينما الطواحين القديمة طحنت الحبوب.)",
+              "difficulty": "hard",
+              "skill": "Comparing Energy Technologies",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 1: Solar Energy and Wind Energy",
+                "page": 55
+              },
+              "id": "af-pl4_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Falling Water and Hydroelectric Dams",
+          "page": 57,
+          "summary": "Understanding water turbines, hydroelectric power generation (Aswan High Dam), and clean energy benefits.",
+          "questions": [
+            {
+              "question": "How does a hydroelectric dam (such as Egypt's Aswan High Dam) produce electricity?",
+              "choices": [
+                "Burning river water in furnaces",
+                "Freezing water into ice blocks",
+                "Reflecting moonlight off the dam",
+                "Falling water spins turbines connected to electrical generators"
+              ],
+              "correctIndex": 3,
+              "explanation": "Stored gravitational potential energy of water behind the dam becomes kinetic energy that spins turbines and generators. (المياه المتدفقة تدير التوربينات لتوليد الكهرباء الكهرومائية.)",
+              "difficulty": "easy",
+              "skill": "Hydroelectric Power",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 2: Falling Water and Hydroelectric Dams",
+                "page": 58
+              },
+              "id": "af-pl4_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "Electricity generated from moving water in dams is called:",
+              "choices": [
+                "Hydroelectricity",
+                "Fossil fuel",
+                "Biofuel",
+                "Static friction"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Hydro-' means water; electricity from water flow is hydroelectricity. (الكهرباء المولدة من الماء = الكهرومائية.)",
+              "difficulty": "easy",
+              "skill": "Scientific Terminology",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 2: Falling Water and Hydroelectric Dams",
+                "page": 59
+              },
+              "id": "af-pl4_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "What is the MAIN advantage of solar, wind, and hydroelectric energy over fossil fuels?",
+              "choices": [
+                "They produce thick smog",
+                "They only work underground",
+                "They are renewable and do not pollute the air with harmful smoke",
+                "They run out in two weeks"
+              ],
+              "correctIndex": 2,
+              "explanation": "Renewable resources replenish naturally and keep air and climate cleaner. (الطاقة المتجددة نظيفة ولا تلوث الهواء.)",
+              "difficulty": "medium",
+              "skill": "Advantages of Renewables",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 2: Falling Water and Hydroelectric Dams",
+                "page": 60
+              },
+              "id": "af-pl4_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Which step connects the water cycle directly to hydroelectric power?",
+              "choices": [
+                "The Sun evaporates water to form rain that refills rivers behind dams",
+                "Wind freezes oceans",
+                "Gravity turns off in rivers",
+                "Coal melts inside rivers"
+              ],
+              "correctIndex": 0,
+              "explanation": "Solar energy drives evaporation and rainfall, continuously refilling rivers for hydroelectric dams. (الشمس تحرك دورة الماء فتغذي الأنهار باستمرار.)",
+              "difficulty": "hard",
+              "skill": "Systems Thinking",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 3: Renewable Energy Resources (Concept 3.3)",
+                "lesson": "Lesson 2: Falling Water and Hydroelectric Dams",
+                "page": 61
+              },
+              "id": "af-pl4_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Mechanical and Chemical Weathering",
+          "page": 67,
+          "summary": "Distinguishing mechanical weathering (roots, frost wedging, wind/water abrasion) from chemical weathering (rust, dissolution).",
+          "questions": [
+            {
+              "question": "What is WEATHERING?",
+              "choices": [
+                "The movement of rocks to a new place",
+                "The breaking down of rocks into smaller pieces (sediments) by wind, water, roots, or chemical reactions",
+                "The dropping of sand in a delta",
+                "Predicting tomorrow's temperature"
+              ],
+              "correctIndex": 1,
+              "explanation": "Weathering breaks rock down in place into smaller fragments. (التجوية هي تفتت الصخور إلى قطع أصغر في مكانها.)",
+              "difficulty": "easy",
+              "skill": "Defining Weathering",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 1: Mechanical and Chemical Weathering",
+                "page": 68
+              },
+              "id": "af-pl4_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "Water seeps into rock cracks, freezes, expands, and splits the rock apart without changing its substance. This is an example of:",
+              "choices": [
+                "Mechanical weathering",
+                "Chemical weathering",
+                "Deposition",
+                "Photosynthesis"
+              ],
+              "correctIndex": 0,
+              "explanation": "Freeze–thaw cracking breaks rock physically without altering its chemical composition → mechanical weathering. (التجوية الميكانيكية تفتت الصخر دون تغيير تركيبه.)",
+              "difficulty": "medium",
+              "skill": "Mechanical Weathering",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 1: Mechanical and Chemical Weathering",
+                "page": 72
+              },
+              "id": "af-pl4_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "Dissolving minerals in rocks by rainwater or iron in rocks turning reddish-brown (rusting) is an example of:",
+              "choices": [
+                "Erosion by wind",
+                "Mechanical weathering",
+                "Deposition in rivers",
+                "Chemical weathering"
+              ],
+              "correctIndex": 3,
+              "explanation": "Chemical weathering alters the rock's chemical composition (e.g., rust/oxidation, dissolving limestone in caves). (التجوية الكيميائية تغير التركيب الكيميائي للصخر.)",
+              "difficulty": "medium",
+              "skill": "Chemical Weathering",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 1: Mechanical and Chemical Weathering",
+                "page": 110
+              },
+              "id": "af-pl4_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "Plant roots growing deep inside rock cracks and splitting the rock apart cause:",
+              "choices": [
+                "Mechanical weathering",
+                "Evaporation",
+                "Hydroelectricity",
+                "Deposition"
+              ],
+              "correctIndex": 0,
+              "explanation": "Growing roots physically push rock cracks wider — mechanical weathering. (نمو جذور النباتات يسبب تجوية ميكانيكية.)",
+              "difficulty": "hard",
+              "skill": "Biological Mechanical Weathering",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 1: Mechanical and Chemical Weathering",
+                "page": 75
+              },
+              "id": "af-pl4_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Erosion and Deposition",
+          "page": 78,
+          "summary": "Tracing how wind, water, and gravity transport sediments (erosion) and drop them in new locations (deposition).",
+          "questions": [
+            {
+              "question": "When flowing river water carries broken sand and rock pieces downstream to another place, which process is happening?",
+              "choices": [
+                "Freezing",
+                "Erosion",
+                "Weathering",
+                "Deposition"
+              ],
+              "correctIndex": 1,
+              "explanation": "Erosion is the movement/transport of weathered sediments by water, wind, or gravity. (التعرية هي نقل الفتات الصخري من مكان لآخر.)",
+              "difficulty": "easy",
+              "skill": "Defining Erosion",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 2: Erosion and Deposition",
+                "page": 79
+              },
+              "id": "af-pl4_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "When a river slows down as it meets the sea and drops its load of mud and silt, what process occurs?",
+              "choices": [
+                "Evaporation",
+                "Combustion",
+                "Deposition",
+                "Weathering"
+              ],
+              "correctIndex": 2,
+              "explanation": "Deposition is the settling/dropping of sediments when wind or water slows down. (الترسيب هو استقرار الرواسب عند بطء الماء أو الرياح.)",
+              "difficulty": "easy",
+              "skill": "Defining Deposition",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 2: Erosion and Deposition",
+                "page": 81
+              },
+              "id": "af-pl4_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "What is the CORRECT sequence of processes that changes Earth's surface from solid rock to a river delta?",
+              "choices": [
+                "Erosion → Deposition → Weathering",
+                "Deposition → Erosion → Weathering",
+                "Melting → Freezing → Boiling",
+                "Weathering → Erosion → Deposition"
+              ],
+              "correctIndex": 3,
+              "explanation": "First rocks break down (weathering), then sediments move (erosion), then they settle (deposition). (الترتيب: تجوية ← تعرية ← ترسيب.)",
+              "difficulty": "medium",
+              "skill": "Surface Change Sequence",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 2: Erosion and Deposition",
+                "page": 82
+              },
+              "id": "af-pl4_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Which factor causes steeper slopes to experience FASTER water erosion than flat ground?",
+              "choices": [
+                "Sunlight pushes water sideways",
+                "Steep slopes stop rain",
+                "Gravity pulls water faster down steep slopes",
+                "Flat ground has no gravity"
+              ],
+              "correctIndex": 2,
+              "explanation": "Steeper slopes increase water speed under gravity, boosting erosive power. (المنحدرات الشديدة تزيد سرعة جريان الماء فتزيد التعرية.)",
+              "difficulty": "hard",
+              "skill": "Gravity & Erosion",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Shifting Surfaces — Weathering and Erosion (Concept 4.1)",
+                "lesson": "Lesson 2: Erosion and Deposition",
+                "page": 83
+              },
+              "id": "af-pl4_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Canyons and Valleys",
+          "page": 85,
+          "summary": "Comparing deep narrow steep-walled canyons (like Wadi Nakhr) with wider gently sloped valleys.",
+          "questions": [
+            {
+              "question": "How are deep canyons like Wadi Nakhr formed over millions of years?",
+              "choices": [
+                "By rushing rivers slowly eroding downward through layers of rock",
+                "By planting grass seeds",
+                "By solar panels",
+                "By a single light breeze in one afternoon"
+              ],
+              "correctIndex": 0,
+              "explanation": "Flowing rivers carve deep, steep-sided canyons over very long spans of time. (الأخاديد تتكون بفعل نحت الأنهار للصخور عبر ملايين السنين.)",
+              "difficulty": "easy",
+              "skill": "Canyon Formation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 1: Canyons and Valleys",
+                "page": 86
+              },
+              "id": "af-pl4_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "How does a CANYON differ from a typical VALLEY?",
+              "choices": [
+                "A valley has no soil",
+                "A canyon is made only of water",
+                "A canyon forms in one hour",
+                "A canyon has very steep, deep walls and is narrow, while a valley has gentler slopes and is wider"
+              ],
+              "correctIndex": 3,
+              "explanation": "Canyons are characterized by steep, towering rocky walls carved by rivers, whereas valleys are broader with gentler slopes. (الأخدود عميق وشديد الانحدار بينما الوادي أوسع وأقل انحداراً.)",
+              "difficulty": "medium",
+              "skill": "Canyons vs. Valleys",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 1: Canyons and Valleys",
+                "page": 90
+              },
+              "id": "af-pl4_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "Which feature of a canyon provides clues to geologists about Earth's past?",
+              "choices": [
+                "The color of the clouds above it",
+                "The temperature of a classroom",
+                "The visible horizontal layers of rock along the canyon walls",
+                "The number of cars nearby"
+              ],
+              "correctIndex": 2,
+              "explanation": "Exposed rock layers show the history of ancient environments and sediments. (طبقات الصخور في جدران الأخدود تحكي تاريخ الأرض.)",
+              "difficulty": "hard",
+              "skill": "Reading Rock Layers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 1: Canyons and Valleys",
+                "page": 92
+              },
+              "id": "af-pl4_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Fast-moving water carrying sand grains acts like sandpaper on rock walls. This process is called:",
+              "choices": [
+                "Abrasion (erosion & mechanical weathering)",
+                "Condensation",
+                "Respiration",
+                "Magnetism"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sediment carried by water scrapes and wears away rock walls. (الاحتكاك بالرمال المحمولة بالماء ينحت الصخور.)",
+              "difficulty": "medium",
+              "skill": "Water Carving",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 1: Canyons and Valleys",
+                "page": 94
+              },
+              "id": "af-pl4_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Sand Dunes and River Deltas",
+          "page": 96,
+          "summary": "Understanding wind-formed desert sand dunes and the fan-shaped Nile Delta created by deposition.",
+          "questions": [
+            {
+              "question": "What landform is built when wind drops sand particles behind an obstacle in the desert?",
+              "choices": [
+                "A volcano",
+                "A canyon",
+                "A sand dune",
+                "A waterfall"
+              ],
+              "correctIndex": 2,
+              "explanation": "Wind carries sand and deposits it into shifting hills called sand dunes (as in Egypt's Western Desert). (الكثبان الرملية تتكون بترسيب الرياح للرمال.)",
+              "difficulty": "easy",
+              "skill": "Wind Deposition — Sand Dunes",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 2: Sand Dunes and River Deltas",
+                "page": 97
+              },
+              "id": "af-pl4_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "What triangular (fan-shaped) fertile landform was formed where the Nile River meets the Mediterranean Sea?",
+              "choices": [
+                "A glacier",
+                "The Nile Delta",
+                "A sand dune",
+                "A desert canyon"
+              ],
+              "correctIndex": 1,
+              "explanation": "As the Nile slows at the sea, it deposits rich silt, forming the fan-shaped Nile Delta. (دلتا النيل تكونت من ترسيب الطمي عند التقاء النهر بالبحر.)",
+              "difficulty": "easy",
+              "skill": "River Deltas",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 2: Sand Dunes and River Deltas",
+                "page": 101
+              },
+              "id": "af-pl4_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Why is the soil of the Nile Delta exceptionally fertile for farming?",
+              "choices": [
+                "Because no water ever reaches it",
+                "Because it consists of fine mineral-rich silt deposited by the Nile River",
+                "Because wind removed all soil",
+                "Because it is made of pure salt"
+              ],
+              "correctIndex": 1,
+              "explanation": "River-deposited silt is packed with plant nutrients. (تربة الدلتا خصبة لغناها بطمي النيل الغني بالمعادن.)",
+              "difficulty": "medium",
+              "skill": "Delta Fertility",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 2: Sand Dunes and River Deltas",
+                "page": 103
+              },
+              "id": "af-pl4_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "When wind blows continuously from one direction across a desert, what happens to sand dunes over time?",
+              "choices": [
+                "They fly into outer space",
+                "They slowly migrate (move) in the direction of the wind",
+                "They melt into oceans",
+                "They turn into solid steel"
+              ],
+              "correctIndex": 1,
+              "explanation": "Wind erodes sand from the windward side and deposits it on the sheltered side, slowly shifting the dune. (تتحرك الكثبان الرملية ببطء في اتجاه الرياح.)",
+              "difficulty": "hard",
+              "skill": "Dynamic Sand Dunes",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-Primary4-Term2.pdf)",
+                "unit": "Unit 4: Changing Landscapes — Canyons, Deltas & Sand Dunes (Concept 4.2)",
+                "lesson": "Lesson 2: Sand Dunes and River Deltas",
+                "page": 106
+              },
+              "id": "af-pl4_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

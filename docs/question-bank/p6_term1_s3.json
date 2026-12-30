@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف السادس الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+    "bookFilename": "English_Primary6_T1.pdf",
+    "bookPages": 113,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Amazing Places in Egypt",
+      "lessons": [
+        {
+          "title": "Lesson 1: A Day in Egypt",
+          "page": 8,
+          "summary": "Activities in Egypt: buying souvenirs in Khan El Khalili, making furniture in Damietta, visiting ancient sites and small museums.",
+          "questions": [
+            {
+              "question": "Which Egyptian city is famous in Lesson 1 for skilled carpenters who make fine furniture?",
+              "choices": [
+                "Rafah",
+                "Damietta",
+                "Marsa Alam",
+                "Siwa"
+              ],
+              "correctIndex": 1,
+              "explanation": "Lesson 1 specifically highlights: 'Carpenters make furniture in Damietta.'",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt",
+                "page": 8
+              },
+              "id": "af-p6_term1_s3-u1-l1-q01"
+            },
+            {
+              "question": "Complete the sentence: 'Tourists love to _______ colorful souvenirs from Khan El Khalili.'",
+              "choices": [
+                "cook",
+                "buy",
+                "swim",
+                "drive"
+              ],
+              "correctIndex": 1,
+              "explanation": "We use the verb 'buy' with 'souvenirs' when talking about shopping at traditional markets like Khan El Khalili.",
+              "difficulty": "easy",
+              "skill": "Vocabulary Collocations",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt",
+                "page": 8
+              },
+              "id": "af-p6_term1_s3-u1-l1-q02"
+            },
+            {
+              "question": "According to the listening text in Lesson 1, what do Maged's family learn about at the small museum?",
+              "choices": [
+                "Winter skiing",
+                "Space rockets",
+                "Egyptian history",
+                "Car engines"
+              ],
+              "correctIndex": 2,
+              "explanation": "Visiting museums and ancient sites helps families learn new things about Egyptian history and heritage.",
+              "difficulty": "medium",
+              "skill": "Listening & Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt",
+                "page": 9
+              },
+              "id": "af-p6_term1_s3-u1-l1-q03"
+            },
+            {
+              "question": "Which phrase best matches visiting places like the Pyramids or Karnak Temple?",
+              "choices": [
+                "pull out weeds",
+                "visit ancient sites",
+                "fix traffic lights",
+                "make furniture"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Pyramids and Karnak Temple are ancient historical sites.",
+              "difficulty": "easy",
+              "skill": "Unit 1 Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt",
+                "page": 8
+              },
+              "id": "af-p6_term1_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: School Routines, Present Simple & Informal Emails",
+          "page": 16,
+          "summary": "Describing daily school routines with the Present Simple and writing an informal email to a friend.",
+          "questions": [
+            {
+              "question": "Which greeting is most appropriate for starting an informal email to your friend Omar?",
+              "choices": [
+                "Dear Sir or Madam,",
+                "Respectfully submitted,",
+                "Hi Omar, / Dear Omar,",
+                "To Whom It May Concern,"
+              ],
+              "correctIndex": 2,
+              "explanation": "Informal emails to friends or family use friendly greetings like 'Hi Omar,' or 'Dear Omar,'.",
+              "difficulty": "easy",
+              "skill": "Writing: Informal Emails",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: School Routines, Present Simple & Informal Emails",
+                "page": 18
+              },
+              "id": "af-p6_term1_s3-u1-l2-q01"
+            },
+            {
+              "question": "Choose the correct Present Simple form: 'My school day _______ at 7:30 a.m. and we have six lessons.'",
+              "choices": [
+                "start",
+                "started",
+                "starts",
+                "starting"
+              ],
+              "correctIndex": 2,
+              "explanation": "'My school day' is a singular third-person subject, so the Present Simple verb takes '-s' ('starts').",
+              "difficulty": "easy",
+              "skill": "Grammar: Present Simple",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: School Routines, Present Simple & Informal Emails",
+                "page": 17
+              },
+              "id": "af-p6_term1_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which closing is best at the end of an informal email to a close friend?",
+              "choices": [
+                "Chapter One",
+                "End of transmission",
+                "See you soon, / Best wishes,",
+                "Yours faithfully, Board of Directors"
+              ],
+              "correctIndex": 2,
+              "explanation": "Friendly closings like 'See you soon,' or 'Best wishes,' followed by your first name fit informal emails.",
+              "difficulty": "medium",
+              "skill": "Email Structure",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: School Routines, Present Simple & Informal Emails",
+                "page": 19
+              },
+              "id": "af-p6_term1_s3-u1-l2-q03"
+            },
+            {
+              "question": "Choose the correct question about daily routines: '_______ does your brother usually study English?'",
+              "choices": [
+                "Whose",
+                "Which",
+                "When",
+                "Who"
+              ],
+              "correctIndex": 2,
+              "explanation": "'When' asks about the time of a routine activity (e.g., in the afternoon).",
+              "difficulty": "medium",
+              "skill": "Question Formation",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: School Routines, Present Simple & Informal Emails",
+                "page": 20
+              },
+              "id": "af-p6_term1_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Nature",
+      "lessons": [
+        {
+          "title": "Lesson 1: Caring for Plants & Herbs",
+          "page": 28,
+          "summary": "Gardening vocabulary: natural fertilizer, weeds, hibiscus, basil, pull out, water, care for, grow, flavor.",
+          "questions": [
+            {
+              "question": "Why do gardeners 'pull out weeds' from around basil and hibiscus plants?",
+              "choices": [
+                "Because weeds are rare marine animals",
+                "Because weeds make the soil sweeter",
+                "Because weeds take water and nutrients away from the useful plants",
+                "Because weeds produce natural fertilizer"
+              ],
+              "correctIndex": 2,
+              "explanation": "Weeds compete with herbs and crops for water, sunlight, and soil nutrients, so gardeners pull them out.",
+              "difficulty": "easy",
+              "skill": "Gardening & Nature Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 1: Caring for Plants & Herbs",
+                "page": 29
+              },
+              "id": "af-p6_term1_s3-u2-l1-q01"
+            },
+            {
+              "question": "What is 'natural fertilizer' used for in a garden?",
+              "choices": [
+                "To block sunlight",
+                "To kill all flowers",
+                "To enrich the soil naturally and help plants grow strong and healthy",
+                "To paint the garden fence"
+              ],
+              "correctIndex": 2,
+              "explanation": "Natural fertilizer (such as compost) adds nutrients to soil without harmful chemicals.",
+              "difficulty": "easy",
+              "skill": "Environmental Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 1: Caring for Plants & Herbs",
+                "page": 29
+              },
+              "id": "af-p6_term1_s3-u2-l1-q02"
+            },
+            {
+              "question": "Which two aromatic herbs/plants mentioned in Unit 2 are grown in Egypt for flavor and drinks?",
+              "choices": [
+                "Basil and hibiscus",
+                "Coral and shells",
+                "Plastic and metal",
+                "Coal and oil"
+              ],
+              "correctIndex": 0,
+              "explanation": "Basil adds delicious flavor to food, and hibiscus (karkadeh) is used to make a refreshing traditional drink.",
+              "difficulty": "medium",
+              "skill": "Vocabulary in Context",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 1: Caring for Plants & Herbs",
+                "page": 30
+              },
+              "id": "af-p6_term1_s3-u2-l1-q03"
+            },
+            {
+              "question": "Choose the correct sentence describing how to care for a herb garden:",
+              "choices": [
+                "We throw trash over the hibiscus leaves.",
+                "We must never water the plants in summer.",
+                "We water the plants regularly, pull out weeds, and add natural fertilizer.",
+                "We hide the plants in a dark box."
+              ],
+              "correctIndex": 2,
+              "explanation": "Healthy plants need regular watering, sunlight, weed removal, and rich soil.",
+              "difficulty": "medium",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 1: Caring for Plants & Herbs",
+                "page": 32
+              },
+              "id": "af-p6_term1_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Habitats & Marine Life",
+          "page": 36,
+          "summary": "Understanding habitats, coral reefs, marine life, rare species, and how animals survive.",
+          "questions": [
+            {
+              "question": "What is a 'habitat'?",
+              "choices": [
+                "The natural home or environment where an animal or plant lives and survives",
+                "A souvenir bought at a market",
+                "A school timetable",
+                "A type of musical instrument"
+              ],
+              "correctIndex": 0,
+              "explanation": "Every living thing needs a suitable habitat that provides food, water, air, and shelter.",
+              "difficulty": "easy",
+              "skill": "Science-Linked Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 2: Habitats & Marine Life",
+                "page": 37
+              },
+              "id": "af-p6_term1_s3-u2-l2-q01"
+            },
+            {
+              "question": "Where can visitors see colorful 'coral reefs' and amazing 'marine life' in Egypt?",
+              "choices": [
+                "On top of the Pyramids",
+                "Inside a library",
+                "In the middle of the Western Desert",
+                "In the Red Sea"
+              ],
+              "correctIndex": 3,
+              "explanation": "Egypt's Red Sea is world-famous for its rich coral reefs and diverse marine animals.",
+              "difficulty": "easy",
+              "skill": "Reading: Egypt's Nature",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 2: Habitats & Marine Life",
+                "page": 38
+              },
+              "id": "af-p6_term1_s3-u2-l2-q02"
+            },
+            {
+              "question": "What does the word 'rare' mean when describing a sea turtle or bird species?",
+              "choices": [
+                "Uncommon and found in very small numbers",
+                "Made of plastic",
+                "Very loud",
+                "Seen in huge numbers on every street"
+              ],
+              "correctIndex": 0,
+              "explanation": "A rare species exists in small numbers and must be protected so it can survive.",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 2: Habitats & Marine Life",
+                "page": 40
+              },
+              "id": "af-p6_term1_s3-u2-l2-q03"
+            },
+            {
+              "question": "Why should tourists avoid touching or stepping on coral reefs when diving?",
+              "choices": [
+                "Marine life does not need coral reefs.",
+                "Coral reefs are made of strong steel.",
+                "Touching coral makes it grow faster.",
+                "Coral reefs are delicate living habitats that are easily damaged and take years to recover."
+              ],
+              "correctIndex": 3,
+              "explanation": "Protecting coral reefs preserves the shelter and food source for hundreds of marine species.",
+              "difficulty": "hard",
+              "skill": "Environmental Awareness",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 2: Nature",
+                "lesson": "Lesson 2: Habitats & Marine Life",
+                "page": 42
+              },
+              "id": "af-p6_term1_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 & Unit 4: Community & Resources Around Us",
+      "lessons": [
+        {
+          "title": "Lesson 1: Community Jobs & Teamwork",
+          "page": 50,
+          "summary": "Jobs that serve the community (paramedic, architect, water engineer, traffic officer) and the value of unity and wisdom.",
+          "questions": [
+            {
+              "question": "Who provides emergency medical help and takes injured people quickly to the hospital?",
+              "choices": [
+                "An architect",
+                "A carpenter",
+                "A baker",
+                "A paramedic"
+              ],
+              "correctIndex": 3,
+              "explanation": "Paramedics are trained emergency medical workers who give urgent care and transport patients safely.",
+              "difficulty": "easy",
+              "skill": "Community Jobs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 1: Community Jobs & Teamwork",
+                "page": 51
+              },
+              "id": "af-p6_term1_s3-u3-l1-q01"
+            },
+            {
+              "question": "What is the job of an 'architect' in our community?",
+              "choices": [
+                "Directing cars at busy crossroads",
+                "Growing herbs in a greenhouse",
+                "Designing safe, useful, and beautiful buildings and homes",
+                "Selling souvenirs in a bazaar"
+              ],
+              "correctIndex": 2,
+              "explanation": "Architects plan and design buildings such as schools, hospitals, and houses.",
+              "difficulty": "easy",
+              "skill": "Jobs Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 1: Community Jobs & Teamwork",
+                "page": 52
+              },
+              "id": "af-p6_term1_s3-u3-l1-q02"
+            },
+            {
+              "question": "What does a 'water engineer' do to help a city?",
+              "choices": [
+                "Designs and maintains systems that deliver clean water and save water resources",
+                "Cooks food in a restaurant",
+                "Repairs airplanes",
+                "Writes storybooks"
+              ],
+              "correctIndex": 0,
+              "explanation": "Water engineers ensure clean drinking water reaches homes safely and reduce water waste.",
+              "difficulty": "medium",
+              "skill": "Community Helpers",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 1: Community Jobs & Teamwork",
+                "page": 53
+              },
+              "id": "af-p6_term1_s3-u3-l1-q03"
+            },
+            {
+              "question": "In the classic proverb about a 'bundle' of sticks (Unit 3 vocabulary: wisdom, unite, strength, bundle), what is the lesson?",
+              "choices": [
+                "Wisdom is less important than speed.",
+                "When people unite together, they have great strength that cannot be broken.",
+                "Working alone is always easier.",
+                "Sticks should be thrown away."
+              ],
+              "correctIndex": 1,
+              "explanation": "One stick breaks easily, but a bundle tied together is strong—teaching us the wisdom of unity.",
+              "difficulty": "hard",
+              "skill": "Theme & Moral Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 1: Community Jobs & Teamwork",
+                "page": 56
+              },
+              "id": "af-p6_term1_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Resources Around Us & Problem-Solution Writing",
+          "page": 66,
+          "summary": "Identifying community problems, proposing practical solutions, and using cause-and-effect language.",
+          "questions": [
+            {
+              "question": "In a 'Problem-Solution' paragraph, what should the writer include after explaining the problem?",
+              "choices": [
+                "Only the date and time",
+                "A list of random animal names",
+                "A completely unrelated recipe",
+                "Clear, practical solutions and steps to fix the problem"
+              ],
+              "correctIndex": 3,
+              "explanation": "Problem-solution writing identifies an issue, explains its cause/effect, and proposes realistic solutions.",
+              "difficulty": "easy",
+              "skill": "Writing Structure",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 2: Resources Around Us & Problem-Solution Writing",
+                "page": 70
+              },
+              "id": "af-p6_term1_s3-u3-l2-q01"
+            },
+            {
+              "question": "Which word connects a 'cause' to its 'effect' in this sentence: 'We saved a lot of electricity _______ we turned off unused lights.'?",
+              "choices": [
+                "or",
+                "because",
+                "while",
+                "but"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Because' introduces the cause (reason) why the effect (saving electricity) happened.",
+              "difficulty": "medium",
+              "skill": "Cause & Effect Connectors",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 2: Resources Around Us & Problem-Solution Writing",
+                "page": 72
+              },
+              "id": "af-p6_term1_s3-u3-l2-q02"
+            },
+            {
+              "question": "Which of the following is an example of conserving natural resources at school?",
+              "choices": [
+                "Printing unnecessary pages and throwing them away",
+                "Recycling paper, turning off lights, and reporting leaking taps",
+                "Leaving fans running in empty classrooms",
+                "Breaking classroom furniture"
+              ],
+              "correctIndex": 1,
+              "explanation": "Recycling and saving water and electricity protect resources and lower waste.",
+              "difficulty": "easy",
+              "skill": "Environmental Responsibility",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 2: Resources Around Us & Problem-Solution Writing",
+                "page": 74
+              },
+              "id": "af-p6_term1_s3-u3-l2-q03"
+            },
+            {
+              "question": "Choose the correct modal verb for strong advice: 'Everyone _______ protect the environment for future generations.'",
+              "choices": [
+                "didn't",
+                "should",
+                "shouldn't",
+                "can't"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Should + base verb' expresses advice and civic responsibility.",
+              "difficulty": "medium",
+              "skill": "Grammar: Modal Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 3 & Unit 4: Community & Resources Around Us",
+                "lesson": "Lesson 2: Resources Around Us & Problem-Solution Writing",
+                "page": 76
+              },
+              "id": "af-p6_term1_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+      "lessons": [
+        {
+          "title": "Lesson 1: Water Savers",
+          "page": 86,
+          "summary": "Importance of saving water in Egypt, daily water-saving habits, and environmental responsibility.",
+          "questions": [
+            {
+              "question": "Which daily habit helps save the most clean water at home?",
+              "choices": [
+                "Taking shorter showers and turning off the tap while brushing your teeth",
+                "Ignoring dripping pipes",
+                "Leaving the tap running for 20 minutes",
+                "Washing the sidewalk with a hose every day"
+              ],
+              "correctIndex": 0,
+              "explanation": "Turning off the tap while brushing and taking short showers save dozens of liters of water daily.",
+              "difficulty": "easy",
+              "skill": "Water Conservation",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 1: Water Savers",
+                "page": 87
+              },
+              "id": "af-p6_term1_s3-u4-l1-q01"
+            },
+            {
+              "question": "Why is being a 'Water Saver' especially important in Egypt?",
+              "choices": [
+                "Because fresh water is precious and mostly comes from the Nile River, so we must use every drop wisely.",
+                "Because plants do not need water.",
+                "Because desert areas have heavy rain every day.",
+                "Because water is unlimited everywhere on Earth."
+              ],
+              "correctIndex": 0,
+              "explanation": "Egypt relies heavily on the Nile River; conserving water ensures enough clean water for drinking and farming.",
+              "difficulty": "medium",
+              "skill": "Reading & Global Awareness",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 1: Water Savers",
+                "page": 89
+              },
+              "id": "af-p6_term1_s3-u4-l1-q02"
+            },
+            {
+              "question": "What happens (the effect) when a leaking faucet is fixed promptly?",
+              "choices": [
+                "More water is wasted.",
+                "The river dries up immediately.",
+                "Hundreds of liters of fresh water are saved every month.",
+                "Electricity bills double."
+              ],
+              "correctIndex": 2,
+              "explanation": "Repairing leaks stops continuous hidden water loss.",
+              "difficulty": "easy",
+              "skill": "Cause & Effect",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 1: Water Savers",
+                "page": 91
+              },
+              "id": "af-p6_term1_s3-u4-l1-q03"
+            },
+            {
+              "question": "Which slogan best fits a school 'Water Savers' campaign poster?",
+              "choices": [
+                "Waste Water, Waste Time",
+                "Every Drop Counts — Save Water, Save Life!",
+                "Leave Every Tap Open Today",
+                "Water Is Only for Swimming"
+              ],
+              "correctIndex": 1,
+              "explanation": "A memorable, positive slogan encourages students to take action to conserve water.",
+              "difficulty": "medium",
+              "skill": "Campaign Writing",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 1: Water Savers",
+                "page": 94
+              },
+              "id": "af-p6_term1_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Literary & Writing Elements (Glossary)",
+          "page": 104,
+          "summary": "Mastering key writing concepts: topic sentence, purpose, personification, point of view, cause, and effect.",
+          "questions": [
+            {
+              "question": "What is a 'topic sentence' in a paragraph?",
+              "choices": [
+                "A question with no answer",
+                "The sentence that tells the reader what the whole paragraph is mainly about",
+                "The very last word of a book",
+                "A list of page numbers"
+              ],
+              "correctIndex": 1,
+              "explanation": "According to the textbook glossary, the topic sentence states the main idea of a paragraph.",
+              "difficulty": "easy",
+              "skill": "Writing Terms",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 2: Literary & Writing Elements (Glossary)",
+                "page": 111
+              },
+              "id": "af-p6_term1_s3-u4-l2-q01"
+            },
+            {
+              "question": "What literary device is used in the sentence: 'The thirsty river whispered to the trees for rain'?",
+              "choices": [
+                "Personification",
+                "Topic sentence",
+                "Glossary",
+                "Email greeting"
+              ],
+              "correctIndex": 0,
+              "explanation": "Personification gives human qualities (whispering, feeling thirsty) to non-human things like a river.",
+              "difficulty": "hard",
+              "skill": "Literary Devices",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 2: Literary & Writing Elements (Glossary)",
+                "page": 111
+              },
+              "id": "af-p6_term1_s3-u4-l2-q02"
+            },
+            {
+              "question": "What does the author's 'purpose' mean?",
+              "choices": [
+                "The number of paragraphs",
+                "The font size of the title",
+                "The reason the writer is sharing the information or story (to inform, persuade, or entertain)",
+                "The country where the printer is located"
+              ],
+              "correctIndex": 2,
+              "explanation": "Understanding the author's purpose helps readers analyze informational and narrative texts more deeply.",
+              "difficulty": "medium",
+              "skill": "Reading & Writing Analysis",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 2: Literary & Writing Elements (Glossary)",
+                "page": 111
+              },
+              "id": "af-p6_term1_s3-u4-l2-q03"
+            },
+            {
+              "question": "What is 'point of view' in a narrative?",
+              "choices": [
+                "The perspective from which a story is told (such as first-person 'I' or third-person 'he/she')",
+                "The spelling of a verb",
+                "The map on the wall",
+                "The price of the book"
+              ],
+              "correctIndex": 0,
+              "explanation": "Point of view shapes how readers experience the characters' thoughts and events.",
+              "difficulty": "medium",
+              "skill": "Narrative Craft",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (English_Primary6_T1.pdf)",
+                "unit": "Unit 5 & Unit 6: Water Savers & Writing Craft",
+                "lesson": "Lesson 2: Literary & Writing Elements (Glossary)",
+                "page": 111
+              },
+              "id": "af-p6_term1_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

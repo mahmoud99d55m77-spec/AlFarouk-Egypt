@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 1 — الأول الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+    "bookFilename": "English-اللغة-الإنجليزية.pdf",
+    "bookPages": 128,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Welcome to My School",
+      "lessons": [
+        {
+          "title": "Lesson 1: Greetings and Introductions",
+          "page": 8,
+          "summary": "Greeting classmates, asking and answering 'What's your name?', and saying goodbye.",
+          "questions": [
+            {
+              "question": "Maya says: 'Hello! What's your name?' How should Hana reply?",
+              "choices": [
+                "It is a green tree.",
+                "Sit down, please.",
+                "My name is Hana.",
+                "I have two ears."
+              ],
+              "correctIndex": 2,
+              "explanation": "When someone asks 'What's your name?', we answer 'My name is ...' or 'I'm ...'. (عند السؤال عن الاسم نرد بـ My name is.)",
+              "difficulty": "easy",
+              "skill": "Greetings & Introductions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 8
+              },
+              "id": "af-pl1_term1_s1-u1-l1-q01"
+            },
+            {
+              "question": "Which phrase do we say when we meet a new friend for the first time?",
+              "choices": [
+                "Nice to meet you!",
+                "Goodbye!",
+                "Close your bag!",
+                "Stand up!"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Nice to meet you!' is a polite greeting when meeting a new friend. (عبارة الترحيب بصديق جديد: سعدت بلقائك.)",
+              "difficulty": "easy",
+              "skill": "Polite Expressions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 8
+              },
+              "id": "af-pl1_term1_s1-u1-l1-q02"
+            },
+            {
+              "question": "At the end of the school day, Maya leaves Hana. What does Maya say?",
+              "choices": [
+                "Shake hands!",
+                "Goodbye, Hana!",
+                "Hello!",
+                "What's your name?"
+              ],
+              "correctIndex": 1,
+              "explanation": "We say 'Goodbye!' when leaving someone. (نقول Goodbye عند المغادرة.)",
+              "difficulty": "easy",
+              "skill": "Everyday Greetings",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 8
+              },
+              "id": "af-pl1_term1_s1-u1-l1-q03"
+            },
+            {
+              "question": "Complete the dialog: 'We are ______ now!'",
+              "choices": [
+                "friends",
+                "chair",
+                "board",
+                "desk"
+              ],
+              "correctIndex": 0,
+              "explanation": "Classmates who play and greet each other say 'We are friends now!'. (أصدقاء = friends.)",
+              "difficulty": "medium",
+              "skill": "Sentence Completion",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 9
+              },
+              "id": "af-pl1_term1_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Classroom Objects and Instructions",
+          "page": 14,
+          "summary": "Naming classroom objects (teacher, board, desk, chair, book, bag) and following commands.",
+          "questions": [
+            {
+              "question": "Which classroom object do you sit on?",
+              "choices": [
+                "A board",
+                "A book",
+                "A bag",
+                "A chair"
+              ],
+              "correctIndex": 3,
+              "explanation": "Students sit on a chair in the classroom. (الكرسي للجلوس = chair.)",
+              "difficulty": "easy",
+              "skill": "Classroom Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 2: Classroom Objects and Instructions",
+                "page": 14
+              },
+              "id": "af-pl1_term1_s1-u1-l2-q01"
+            },
+            {
+              "question": "The teacher writes the lesson on the ______.",
+              "choices": [
+                "board",
+                "duck",
+                "flower",
+                "bag"
+              ],
+              "correctIndex": 0,
+              "explanation": "A teacher writes on the board at the front of the classroom. (السبورة = board.)",
+              "difficulty": "easy",
+              "skill": "Classroom Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 2: Classroom Objects and Instructions",
+                "page": 15
+              },
+              "id": "af-pl1_term1_s1-u1-l2-q02"
+            },
+            {
+              "question": "When the teacher says 'Stand up!', what should you do?",
+              "choices": [
+                "Close your eyes",
+                "Put your book in your bag",
+                "Sit on the desk",
+                "Rise up from your chair"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Stand up' means to get up onto your feet. (قف = Stand up.)",
+              "difficulty": "medium",
+              "skill": "Classroom Instructions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 2: Classroom Objects and Instructions",
+                "page": 16
+              },
+              "id": "af-pl1_term1_s1-u1-l2-q03"
+            },
+            {
+              "question": "Which word begins with the letter 'T' sound?",
+              "choices": [
+                "teacher",
+                "chair",
+                "desk",
+                "bag"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Teacher' starts with the letter Tt (/t/ sound). (كلمة teacher تبدأ بحرف T.)",
+              "difficulty": "hard",
+              "skill": "Phonics — Initial Sounds",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Welcome to My School",
+                "lesson": "Lesson 2: Classroom Objects and Instructions",
+                "page": 18
+              },
+              "id": "af-pl1_term1_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: The Garden of Colors and Shapes",
+      "lessons": [
+        {
+          "title": "Lesson 1: Colors and Nature in the Garden",
+          "page": 30,
+          "summary": "Naming garden vocabulary (grass, flower, tree, sky, bird, butterfly) and colors.",
+          "questions": [
+            {
+              "question": "What color is fresh grass in the garden?",
+              "choices": [
+                "Yellow",
+                "Green",
+                "Blue",
+                "Red"
+              ],
+              "correctIndex": 1,
+              "explanation": "Fresh grass in the garden is green. (العشب لونه أخضر = green.)",
+              "difficulty": "easy",
+              "skill": "Colors & Nature",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 1: Colors and Nature in the Garden",
+                "page": 30
+              },
+              "id": "af-pl1_term1_s1-u2-l1-q01"
+            },
+            {
+              "question": "Look up! What color is the clear sky on a sunny day?",
+              "choices": [
+                "Blue",
+                "Brown",
+                "Green",
+                "Red"
+              ],
+              "correctIndex": 0,
+              "explanation": "The clear daytime sky is blue. (السماء الصافية لونها أزرق = blue.)",
+              "difficulty": "easy",
+              "skill": "Colors & Nature",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 1: Colors and Nature in the Garden",
+                "page": 32
+              },
+              "id": "af-pl1_term1_s1-u2-l1-q02"
+            },
+            {
+              "question": "Which living creature has colorful wings and flies around flowers?",
+              "choices": [
+                "A desk",
+                "A butterfly",
+                "A tree",
+                "A square"
+              ],
+              "correctIndex": 1,
+              "explanation": "A butterfly is an insect with colorful wings that visits flowers. (الفراشة = butterfly.)",
+              "difficulty": "medium",
+              "skill": "Garden Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 1: Colors and Nature in the Garden",
+                "page": 34
+              },
+              "id": "af-pl1_term1_s1-u2-l1-q03"
+            },
+            {
+              "question": "Which sentence describes a garden correctly?",
+              "choices": [
+                "A tree can swim in a bag.",
+                "A bird can fly in the sky.",
+                "A desk has yellow wings.",
+                "A chair grows on grass."
+              ],
+              "correctIndex": 1,
+              "explanation": "Birds live in trees and fly in the sky. (الطائر يطير في السماء.)",
+              "difficulty": "hard",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 1: Colors and Nature in the Garden",
+                "page": 36
+              },
+              "id": "af-pl1_term1_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Basic Shapes",
+          "page": 40,
+          "summary": "Recognizing circles, squares, triangles, and rectangles.",
+          "questions": [
+            {
+              "question": "Which shape is round with no corners?",
+              "choices": [
+                "Rectangle",
+                "Triangle",
+                "Square",
+                "Circle"
+              ],
+              "correctIndex": 3,
+              "explanation": "A circle is completely round and has zero corners. (الدائرة ليس لها زوايا = circle.)",
+              "difficulty": "easy",
+              "skill": "Shape Recognition",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 2: Basic Shapes",
+                "page": 40
+              },
+              "id": "af-pl1_term1_s1-u2-l2-q01"
+            },
+            {
+              "question": "How many sides does a triangle have?",
+              "choices": [
+                "2 sides",
+                "4 sides",
+                "3 sides",
+                "5 sides"
+              ],
+              "correctIndex": 2,
+              "explanation": "A triangle always has 3 straight sides and 3 corners. (المثلث له 3 أضلاع.)",
+              "difficulty": "easy",
+              "skill": "Shape Properties",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 2: Basic Shapes",
+                "page": 42
+              },
+              "id": "af-pl1_term1_s1-u2-l2-q02"
+            },
+            {
+              "question": "A ______ has 4 equal sides and 4 corners.",
+              "choices": [
+                "square",
+                "triangle",
+                "bird",
+                "circle"
+              ],
+              "correctIndex": 0,
+              "explanation": "A square has 4 sides of the exact same length. (المربع له 4 أضلاع متساوية = square.)",
+              "difficulty": "medium",
+              "skill": "Shape Properties",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 2: Basic Shapes",
+                "page": 44
+              },
+              "id": "af-pl1_term1_s1-u2-l2-q03"
+            },
+            {
+              "question": "Your classroom board has 2 long sides and 2 short sides. What shape is it?",
+              "choices": [
+                "Rectangle",
+                "Triangle",
+                "Circle",
+                "Star"
+              ],
+              "correctIndex": 0,
+              "explanation": "A rectangle has 4 sides: 2 opposite long sides and 2 opposite short sides. (المستطيل = rectangle.)",
+              "difficulty": "hard",
+              "skill": "Real-World Shapes",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: The Garden of Colors and Shapes",
+                "lesson": "Lesson 2: Basic Shapes",
+                "page": 46
+              },
+              "id": "af-pl1_term1_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: I Love My Family",
+      "lessons": [
+        {
+          "title": "Lesson 1: Family Members",
+          "page": 54,
+          "summary": "Identifying parents, father, mother, brother, sister, grandmother, and grandfather.",
+          "questions": [
+            {
+              "question": "Who are your father and mother together?",
+              "choices": [
+                "Your teachers",
+                "Your pets",
+                "Your parents",
+                "Your classmates"
+              ],
+              "correctIndex": 2,
+              "explanation": "Father and mother are called parents. (الوالدان = parents.)",
+              "difficulty": "easy",
+              "skill": "Family Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 1: Family Members",
+                "page": 54
+              },
+              "id": "af-pl1_term1_s1-u3-l1-q01"
+            },
+            {
+              "question": "Your father's mother is your ______.",
+              "choices": [
+                "grandmother",
+                "brother",
+                "friend",
+                "sister"
+              ],
+              "correctIndex": 0,
+              "explanation": "The mother of your father or mother is your grandmother. (الجدة = grandmother.)",
+              "difficulty": "medium",
+              "skill": "Family Relationships",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 1: Family Members",
+                "page": 56
+              },
+              "id": "af-pl1_term1_s1-u3-l1-q02"
+            },
+            {
+              "question": "Choose the correct sentence to introduce your brother:",
+              "choices": [
+                "This is my brother.",
+                "This are my brother.",
+                "These is my brother.",
+                "I am my brother."
+              ],
+              "correctIndex": 0,
+              "explanation": "We use 'This is my ...' to introduce one family member. (هذا أخي = This is my brother.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Demonstratives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 1: Family Members",
+                "page": 58
+              },
+              "id": "af-pl1_term1_s1-u3-l1-q03"
+            },
+            {
+              "question": "Which pair of words are both family members?",
+              "choices": [
+                "bird and milk",
+                "circle and red",
+                "desk and chair",
+                "sister and grandfather"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sister and grandfather are both members of a family. (الأخت والجد من أفراد الأسرة.)",
+              "difficulty": "easy",
+              "skill": "Vocabulary Classification",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 1: Family Members",
+                "page": 59
+              },
+              "id": "af-pl1_term1_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Numbers 1 to 5",
+          "page": 62,
+          "summary": "Counting objects from 1 to 5 and using plural nouns.",
+          "questions": [
+            {
+              "question": "Which number comes right after three (3)?",
+              "choices": [
+                "Four (4)",
+                "Two (2)",
+                "One (1)",
+                "Five (5)"
+              ],
+              "correctIndex": 0,
+              "explanation": "Counting in order: 1, 2, 3, 4, 5 — so 4 comes right after 3. (العدد 4 يأتي بعد 3.)",
+              "difficulty": "easy",
+              "skill": "Numbers 1–5",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 2: Numbers 1 to 5",
+                "page": 62
+              },
+              "id": "af-pl1_term1_s1-u3-l2-q01"
+            },
+            {
+              "question": "Count the people in a family with a father, a mother, a brother, and a sister. How many are there?",
+              "choices": [
+                "Two",
+                "Four",
+                "Three",
+                "Five"
+              ],
+              "correctIndex": 1,
+              "explanation": "1 father + 1 mother + 1 brother + 1 sister = 4 people. (مجموعهم أربعة أفراد.)",
+              "difficulty": "medium",
+              "skill": "Counting in Context",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 2: Numbers 1 to 5",
+                "page": 64
+              },
+              "id": "af-pl1_term1_s1-u3-l2-q02"
+            },
+            {
+              "question": "Which spelling of the number 5 is correct?",
+              "choices": [
+                "Fife",
+                "Five",
+                "Faiv",
+                "Fiv"
+              ],
+              "correctIndex": 1,
+              "explanation": "The number 5 is spelled 'five'. (الرقم 5 يُكتب five.)",
+              "difficulty": "easy",
+              "skill": "Number Spelling",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 2: Numbers 1 to 5",
+                "page": 65
+              },
+              "id": "af-pl1_term1_s1-u3-l2-q03"
+            },
+            {
+              "question": "If you have 2 books and get 3 more books, how many books do you have?",
+              "choices": [
+                "Five books",
+                "Three books",
+                "One book",
+                "Four books"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 + 3 = 5 books. (2 + 3 = 5 كتب.)",
+              "difficulty": "hard",
+              "skill": "Numeracy in English",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: I Love My Family",
+                "lesson": "Lesson 2: Numbers 1 to 5",
+                "page": 67
+              },
+              "id": "af-pl1_term1_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+      "lessons": [
+        {
+          "title": "Lesson 1: My Body and My Five Senses",
+          "page": 76,
+          "summary": "Naming body parts (eyes, ears, nose, mouth, tongue, hands) and expressing abilities with 'I can...'.",
+          "questions": [
+            {
+              "question": "Complete the sentence: 'I can see with my ______.'",
+              "choices": [
+                "eyes",
+                "nose",
+                "feet",
+                "ears"
+              ],
+              "correctIndex": 0,
+              "explanation": "We use our eyes for the sense of sight (seeing). (نرى بأعيننا = eyes.)",
+              "difficulty": "easy",
+              "skill": "Five Senses",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 1: My Body and My Five Senses",
+                "page": 78
+              },
+              "id": "af-pl1_term1_s1-u4-l1-q01"
+            },
+            {
+              "question": "Which sense do you use with your tongue?",
+              "choices": [
+                "Hear",
+                "See",
+                "Smell",
+                "Taste"
+              ],
+              "correctIndex": 3,
+              "explanation": "We taste food with our tongue. (نتذوق باللسان = taste with tongue.)",
+              "difficulty": "easy",
+              "skill": "Five Senses",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 1: My Body and My Five Senses",
+                "page": 80
+              },
+              "id": "af-pl1_term1_s1-u4-l1-q02"
+            },
+            {
+              "question": "Choose the grammatically correct sentence:",
+              "choices": [
+                "I have 2 ears.",
+                "I has 1 mouth.",
+                "I have 2 nose.",
+                "I have 1 eyes."
+              ],
+              "correctIndex": 0,
+              "explanation": "We use 'I have' with plural '2 ears' (and singular '1 nose', '1 mouth'). (لدي أذنان = I have 2 ears.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Have / Singular & Plural",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 1: My Body and My Five Senses",
+                "page": 82
+              },
+              "id": "af-pl1_term1_s1-u4-l1-q03"
+            },
+            {
+              "question": "Ali listens to birds singing in the garden. Which body part is he using?",
+              "choices": [
+                "His knees",
+                "His ears",
+                "His tongue",
+                "His nose"
+              ],
+              "correctIndex": 1,
+              "explanation": "We hear sounds with our ears. (نسمع بالأذنين = ears.)",
+              "difficulty": "hard",
+              "skill": "Applying Senses",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 1: My Body and My Five Senses",
+                "page": 84
+              },
+              "id": "af-pl1_term1_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: On the Farm, Pets, and Numbers 6 to 10",
+          "page": 98,
+          "summary": "Naming farm animals, farm foods (milk, cheese, eggs), pets, and counting 6 to 10.",
+          "questions": [
+            {
+              "question": "Which farm animal gives us fresh milk?",
+              "choices": [
+                "A cow",
+                "A turtle",
+                "A duck",
+                "A chicken"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cows give us milk, which can also be made into cheese. (البقرة تعطينا الحليب = cow.)",
+              "difficulty": "easy",
+              "skill": "Farm Animals & Food",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 2: On the Farm, Pets, and Numbers 6 to 10",
+                "page": 98
+              },
+              "id": "af-pl1_term1_s1-u4-l2-q01"
+            },
+            {
+              "question": "Which animal lays eggs on the farm?",
+              "choices": [
+                "A dog",
+                "A cat",
+                "A chicken",
+                "A horse"
+              ],
+              "correctIndex": 2,
+              "explanation": "Chickens (and ducks) lay eggs on the farm. (الدجاجة تبيض = chicken.)",
+              "difficulty": "easy",
+              "skill": "Farm Animals & Food",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 2: On the Farm, Pets, and Numbers 6 to 10",
+                "page": 100
+              },
+              "id": "af-pl1_term1_s1-u4-l2-q02"
+            },
+            {
+              "question": "A cow is ______, but a duck is ______.",
+              "choices": [
+                "big / small",
+                "green / blue",
+                "red / yellow",
+                "small / big"
+              ],
+              "correctIndex": 0,
+              "explanation": "A cow is a big animal, whereas a duck is a small animal. (البقرة كبيرة والبطة صغيرة.)",
+              "difficulty": "medium",
+              "skill": "Adjectives — Opposites",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 2: On the Farm, Pets, and Numbers 6 to 10",
+                "page": 104
+              },
+              "id": "af-pl1_term1_s1-u4-l2-q03"
+            },
+            {
+              "question": "How many legs do TWO horses have in total?",
+              "choices": [
+                "Seven (7)",
+                "Ten (10)",
+                "Eight (8)",
+                "Six (6)"
+              ],
+              "correctIndex": 2,
+              "explanation": "Each horse has 4 legs, so 2 horses have 4 + 4 = 8 legs. (لكل حصان 4 أرجل، إذن حصانان لهما 8 أرجل.)",
+              "difficulty": "hard",
+              "skill": "Numbers 6–10 in Context",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 1 — الأول الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: My Body, Senses, and Animals (Units 4–6)",
+                "lesson": "Lesson 2: On the Farm, Pets, and Numbers 6 to 10",
+                "page": 112
+              },
+              "id": "af-pl1_term1_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

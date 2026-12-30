@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 3 — الثالث الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+    "bookFilename": "Math-Primary3-Term2.pdf",
+    "bookPages": 128,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Associative Property of Multiplication",
+          "page": 5,
+          "summary": "Grouping 3 factors in any order to simplify multiplication: (a × b) × c = a × (b × c).",
+          "questions": [
+            {
+              "question": "By the Associative Property of Multiplication, which expression equals (9 × 2) × 5?",
+              "choices": [
+                "9 × (2 × 5)",
+                "(9 + 2) × 5",
+                "11 × 5",
+                "9 + (2 × 5)"
+              ],
+              "correctIndex": 0,
+              "explanation": "The associative property lets us regroup factors: (9 × 2) × 5 = 9 × (2 × 5) = 9 × 10 = 90. (خاصية الدمج تسمح بتغيير الأقواس: 9 × 10 = 90.)",
+              "difficulty": "easy",
+              "skill": "Associative Property",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lesson 1: Associative Property of Multiplication",
+                "page": 6
+              },
+              "id": "af-pl3_term2_s2-u1-l1-q01"
+            },
+            {
+              "question": "2 trucks arrive at school. Each truck carries 4 boxes, and each box holds 8 footballs. How many footballs in all?",
+              "choices": [
+                "32",
+                "72",
+                "14",
+                "64"
+              ],
+              "correctIndex": 3,
+              "explanation": "(2 × 4) × 8 = 8 × 8 = 64 footballs. (2 × 4 × 8 = 64 كرة.)",
+              "difficulty": "medium",
+              "skill": "3-Factor Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lesson 1: Associative Property of Multiplication",
+                "page": 7
+              },
+              "id": "af-pl3_term2_s2-u1-l1-q02"
+            },
+            {
+              "question": "Compute (7 × 5) × 2 in the easiest way using the Associative Property:",
+              "choices": [
+                "7 × 10 = 70",
+                "7 × 7 = 49",
+                "35 + 2 = 37",
+                "12 × 2 = 24"
+              ],
+              "correctIndex": 0,
+              "explanation": "Group 5 × 2 = 10 first, then 7 × 10 = 70. (نجمع 5 × 2 = 10 ثم 7 × 10 = 70.)",
+              "difficulty": "easy",
+              "skill": "Strategic Grouping",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lesson 1: Associative Property of Multiplication",
+                "page": 6
+              },
+              "id": "af-pl3_term2_s2-u1-l1-q03"
+            },
+            {
+              "question": "Find the missing factor: 4 × (3 × ___) = 60.",
+              "choices": [
+                "6",
+                "4",
+                "5",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "4 × 3 = 12, and 12 × 5 = 60 (or 3 × 5 = 15 and 4 × 15 = 60). (العدد الناقص هو 5 لأن 4 × 3 × 5 = 60.)",
+              "difficulty": "hard",
+              "skill": "Missing Factor",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lesson 1: Associative Property of Multiplication",
+                "page": 6
+              },
+              "id": "af-pl3_term2_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 2–3: Distributive Property & Estimating Multiplication",
+          "page": 7,
+          "summary": "Breaking apart a factor using a × (b + c) = (a × b) + (a × c) and estimating products.",
+          "questions": [
+            {
+              "question": "Find the missing number using the Distributive Property: 3 × 5 = (3 × 2) + (3 × ___).",
+              "choices": [
+                "5",
+                "2",
+                "3",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "Since 5 = 2 + 3, 3 × 5 = (3 × 2) + (3 × 3) = 6 + 9 = 15. (خاصية التوزيع: 5 = 2 + 3 فالعدد الناقص 3.)",
+              "difficulty": "medium",
+              "skill": "Distributive Property",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lessons 2–3: Distributive Property & Estimating Multiplication",
+                "page": 8
+              },
+              "id": "af-pl3_term2_s2-u1-l2-q01"
+            },
+            {
+              "question": "Hossam has 12 apple trees with 7 apples on each tree. Using the Distributive Property, 7 × 12 =",
+              "choices": [
+                "(7 × 10) + (7 × 2) = 84",
+                "(7 + 10) × 2 = 34",
+                "(7 × 10) + 2 = 72",
+                "(7 × 12) + 7 = 91"
+              ],
+              "correctIndex": 0,
+              "explanation": "Split 12 into 10 + 2: (7 × 10) + (7 × 2) = 70 + 14 = 84 apples. (7 × 10 + 7 × 2 = 84 تفاحة.)",
+              "difficulty": "medium",
+              "skill": "Distributive Property Application",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lessons 2–3: Distributive Property & Estimating Multiplication",
+                "page": 9
+              },
+              "id": "af-pl3_term2_s2-u1-l2-q02"
+            },
+            {
+              "question": "Estimate the product 8 × 19 by rounding 19 to the nearest ten:",
+              "choices": [
+                "80",
+                "120",
+                "200",
+                "160"
+              ],
+              "correctIndex": 3,
+              "explanation": "19 rounds to 20, and 8 × 20 = 160. (تقدير 8 × 19 ≈ 8 × 20 = 160.)",
+              "difficulty": "easy",
+              "skill": "Estimating Products",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lessons 2–3: Distributive Property & Estimating Multiplication",
+                "page": 10
+              },
+              "id": "af-pl3_term2_s2-u1-l2-q03"
+            },
+            {
+              "question": "Use the Distributive Property to calculate 6 × 14:",
+              "choices": [
+                "94",
+                "74",
+                "84",
+                "80"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 × (10 + 4) = 60 + 24 = 84. (6 × 14 = 60 + 24 = 84.)",
+              "difficulty": "hard",
+              "skill": "Mental Multiplication",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 1: Properties and Strategies of Multiplication (Chapter 7)",
+                "lesson": "Lessons 2–3: Distributive Property & Estimating Multiplication",
+                "page": 11
+              },
+              "id": "af-pl3_term2_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+      "lessons": [
+        {
+          "title": "Lessons 1–2: Perimeter and Area of Rectangles",
+          "page": 36,
+          "summary": "Computing perimeter P = 2 × (L + W) and area A = L × W of rectangles and squares.",
+          "questions": [
+            {
+              "question": "A rectangle has length 9 cm and width 4 cm. What is its PERIMETER?",
+              "choices": [
+                "36 cm",
+                "18 cm",
+                "26 cm",
+                "13 cm"
+              ],
+              "correctIndex": 2,
+              "explanation": "Perimeter = 9 + 4 + 9 + 4 = 2 × (9 + 4) = 26 cm. (المحيط = 2 × (9 + 4) = 26 سم.)",
+              "difficulty": "easy",
+              "skill": "Rectangle Perimeter",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 1–2: Perimeter and Area of Rectangles",
+                "page": 38
+              },
+              "id": "af-pl3_term2_s2-u2-l1-q01"
+            },
+            {
+              "question": "What is the AREA of the same rectangle with length 9 cm and width 4 cm?",
+              "choices": [
+                "40 sq cm",
+                "36 sq cm",
+                "13 sq cm",
+                "26 sq cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "Area = length × width = 9 × 4 = 36 square cm. (المساحة = الطول × العرض = 36 سم².)",
+              "difficulty": "easy",
+              "skill": "Rectangle Area",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 1–2: Perimeter and Area of Rectangles",
+                "page": 42
+              },
+              "id": "af-pl3_term2_s2-u2-l1-q02"
+            },
+            {
+              "question": "A square garden has a side length of 7 meters. What are its perimeter and area?",
+              "choices": [
+                "Perimeter = 21 m, Area = 49 sq m",
+                "Perimeter = 28 m, Area = 49 sq m",
+                "Perimeter = 14 m, Area = 28 sq m",
+                "Perimeter = 49 m, Area = 28 sq m"
+              ],
+              "correctIndex": 1,
+              "explanation": "Square perimeter = 4 × 7 = 28 m; Square area = 7 × 7 = 49 sq m. (محيط المربع 28 م ومساحته 49 م².)",
+              "difficulty": "medium",
+              "skill": "Square Perimeter & Area",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 1–2: Perimeter and Area of Rectangles",
+                "page": 47
+              },
+              "id": "af-pl3_term2_s2-u2-l1-q03"
+            },
+            {
+              "question": "Jana claims a rectangle of dimensions 3 units by 10 units has an area of 31 square units. Why is she incorrect?",
+              "choices": [
+                "Because 3 × 10 = 26",
+                "Because rectangles have no area",
+                "Because area is 3 + 10 = 13",
+                "Because 3 × 10 = 30 square units, not 31"
+              ],
+              "correctIndex": 3,
+              "explanation": "Area = 3 × 10 = 30 square units. (المساحة الصحيحة 3 × 10 = 30 وحدة مربعة.)",
+              "difficulty": "hard",
+              "skill": "Error Analysis",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 1–2: Perimeter and Area of Rectangles",
+                "page": 5
+              },
+              "id": "af-pl3_term2_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 3–4: Finding Unknown Side Lengths",
+          "page": 52,
+          "summary": "Using area or perimeter to find a missing side length of a rectangle or square.",
+          "questions": [
+            {
+              "question": "A rectangle has an area of 48 square cm and a length of 8 cm. What is its width?",
+              "choices": [
+                "40 cm",
+                "4 cm",
+                "6 cm",
+                "5 cm"
+              ],
+              "correctIndex": 2,
+              "explanation": "Width = Area ÷ Length = 48 ÷ 8 = 6 cm. (العرض = 48 ÷ 8 = 6 سم.)",
+              "difficulty": "medium",
+              "skill": "Unknown Side from Area",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 3–4: Finding Unknown Side Lengths",
+                "page": 54
+              },
+              "id": "af-pl3_term2_s2-u2-l2-q01"
+            },
+            {
+              "question": "A square has a perimeter of 32 cm. What is the length of ONE side?",
+              "choices": [
+                "6 cm",
+                "8 cm",
+                "4 cm",
+                "16 cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "A square has 4 equal sides, so side = 32 ÷ 4 = 8 cm. (طول ضلع المربع = 32 ÷ 4 = 8 سم.)",
+              "difficulty": "easy",
+              "skill": "Square Side from Perimeter",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 3–4: Finding Unknown Side Lengths",
+                "page": 57
+              },
+              "id": "af-pl3_term2_s2-u2-l2-q02"
+            },
+            {
+              "question": "A rectangle has a perimeter of 24 m and a width of 5 m. What is its length?",
+              "choices": [
+                "7 m",
+                "12 m",
+                "14 m",
+                "19 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "Half the perimeter = 24 ÷ 2 = 12 m = L + W, so L = 12 - 5 = 7 m. (نصف المحيط 12، إذن الطول 12 - 5 = 7 م.)",
+              "difficulty": "hard",
+              "skill": "Unknown Side from Perimeter",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 3–4: Finding Unknown Side Lengths",
+                "page": 60
+              },
+              "id": "af-pl3_term2_s2-u2-l2-q03"
+            },
+            {
+              "question": "Two rectangles both have an area of 24 sq cm. One is 6 cm × 4 cm, and the other is 8 cm × 3 cm. Which has the GREATER perimeter?",
+              "choices": [
+                "6 cm × 4 cm (P = 20 cm)",
+                "8 cm × 3 cm (P = 22 cm)",
+                "Neither has a perimeter",
+                "Both have the same perimeter"
+              ],
+              "correctIndex": 1,
+              "explanation": "P1 = 2(6+4) = 20 cm; P2 = 2(8+3) = 22 cm, so 8 × 3 has the greater perimeter. (المستطيل 8 × 3 محيطه أكبر: 22 سم.)",
+              "difficulty": "hard",
+              "skill": "Same Area Different Perimeter",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 2: Perimeter, Area, and Unknown Dimensions (Chapters 8–9)",
+                "lesson": "Lessons 3–4: Finding Unknown Side Lengths",
+                "page": 64
+              },
+              "id": "af-pl3_term2_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Equivalent Fractions (Chapter 10)",
+      "lessons": [
+        {
+          "title": "Lessons 1–3: Equivalent Fractions of a Half and Fraction Patterns",
+          "page": 67,
+          "summary": "Generating and recognizing equivalent fractions like 1/2 = 2/4 = 3/6 = 4/8 and spotting patterns.",
+          "questions": [
+            {
+              "question": "Which fraction is EQUIVALENT to 1/2?",
+              "choices": [
+                "4/6",
+                "2/3",
+                "3/6",
+                "2/5"
+              ],
+              "correctIndex": 2,
+              "explanation": "Multiply numerator and denominator of 1/2 by 3: (1×3)/(2×3) = 3/6. (النصف يكافئ 3/6.)",
+              "difficulty": "easy",
+              "skill": "Equivalent Fractions of 1/2",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 1–3: Equivalent Fractions of a Half and Fraction Patterns",
+                "page": 67
+              },
+              "id": "af-pl3_term2_s2-u3-l1-q01"
+            },
+            {
+              "question": "Complete the equivalent fraction: 2/3 = ___ / 9.",
+              "choices": [
+                "8",
+                "5",
+                "6",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "Denominator multiplied by 3 (3 × 3 = 9), so multiply numerator by 3: 2 × 3 = 6 → 6/9. (نضرب البسط والمقام في 3 فنحصل على 6/9.)",
+              "difficulty": "medium",
+              "skill": "Generating Equivalent Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 1–3: Equivalent Fractions of a Half and Fraction Patterns",
+                "page": 72
+              },
+              "id": "af-pl3_term2_s2-u3-l1-q02"
+            },
+            {
+              "question": "Look at the pattern of equivalent fractions: 1/3 = 2/6 = 3/9 = ___.",
+              "choices": [
+                "4/12",
+                "5/12",
+                "4/10",
+                "4/15"
+              ],
+              "correctIndex": 0,
+              "explanation": "Numerator increases by 1 and denominator by 3: 4/12. (النمط يزيد البسط بـ 1 والمقام بـ 3 → 4/12.)",
+              "difficulty": "medium",
+              "skill": "Equivalent Fraction Patterns",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 1–3: Equivalent Fractions of a Half and Fraction Patterns",
+                "page": 76
+              },
+              "id": "af-pl3_term2_s2-u3-l1-q03"
+            },
+            {
+              "question": "Omar ate 4/8 of a pie and Salma ate 1/2 of an identical pie. Who ate MORE?",
+              "choices": [
+                "They ate the exact same amount",
+                "Omar",
+                "Salma",
+                "Cannot tell"
+              ],
+              "correctIndex": 0,
+              "explanation": "4/8 simplifies to 1/2, so both ate equal halves of the pie. (4/8 = 1/2 إذن أكلا نفس الكمية.)",
+              "difficulty": "easy",
+              "skill": "Comparing Equivalent Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 1–3: Equivalent Fractions of a Half and Fraction Patterns",
+                "page": 74
+              },
+              "id": "af-pl3_term2_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 4–5: Equivalent Fractions on the Number Line & Applications",
+          "page": 79,
+          "summary": "Locating equivalent fractions at the same point on number lines and solving word problems.",
+          "questions": [
+            {
+              "question": "On a number line from 0 to 1, which fraction sits at the EXACT same point as 2/4?",
+              "choices": [
+                "3/4",
+                "1/3",
+                "1/2",
+                "2/3"
+              ],
+              "correctIndex": 2,
+              "explanation": "2/4 and 1/2 are both halfway between 0 and 1. (الكسران 2/4 و1/2 يقعان عند نفس النقطة.)",
+              "difficulty": "easy",
+              "skill": "Number Line Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 4–5: Equivalent Fractions on the Number Line & Applications",
+                "page": 79
+              },
+              "id": "af-pl3_term2_s2-u3-l2-q01"
+            },
+            {
+              "question": "A number line from 0 to 1 is divided into 6 equal parts. Which mark matches 2/3?",
+              "choices": [
+                "2/6",
+                "4/6",
+                "3/6",
+                "5/6"
+              ],
+              "correctIndex": 1,
+              "explanation": "2/3 = (2×2)/(3×2) = 4/6, so it is at the 4th mark out of 6. (2/3 = 4/6 على خط الأعداد.)",
+              "difficulty": "medium",
+              "skill": "Number Line Equivalence",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 4–5: Equivalent Fractions on the Number Line & Applications",
+                "page": 80
+              },
+              "id": "af-pl3_term2_s2-u3-l2-q02"
+            },
+            {
+              "question": "Which fraction is GREATER: 3/4 or 5/8?",
+              "choices": [
+                "Cannot be compared",
+                "They are equal",
+                "3/4",
+                "5/8"
+              ],
+              "correctIndex": 2,
+              "explanation": "Convert 3/4 to eighths: 3/4 = 6/8, and 6/8 > 5/8. (3/4 = 6/8 وهو أكبر من 5/8.)",
+              "difficulty": "hard",
+              "skill": "Comparing Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 4–5: Equivalent Fractions on the Number Line & Applications",
+                "page": 81
+              },
+              "id": "af-pl3_term2_s2-u3-l2-q03"
+            },
+            {
+              "question": "A ribbon is cut into 12 equal parts. If Dina uses 3/4 of the ribbon, how many of the 12 parts did she use?",
+              "choices": [
+                "10 parts",
+                "8 parts",
+                "9 parts",
+                "6 parts"
+              ],
+              "correctIndex": 2,
+              "explanation": "3/4 = 9/12, so she used 9 out of 12 parts. (3/4 = 9/12 أي 9 أجزاء.)",
+              "difficulty": "hard",
+              "skill": "Fraction Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 3: Equivalent Fractions (Chapter 10)",
+                "lesson": "Lessons 4–5: Equivalent Fractions on the Number Line & Applications",
+                "page": 82
+              },
+              "id": "af-pl3_term2_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+      "lessons": [
+        {
+          "title": "Lessons 6–7: Dividing Using Bar Models & Story Problems",
+          "page": 83,
+          "summary": "Representing division with bar (tape) models and solving real-world division problems.",
+          "questions": [
+            {
+              "question": "A bar model shows a total of 56 split into 7 equal boxes. What number goes inside EACH box?",
+              "choices": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "56 ÷ 7 = 8 in each equal part. (56 ÷ 7 = 8 في كل جزء.)",
+              "difficulty": "easy",
+              "skill": "Division Bar Models",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lessons 6–7: Dividing Using Bar Models & Story Problems",
+                "page": 83
+              },
+              "id": "af-pl3_term2_s2-u4-l1-q01"
+            },
+            {
+              "question": "A teacher has 72 stickers and divides them equally among 9 students. How many stickers does each student get?",
+              "choices": [
+                "7",
+                "8",
+                "9",
+                "6"
+              ],
+              "correctIndex": 1,
+              "explanation": "72 ÷ 9 = 8 stickers per student. (72 ÷ 9 = 8 ملصقات.)",
+              "difficulty": "easy",
+              "skill": "Division Story Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lessons 6–7: Dividing Using Bar Models & Story Problems",
+                "page": 86
+              },
+              "id": "af-pl3_term2_s2-u4-l1-q02"
+            },
+            {
+              "question": "A bar model has 6 equal boxes with 9 in each box. What is the total represented by the whole bar?",
+              "choices": [
+                "15",
+                "45",
+                "54",
+                "63"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 × 9 = 54. (المجموع الكلي 6 × 9 = 54.)",
+              "difficulty": "medium",
+              "skill": "Reading Bar Models",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lessons 6–7: Dividing Using Bar Models & Story Problems",
+                "page": 84
+              },
+              "id": "af-pl3_term2_s2-u4-l1-q03"
+            },
+            {
+              "question": "Farida has 45 beads. She uses 5 beads for each ring, and then gives 3 rings to her friends. How many rings does she have LEFT?",
+              "choices": [
+                "9 rings",
+                "12 rings",
+                "5 rings",
+                "6 rings"
+              ],
+              "correctIndex": 3,
+              "explanation": "Total rings: 45 ÷ 5 = 9 rings; left: 9 - 3 = 6 rings. (45 ÷ 5 = 9 خواتم، ثم 9 - 3 = 6 خواتم.)",
+              "difficulty": "hard",
+              "skill": "Two-Step Division Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lessons 6–7: Dividing Using Bar Models & Story Problems",
+                "page": 88
+              },
+              "id": "af-pl3_term2_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 8: Relation Between Multiplication & Division",
+          "page": 89,
+          "summary": "Using inverse operations, fact triangles, and solving unknown-factor equations.",
+          "questions": [
+            {
+              "question": "Which multiplication equation helps you solve 63 ÷ 7 = ___?",
+              "choices": [
+                "63 - 7 = ___",
+                "7 + ___ = 63",
+                "7 × ___ = 63",
+                "63 × 7 = ___"
+              ],
+              "correctIndex": 2,
+              "explanation": "Division is the inverse of multiplication: 7 × 9 = 63, so 63 ÷ 7 = 9. (القسمة عملية عكسية للضرب.)",
+              "difficulty": "easy",
+              "skill": "Inverse Operations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lesson 8: Relation Between Multiplication & Division",
+                "page": 89
+              },
+              "id": "af-pl3_term2_s2-u4-l2-q01"
+            },
+            {
+              "question": "Find the missing number in the fact family triangle (8, ___, 48):",
+              "choices": [
+                "7",
+                "6",
+                "5",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 × 6 = 48 and 48 ÷ 8 = 6. (العدد الناقص هو 6.)",
+              "difficulty": "easy",
+              "skill": "Fact Family Triangles",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lesson 8: Relation Between Multiplication & Division",
+                "page": 91
+              },
+              "id": "af-pl3_term2_s2-u4-l2-q02"
+            },
+            {
+              "question": "Solve for the unknown number n: n ÷ 6 = 9.",
+              "choices": [
+                "63",
+                "15",
+                "45",
+                "54"
+              ],
+              "correctIndex": 3,
+              "explanation": "Multiply quotient by divisor: n = 9 × 6 = 54. (n = 9 × 6 = 54.)",
+              "difficulty": "medium",
+              "skill": "Solving Division Equations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lesson 8: Relation Between Multiplication & Division",
+                "page": 96
+              },
+              "id": "af-pl3_term2_s2-u4-l2-q03"
+            },
+            {
+              "question": "A baker baked 4 trays of 12 cupcakes each and packed them equally into 8 boxes. How many cupcakes are in each box?",
+              "choices": [
+                "4",
+                "8",
+                "12",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "Total cupcakes = 4 × 12 = 48; per box = 48 ÷ 8 = 6 cupcakes. (4 × 12 = 48، ثم 48 ÷ 8 = 6 قطع.)",
+              "difficulty": "hard",
+              "skill": "Multi-Step Multiply & Divide",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 3 — الثالث الابتدائي لغات (Math-Primary3-Term2.pdf)",
+                "unit": "Unit 4: Division Models and Multiplication–Division Relationships (Chapters 11–12)",
+                "lesson": "Lesson 8: Relation Between Multiplication & Division",
+                "page": 112
+              },
+              "id": "af-pl3_term2_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

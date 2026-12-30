@@ -1,0 +1,771 @@
+{
+  "metadata": {
+    "stage": "secondary",
+    "grade": "الصف الثاني الثانوي — علمي",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+    "bookFilename": "انجليزي.pdf",
+    "bookPages": 166,
+    "totalQuestions": 34
+  },
+  "units": [
+    {
+      "title": "Unit 1: Egypt-Africa Cooperation",
+      "lessons": [
+        {
+          "title": "Lesson 1: Egypt — Gateway to Africa (Reading & Vocabulary)",
+          "page": 8,
+          "summary": "Egypt's strategic geographic location, trade partnerships, infrastructure, and joint healthcare initiatives in Africa.",
+          "questions": [
+            {
+              "question": "According to the reading text 'Egypt: Gateway to Africa', Egypt's strategic location helps it serve as a ________ between Africa, Asia, and Europe.",
+              "choices": [
+                "vital bridge for trade and cooperation",
+                "trade barrier between continents",
+                "remote island isolated from neighbors",
+                "minor transit stop with no exports"
+              ],
+              "correctIndex": 0,
+              "explanation": "Egypt connects Africa with the Mediterranean and the Red Sea, acting as a strategic bridge for trade and cooperation.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 1: Egypt — Gateway to Africa (Reading & Vocabulary)",
+                "page": 9
+              },
+              "id": "af-h2_sci_term1_s2-u1-l1-q01"
+            },
+            {
+              "question": "Egypt strengthens African partnerships not only through exporting goods, but also by supporting ________ in partner countries.",
+              "choices": [
+                "infrastructure projects, healthcare, and educational exchanges",
+                "isolationist economic policies",
+                "closing cross-border transport routes",
+                "limiting scientific collaboration"
+              ],
+              "correctIndex": 0,
+              "explanation": "The unit highlights Egypt's investment in roads, energy, joint medical research, and scholarships for African students.",
+              "difficulty": "easy",
+              "skill": "Reading Details",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 1: Egypt — Gateway to Africa (Reading & Vocabulary)",
+                "page": 9
+              },
+              "id": "af-h2_sci_term1_s2-u1-l1-q02"
+            },
+            {
+              "question": "Which word best completes the sentence? 'The two nations signed a ________ agreement to boost regional exports.'",
+              "choices": [
+                "bilateral",
+                "hostile",
+                "accidental",
+                "temporary"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Bilateral' refers to an agreement involving two countries working together for mutual benefit.",
+              "difficulty": "medium",
+              "skill": "Vocabulary in Context",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 1: Egypt — Gateway to Africa (Reading & Vocabulary)",
+                "page": 11
+              },
+              "id": "af-h2_sci_term1_s2-u1-l1-q03"
+            },
+            {
+              "question": "In persuasive essay writing about African solidarity, which transitional phrase best introduces a supporting argument?",
+              "choices": [
+                "Furthermore, joint investments create sustainable jobs.",
+                "On the contrary, nobody knows why.",
+                "Anyway, let's change the topic.",
+                "Never mind the previous point."
+              ],
+              "correctIndex": 0,
+              "explanation": "'Furthermore' is a formal cohesive linker used to add a strong supporting point in persuasive essays.",
+              "difficulty": "medium",
+              "skill": "Writing Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 1: Egypt — Gateway to Africa (Reading & Vocabulary)",
+                "page": 14
+              },
+              "id": "af-h2_sci_term1_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Present Continuous in Active and Passive Mood",
+          "page": 16,
+          "summary": "Forming and using the present continuous tense in active and passive voices for ongoing projects and arrangements.",
+          "questions": [
+            {
+              "question": "Choose the correct passive form: 'New railway lines ________ right now to connect Cairo with neighboring African capitals.'",
+              "choices": [
+                "are being built",
+                "are building",
+                "have built",
+                "were building"
+              ],
+              "correctIndex": 0,
+              "explanation": "The present continuous passive is formed with am/is/are + being + past participle (are being built).",
+              "difficulty": "easy",
+              "skill": "Grammar — Passive Voice",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 2: Present Continuous in Active and Passive Mood",
+                "page": 17
+              },
+              "id": "af-h2_sci_term1_s2-u1-l2-q01"
+            },
+            {
+              "question": "Look! The Egyptian delegates ________ their presentation on renewable energy at the African Forum at the moment.",
+              "choices": [
+                "are delivering",
+                "deliver",
+                "are being delivered",
+                "delivered"
+              ],
+              "correctIndex": 0,
+              "explanation": "The subject (the delegates) performs the action right now ('Look!', 'at the moment'), requiring active present continuous.",
+              "difficulty": "easy",
+              "skill": "Grammar — Present Continuous",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 2: Present Continuous in Active and Passive Mood",
+                "page": 18
+              },
+              "id": "af-h2_sci_term1_s2-u1-l2-q02"
+            },
+            {
+              "question": "Which sentence correctly transforms 'Engineers are upgrading the port facilities this month' into the passive voice?",
+              "choices": [
+                "The port facilities are being upgraded by engineers this month.",
+                "The port facilities are upgrading by engineers this month.",
+                "The port facilities were being upgraded by engineers this month.",
+                "The port facilities have been upgrading this month."
+              ],
+              "correctIndex": 0,
+              "explanation": "Object 'the port facilities' (plural) takes 'are being + past participle (upgraded)'.",
+              "difficulty": "medium",
+              "skill": "Grammar — Transformation",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 2: Present Continuous in Active and Passive Mood",
+                "page": 19
+              },
+              "id": "af-h2_sci_term1_s2-u1-l2-q03"
+            },
+            {
+              "question": "Why can't we use the continuous form in: 'Egypt ________ a unique geographical position in northeast Africa'?",
+              "choices": [
+                "Because 'possess / have (for possession)' is a stative verb, so we use 'has'.",
+                "Because Egypt is a singular noun.",
+                "Because passive voice is always required.",
+                "Because geographical facts use the past simple."
+              ],
+              "correctIndex": 0,
+              "explanation": "Stative verbs describing permanent states or possession (have, own, belong) are not normally used in continuous tenses.",
+              "difficulty": "hard",
+              "skill": "Grammar — Stative Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 1: Egypt-Africa Cooperation",
+                "lesson": "Lesson 2: Present Continuous in Active and Passive Mood",
+                "page": 21
+              },
+              "id": "af-h2_sci_term1_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Smart Study & Personal Development",
+      "lessons": [
+        {
+          "title": "Lesson 1: Time Management & Modal Verbs of Deduction",
+          "page": 36,
+          "summary": "Balancing academic studies, social life, and personal growth; expressing certainty and possibility with must/can't/might.",
+          "questions": [
+            {
+              "question": "According to the 'Start Smart' passage, students who manage their time wisely usually feel:",
+              "choices": [
+                "less anxious and more motivated",
+                "more stressed and confused",
+                "isolated from all social activities",
+                "unable to adapt to changes"
+              ],
+              "correctIndex": 0,
+              "explanation": "The survey in the text shows effective time management reduces anxiety and boosts student motivation.",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 1: Time Management & Modal Verbs of Deduction",
+                "page": 4
+              },
+              "id": "af-h2_sci_term1_s2-u2-l1-q01"
+            },
+            {
+              "question": "Rewrite meaning check: 'I am sure Omar has already finished his research project.' Which sentence gives the exact same meaning?",
+              "choices": [
+                "Omar must have finished his research project.",
+                "Omar can't have finished his research project.",
+                "Omar might finish his research project tomorrow.",
+                "Omar should have finished his research project."
+              ],
+              "correctIndex": 0,
+              "explanation": "'Must have + past participle' expresses near certainty about a completed past action.",
+              "difficulty": "medium",
+              "skill": "Grammar — Past Deduction",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 1: Time Management & Modal Verbs of Deduction",
+                "page": 5
+              },
+              "id": "af-h2_sci_term1_s2-u2-l1-q02"
+            },
+            {
+              "question": "Salma left her notebook on the desk and her bag is still here; she ________ have gone home yet.",
+              "choices": [
+                "can't",
+                "must",
+                "might",
+                "should"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Can't have + p.p.' expresses logical impossibility in the past based on strong present evidence.",
+              "difficulty": "medium",
+              "skill": "Grammar — Deduction",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 1: Time Management & Modal Verbs of Deduction",
+                "page": 39
+              },
+              "id": "af-h2_sci_term1_s2-u2-l1-q03"
+            },
+            {
+              "question": "To avoid distractions while studying, a flexible schedule allows learners to ________ unexpected tasks without losing focus.",
+              "choices": [
+                "adapt to",
+                "give up",
+                "complain of",
+                "run out"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Adapt to' means to adjust smoothly to new or changing conditions.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 1: Time Management & Modal Verbs of Deduction",
+                "page": 41
+              },
+              "id": "af-h2_sci_term1_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Present Perfect Continuous & Expressing Necessity",
+          "page": 48,
+          "summary": "Using has/have been + V-ing for actions started in the past and continuing now, plus must/have to/needn't.",
+          "questions": [
+            {
+              "question": "She started practicing the piano three years ago and she is still practicing. Therefore, she ________ the piano for three years.",
+              "choices": [
+                "has been practicing",
+                "practiced",
+                "had practiced",
+                "is practiced"
+              ],
+              "correctIndex": 0,
+              "explanation": "Present perfect continuous (has been + V-ing) emphasizes an action that began in the past and is still in progress.",
+              "difficulty": "easy",
+              "skill": "Grammar — Present Perfect Continuous",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 2: Present Perfect Continuous & Expressing Necessity",
+                "page": 5
+              },
+              "id": "af-h2_sci_term1_s2-u2-l2-q01"
+            },
+            {
+              "question": "You ________ buy a new textbook; the school library has already provided free copies for every student.",
+              "choices": [
+                "don't have to",
+                "mustn't",
+                "have to",
+                "must"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Don't have to' expresses lack of necessity, whereas 'mustn't' expresses prohibition.",
+              "difficulty": "medium",
+              "skill": "Grammar — Necessity vs Prohibition",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 2: Present Perfect Continuous & Expressing Necessity",
+                "page": 52
+              },
+              "id": "af-h2_sci_term1_s2-u2-l2-q02"
+            },
+            {
+              "question": "How long ________ for the scholarship interview results? You look exhausted.",
+              "choices": [
+                "have you been waiting",
+                "did you wait",
+                "are you waiting",
+                "were you waited"
+              ],
+              "correctIndex": 0,
+              "explanation": "'How long' combined with visible present evidence ('You look exhausted') calls for present perfect continuous.",
+              "difficulty": "medium",
+              "skill": "Grammar — Tense Choice",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 2: Present Perfect Continuous & Expressing Necessity",
+                "page": 54
+              },
+              "id": "af-h2_sci_term1_s2-u2-l2-q03"
+            },
+            {
+              "question": "Compare: 'I have read three chapters' vs 'I have been reading all afternoon.' The first sentence emphasizes:",
+              "choices": [
+                "the completed result or quantity achieved",
+                "the uninterrupted duration of the activity",
+                "a future intention",
+                "a habit that stopped years ago"
+              ],
+              "correctIndex": 0,
+              "explanation": "Present perfect simple focuses on completed achievement/quantity, while present perfect continuous focuses on duration.",
+              "difficulty": "hard",
+              "skill": "Grammar — Aspect Contrast",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 2: Smart Study & Personal Development",
+                "lesson": "Lesson 2: Present Perfect Continuous & Expressing Necessity",
+                "page": 56
+              },
+              "id": "af-h2_sci_term1_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Natural Disasters",
+      "lessons": [
+        {
+          "title": "Lesson 1: Emergency Preparedness & Risk Assessment",
+          "page": 68,
+          "summary": "Understanding natural disasters, early warning systems, civic responsibility, and writing formal reports.",
+          "questions": [
+            {
+              "question": "What is the primary goal of 'emergency preparedness' in urban planning?",
+              "choices": [
+                "Reducing casualties and damage through early warning systems and clear evacuation plans",
+                "Waiting until a disaster happens before taking any action",
+                "Ignoring geological risk assessments to save money",
+                "Preventing citizens from knowing safety procedures"
+              ],
+              "correctIndex": 0,
+              "explanation": "Preparedness involves proactive risk assessment, drills, and resilient infrastructure to protect lives.",
+              "difficulty": "easy",
+              "skill": "Reading & Life Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 1: Emergency Preparedness & Risk Assessment",
+                "page": 69
+              },
+              "id": "af-h2_sci_term1_s2-u3-l1-q01"
+            },
+            {
+              "question": "After a severe earthquake, rescue teams prioritize ________ survivors trapped under collapsed buildings.",
+              "choices": [
+                "locating and evacuating",
+                "postponing",
+                "ignoring",
+                "celebrating"
+              ],
+              "correctIndex": 0,
+              "explanation": "Locating and evacuating trapped people is the most urgent life-saving step in disaster response.",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 1: Emergency Preparedness & Risk Assessment",
+                "page": 71
+              },
+              "id": "af-h2_sci_term1_s2-u3-l1-q02"
+            },
+            {
+              "question": "Which feature is essential when writing a formal report on city flood preparedness?",
+              "choices": [
+                "Clear headings, objective tone, factual findings, and actionable recommendations",
+                "Slang expressions and personal jokes",
+                "Exclamation marks at the end of every sentence",
+                "Unverified rumors from social media"
+              ],
+              "correctIndex": 0,
+              "explanation": "Formal reports require structured sections, impersonal objective language, and practical recommendations.",
+              "difficulty": "medium",
+              "skill": "Writing — Formal Reports",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 1: Emergency Preparedness & Risk Assessment",
+                "page": 76
+              },
+              "id": "af-h2_sci_term1_s2-u3-l1-q03"
+            },
+            {
+              "question": "Early warning sirens and community training are examples of ________ measures that minimize disaster risks.",
+              "choices": [
+                "preventive",
+                "destructive",
+                "careless",
+                "delayed"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Preventive' measures are taken in advance to stop or lessen harm before a hazard strikes.",
+              "difficulty": "medium",
+              "skill": "Vocabulary in Context",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 1: Emergency Preparedness & Risk Assessment",
+                "page": 78
+              },
+              "id": "af-h2_sci_term1_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Comparative and Superlative Adjectives",
+          "page": 82,
+          "summary": "Forming regular, irregular, and multi-syllable comparatives/superlatives, plus modifiers (far, much, slightly, the... the...).",
+          "questions": [
+            {
+              "question": "The 2011 tsunami was one of the ________ natural disasters in modern history.",
+              "choices": [
+                "most devastating",
+                "more devastating",
+                "devastatingest",
+                "as devastating"
+              ],
+              "correctIndex": 0,
+              "explanation": "Long adjectives (devastating) take 'the most + adjective' in the superlative form.",
+              "difficulty": "easy",
+              "skill": "Grammar — Superlatives",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 2: Comparative and Superlative Adjectives",
+                "page": 83
+              },
+              "id": "af-h2_sci_term1_s2-u3-l2-q01"
+            },
+            {
+              "question": "________ communities prepare for seasonal floods, ________ damage their homes will suffer.",
+              "choices": [
+                "The better / the less",
+                "The best / the least",
+                "Better / less",
+                "More better / more less"
+              ],
+              "correctIndex": 0,
+              "explanation": "Double comparatives ('The + comparative..., the + comparative...') express cause-and-effect proportionality.",
+              "difficulty": "hard",
+              "skill": "Grammar — Double Comparatives",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 2: Comparative and Superlative Adjectives",
+                "page": 85
+              },
+              "id": "af-h2_sci_term1_s2-u3-l2-q02"
+            },
+            {
+              "question": "Modern seismic sensors are ________ more accurate than the mechanical instruments used fifty years ago.",
+              "choices": [
+                "far",
+                "very",
+                "too",
+                "so"
+              ],
+              "correctIndex": 0,
+              "explanation": "To intensify a comparative adjective ('more accurate'), we use modifiers like 'far', 'much', or 'a lot'—not 'very'.",
+              "difficulty": "medium",
+              "skill": "Grammar — Intensifiers",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 2: Comparative and Superlative Adjectives",
+                "page": 87
+              },
+              "id": "af-h2_sci_term1_s2-u3-l2-q03"
+            },
+            {
+              "question": "Of the two emergency routes, the coastal highway is the ________ one to reach the shelter.",
+              "choices": [
+                "safer",
+                "safest",
+                "most safe",
+                "more safely"
+              ],
+              "correctIndex": 0,
+              "explanation": "When explicitly comparing exactly two items ('Of the two...'), English uses 'the + comparative' (the safer).",
+              "difficulty": "hard",
+              "skill": "Grammar — Comparative Usage",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 3: Natural Disasters",
+                "lesson": "Lesson 2: Comparative and Superlative Adjectives",
+                "page": 89
+              },
+              "id": "af-h2_sci_term1_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Media Manipulation & Literary Reader",
+      "lessons": [
+        {
+          "title": "Lesson 1: Media Literacy & Question Tags",
+          "page": 102,
+          "summary": "Recognizing fake news, clickbait, and biased headlines; mastering affirmative, negative, and irregular question tags.",
+          "questions": [
+            {
+              "question": "What is the best first step to verify a shocking news headline shared on social media?",
+              "choices": [
+                "Cross-checking the claim across multiple credible, independent news sources",
+                "Sharing it immediately so friends see it first",
+                "Assuming it is true because it has thousands of likes",
+                "Reading only the headline without opening the article"
+              ],
+              "correctIndex": 0,
+              "explanation": "Media literacy requires checking source credibility, dates, evidence, and corroboration before sharing.",
+              "difficulty": "easy",
+              "skill": "Media Literacy",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 1: Media Literacy & Question Tags",
+                "page": 104
+              },
+              "id": "af-h2_sci_term1_s2-u4-l1-q01"
+            },
+            {
+              "question": "Choose the correct question tag: 'Nobody believed that misleading advertisement, ________?'",
+              "choices": [
+                "did they",
+                "didn't they",
+                "did he",
+                "didn't nobody"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Nobody' carries negative meaning (so the tag must be affirmative) and takes the plural pronoun 'they' in tags.",
+              "difficulty": "medium",
+              "skill": "Grammar — Question Tags",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 1: Media Literacy & Question Tags",
+                "page": 108
+              },
+              "id": "af-h2_sci_term1_s2-u4-l1-q02"
+            },
+            {
+              "question": "Choose the correct question tag: 'I am responsible for fact-checking the school newsletter, ________?'",
+              "choices": [
+                "aren't I",
+                "amn't I",
+                "am I",
+                "don't I"
+              ],
+              "correctIndex": 0,
+              "explanation": "The standard negative question tag for affirmative 'I am' is the irregular form 'aren't I?'.",
+              "difficulty": "medium",
+              "skill": "Grammar — Irregular Tags",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 1: Media Literacy & Question Tags",
+                "page": 110
+              },
+              "id": "af-h2_sci_term1_s2-u4-l1-q03"
+            },
+            {
+              "question": "Choose the correct question tag: 'Let's check the official statistics before publishing the report, ________?'",
+              "choices": [
+                "shall we",
+                "will you",
+                "don't we",
+                "aren't we"
+              ],
+              "correctIndex": 0,
+              "explanation": "Suggestions beginning with 'Let's...' always take the question tag 'shall we?'.",
+              "difficulty": "easy",
+              "skill": "Grammar — Question Tags",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 1: Media Literacy & Question Tags",
+                "page": 111
+              },
+              "id": "af-h2_sci_term1_s2-u4-l1-q04"
+            },
+            {
+              "question": "Choose the correct question tag: 'Sensationalist blogs rarely cite original scientific studies, ________?'",
+              "choices": [
+                "do they",
+                "don't they",
+                "are they",
+                "haven't they"
+              ],
+              "correctIndex": 0,
+              "explanation": "Adverbs like 'rarely', 'seldom', and 'hardly' make the statement negative in meaning, requiring a positive tag ('do they').",
+              "difficulty": "hard",
+              "skill": "Grammar — Semi-Negative Tags",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 1: Media Literacy & Question Tags",
+                "page": 113
+              },
+              "id": "af-h2_sci_term1_s2-u4-l1-q05"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Reader — Around the World in 80 Days",
+          "page": 154,
+          "summary": "Plot analysis, character traits of Phileas Fogg and Passepartout, and themes of perseverance and adaptation in Jules Verne's novel.",
+          "questions": [
+            {
+              "question": "Why did Phileas Fogg's train through India stop unexpectedly on the third day of the journey?",
+              "choices": [
+                "Fifty miles of the railway track through the jungle had not been completed yet.",
+                "Passepartout pulled the emergency brake by mistake.",
+                "A snowstorm blocked the mountain pass.",
+                "Fogg ran out of money to buy train tickets."
+              ],
+              "correctIndex": 0,
+              "explanation": "The newspapers had inaccurately reported the line as complete, leaving a 50-mile gap between Kholby and Allahabad.",
+              "difficulty": "easy",
+              "skill": "Reader Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 2: Reader — Around the World in 80 Days",
+                "page": 164
+              },
+              "id": "af-h2_sci_term1_s2-u4-l2-q01"
+            },
+            {
+              "question": "How did Phileas Fogg solve the problem of the unfinished railway line?",
+              "choices": [
+                "He remained calm and bought an elephant named Kiouni for a high price to continue on schedule.",
+                "He decided to cancel his wager and return to London.",
+                "He waited two weeks for the railway workers to finish the track.",
+                "He blamed Passepartout and abandoned the trip."
+              ],
+              "correctIndex": 0,
+              "explanation": "Fogg's composure and willingness to pay two thousand pounds for Kiouni show his determination to keep his schedule.",
+              "difficulty": "easy",
+              "skill": "Reader Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 2: Reader — Around the World in 80 Days",
+                "page": 164
+              },
+              "id": "af-h2_sci_term1_s2-u4-l2-q02"
+            },
+            {
+              "question": "What does Phileas Fogg's calmness in the face of sudden obstacles reveal about his character?",
+              "choices": [
+                "He is methodical, resourceful, and refuses to panic under pressure.",
+                "He does not care whether he wins or loses the bet.",
+                "He lacks awareness of the dangers around him.",
+                "He relies completely on luck rather than planning."
+              ],
+              "correctIndex": 0,
+              "explanation": "Throughout the novel, Fogg treats crises as practical problems to be solved with cool calculation.",
+              "difficulty": "medium",
+              "skill": "Character Analysis",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 2: Reader — Around the World in 80 Days",
+                "page": 164
+              },
+              "id": "af-h2_sci_term1_s2-u4-l2-q03"
+            },
+            {
+              "question": "In Chapter 6, the elephant Kiouni best symbolizes:",
+              "choices": [
+                "adaptation and determination when modern technology falls short",
+                "greed and unnecessary luxury",
+                "fear of unfamiliar cultures",
+                "the failure of international travel"
+              ],
+              "correctIndex": 0,
+              "explanation": "When the steam train reaches its limit, Fogg adapts immediately by turning to traditional local transport to keep moving.",
+              "difficulty": "hard",
+              "skill": "Literary Symbolism",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 2: Reader — Around the World in 80 Days",
+                "page": 164
+              },
+              "id": "af-h2_sci_term1_s2-u4-l2-q04"
+            },
+            {
+              "question": "Why was Passepartout initially shocked when Fogg bought the elephant?",
+              "choices": [
+                "Because the merchant demanded an extraordinarily high price (two thousand pounds).",
+                "Because Passepartout hated all animals.",
+                "Because the train was actually about to resume moving.",
+                "Because Kiouni could not walk through the jungle."
+              ],
+              "correctIndex": 0,
+              "explanation": "Passepartout was amazed at the huge sum, whereas Fogg calculated that losing time would cost him the entire 20,000-pound wager.",
+              "difficulty": "medium",
+              "skill": "Reader Details",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثاني الثانوي (انجليزي.pdf)",
+                "unit": "Unit 4: Media Manipulation & Literary Reader",
+                "lesson": "Lesson 2: Reader — Around the World in 80 Days",
+                "page": 164
+              },
+              "id": "af-h2_sci_term1_s2-u4-l2-q05"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "secondary",
+    "grade": "الصف الأول الثانوي (عام)",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "اللغة الأجنبية الثانية (الفرنسية)",
+    "core": false,
+    "sourceBook": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+    "bookFilename": "اللغة الفرنسية.pdf",
+    "bookPages": 126,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unité 1: Le Club de ma classe (p. 6-19)",
+      "lessons": [
+        {
+          "title": "Leçon 1: Saluer et se présenter (التحية وتقديم النفس والأرقام 0-50)",
+          "page": 8,
+          "summary": "Les salutations, le verbe s'appeler, les présentatifs C'est / Voici, et les nombres de 0 à 50.",
+          "questions": [
+            {
+              "question": "Choisis la bonne réponse: Pour demander le nom d'un nouveau copain en classe, tu dis :",
+              "choices": [
+                "Comment tu t'appelles ?",
+                "Quel âge a ton père ?",
+                "Quelle couleur tu aimes ?",
+                "Où habite le professeur ?"
+              ],
+              "correctIndex": 0,
+              "explanation": "للسؤال عن اسم شخص في الفرنسية نستخدم: Comment tu t'appelles ? (ما اسمك؟).",
+              "difficulty": "easy",
+              "skill": "السؤال عن الاسم وتقديم النفس",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 1: Saluer et se présenter (التحية وتقديم النفس والأرقام 0-50)",
+                "page": 9
+              },
+              "id": "af-h1_term1_s8-u1-l1-q01"
+            },
+            {
+              "question": "Complète avec la bonne forme du verbe « s'appeler » : Moi, je ______ Mathilde et j'ai quinze ans.",
+              "choices": [
+                "m'appelle",
+                "t'appelles",
+                "s'appelle",
+                "nous appelons"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع الضمير Je يُصرّف الفعل ذو الضميرين s'appeler ليصبح: je m'appelle.",
+              "difficulty": "easy",
+              "skill": "تصريف فعل s'appeler في المضارع",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 1: Saluer et se présenter (التحية وتقديم النفس والأرقام 0-50)",
+                "page": 7
+              },
+              "id": "af-h1_term1_s8-u1-l1-q02"
+            },
+            {
+              "question": "Dans le dialogue « Qui c'est ? — ______ Théo, un voisin. », quel présentatif convient ?",
+              "choices": [
+                "C'est",
+                "Ce sont",
+                "Il a",
+                "Tu es"
+              ],
+              "correctIndex": 0,
+              "explanation": "لتقديم شخص مفرد نستخدم التعبير التقديمي C'est (هذا يكون) متبوعًا بالاسم المفرد.",
+              "difficulty": "medium",
+              "skill": "استخدام أدوات التقديم C'est / Voici",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 1: Saluer et se présenter (التحية وتقديم النفس والأرقام 0-50)",
+                "page": 9
+              },
+              "id": "af-h1_term1_s8-u1-l1-q03"
+            },
+            {
+              "question": "Quel nombre correspond à « trente-huit » ?",
+              "choices": [
+                "38",
+                "28",
+                "48",
+                "33"
+              ],
+              "correctIndex": 0,
+              "explanation": "trente تعني 30 و huit تعني 8، فيكون العدد trente-huit هو 38.",
+              "difficulty": "easy",
+              "skill": "الأرقام من 0 إلى 50 بالفرنسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 1: Saluer et se présenter (التحية وتقديم النفس والأرقام 0-50)",
+                "page": 12
+              },
+              "id": "af-h1_term1_s8-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 2: Parler du caractère et des couleurs (السمات الشخصية والألوان)",
+          "page": 14,
+          "summary": "Le verbe être, les articles indéfinis (un, une, des), les couleurs et le féminin des adjectifs de caractère.",
+          "questions": [
+            {
+              "question": "Choisis l'adjectif correct au féminin : Camille est très ______, elle parle beaucoup en classe.",
+              "choices": [
+                "bavarde",
+                "bavard",
+                "bavards",
+                "timideux"
+              ],
+              "correctIndex": 0,
+              "explanation": "الصفة bavard (ثرثار) تُؤنَّث بإضافة حرف e في آخرها لتوافق الفاعل المؤنث Camille فتصبح bavarde.",
+              "difficulty": "easy",
+              "skill": "تأنيث الصفات الوصفية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 2: Parler du caractère et des couleurs (السمات الشخصية والألوان)",
+                "page": 15
+              },
+              "id": "af-h1_term1_s8-u1-l2-q01"
+            },
+            {
+              "question": "Complète avec le bon article indéfini : Nicolas est ______ copain du basket.",
+              "choices": [
+                "un",
+                "une",
+                "des",
+                "de la"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة copain اسم مفرد مذكر، لذا تأخذ أداة النكرة للمفرد المذكر un.",
+              "difficulty": "easy",
+              "skill": "أدوات النكرة un / une / des",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 2: Parler du caractère et des couleurs (السمات الشخصية والألوان)",
+                "page": 14
+              },
+              "id": "af-h1_term1_s8-u1-l2-q02"
+            },
+            {
+              "question": "Quelle est la forme féminine correcte de l'adjectif « sociable » dans : « Ma sœur est ______ » ?",
+              "choices": [
+                "sociable",
+                "sociablée",
+                "sociables",
+                "sociablier"
+              ],
+              "correctIndex": 0,
+              "explanation": "الصفة المنتهية بحرف e في المذكر مثل sociable و timide و sympathique تبقى كما هي عند التأنيث.",
+              "difficulty": "medium",
+              "skill": "قواعد تأنيث الصفات المنتهية بـ e",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 2: Parler du caractère et des couleurs (السمات الشخصية والألوان)",
+                "page": 16
+              },
+              "id": "af-h1_term1_s8-u1-l2-q03"
+            },
+            {
+              "question": "Ton ami range toujours ses livres et ses cahiers. Pour décrire son caractère, tu dis : Il est ______.",
+              "choices": [
+                "ordonné",
+                "désordonné",
+                "impatient",
+                "timide"
+              ],
+              "correctIndex": 0,
+              "explanation": "الصفة ordonné تعني «منظّم»، وهي تناسب من يرتب كتبه ودفاتره باستمرار.",
+              "difficulty": "medium",
+              "skill": "وصف السمات الشخصية (المواقف)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 1: Le Club de ma classe (p. 6-19)",
+                "lesson": "Leçon 2: Parler du caractère et des couleurs (السمات الشخصية والألوان)",
+                "page": 17
+              },
+              "id": "af-h1_term1_s8-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 2: Le Club des artistes (p. 20-35)",
+      "lessons": [
+        {
+          "title": "Leçon 1: Les fournitures scolaires et les goûts (الأدوات المدرسية والميول)",
+          "page": 21,
+          "summary": "Identifier les objets du sac à dos, le verbe avoir, aimer/détester et la négation ne...pas.",
+          "questions": [
+            {
+              "question": "Tu demandes à ton copain ce qu'il y a dans sa trousse. Tu dis :",
+              "choices": [
+                "Qu'est-ce qu'il y a dans ta trousse ?",
+                "Comment ça va aujourd'hui ?",
+                "Quelle heure est-il ?",
+                "Où est le gymnase ?"
+              ],
+              "correctIndex": 0,
+              "explanation": "للسؤال عن محتويات المقلمة (غير عاقل) نستخدم: Qu'est-ce qu'il y a dans ta trousse ?.",
+              "difficulty": "easy",
+              "skill": "التعرف على الأدوات المدرسية والسؤال عنها",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 1: Les fournitures scolaires et les goûts (الأدوات المدرسية والميول)",
+                "page": 22
+              },
+              "id": "af-h1_term1_s8-u2-l1-q01"
+            },
+            {
+              "question": "Choisis la phrase correcte à la forme négative : « J'ai un taille-crayon. » →",
+              "choices": [
+                "Je n'ai pas de taille-crayon.",
+                "Je ne ai pas un taille-crayon.",
+                "Je n'ai pas un taille-crayon.",
+                "Je n'ai pas des taille-crayon."
+              ],
+              "correctIndex": 0,
+              "explanation": "عند النفي بـ ne...pas تتحول أداة النكرة (un / une / des) إلى de (أو d') مع غير فعل être، ويُحذف حرف e أمام المتحرك فتصبح n'ai.",
+              "difficulty": "hard",
+              "skill": "النفي وتحويل أدوات النكرة إلى de",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 1: Les fournitures scolaires et les goûts (الأدوات المدرسية والميول)",
+                "page": 25
+              },
+              "id": "af-h1_term1_s8-u2-l1-q02"
+            },
+            {
+              "question": "Complète avec la bonne conjugaison du verbe « aimer » : Nous ______ le dessin et la musique.",
+              "choices": [
+                "aimons",
+                "aimez",
+                "aiment",
+                "aimes"
+              ],
+              "correctIndex": 0,
+              "explanation": "فعل aimer من المجموعة الأولى (-er)، ومع الضمير nous نضيف النهاية -ons فتصبح aimons.",
+              "difficulty": "easy",
+              "skill": "تصريف أفعال المجموعة الأولى والتعبير عن الميول",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 1: Les fournitures scolaires et les goûts (الأدوات المدرسية والميول)",
+                "page": 24
+              },
+              "id": "af-h1_term1_s8-u2-l1-q03"
+            },
+            {
+              "question": "Parmi les fournitures scolaires suivantes, laquelle est un nom féminin ?",
+              "choices": [
+                "une règle",
+                "un stylo",
+                "un crayon",
+                "un cahier"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة règle (مسطرة) مفرد مؤنث وتسبقها أداة النكرة une، بينما stylo و crayon و cahier مذكرة.",
+              "difficulty": "medium",
+              "skill": "المذكر والمؤنث في الأدوات المدرسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 1: Les fournitures scolaires et les goûts (الأدوات المدرسية والميول)",
+                "page": 23
+              },
+              "id": "af-h1_term1_s8-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 2: L'âge, les mois et la date d'anniversaire (العمر والشهور وتاريخ الميلاد)",
+          "page": 28,
+          "summary": "Dire son âge avec avoir, les douze mois de l'année, les nombres de 50 à 100 et la date d'anniversaire.",
+          "questions": [
+            {
+              "question": "Complète la question sur la date d'anniversaire : ______ est né ton frère ?",
+              "choices": [
+                "Quand",
+                "Qui",
+                "Combien",
+                "Où"
+              ],
+              "correctIndex": 0,
+              "explanation": "للسؤال عن تاريخ الميلاد (الزمان) نستخدم أداة الاستفهام Quand (متى).",
+              "difficulty": "easy",
+              "skill": "السؤال عن تاريخ الميلاد",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 2: L'âge, les mois et la date d'anniversaire (العمر والشهور وتاريخ الميلاد)",
+                "page": 29
+              },
+              "id": "af-h1_term1_s8-u2-l2-q01"
+            },
+            {
+              "question": "Choisis la phrase grammaticalement correcte pour exprimer une date d'anniversaire :",
+              "choices": [
+                "Mon anniversaire, c'est le premier mai.",
+                "Mon anniversaire, c'est la un mai.",
+                "Mon anniversaire, c'est au premier mai.",
+                "Mon anniversaire, c'est en le mai."
+              ],
+              "correctIndex": 0,
+              "explanation": "تُسبق التواريخ المحددة بأداة المعرفة le، ونستخدم le premier لليوم الأول من الشهر.",
+              "difficulty": "medium",
+              "skill": "التعبير عن التاريخ والشهور",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 2: L'âge, les mois et la date d'anniversaire (العمر والشهور وتاريخ الميلاد)",
+                "page": 30
+              },
+              "id": "af-h1_term1_s8-u2-l2-q02"
+            },
+            {
+              "question": "Quel nombre français représente « quatre-vingt-cinq » ?",
+              "choices": [
+                "85",
+                "75",
+                "95",
+                "65"
+              ],
+              "correctIndex": 0,
+              "explanation": "quatre-vingts تعني 80 (4×20)، وبإضافة cinq (5) يصبح العدد 85.",
+              "difficulty": "medium",
+              "skill": "الأرقام من 50 إلى 100",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 2: L'âge, les mois et la date d'anniversaire (العمر والشهور وتاريخ الميلاد)",
+                "page": 31
+              },
+              "id": "af-h1_term1_s8-u2-l2-q03"
+            },
+            {
+              "question": "Complète avec la bonne forme du verbe « avoir » : Vous ______ quel âge ?",
+              "choices": [
+                "avez",
+                "êtes",
+                "ont",
+                "as"
+              ],
+              "correctIndex": 0,
+              "explanation": "للسؤال عن العمر نستخدم فعل avoir، وتصريفه مع الضمير vous هو avez.",
+              "difficulty": "easy",
+              "skill": "تصريف فعل avoir للتعبير عن العمر",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 2: Le Club des artistes (p. 20-35)",
+                "lesson": "Leçon 2: L'âge, les mois et la date d'anniversaire (العمر والشهور وتاريخ الميلاد)",
+                "page": 28
+              },
+              "id": "af-h1_term1_s8-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 3: Le Club des lecteurs (p. 38-51)",
+      "lessons": [
+        {
+          "title": "Leçon 1: Décrire son lycée et sa classe (وصف المدرسة والفصل والـ CDI)",
+          "page": 39,
+          "summary": "Les lieux du lycée (CDI, gymnase, self), les objets de la classe (TBI, horloge) et l'expression il y a.",
+          "questions": [
+            {
+              "question": "Dans un lycée français, où vont les élèves pour lire des romans, consulter des dictionnaires et faire des recherches sur Internet ?",
+              "choices": [
+                "Au CDI (Centre de Documentation et d'Information)",
+                "Au gymnase",
+                "À la cour de récréation",
+                "Au terrain de sport"
+              ],
+              "correctIndex": 0,
+              "explanation": "الـ CDI هو مركز التوثيق والمعلومات (المكتبة الرقمية والورقية بالمدرسة الثانوية).",
+              "difficulty": "easy",
+              "skill": "مرافق المدرسة الثانوية ومفردات الـ CDI",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 1: Décrire son lycée et sa classe (وصف المدرسة والفصل والـ CDI)",
+                "page": 40
+              },
+              "id": "af-h1_term1_s8-u3-l1-q01"
+            },
+            {
+              "question": "Que signifie l'abréviation « TBI » dans une salle de classe moderne ?",
+              "choices": [
+                "Tableau Blanc Interactif",
+                "Terrain de Basket International",
+                "Temps de Bureau Individuel",
+                "Texte de Bande Illustrée"
+              ],
+              "correctIndex": 0,
+              "explanation": "TBI اختصار لـ Tableau Blanc Interactif أي السبورة الذكية التفاعلية.",
+              "difficulty": "medium",
+              "skill": "محتويات الفصل الدراسي",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 1: Décrire son lycée et sa classe (وصف المدرسة والفصل والـ CDI)",
+                "page": 41
+              },
+              "id": "af-h1_term1_s8-u3-l1-q02"
+            },
+            {
+              "question": "Pour indiquer qu'il n'existe pas de piscine dans ton lycée, tu écris :",
+              "choices": [
+                "Dans mon lycée, il n'y a pas de piscine.",
+                "Dans mon lycée, il n'y a pas une piscine.",
+                "Dans mon lycée, il y a ne pas piscine.",
+                "Dans mon lycée, il n'a pas de piscine."
+              ],
+              "correctIndex": 0,
+              "explanation": "نفي التعبير il y a هو il n'y a pas de (أو d') مع تحويل أداة النكرة إلى de.",
+              "difficulty": "medium",
+              "skill": "استخدام ونفي التعبير il y a",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 1: Décrire son lycée et sa classe (وصف المدرسة والفصل والـ CDI)",
+                "page": 42
+              },
+              "id": "af-h1_term1_s8-u3-l1-q03"
+            },
+            {
+              "question": "Complète avec l'adjectif possessif convenable : J'adore ______ classe et ______ amie Sarah.",
+              "choices": [
+                "ma / mon",
+                "mon / ma",
+                "ma / ma",
+                "mes / mon"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة classe مؤنثة تبدأ بساكن فتأخذ ma، أما amie فمؤنثة تبدأ بحرف متحرك فتأخذ mon منعًا لالتقاء متحركين.",
+              "difficulty": "hard",
+              "skill": "صفات الملكية مع المؤنث المبدوء بمتحرك",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 1: Décrire son lycée et sa classe (وصف المدرسة والفصل والـ CDI)",
+                "page": 49
+              },
+              "id": "af-h1_term1_s8-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 2: L'heure, les jours et l'emploi du temps (الساعة وأيام الأسبوع والجدول)",
+          "page": 44,
+          "summary": "Demander et dire l'heure, les jours de la semaine, les matières scolaires et parler de son emploi du temps.",
+          "questions": [
+            {
+              "question": "Il est 12h00 (en plein jour). Comment dit-on cette heure en français ?",
+              "choices": [
+                "Il est midi.",
+                "Il est minuit.",
+                "Il est deux heures.",
+                "Il est dix heures et demie."
+              ],
+              "correctIndex": 0,
+              "explanation": "الساعة الثانية عشرة ظهرًا تُقال midi، بينما الثانية عشرة منتصف الليل تُقال minuit.",
+              "difficulty": "easy",
+              "skill": "التعبير عن الساعة بالفرنسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 2: L'heure, les jours et l'emploi du temps (الساعة وأيام الأسبوع والجدول)",
+                "page": 45
+              },
+              "id": "af-h1_term1_s8-u3-l2-q01"
+            },
+            {
+              "question": "En France, quel est généralement le premier jour de la semaine scolaire ?",
+              "choices": [
+                "Le lundi",
+                "Le dimanche",
+                "Le samedi",
+                "Le vendredi"
+              ],
+              "correctIndex": 0,
+              "explanation": "تبدأ الأسبوعية الدراسية في فرنسا يوم الإثنين (lundi)، وتكون العطلة السبت والأحد.",
+              "difficulty": "medium",
+              "skill": "أيام الأسبوع والثقافة الفرنسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 2: L'heure, les jours et l'emploi du temps (الساعة وأيام الأسبوع والجدول)",
+                "page": 46
+              },
+              "id": "af-h1_term1_s8-u3-l2-q02"
+            },
+            {
+              "question": "Complète la phrase : « ______ heure commence le cours de maths ? »",
+              "choices": [
+                "À quelle",
+                "À quel",
+                "À quels",
+                "À quelles"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة heure مفرد مؤنث، لذا تأخذ صفة الاستفهام المؤنثة quelle مسبوقة بحرف الجر à.",
+              "difficulty": "medium",
+              "skill": "السؤال عن موعد الحصص الدراسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 2: L'heure, les jours et l'emploi du temps (الساعة وأيام الأسبوع والجدول)",
+                "page": 47
+              },
+              "id": "af-h1_term1_s8-u3-l2-q03"
+            },
+            {
+              "question": "Si tu as cours de français tous les mardis, quelle expression indique l'habitude ?",
+              "choices": [
+                "Le mardi, j'ai cours de français.",
+                "Un mardi, j'ai cours de français.",
+                "De mardi, j'ai cours de français.",
+                "En mardi, j'ai cours de français."
+              ],
+              "correctIndex": 0,
+              "explanation": "استخدام أداة المعرفة le قبل يوم الأسبوع يفيد التكرار والعادة (كل يوم ثلاثاء).",
+              "difficulty": "hard",
+              "skill": "التعبير عن التكرار في الجدول الدراسي",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 3: Le Club des lecteurs (p. 38-51)",
+                "lesson": "Leçon 2: L'heure, les jours et l'emploi du temps (الساعة وأيام الأسبوع والجدول)",
+                "page": 48
+              },
+              "id": "af-h1_term1_s8-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 4: Le Club des athlètes (p. 52-67)",
+      "lessons": [
+        {
+          "title": "Leçon 1: Décrire le physique et les parties du corps (وصف المظهر وأجزاء الجسم)",
+          "page": 53,
+          "summary": "Les parties du corps, la description physique (les yeux, les cheveux, la taille) et le verbe aller.",
+          "questions": [
+            {
+              "question": "Choisis la bonne phrase pour décrire les yeux de ton ami :",
+              "choices": [
+                "Il a les yeux marron.",
+                "Il est les yeux marron.",
+                "Il a les yeux marrons.",
+                "Il va les yeux marron."
+              ],
+              "correctIndex": 0,
+              "explanation": "لوصف لون العينين نستخدم فعل avoir، وصفة اللون marron لا تتغير في التأنيث ولا في الجمع.",
+              "difficulty": "hard",
+              "skill": "وصف المظهر الجسدي وصفات الألوان الثابتة",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 1: Décrire le physique et les parties du corps (وصف المظهر وأجزاء الجسم)",
+                "page": 54
+              },
+              "id": "af-h1_term1_s8-u4-l1-q01"
+            },
+            {
+              "question": "Pour écrire sur le cahier, on utilise ______.",
+              "choices": [
+                "la main",
+                "le pied",
+                "l'oreille",
+                "le genou"
+              ],
+              "correctIndex": 0,
+              "explanation": "la main تعني اليد، وهي العضو المستخدم في الكتابة.",
+              "difficulty": "easy",
+              "skill": "أجزاء جسم الإنسان",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 1: Décrire le physique et les parties du corps (وصف المظهر وأجزاء الجسم)",
+                "page": 55
+              },
+              "id": "af-h1_term1_s8-u4-l1-q02"
+            },
+            {
+              "question": "Complète avec la bonne préposition contractée : J'ai mal ______ dos après le match.",
+              "choices": [
+                "au",
+                "à la",
+                "aux",
+                "à l'"
+              ],
+              "correctIndex": 0,
+              "explanation": "التعبير avoir mal à يتبعه حرف جر مدغم: مع الاسم المفرد المذكر dos (الظهر) نستخدم au.",
+              "difficulty": "medium",
+              "skill": "التعبير عن الألم الجسدي avoir mal à",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 1: Décrire le physique et les parties du corps (وصف المظهر وأجزاء الجسم)",
+                "page": 56
+              },
+              "id": "af-h1_term1_s8-u4-l1-q03"
+            },
+            {
+              "question": "Quel est le contraire de l'adjectif « grand » pour décrire la taille d'une personne ?",
+              "choices": [
+                "petit",
+                "blond",
+                "mince",
+                "sympa"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس grand (طويل القامة) هو petit (قصير القامة).",
+              "difficulty": "easy",
+              "skill": "المتضادات في وصف المظهر الجسدي",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 1: Décrire le physique et les parties du corps (وصف المظهر وأجزاء الجسم)",
+                "page": 54
+              },
+              "id": "af-h1_term1_s8-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 2: La famille, les sports et les loisirs (الأسرة والرياضة والهوايات)",
+          "page": 59,
+          "summary": "Les membres de la famille, les pronoms toniques, les verbes faire / jouer et les activités de loisirs.",
+          "questions": [
+            {
+              "question": "Qui est « le frère de mon père » dans l'arbre généalogique de la famille ?",
+              "choices": [
+                "Mon oncle",
+                "Mon cousin",
+                "Mon grand-père",
+                "Mon neveu"
+              ],
+              "correctIndex": 0,
+              "explanation": "أخو الأب (العم) يُسمى بالفرنسية l'oncle.",
+              "difficulty": "easy",
+              "skill": "أفراد الأسرة بالفرنسية",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 2: La famille, les sports et les loisirs (الأسرة والرياضة والهوايات)",
+                "page": 60
+              },
+              "id": "af-h1_term1_s8-u4-l2-q01"
+            },
+            {
+              "question": "Complète avec le bon verbe et la bonne préposition : Le vendredi, je ______ du football avec mes amis.",
+              "choices": [
+                "fais",
+                "joue",
+                "vais",
+                "suis"
+              ],
+              "correctIndex": 0,
+              "explanation": "الفعل faire يُتبع بأدوات التجزئة (du / de la / de l') مع الرياضات، أما jouer فيُتبع بـ au / à la.",
+              "difficulty": "medium",
+              "skill": "استخدام فعل faire مع الرياضات",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 2: La famille, les sports et les loisirs (الأسرة والرياضة والهوايات)",
+                "page": 63
+              },
+              "id": "af-h1_term1_s8-u4-l2-q02"
+            },
+            {
+              "question": "Choisis le pronom tonique correct : « ______ , j'adore le tennis ; et ______ , qu'est-ce que tu préfères ? »",
+              "choices": [
+                "Moi / toi",
+                "Je / tu",
+                "Lui / nous",
+                "Elle / vous"
+              ],
+              "correctIndex": 0,
+              "explanation": "الضمائر التوكيدية (pronoms toniques) المقابلة لـ je و tu هي moi و toi.",
+              "difficulty": "medium",
+              "skill": "الضمائر التوكيدية (Moi, toi, lui, elle)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 2: La famille, les sports et les loisirs (الأسرة والرياضة والهوايات)",
+                "page": 62
+              },
+              "id": "af-h1_term1_s8-u4-l2-q03"
+            },
+            {
+              "question": "Où vas-tu le week-end pour patiner sur la glace avec tes copains ?",
+              "choices": [
+                "À la patinoire",
+                "À la bibliothèque",
+                "À la boulangerie",
+                "Au cinéma"
+              ],
+              "correctIndex": 0,
+              "explanation": "حلبة التزلج على الجليد تُسمى la patinoire.",
+              "difficulty": "medium",
+              "skill": "أماكن الأنشطة والهوايات",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الأول الثانوي (اللغة الفرنسية.pdf)",
+                "unit": "Unité 4: Le Club des athlètes (p. 52-67)",
+                "lesson": "Leçon 2: La famille, les sports et les loisirs (الأسرة والرياضة والهوايات)",
+                "page": 64
+              },
+              "id": "af-h1_term1_s8-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف الخامس الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+    "bookFilename": "English_Prim5_Tr2.pdf",
+    "bookPages": 120,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Hobbies Make Us Shine!",
+      "lessons": [
+        {
+          "title": "Lesson 1: Show Your Talent (Hobbies Vocabulary)",
+          "page": 7,
+          "summary": "Talking about favorite hobbies (painting, cycling, skating, solving puzzles, playing the piano, crafting with paper, playing board games).",
+          "questions": [
+            {
+              "question": "In the class dialogue about the Hobby Talent Show, what does Adam want to do?",
+              "choices": [
+                "Cycling and skating in the park",
+                "Swimming and fishing",
+                "Cooking dinner for the class",
+                "Playing the piano and singing a song"
+              ],
+              "correctIndex": 3,
+              "explanation": "In the Lesson 1 dialogue, Adam says: 'I think I'll perform by playing the piano and singing a song.'",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent (Hobbies Vocabulary)",
+                "page": 8
+              },
+              "id": "af-p5_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "Which hobby involves cutting, folding, and gluing colorful paper to make art?",
+              "choices": [
+                "Crafting with paper",
+                "Cycling",
+                "Swimming",
+                "Skating"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Crafting with paper' is a creative hobby where you make models or decorations from paper.",
+              "difficulty": "easy",
+              "skill": "Hobbies Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent (Hobbies Vocabulary)",
+                "page": 7
+              },
+              "id": "af-p5_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "Where does Maya love cycling and skating on weekends?",
+              "choices": [
+                "In the library",
+                "In the park",
+                "In the cinema",
+                "In the waiting room"
+              ],
+              "correctIndex": 1,
+              "explanation": "Maya tells the class: 'On weekends, I love cycling and skating in the park.'",
+              "difficulty": "easy",
+              "skill": "Detail Identification",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent (Hobbies Vocabulary)",
+                "page": 9
+              },
+              "id": "af-p5_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "Which word is formed by adding the suffix '-ship' to show a close bond between friends?",
+              "choices": [
+                "Friendment",
+                "Friendless",
+                "Friendship",
+                "Friendful"
+              ],
+              "correctIndex": 2,
+              "explanation": "The suffix '-ship' turns 'friend' into 'friendship' (a noun meaning the state of being friends).",
+              "difficulty": "medium",
+              "skill": "Word Building: Suffixes (-ment, -ship)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent (Hobbies Vocabulary)",
+                "page": 14
+              },
+              "id": "af-p5_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Present and Past Abilities (can / can't / could / couldn't)",
+          "page": 16,
+          "summary": "Expressing present abilities with can/can't and past abilities with could/couldn't.",
+          "questions": [
+            {
+              "question": "When I was five years old, I ______ ride a bike, but now I can ride it very well.",
+              "choices": [
+                "could",
+                "can",
+                "can't",
+                "couldn't"
+              ],
+              "correctIndex": 3,
+              "explanation": "'When I was five' refers to the past, and 'but now I can' shows contrast, so 'couldn't' is correct.",
+              "difficulty": "easy",
+              "skill": "Grammar: Past Ability (could / couldn't)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Present and Past Abilities (can / can't / could / couldn't)",
+                "page": 17
+              },
+              "id": "af-p5_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "Choose the correct sentence:",
+              "choices": [
+                "She can play the piano very well.",
+                "She could played the piano yesterday.",
+                "She can playing the piano.",
+                "She can plays the piano very well."
+              ],
+              "correctIndex": 0,
+              "explanation": "Modal verbs 'can' and 'could' are always followed by the base form (infinitive) of the verb without '-s' or '-ed'.",
+              "difficulty": "medium",
+              "skill": "Grammar: Modal Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Present and Past Abilities (can / can't / could / couldn't)",
+                "page": 18
+              },
+              "id": "af-p5_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "______ you solve difficult puzzles when you were seven?",
+              "choices": [
+                "Are",
+                "Could",
+                "Was",
+                "Do"
+              ],
+              "correctIndex": 1,
+              "explanation": "To ask about past ability, we start the question with 'Could' + subject + base verb.",
+              "difficulty": "medium",
+              "skill": "Grammar: Questions with Could",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Present and Past Abilities (can / can't / could / couldn't)",
+                "page": 19
+              },
+              "id": "af-p5_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Which suffix correctly completes the noun from the verb 'enjoy': 'Painting brings me great enjoy______.'?",
+              "choices": [
+                "-ing",
+                "-ship",
+                "-ment",
+                "-er"
+              ],
+              "correctIndex": 2,
+              "explanation": "Adding '-ment' to 'enjoy' forms the noun 'enjoyment'.",
+              "difficulty": "hard",
+              "skill": "Suffixes (-ment, -ship)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Present and Past Abilities (can / can't / could / couldn't)",
+                "page": 21
+              },
+              "id": "af-p5_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Health, Care & Helping Others",
+      "lessons": [
+        {
+          "title": "Lesson 1: At the Clinic & Health Vocabulary",
+          "page": 28,
+          "summary": "Health and clinic vocabulary (sore throat, stomachache, waiting room, examination, first aid) and giving care.",
+          "questions": [
+            {
+              "question": "Where do patients sit before the doctor calls them in for an examination?",
+              "choices": [
+                "On a sandcastle",
+                "In a suitcase",
+                "On a trail",
+                "In the waiting room"
+              ],
+              "correctIndex": 3,
+              "explanation": "Patients wait comfortably in the waiting room until it is their turn to see the doctor.",
+              "difficulty": "easy",
+              "skill": "Health & Clinic Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 1: At the Clinic & Health Vocabulary",
+                "page": 30
+              },
+              "id": "af-p5_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "Omar drank very cold water and now his neck hurts when he swallows. He has a ______.",
+              "choices": [
+                "sore throat",
+                "toothache",
+                "broken leg",
+                "sunburn"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pain in the throat when swallowing is called a 'sore throat'.",
+              "difficulty": "easy",
+              "skill": "Illness Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 1: At the Clinic & Health Vocabulary",
+                "page": 31
+              },
+              "id": "af-p5_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "What should you keep at home and school to treat minor cuts and scrapes right away?",
+              "choices": [
+                "A board game",
+                "A first aid kit",
+                "A telescope",
+                "A paintbrush"
+              ],
+              "correctIndex": 1,
+              "explanation": "A first aid kit contains bandages and antiseptics for immediate basic medical care.",
+              "difficulty": "medium",
+              "skill": "Safety & First Aid",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 1: At the Clinic & Health Vocabulary",
+                "page": 34
+              },
+              "id": "af-p5_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Why do generous people 'donate' clothes, books, or money to charities?",
+              "choices": [
+                "To hide their toys",
+                "To throw away broken glass",
+                "To help people in need and support their community",
+                "To make the room crowded"
+              ],
+              "correctIndex": 2,
+              "explanation": "To donate means to give money, goods, or help freely to support others.",
+              "difficulty": "easy",
+              "skill": "Community Values & Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 1: At the Clinic & Health Vocabulary",
+                "page": 37
+              },
+              "id": "af-p5_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Obligation and Necessity (have to / has to / don't have to)",
+          "page": 40,
+          "summary": "Using have to / has to for rules and necessities, and don't/doesn't have to for things not necessary.",
+          "questions": [
+            {
+              "question": "Sara has a stomachache, so she ______ rest and drink warm herbal tea.",
+              "choices": [
+                "have to",
+                "having to",
+                "don't have to",
+                "has to"
+              ],
+              "correctIndex": 3,
+              "explanation": "With singular third-person subjects ('she', 'he', 'it'), we use 'has to' + base verb.",
+              "difficulty": "easy",
+              "skill": "Grammar: has to / have to",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 2: Obligation and Necessity (have to / has to / don't have to)",
+                "page": 41
+              },
+              "id": "af-p5_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "Tomorrow is Friday (the weekend), so we ______ go to school.",
+              "choices": [
+                "don't have to",
+                "mustn't to",
+                "have to",
+                "has to"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Don't have to' expresses that something is not necessary.",
+              "difficulty": "medium",
+              "skill": "Grammar: Lack of Necessity",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 2: Obligation and Necessity (have to / has to / don't have to)",
+                "page": 42
+              },
+              "id": "af-p5_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "Do doctors ______ wash their hands carefully before every examination?",
+              "choices": [
+                "has to",
+                "have to",
+                "having to",
+                "had to"
+              ],
+              "correctIndex": 1,
+              "explanation": "In questions with 'Do' or 'Does', we always use the base form 'have to'.",
+              "difficulty": "medium",
+              "skill": "Grammar: Questions with Have to",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 2: Obligation and Necessity (have to / has to / don't have to)",
+                "page": 44
+              },
+              "id": "af-p5_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Choose the grammatically correct sentence:",
+              "choices": [
+                "He don't have to take medicine anymore.",
+                "He not have to take medicine anymore.",
+                "He doesn't have to take medicine anymore.",
+                "He doesn't has to take medicine anymore."
+              ],
+              "correctIndex": 2,
+              "explanation": "With 'he', the negative form is 'doesn't have to' + base verb.",
+              "difficulty": "hard",
+              "skill": "Grammar Accuracy",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 2: Health, Care & Helping Others",
+                "lesson": "Lesson 2: Obligation and Necessity (have to / has to / don't have to)",
+                "page": 45
+              },
+              "id": "af-p5_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Travel & Exploring Egypt",
+      "lessons": [
+        {
+          "title": "Lesson 1: Preparing for a Trip & Nile Cruise",
+          "page": 50,
+          "summary": "Travel vocabulary (suitcase, pack, check-in, ticket, Nile cruise, temples, tombs, sunset).",
+          "questions": [
+            {
+              "question": "According to the glossary, what is a 'suitcase'?",
+              "choices": [
+                "A warm wool sweater",
+                "A small boat on the Nile",
+                "A type of ancient temple",
+                "A large bag for carrying clothes and belongings when traveling"
+              ],
+              "correctIndex": 3,
+              "explanation": "A suitcase is a large bag used to pack clothes and personal items for a journey.",
+              "difficulty": "easy",
+              "skill": "Travel Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 1: Preparing for a Trip & Nile Cruise",
+                "page": 119
+              },
+              "id": "af-p5_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "What do passengers do at the airport 'check-in' desk before boarding a plane?",
+              "choices": [
+                "Show their tickets and passports and hand over their suitcases",
+                "Build sandcastles",
+                "Cook lunch for the pilot",
+                "Buy ancient statues"
+              ],
+              "correctIndex": 0,
+              "explanation": "Check-in is the step where travelers confirm their tickets and drop off luggage.",
+              "difficulty": "medium",
+              "skill": "Travel Procedures",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 1: Preparing for a Trip & Nile Cruise",
+                "page": 53
+              },
+              "id": "af-p5_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "Which famous Egyptian trip lets tourists sail between Luxor and Aswan to visit ancient temples and tombs?",
+              "choices": [
+                "A skating competition",
+                "A Nile cruise",
+                "A subway ride",
+                "A desert race"
+              ],
+              "correctIndex": 1,
+              "explanation": "A Nile cruise travels along the Nile River in Upper Egypt to explore Luxor and Aswan's monuments.",
+              "difficulty": "easy",
+              "skill": "Egyptian Tourism",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 1: Preparing for a Trip & Nile Cruise",
+                "page": 56
+              },
+              "id": "af-p5_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "What do we call the time each day when the sun disappears below the horizon over the Nile?",
+              "choices": [
+                "Midnight",
+                "Noon",
+                "Sunset",
+                "Sunrise"
+              ],
+              "correctIndex": 2,
+              "explanation": "The glossary defines 'sunset' as the time each day when the sun disappears below the horizon.",
+              "difficulty": "easy",
+              "skill": "Glossary & Nature Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 1: Preparing for a Trip & Nile Cruise",
+                "page": 119
+              },
+              "id": "af-p5_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Future Plans with 'be going to'",
+          "page": 60,
+          "summary": "Talking about planned trips and future intentions using am/is/are + going to + infinitive.",
+          "questions": [
+            {
+              "question": "Next winter holiday, our family ______ visit the temples in Luxor.",
+              "choices": [
+                "going to",
+                "was going to",
+                "are go to",
+                "is going to"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Our family' (singular) + 'is going to' + base verb ('visit') expresses a planned future trip.",
+              "difficulty": "easy",
+              "skill": "Grammar: Future with going to",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 2: Future Plans with 'be going to'",
+                "page": 61
+              },
+              "id": "af-p5_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "What are you going to ______ in your suitcase for the winter trip?",
+              "choices": [
+                "pack",
+                "packing",
+                "packs",
+                "packed"
+              ],
+              "correctIndex": 0,
+              "explanation": "After 'going to', we always use the base form of the verb ('pack').",
+              "difficulty": "medium",
+              "skill": "Grammar: going to + Infinitive",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 2: Future Plans with 'be going to'",
+                "page": 63
+              },
+              "id": "af-p5_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "Look at the dark clouds! It ______ rain soon.",
+              "choices": [
+                "were going to",
+                "is going to",
+                "didn't",
+                "am going to"
+              ],
+              "correctIndex": 1,
+              "explanation": "We also use 'be going to' for predictions based on clear present evidence (dark clouds).",
+              "difficulty": "medium",
+              "skill": "Grammar: Predictions with going to",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 2: Future Plans with 'be going to'",
+                "page": 65
+              },
+              "id": "af-p5_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Choose the correct question about future plans:",
+              "choices": [
+                "Where going you to travel?",
+                "Where do you going to travel?",
+                "Where are you going to travel?",
+                "Where you are going to travel?"
+              ],
+              "correctIndex": 2,
+              "explanation": "In 'wh-' questions with 'going to', the verb 'be' comes before the subject: 'Where are you going to travel?'.",
+              "difficulty": "hard",
+              "skill": "Grammar: Future Questions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 3: Travel & Exploring Egypt",
+                "lesson": "Lesson 2: Future Plans with 'be going to'",
+                "page": 67
+              },
+              "id": "af-p5_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+      "lessons": [
+        {
+          "title": "Lesson 1: Saving Animals & Habitats",
+          "page": 75,
+          "summary": "Reading about animal habitats, protecting wildlife, and writing informational descriptions.",
+          "questions": [
+            {
+              "question": "What is an animal's 'habitat'?",
+              "choices": [
+                "A musical instrument",
+                "A pair of scissors",
+                "A ticket for a train",
+                "The natural home or environment where an animal lives and finds food"
+              ],
+              "correctIndex": 3,
+              "explanation": "A habitat is the natural environment (such as desert, river, coral reef, or forest) that supports a living creature.",
+              "difficulty": "easy",
+              "skill": "Wildlife Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 1: Saving Animals & Habitats",
+                "page": 76
+              },
+              "id": "af-p5_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "How can people help save endangered animals and protect wildlife?",
+              "choices": [
+                "Keep habitats clean, stop hunting endangered species, and protect nature reserves",
+                "Pollute rivers and cut down all forests",
+                "Leave plastic bags in the sea",
+                "Disturb animals in their nests"
+              ],
+              "correctIndex": 0,
+              "explanation": "Protecting habitats and respecting nature reserves are key ways to keep wildlife safe.",
+              "difficulty": "easy",
+              "skill": "Environmental Protection",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 1: Saving Animals & Habitats",
+                "page": 80
+              },
+              "id": "af-p5_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "Which activity gathers information by asking a group of people questions about wildlife or hobbies?",
+              "choices": [
+                "A sunset",
+                "A survey",
+                "A rocket",
+                "A sweater"
+              ],
+              "correctIndex": 1,
+              "explanation": "The glossary defines 'survey' as an activity to gather information by asking people questions.",
+              "difficulty": "medium",
+              "skill": "Glossary & Academic Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 1: Saving Animals & Habitats",
+                "page": 119
+              },
+              "id": "af-p5_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Which Egyptian creature lives in ancient stories and is a small beetle shown in museum artifacts?",
+              "choices": [
+                "A penguin",
+                "A polar bear",
+                "A scarab beetle",
+                "A kangaroo"
+              ],
+              "correctIndex": 2,
+              "explanation": "The scarab beetle appears in the Term 2 glossary and is famous in Egyptian nature and heritage.",
+              "difficulty": "medium",
+              "skill": "Reading & Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 1: Saving Animals & Habitats",
+                "page": 118
+              },
+              "id": "af-p5_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Space, Planets & Comparatives / Superlatives",
+          "page": 92,
+          "summary": "Solar system vocabulary (Jupiter, Saturn, Venus, Uranus, Milky Way, rocket, spaceship) and comparing planets.",
+          "questions": [
+            {
+              "question": "Which planet is the SIXTH planet from the Sun and is famous for its bright rings?",
+              "choices": [
+                "Mercury",
+                "Mars",
+                "Venus",
+                "Saturn"
+              ],
+              "correctIndex": 3,
+              "explanation": "Saturn is the sixth planet from the Sun and is known for its spectacular icy rings.",
+              "difficulty": "easy",
+              "skill": "Solar System Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 2: Space, Planets & Comparatives / Superlatives",
+                "page": 118
+              },
+              "id": "af-p5_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "Jupiter is the ______ planet in our Solar System.",
+              "choices": [
+                "biggest",
+                "big",
+                "most big",
+                "bigger"
+              ],
+              "correctIndex": 0,
+              "explanation": "When comparing one planet to all others in the Solar System, we use the superlative 'the biggest'.",
+              "difficulty": "easy",
+              "skill": "Grammar: Superlative Adjectives",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 2: Space, Planets & Comparatives / Superlatives",
+                "page": 96
+              },
+              "id": "af-p5_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Saturn is ______ from the Sun than Earth is.",
+              "choices": [
+                "far",
+                "farther",
+                "more far",
+                "farthest"
+              ],
+              "correctIndex": 1,
+              "explanation": "When comparing two things ('Saturn' and 'Earth') with 'than', we use the comparative 'farther' (or 'further').",
+              "difficulty": "medium",
+              "skill": "Grammar: Comparative Adjectives",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 2: Space, Planets & Comparatives / Superlatives",
+                "page": 98
+              },
+              "id": "af-p5_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "What is the name of the giant galaxy that contains our Solar System?",
+              "choices": [
+                "The Waiting Room",
+                "The Nile Valley",
+                "The Milky Way",
+                "The Red Sea"
+              ],
+              "correctIndex": 2,
+              "explanation": "Our Solar System is located inside the Milky Way galaxy.",
+              "difficulty": "medium",
+              "skill": "Space Knowledge",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الخامس الابتدائي (English_Prim5_Tr2.pdf)",
+                "unit": "Unit 4 & 5: Wildlife & Exploring the Solar System",
+                "lesson": "Lesson 2: Space, Planets & Comparatives / Superlatives",
+                "page": 95
+              },
+              "id": "af-p5_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

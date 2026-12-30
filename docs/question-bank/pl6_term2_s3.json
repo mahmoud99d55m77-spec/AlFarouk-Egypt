@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 6 — السادس الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Science (العلوم لغات)",
+    "core": true,
+    "sourceBook": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+    "bookFilename": "Science-Primary6-Term2.pdf",
+    "bookPages": 80,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Force and Motion — Levers",
+      "lessons": [
+        {
+          "title": "Lesson 1: Types of Levers (First, Second, and Third Class)",
+          "page": 8,
+          "summary": "Understanding lever components (fulcrum, effort force, resistance force) and classifying the 3 lever classes.",
+          "questions": [
+            {
+              "question": "A rigid bar that rotates around a fixed point called the fulcrum and is affected by an effort force and a resistance force is a:",
+              "choices": [
+                "Electric circuit",
+                "Stoma",
+                "Lever",
+                "Eclipse"
+              ],
+              "correctIndex": 2,
+              "explanation": "Levers (first described by Greek scientist Archimedes around 260 B.C.) are simple machines that make tasks easier. (الرافعة ساق متينة تتحرك حول نقطة ارتكاز وتؤثر عليها قوة ومقاومة.)",
+              "difficulty": "easy",
+              "skill": "Definition of a Lever",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 1: Types of Levers (First, Second, and Third Class)",
+                "page": 8
+              },
+              "id": "af-pl6_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "Which class of lever has the FULCRUM (O) positioned BETWEEN the effort force (F) and the resistance force (R), such as a crowbar or scissors?",
+              "choices": [
+                "Third-class lever",
+                "First-class lever",
+                "Second-class lever",
+                "Fourth-class lever"
+              ],
+              "correctIndex": 1,
+              "explanation": "In a first-class lever (crowbar, seesaw, scissors), the fulcrum sits between effort and resistance. (روافع النوع الأول: نقطة الارتكاز بين القوة والمقاومة.)",
+              "difficulty": "easy",
+              "skill": "First-Class Levers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 1: Types of Levers (First, Second, and Third Class)",
+                "page": 10
+              },
+              "id": "af-pl6_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "A wheelbarrow, nutcracker, and bottle opener all have the RESISTANCE force between the effort and the fulcrum. Which class of lever are they?",
+              "choices": [
+                "First-class levers",
+                "Electric levers",
+                "Second-class levers",
+                "Third-class levers"
+              ],
+              "correctIndex": 2,
+              "explanation": "Second-class levers place the resistance load in the middle between the effort and fulcrum. (روافع النوع الثاني: المقاومة في المنتصف مثل عربة الحديقة وكسارة البندق.)",
+              "difficulty": "medium",
+              "skill": "Second-Class Levers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 1: Types of Levers (First, Second, and Third Class)",
+                "page": 10
+              },
+              "id": "af-pl6_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "A sweet holder (tongs/tweezers), broom, and hockey bat are THIRD-CLASS levers because:",
+              "choices": [
+                "The resistance is in the middle",
+                "The fulcrum is in the middle",
+                "The effort force is between the fulcrum and the resistance force",
+                "They have no fulcrum"
+              ],
+              "correctIndex": 2,
+              "explanation": "Third-class levers put effort in the middle — they increase speed, distance, or precision rather than reducing effort. (روافع النوع الثالث: القوة بين نقطة الارتكاز والمقاومة مثل الملقاط.)",
+              "difficulty": "medium",
+              "skill": "Third-Class Levers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 1: Types of Levers (First, Second, and Third Class)",
+                "page": 11
+              },
+              "id": "af-pl6_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: The Law of Levers and Effort Conservation",
+          "page": 12,
+          "summary": "Applying the Law of Levers (Force × Force arm = Resistance × Resistance arm) and mechanical advantage.",
+          "questions": [
+            {
+              "question": "State the mathematical LAW OF LEVERS when a lever is balanced:",
+              "choices": [
+                "Effort arm = Resistance force",
+                "Effort force × Effort arm = Resistance force × Resistance arm",
+                "Effort force + Effort arm = Resistance force + Resistance arm",
+                "Effort force ÷ Effort arm = Resistance force"
+              ],
+              "correctIndex": 1,
+              "explanation": "A lever balances when Force × Force arm = Resistance × Resistance arm. (قانون الروافع: القوة × ذراعها = المقاومة × ذراعها.)",
+              "difficulty": "easy",
+              "skill": "Law of Levers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 2: The Law of Levers and Effort Conservation",
+                "page": 14
+              },
+              "id": "af-pl6_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "A lever has a resistance force of 40 Newtons with a resistance arm of 5 cm. If the effort arm is 10 cm, what EFFORT FORCE is needed to balance it?",
+              "choices": [
+                "80 Newtons",
+                "10 Newtons",
+                "40 Newtons",
+                "20 Newtons"
+              ],
+              "correctIndex": 3,
+              "explanation": "F × 10 = 40 × 5 = 200 → F = 200 ÷ 10 = 20 Newtons. (القوة = (40 × 5) ÷ 10 = 20 نيوتن.)",
+              "difficulty": "hard",
+              "skill": "Lever Calculations",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 2: The Law of Levers and Effort Conservation",
+                "page": 16
+              },
+              "id": "af-pl6_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which class of lever ALWAYS conserves (saves) effort because its effort arm is ALWAYS longer than its resistance arm?",
+              "choices": [
+                "Second-class levers",
+                "No lever saves effort",
+                "First-class levers",
+                "Third-class levers"
+              ],
+              "correctIndex": 0,
+              "explanation": "In every second-class lever, effort arm > resistance arm, so effort force is always less than resistance force! (روافع النوع الثاني توفر الجهد دائماً لأن ذراع القوة أطول دائماً.)",
+              "difficulty": "medium",
+              "skill": "Conserving Effort",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 2: The Law of Levers and Effort Conservation",
+                "page": 18
+              },
+              "id": "af-pl6_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Why do THIRD-CLASS levers NEVER conserve effort, yet remain very useful in daily life?",
+              "choices": [
+                "They generate electricity",
+                "Their effort arm is always shorter than their resistance arm, but they increase speed, distance, accuracy, or keep hands away from danger (e.g., coal tongs)",
+                "They have no resistance arm",
+                "They weigh zero"
+              ],
+              "correctIndex": 1,
+              "explanation": "Though third-class levers require more effort force, they provide precision (tweezers), safety (coal holder), or speed (hockey bat). (روافع النوع الثالث لا توفر الجهد لكنها تفيد في الدقة والسرعة وتجنب المخاطر.)",
+              "difficulty": "hard",
+              "skill": "Uses of Third-Class Levers",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Force and Motion — Levers",
+                "lesson": "Lesson 2: The Law of Levers and Effort Conservation",
+                "page": 19
+              },
+              "id": "af-pl6_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Electric Energy",
+      "lessons": [
+        {
+          "title": "Lesson 1: Electric Lamps and Circuits (Series vs. Parallel)",
+          "page": 24,
+          "summary": "Understanding incandescent light bulbs (tungsten, argon), fluorescent lamps, and series vs. parallel circuits.",
+          "questions": [
+            {
+              "question": "Why is the thin coiled filament inside an incandescent electric light bulb made of TUNGSTEN?",
+              "choices": [
+                "Because tungsten is a liquid metal",
+                "Because tungsten melts at room temperature",
+                "Because tungsten is a plastic insulator",
+                "Because tungsten has a very high melting point, so it glows brightly without melting at high heat"
+              ],
+              "correctIndex": 3,
+              "explanation": "Tungsten withstands extreme incandescent temperatures without melting. (يُصنع الفتيل من التنجستين لأن درجة انصهاره مرتفعة جداً.)",
+              "difficulty": "easy",
+              "skill": "Structure of Light Bulb",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 1: Electric Lamps and Circuits (Series vs. Parallel)",
+                "page": 26
+              },
+              "id": "af-pl6_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "Why is the glass bulb of a light bulb filled with an INERT gas like ARGON instead of regular air?",
+              "choices": [
+                "To turn the bulb into a magnet",
+                "To make the bulb heavier",
+                "To prevent the hot tungsten filament from burning (reacting with oxygen) and extend the bulb's life",
+                "To freeze the filament"
+              ],
+              "correctIndex": 2,
+              "explanation": "Removing oxygen and filling with inert argon protects the filament from burning out. (غاز الأرجون الخامل يمنع احتراق الفتيل ويطيل عمر المصباح.)",
+              "difficulty": "medium",
+              "skill": "Role of Inert Gas",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 1: Electric Lamps and Circuits (Series vs. Parallel)",
+                "page": 27
+              },
+              "id": "af-pl6_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "In a PARALLEL electric circuit connecting 3 lamps in a home, what happens if ONE lamp burns out or is unscrewed?",
+              "choices": [
+                "The battery disappears",
+                "The remaining lamps grow much dimmer",
+                "The other two lamps stay lit at the SAME brightness because each lamp has its own independent path for current",
+                "All lamps go out immediately"
+              ],
+              "correctIndex": 2,
+              "explanation": "Parallel wiring gives each lamp an independent path and constant brightness, which is why homes are wired in parallel. (في التوصيل على التوازي تظل بقية المصابيح مضيئة بنفس الشدة عند تلف أحدها.)",
+              "difficulty": "medium",
+              "skill": "Parallel vs. Series Circuits",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 1: Electric Lamps and Circuits (Series vs. Parallel)",
+                "page": 31
+              },
+              "id": "af-pl6_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Inside a FLUORESCENT lamp tube, what coats the inner glass surface so it emits bright visible light?",
+              "choices": [
+                "Salt crystals",
+                "Black soot",
+                "Liquid iron",
+                "A phosphor (phosphoric) material"
+              ],
+              "correctIndex": 3,
+              "explanation": "Argon gas and a tiny amount of mercury vapor excite the inner phosphor coating to glow brightly. (السطح الداخلي لمصباح الفلورسنت مغطى بمادة فوسفورية.)",
+              "difficulty": "hard",
+              "skill": "Fluorescent Lamps",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 1: Electric Lamps and Circuits (Series vs. Parallel)",
+                "page": 29
+              },
+              "id": "af-pl6_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Dangers of Electricity and Electrical Safety",
+          "page": 34,
+          "summary": "Distinguishing electric conductors/insulators, electrical injuries (shock, fires, burns), and safety rules.",
+          "questions": [
+            {
+              "question": "Which pair of materials are BOTH good ELECTRIC CONDUCTORS?",
+              "choices": [
+                "Plastic and glass",
+                "Dry wood and rubber",
+                "Cloth and dry paper",
+                "Copper and tap water"
+              ],
+              "correctIndex": 3,
+              "explanation": "Metals (copper, iron, aluminum) and impure/tap water conduct electricity readily, while rubber/plastic/dry wood are insulators. (النحاس والماء العادي موصلان جيدان للكهرباء.)",
+              "difficulty": "easy",
+              "skill": "Conductors vs. Insulators",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 2: Dangers of Electricity and Electrical Safety",
+                "page": 35
+              },
+              "id": "af-pl6_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "Why should you NEVER use water to extinguish an ELECTRIC FIRE?",
+              "choices": [
+                "Because water makes electricity freeze",
+                "Because water turns into rubber",
+                "Because electric fires cannot burn",
+                "Because impure water conducts electricity, which increases the fire danger and can electrocute the rescuer"
+              ],
+              "correctIndex": 3,
+              "explanation": "Water conducts electric current; use dry sand or a Class-C/CO2 fire extinguisher after cutting power instead. (الماء غير النقي موصل للكهرباء فيزيد خطر الصدمة والحريق.)",
+              "difficulty": "medium",
+              "skill": "Electrical Fire Safety",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 2: Dangers of Electricity and Electrical Safety",
+                "page": 38
+              },
+              "id": "af-pl6_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "What causes an ELECTRIC SHOCK in the human body?",
+              "choices": [
+                "Touching a plastic switch with dry hands",
+                "Wearing rubber shoes",
+                "Electric current passing directly through the human body because the body contains water and conducts electricity",
+                "Unplugging a cold lamp"
+              ],
+              "correctIndex": 2,
+              "explanation": "An electric shock occurs when the human body becomes part of a closed electrical circuit. (الصدمة الكهربائية تحدث عند مرور التيار الكهربائي خلال جسم الإنسان.)",
+              "difficulty": "easy",
+              "skill": "Electric Shock",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 2: Dangers of Electricity and Electrical Safety",
+                "page": 39
+              },
+              "id": "af-pl6_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Which safety precaution PREVENTS overheating and electric fires at home?",
+              "choices": [
+                "Touch switches with wet hands",
+                "Avoid plugging too many high-power appliances into a single socket and cover unused sockets with plastic safety plugs",
+                "Insert metal keys into wall outlets",
+                "Run electrical cords under heavy carpets near heaters"
+              ],
+              "correctIndex": 1,
+              "explanation": "Overloading one socket overheats wires and sparks fires; safe load distribution and dry handling prevent accidents. (عدم تحميل القابس الواحد بأجهزة كثيرة يمنع ارتفاع الحرارة والحرائق.)",
+              "difficulty": "hard",
+              "skill": "Electrical Safety Rules",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Electric Energy",
+                "lesson": "Lesson 2: Dangers of Electricity and Electrical Safety",
+                "page": 42
+              },
+              "id": "af-pl6_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: The Universe — Solar and Lunar Eclipses",
+      "lessons": [
+        {
+          "title": "Lesson 1: The Solar Eclipse",
+          "page": 48,
+          "summary": "Understanding the Sun–Moon–Earth alignment, umbra/penumbra, types of solar eclipse, and eye safety.",
+          "questions": [
+            {
+              "question": "What is the alignment of the Sun, Earth, and Moon during a SOLAR ECLIPSE?",
+              "choices": [
+                "The Sun lies between Earth and the Moon",
+                "The Moon is far off to the side",
+                "Earth lies between the Sun and the Moon",
+                "The Moon lies directly BETWEEN the Sun and Earth on one straight line, casting its shadow on Earth"
+              ],
+              "correctIndex": 3,
+              "explanation": "During a solar eclipse (daytime, New Moon), the Moon blocks sunlight from reaching a region of Earth. (في كسوف الشمس يقع القمر بين الشمس والأرض على استقامة واحدة.)",
+              "difficulty": "easy",
+              "skill": "Solar Eclipse Alignment",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 1: The Solar Eclipse",
+                "page": 49
+              },
+              "id": "af-pl6_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "Which type of solar eclipse is observed by people standing inside the Moon's dark inner shadow cone (UMBRA)?",
+              "choices": [
+                "Total solar eclipse",
+                "No eclipse at all",
+                "Partial solar eclipse",
+                "Lunar eclipse"
+              ],
+              "correctIndex": 0,
+              "explanation": "In the umbra, sunlight is completely blocked, producing a total solar eclipse (partial in the penumbra). (في منطقة الظل التام umbra يُرى كسوف كلي للشمس.)",
+              "difficulty": "medium",
+              "skill": "Umbra & Total Solar Eclipse",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 1: The Solar Eclipse",
+                "page": 51
+              },
+              "id": "af-pl6_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "When does an ANNULAR (ring-like) solar eclipse occur?",
+              "choices": [
+                "When the Moon hits Earth",
+                "Every single afternoon",
+                "When Earth blocks the Moon at night",
+                "When the Moon is in a higher (farther) orbit from Earth so its shadow cone does not reach Earth's surface, leaving a glowing ring of the Sun visible"
+              ],
+              "correctIndex": 3,
+              "explanation": "At a farther orbital distance, the Moon appears slightly smaller than the Sun, forming a bright ring (annular eclipse). (الكسوف الحلقي يحدث عندما يكون القمر في مدار أعلى بعيد عن الأرض.)",
+              "difficulty": "hard",
+              "skill": "Annular Solar Eclipse",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 1: The Solar Eclipse",
+                "page": 52
+              },
+              "id": "af-pl6_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "Why must you wear special certified solar-eclipse glasses instead of looking directly at a solar eclipse with naked eyes?",
+              "choices": [
+                "Because sunlight stops completely everywhere",
+                "Because clouds hurt the eyes",
+                "Harmful ultraviolet and infrared rays from the Sun's outer corona can permanently damage the eye's retina within seconds",
+                "Because the Moon shines too brightly at night"
+              ],
+              "correctIndex": 2,
+              "explanation": "Invisible solar UV/IR rays severely burn the retina even when most of the Sun is covered. (الأشعة فوق البنفسجية وتحت الحمراء الضارة تؤذي شبكية العين.)",
+              "difficulty": "easy",
+              "skill": "Solar Eclipse Safety",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 1: The Solar Eclipse",
+                "page": 53
+              },
+              "id": "af-pl6_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: The Lunar Eclipse",
+          "page": 55,
+          "summary": "Explaining Earth–Moon–Sun alignment in lunar eclipses, full moon timing, total/partial eclipses, and red color.",
+          "questions": [
+            {
+              "question": "During a LUNAR ECLIPSE, which celestial body lies in the middle and casts its shadow onto the Moon?",
+              "choices": [
+                "Mars lies between Earth and the Sun",
+                "Earth lies between the Sun and the Moon",
+                "The Moon lies between the Sun and Earth",
+                "The Sun lies between Earth and the Moon"
+              ],
+              "correctIndex": 1,
+              "explanation": "In a lunar eclipse (nighttime, middle of the lunar month / Full Moon), Earth blocks sunlight from reaching the Moon. (في خسوف القمر تقع الأرض بين الشمس والقمر.)",
+              "difficulty": "easy",
+              "skill": "Lunar Eclipse Alignment",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 2: The Lunar Eclipse",
+                "page": 56
+              },
+              "id": "af-pl6_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "At what phase of the lunar month does a lunar eclipse ALWAYS occur?",
+              "choices": [
+                "New Moon",
+                "Crescent Moon",
+                "Full Moon (middle of the lunar month)",
+                "First Quarter"
+              ],
+              "correctIndex": 2,
+              "explanation": "Earth can only sit directly between the Sun and Moon when the Moon is Full. (يحدث خسوف القمر في منتصف الشهر القمري عند طور البدر.)",
+              "difficulty": "easy",
+              "skill": "Timing of Lunar Eclipse",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 2: The Lunar Eclipse",
+                "page": 57
+              },
+              "id": "af-pl6_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "Why does the Moon often appear coppery RED at the start of a total lunar eclipse instead of vanishing completely?",
+              "choices": [
+                "Mars reflects onto the Moon",
+                "Solar eclipses paint it red",
+                "Earth's atmosphere bends (refracts) long-wavelength red sunlight into Earth's shadow onto the Moon",
+                "The Moon catches on fire"
+              ],
+              "correctIndex": 2,
+              "explanation": "Earth's atmosphere scatters blue light and refracts red light onto the eclipsed Moon. (يمتص الغلاف الجوي للأرض بعض الأشعة وينكسر الضوء الأحمر ليسقط على القمر.)",
+              "difficulty": "hard",
+              "skill": "Red Color of Eclipsed Moon",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 2: The Lunar Eclipse",
+                "page": 59
+              },
+              "id": "af-pl6_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Why is there NO 'annular' lunar eclipse, unlike a solar eclipse?",
+              "choices": [
+                "Because Earth has no shadow",
+                "Because Earth is much larger than the Moon, so Earth's shadow cone is always wide enough to cover the Moon completely",
+                "Because the Moon is bigger than Earth",
+                "Because lunar eclipses last only 2 seconds"
+              ],
+              "correctIndex": 1,
+              "explanation": "Earth's diameter is about 4× the Moon's, making Earth's umbra far wider than the Moon. (لا يوجد خسوف حلقي لأن الأرض أكبر بكثير من القمر فظلها يغطيه تماماً.)",
+              "difficulty": "medium",
+              "skill": "Comparing Solar & Lunar Eclipses",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 3: The Universe — Solar and Lunar Eclipses",
+                "lesson": "Lesson 2: The Lunar Eclipse",
+                "page": 61
+              },
+              "id": "af-pl6_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Structure and Function of Living Organisms — Plants",
+      "lessons": [
+        {
+          "title": "Lesson 1: Root Hairs, Osmosis, and Mineral Absorption",
+          "page": 66,
+          "summary": "Studying root hair adaptations, water absorption by osmosis, and selective permeability for mineral salts.",
+          "questions": [
+            {
+              "question": "How are ROOT HAIRS specially adapted to absorb maximum water and mineral salts from the soil?",
+              "choices": [
+                "They are covered in thick waterproof wax",
+                "They grow high in the air above flowers",
+                "They have thick wooden shells",
+                "They are numerous, have thin semi-permeable walls, and secrete a sticky substance to slip between soil particles"
+              ],
+              "correctIndex": 3,
+              "explanation": "Large surface area, thin membranes, and higher internal salt concentration allow efficient water uptake. (الشعيرات الجذرية كثيرة العدد وجدرها رقيقة لتسهيل امتصاص الماء والأملاح.)",
+              "difficulty": "medium",
+              "skill": "Root Hair Adaptations",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 1: Root Hairs, Osmosis, and Mineral Absorption",
+                "page": 68
+              },
+              "id": "af-pl6_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "By which process does water move from the soil (higher water concentration) through the semi-permeable membrane into the root hair (lower water concentration)?",
+              "choices": [
+                "Eclipse",
+                "Osmosis",
+                "Combustion",
+                "Magnetism"
+              ],
+              "correctIndex": 1,
+              "explanation": "Osmosis is the passage of water across a semi-permeable membrane from higher water concentration to lower water concentration. (الخاصية الأسموزية: انتقال الماء من التركيز الأعلى للماء إلى الأقل عبر غشاء شبه منفذ.)",
+              "difficulty": "easy",
+              "skill": "Osmosis",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 1: Root Hairs, Osmosis, and Mineral Absorption",
+                "page": 70
+              },
+              "id": "af-pl6_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "How does a plant choose ONLY the specific mineral salts it needs (like phosphorus, magnesium, calcium, nitrogen) from the soil?",
+              "choices": [
+                "Through petals",
+                "Through air bubbles",
+                "Through selective permeability of the root cell membrane",
+                "By letting every toxic substance enter randomly"
+              ],
+              "correctIndex": 2,
+              "explanation": "Selective permeability allows the root membrane to permit needed mineral ions while blocking others. (النفاذية الاختيارية تسمح بدخول الأملاح التي يحتاجها النبات فقط.)",
+              "difficulty": "hard",
+              "skill": "Selective Permeability",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 1: Root Hairs, Osmosis, and Mineral Absorption",
+                "page": 71
+              },
+              "id": "af-pl6_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Why is the concentration of dissolved salts inside a root hair's vacuole HIGHER than in the surrounding soil water?",
+              "choices": [
+                "To stop roots from growing",
+                "To push water out into the soil",
+                "To freeze the stem",
+                "To create the concentration difference that draws water INTO the root hair by osmosis"
+              ],
+              "correctIndex": 3,
+              "explanation": "Higher solute (lower water) concentration inside the root vacuole drives inward osmosis from the soil. (ارتفاع تركيز المحلول داخل الفجوة العصارية يساعد على سحب الماء من التربة.)",
+              "difficulty": "hard",
+              "skill": "Osmotic Gradient",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 1: Root Hairs, Osmosis, and Mineral Absorption",
+                "page": 70
+              },
+              "id": "af-pl6_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Transpiration, Stomata, and Upward Water Transmission",
+          "page": 72,
+          "summary": "Understanding leaf stomata, guard cells, xylem upward transport, and transpiration's role in plants.",
+          "questions": [
+            {
+              "question": "Through which microscopic pores (mainly on the lower surface of green leaves) does excess water exit as vapor during transpiration?",
+              "choices": [
+                "Root caps",
+                "Filaments",
+                "Fulcrums",
+                "Stomata"
+              ],
+              "correctIndex": 3,
+              "explanation": "Stomata are tiny leaf openings for transpiration and gas exchange. (الثغور = stomata يخرج منها بخار الماء في عملية النتح.)",
+              "difficulty": "easy",
+              "skill": "Stomata",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 2: Transpiration, Stomata, and Upward Water Transmission",
+                "page": 73
+              },
+              "id": "af-pl6_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "Which pair of specialized cells surround each stoma and control its opening and closing?",
+              "choices": [
+                "Guard cells",
+                "Root hairs",
+                "Blood cells",
+                "Muscle cells"
+              ],
+              "correctIndex": 0,
+              "explanation": "Two bean-shaped guard cells regulate stomatal opening to balance gas exchange and water conservation. (الخلايا الحارسة تتحكم في فتح وغلق الثغور.)",
+              "difficulty": "easy",
+              "skill": "Guard Cells",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 2: Transpiration, Stomata, and Upward Water Transmission",
+                "page": 74
+              },
+              "id": "af-pl6_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Through which internal plant tissue are water and dissolved mineral salts transported upward from roots to stems and leaves?",
+              "choices": [
+                "Wood (xylem) vessels",
+                "Petals only",
+                "Outer wax",
+                "Root bark"
+              ],
+              "correctIndex": 0,
+              "explanation": "Continuous xylem (wood) vessels conduct water and minerals upward throughout the plant. (أوعية الخشب تنقل الماء والأملاح من الجذر إلى الساق والأوراق.)",
+              "difficulty": "medium",
+              "skill": "Xylem Transport",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 2: Transpiration, Stomata, and Upward Water Transmission",
+                "page": 75
+              },
+              "id": "af-pl6_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "What TWO key benefits does TRANSPIRATION provide to a plant?",
+              "choices": [
+                "It turns leaves into roots and stops photosynthesis",
+                "It gets rid of excess water and generates a pulling force that raises water and mineral salts up to the highest leaves",
+                "It blocks sunlight and removes oxygen",
+                "It freezes water inside xylem"
+              ],
+              "correctIndex": 1,
+              "explanation": "Transpiration cools leaves, releases excess water, and produces the transpiration pull that lifts sap upward. (النتح يخلص النبات من الماء الزائد ويولد قوة شد ترفع الماء والأملاح لأعلى.)",
+              "difficulty": "medium",
+              "skill": "Importance of Transpiration",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 6 — السادس الابتدائي لغات (Science-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Structure and Function of Living Organisms — Plants",
+                "lesson": "Lesson 2: Transpiration, Stomata, and Upward Water Transmission",
+                "page": 76
+              },
+              "id": "af-pl6_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

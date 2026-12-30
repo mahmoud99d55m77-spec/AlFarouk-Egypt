@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف الثالث الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+    "bookFilename": "انجليزي.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Safety",
+      "lessons": [
+        {
+          "title": "Lesson 1: Safety at Home",
+          "page": 6,
+          "summary": "Following safety rules at home (Ali & Mom) and using key safety vocabulary.",
+          "questions": [
+            {
+              "question": "In the dialog 'Safety at Home', why does Ali put his toys in the box?",
+              "choices": [
+                "To hide them from his mom",
+                "So no one falls and gets hurt",
+                "Because he does not like toys",
+                "To throw them away"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ali puts toys away to keep the house safe so nobody trips and falls. (يضع علي الألعاب في الصندوق حتى لا يسقط أحد)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 1: Safety at Home",
+                "page": 6
+              },
+              "id": "af-p3_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "What should you do in an emergency according to Ali's mother?",
+              "choices": [
+                "Leave toys on the floor",
+                "Play with sharp knives",
+                "Run and hide",
+                "Stay calm and call an adult for help"
+              ],
+              "correctIndex": 3,
+              "explanation": "In an emergency, staying calm and asking an adult for help keeps you safe. (في الطوارئ ابقَ هادئًا واطلب المساعدة)",
+              "difficulty": "easy",
+              "skill": "Safety Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 1: Safety at Home",
+                "page": 6
+              },
+              "id": "af-p3_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "Complete: 'Leaving toys and books on the floor is ______.'",
+              "choices": [
+                "calm",
+                "helpful",
+                "safe",
+                "dangerous"
+              ],
+              "correctIndex": 3,
+              "explanation": "Toys on the floor can make someone fall, so it is dangerous. (ترك الألعاب على الأرض أمر خطير)",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 1: Safety at Home",
+                "page": 7
+              },
+              "id": "af-p3_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "What is the moral of the story when Ali put his book back on the shelf?",
+              "choices": [
+                "Leave books on the floor",
+                "Do not listen to parents",
+                "Always follow safety rules at home to keep safe",
+                "Never read books in your room"
+              ],
+              "correctIndex": 2,
+              "explanation": "A moral is the lesson learned: always follow safety rules at home. (الدرس المستفاد هو اتباع قواعد السلامة)",
+              "difficulty": "hard",
+              "skill": "Story Moral",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 1: Safety at Home",
+                "page": 9
+              },
+              "id": "af-p3_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Imperatives & Modals (must / mustn't)",
+          "page": 8,
+          "summary": "Giving positive and negative safety instructions using imperatives and must/mustn't.",
+          "questions": [
+            {
+              "question": "Which sentence is a negative imperative safety warning?",
+              "choices": [
+                "Do you touch the stove?",
+                "Don't touch the hot stove!",
+                "She touches the stove.",
+                "Touch the hot stove!"
+              ],
+              "correctIndex": 1,
+              "explanation": "Negative imperatives start with 'Don't + base verb': 'Don't touch!' (لا تلمس - صيغة نهي للتحذير)",
+              "difficulty": "easy",
+              "skill": "Grammar (Imperatives)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 2: Imperatives & Modals (must / mustn't)",
+                "page": 8
+              },
+              "id": "af-p3_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "Choose the correct positive imperative instruction:",
+              "choices": [
+                "Being careful!",
+                "Careful be!",
+                "Be careful!",
+                "Are careful!"
+              ],
+              "correctIndex": 2,
+              "explanation": "Positive imperatives use the base form of the verb: 'Be careful!' (كن حذرًا)",
+              "difficulty": "easy",
+              "skill": "Grammar (Imperatives)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 2: Imperatives & Modals (must / mustn't)",
+                "page": 8
+              },
+              "id": "af-p3_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "Complete the road safety rule: 'You ______ wear your seat belt in the car.'",
+              "choices": [
+                "must",
+                "mustn't",
+                "don't",
+                "aren't"
+              ],
+              "correctIndex": 0,
+              "explanation": "We use 'must' for strong rules we need to follow. (يجب أن ترتدي حزام الأمان)",
+              "difficulty": "medium",
+              "skill": "Grammar (must/mustn't)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 2: Imperatives & Modals (must / mustn't)",
+                "page": 12
+              },
+              "id": "af-p3_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Complete: 'You ______ run across the busy street.'",
+              "choices": [
+                "should",
+                "can",
+                "mustn't",
+                "must"
+              ],
+              "correctIndex": 2,
+              "explanation": "We use 'mustn't' for things that are not allowed or unsafe. (ممنوع الجري عبر الشارع المزدحم)",
+              "difficulty": "hard",
+              "skill": "Grammar (must/mustn't)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Safety",
+                "lesson": "Lesson 2: Imperatives & Modals (must / mustn't)",
+                "page": 14
+              },
+              "id": "af-p3_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Health & Heroes Around Us",
+      "lessons": [
+        {
+          "title": "Lesson 1: Health and Healthy Habits",
+          "page": 26,
+          "summary": "Choosing healthy foods for energy, resting, and taking medicine safely.",
+          "questions": [
+            {
+              "question": "Which foods give your body healthy energy to learn and play?",
+              "choices": [
+                "chips for every meal",
+                "vegetables, fruit, and cheese",
+                "only cookies and candy",
+                "soda all day"
+              ],
+              "correctIndex": 1,
+              "explanation": "Vegetables, fruits, and dairy like cheese are healthy sources of energy. (الخضراوات والفاكهة والجبن تمنحنا طاقة صحية)",
+              "difficulty": "easy",
+              "skill": "Health Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 1: Health and Healthy Habits",
+                "page": 27
+              },
+              "id": "af-p3_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "Too many sweet cookies every day can be ______.",
+              "choices": [
+                "safe",
+                "strong",
+                "unhealthy",
+                "healthy"
+              ],
+              "correctIndex": 2,
+              "explanation": "Eating too much sugar is unhealthy for teeth and bodies. (غير صحي unhealthy)",
+              "difficulty": "easy",
+              "skill": "Health Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 1: Health and Healthy Habits",
+                "page": 29
+              },
+              "id": "af-p3_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "When you are sick with a fever, the doctor tells you to get ______ and take ______.",
+              "choices": [
+                "drones / games",
+                "rest / medicine",
+                "cookies / toys",
+                "ladders / helmets"
+              ],
+              "correctIndex": 1,
+              "explanation": "Resting and taking the doctor's medicine help you recover. (الراحة والدواء)",
+              "difficulty": "medium",
+              "skill": "Health Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 1: Health and Healthy Habits",
+                "page": 33
+              },
+              "id": "af-p3_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Which sentence gives good health advice?",
+              "choices": [
+                "Drink plenty of water and eat fresh vegetables.",
+                "Skip breakfast every morning.",
+                "Eat unhealthy snacks before bed.",
+                "Never sleep at night."
+              ],
+              "correctIndex": 0,
+              "explanation": "Water and vegetables keep our bodies strong and active. (اشرب الماء وتناول الخضراوات)",
+              "difficulty": "hard",
+              "skill": "Reading & Advice",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 1: Health and Healthy Habits",
+                "page": 36
+              },
+              "id": "af-p3_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Heroes Around Us",
+          "page": 42,
+          "summary": "Appreciating community heroes: firefighters, doctors, police officers, and teachers.",
+          "questions": [
+            {
+              "question": "Who wears a protective helmet and uniform and climbs a ladder to put out fires?",
+              "choices": [
+                "a farmer",
+                "a baker",
+                "a firefighter",
+                "a singer"
+              ],
+              "correctIndex": 2,
+              "explanation": "Firefighters wear helmets and use ladders to save people and put out fires. (رجل الإطفاء)",
+              "difficulty": "easy",
+              "skill": "Heroes Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 2: Heroes Around Us",
+                "page": 43
+              },
+              "id": "af-p3_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "When someone helps you and saves the day, you feel thankful and ______.",
+              "choices": [
+                "unhealthy",
+                "angry",
+                "grateful",
+                "dangerous"
+              ],
+              "correctIndex": 2,
+              "explanation": "'grateful' means feeling thankful for someone's kindness or help. (ممتن وشاكر grateful)",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 2: Heroes Around Us",
+                "page": 46
+              },
+              "id": "af-p3_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "What protects a firefighter's head during a rescue?",
+              "choices": [
+                "a scarf",
+                "a menu",
+                "a helmet",
+                "a keyboard"
+              ],
+              "correctIndex": 2,
+              "explanation": "A strong helmet protects the head from falling objects. (الخوذة helmet تحمي الرأس)",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 2: Heroes Around Us",
+                "page": 48
+              },
+              "id": "af-p3_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Why do we call nurses, doctors, and firefighters 'everyday heroes'?",
+              "choices": [
+                "Because they fly spaceships",
+                "Because they never work",
+                "Because they play games all day",
+                "Because they work hard to keep our community safe and healthy"
+              ],
+              "correctIndex": 3,
+              "explanation": "Community workers are helpful heroes who protect and care for people every day. (أبطال المجتمع يحمون الناس ويساعدونهم)",
+              "difficulty": "hard",
+              "skill": "Values & Reading",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: Health & Heroes Around Us",
+                "lesson": "Lesson 2: Heroes Around Us",
+                "page": 52
+              },
+              "id": "af-p3_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Living with Technology",
+      "lessons": [
+        {
+          "title": "Lesson 1: Computers and Smart Devices",
+          "page": 58,
+          "summary": "Naming technology parts: computer, device, screen, keyboard, button, programs.",
+          "questions": [
+            {
+              "question": "Which part of a computer do you use to type letters and numbers?",
+              "choices": [
+                "ladder",
+                "helmet",
+                "keyboard",
+                "screen"
+              ],
+              "correctIndex": 2,
+              "explanation": "We press keys on a keyboard to type words and numbers. (لوحة المفاتيح keyboard)",
+              "difficulty": "easy",
+              "skill": "Technology Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 1: Computers and Smart Devices",
+                "page": 59
+              },
+              "id": "af-p3_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "Where do you look to see pictures, videos, and text on a device?",
+              "choices": [
+                "inside the bin",
+                "on the screen",
+                "on the floor",
+                "under the desk"
+              ],
+              "correctIndex": 1,
+              "explanation": "A screen displays text, images, and programs. (الشاشة screen)",
+              "difficulty": "easy",
+              "skill": "Technology Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 1: Computers and Smart Devices",
+                "page": 61
+              },
+              "id": "af-p3_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "To turn on a tablet or computer, you press the power ______.",
+              "choices": [
+                "cookie",
+                "ocean",
+                "ladder",
+                "button"
+              ],
+              "correctIndex": 3,
+              "explanation": "Devices have a power button to switch them on and off. (زر التشغيل button)",
+              "difficulty": "medium",
+              "skill": "Technology Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 1: Computers and Smart Devices",
+                "page": 63
+              },
+              "id": "af-p3_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "What are apps and software on a computer called?",
+              "choices": [
+                "habitats",
+                "programs",
+                "vegetables",
+                "uniforms"
+              ],
+              "correctIndex": 1,
+              "explanation": "Computer programs help us study, draw, and solve problems. (البرامج programs)",
+              "difficulty": "hard",
+              "skill": "Technology Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 1: Computers and Smart Devices",
+                "page": 65
+              },
+              "id": "af-p3_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Digital Privacy & Smart Homes",
+          "page": 68,
+          "summary": "Practicing online privacy and learning about smart homes and drones.",
+          "questions": [
+            {
+              "question": "What does protecting your online 'privacy' mean?",
+              "choices": [
+                "Not sharing your password, address, or personal details with strangers online",
+                "Posting your phone number everywhere",
+                "Telling everyone your secret password",
+                "Clicking every strange link"
+              ],
+              "correctIndex": 0,
+              "explanation": "Online privacy keeps your personal information safe from strangers. (الخصوصية الرقمية تحمي معلوماتك الشخصية)",
+              "difficulty": "medium",
+              "skill": "Digital Citizenship",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 2: Digital Privacy & Smart Homes",
+                "page": 69
+              },
+              "id": "af-p3_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "A house that uses smart devices to turn lights on and save energy is a ______.",
+              "choices": [
+                "wild forest",
+                "train station",
+                "smart home",
+                "post office"
+              ],
+              "correctIndex": 2,
+              "explanation": "A smart home uses technology to make living safer and more energy-efficient. (المنزل الذكي)",
+              "difficulty": "easy",
+              "skill": "Technology",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 2: Digital Privacy & Smart Homes",
+                "page": 72
+              },
+              "id": "af-p3_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "What is a small flying device controlled from the ground?",
+              "choices": [
+                "a screen",
+                "a bench",
+                "a keyboard",
+                "a drone"
+              ],
+              "correctIndex": 3,
+              "explanation": "A drone is a remote-controlled flying device used for photography, farming, and deliveries. (الطائرة المسيّرة drone)",
+              "difficulty": "medium",
+              "skill": "Technology",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 2: Digital Privacy & Smart Homes",
+                "page": 74
+              },
+              "id": "af-p3_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "What should you do if you see something scary or strange on a screen?",
+              "choices": [
+                "Tell your parents or teacher right away",
+                "Keep it a secret forever",
+                "Share your home address",
+                "Stay up all night"
+              ],
+              "correctIndex": 0,
+              "explanation": "Trusted adults always help keep children safe online. (أخبر والديك أو معلمك فورًا)",
+              "difficulty": "hard",
+              "skill": "Online Safety",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: Living with Technology",
+                "lesson": "Lesson 2: Digital Privacy & Smart Homes",
+                "page": 76
+              },
+              "id": "af-p3_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Animals & Habitats and The Honest Choice",
+      "lessons": [
+        {
+          "title": "Lesson 1: Animals and Habitats",
+          "page": 80,
+          "summary": "Matching wild animals to their natural habitats: forest, ocean, desert, river.",
+          "questions": [
+            {
+              "question": "What is the natural home where an animal or plant lives called?",
+              "choices": [
+                "a uniform",
+                "a habitat",
+                "a snack",
+                "a keyboard"
+              ],
+              "correctIndex": 1,
+              "explanation": "A habitat provides food, water, and shelter for living things. (الموطن الطبيعي habitat)",
+              "difficulty": "easy",
+              "skill": "Science & Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 1: Animals and Habitats",
+                "page": 81
+              },
+              "id": "af-p3_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "Which habitat is huge, deep, and full of salty water where whales and sharks live?",
+              "choices": [
+                "desert",
+                "ocean",
+                "classroom",
+                "forest"
+              ],
+              "correctIndex": 1,
+              "explanation": "Oceans are vast saltwater habitats for sea creatures. (المحيط ocean)",
+              "difficulty": "easy",
+              "skill": "Habitats",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 1: Animals and Habitats",
+                "page": 84
+              },
+              "id": "af-p3_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "Where do wild animals like deer, bears, and many birds live among tall trees?",
+              "choices": [
+                "in a mall",
+                "on a shelf",
+                "in an ocean",
+                "in a forest"
+              ],
+              "correctIndex": 3,
+              "explanation": "A forest is full of trees and provides shelter for wild animals. (الغابة forest)",
+              "difficulty": "medium",
+              "skill": "Habitats",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 1: Animals and Habitats",
+                "page": 87
+              },
+              "id": "af-p3_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Why must we protect animal habitats from pollution?",
+              "choices": [
+                "So wild animals have clean food, water, and safe homes to survive",
+                "Pollution helps animals",
+                "So animals move into classrooms",
+                "So forests disappear"
+              ],
+              "correctIndex": 0,
+              "explanation": "Protecting habitats keeps wildlife healthy and nature balanced. (حماية المواطن الطبيعية تحفظ حياة الحيوانات)",
+              "difficulty": "hard",
+              "skill": "Environment",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 1: Animals and Habitats",
+                "page": 91
+              },
+              "id": "af-p3_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: The Honest Choice",
+          "page": 96,
+          "summary": "Practicing honesty, leadership, and respect in stories and daily decisions.",
+          "questions": [
+            {
+              "question": "What does it mean to be an 'honest' person?",
+              "choices": [
+                "Breaking rules when nobody looks",
+                "Hiding mistakes by lying",
+                "Always telling the truth and doing what is right",
+                "Taking things that are not yours"
+              ],
+              "correctIndex": 2,
+              "explanation": "Honest people tell the truth and earn everyone's trust. (الصادق والأمين honest)",
+              "difficulty": "easy",
+              "skill": "Values Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 2: The Honest Choice",
+                "page": 97
+              },
+              "id": "af-p3_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "A good ______ listens to the team, treats everyone fairly, and shows respect.",
+              "choices": [
+                "cookie",
+                "leader",
+                "accident",
+                "danger"
+              ],
+              "correctIndex": 1,
+              "explanation": "A good leader guides others with honesty, fairness, and respect. (القائد الجيد leader)",
+              "difficulty": "medium",
+              "skill": "Values Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 2: The Honest Choice",
+                "page": 100
+              },
+              "id": "af-p3_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "If you find a classmate's lost pencil case in the playground, what is the honest choice?",
+              "choices": [
+                "Keep it in your bag",
+                "Throw it in the bin",
+                "Return it to your classmate or give it to the teacher",
+                "Hide it under a bench"
+              ],
+              "correctIndex": 2,
+              "explanation": "Returning lost items shows honesty and respect. (إعادة الأشياء المفقودة هو الاختيار الصادق)",
+              "difficulty": "easy",
+              "skill": "Making Good Choices",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 2: The Honest Choice",
+                "page": 103
+              },
+              "id": "af-p3_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "Complete: 'We show ______ to our parents, teachers, and friends by speaking politely.'",
+              "choices": [
+                "trouble",
+                "rubbish",
+                "respect",
+                "danger"
+              ],
+              "correctIndex": 2,
+              "explanation": "Polite words and kind actions show respect for others. (الاحترام respect)",
+              "difficulty": "hard",
+              "skill": "Values",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Animals & Habitats and The Honest Choice",
+                "lesson": "Lesson 2: The Honest Choice",
+                "page": 106
+              },
+              "id": "af-p3_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

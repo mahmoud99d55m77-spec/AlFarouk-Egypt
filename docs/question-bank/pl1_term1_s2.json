@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 1 — الأول الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+    "bookFilename": "Math-الرياضيات-بالإنجليزية.pdf",
+    "bookPages": 98,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+      "lessons": [
+        {
+          "title": "Chapter 1: Numbers up to 10",
+          "page": 8,
+          "summary": "Counting, writing, composing, and comparing whole numbers from 0 to 10.",
+          "questions": [
+            {
+              "question": "Which number comes right before 8 when counting from 1 to 10?",
+              "choices": [
+                "7",
+                "9",
+                "6",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "Counting up: 6, 7, 8 — so 7 comes right before 8. (العدد 7 يسبق العدد 8 مباشرة.)",
+              "difficulty": "easy",
+              "skill": "Number Sequence",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 1: Numbers up to 10",
+                "page": 10
+              },
+              "id": "af-pl1_term1_s2-u1-l1-q01"
+            },
+            {
+              "question": "Which number is GREATER than 6 and LESS than 9?",
+              "choices": [
+                "10",
+                "7",
+                "5",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "7 is greater than 6 and less than 9 (6 < 7 < 9). (العدد 7 أكبر من 6 وأصغر من 9.)",
+              "difficulty": "medium",
+              "skill": "Comparing Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 1: Numbers up to 10",
+                "page": 16
+              },
+              "id": "af-pl1_term1_s2-u1-l1-q02"
+            },
+            {
+              "question": "What number can be made by combining 4 and 5?",
+              "choices": [
+                "8",
+                "10",
+                "9",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "4 and 5 compose the number 9 (4 + 5 = 9). (مكونات العدد 9 تشمل 4 و 5.)",
+              "difficulty": "medium",
+              "skill": "Composing Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 1: Numbers up to 10",
+                "page": 22
+              },
+              "id": "af-pl1_term1_s2-u1-l1-q03"
+            },
+            {
+              "question": "Sara has 0 apples in her basket. What does 0 mean?",
+              "choices": [
+                "She has no apples at all",
+                "She has one apple",
+                "She has ten apples",
+                "She has two apples"
+              ],
+              "correctIndex": 0,
+              "explanation": "Zero (0) represents none or an empty set. (الصفر يعني لا يوجد أي عنصر.)",
+              "difficulty": "easy",
+              "skill": "Concept of Zero",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 1: Numbers up to 10",
+                "page": 26
+              },
+              "id": "af-pl1_term1_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapter 2: What's the Position?",
+          "page": 32,
+          "summary": "Using ordinal numbers (1st, 2nd, 3rd...) and positional words (left, right, front, back).",
+          "questions": [
+            {
+              "question": "Five children stand in a line. Omar is behind the 2nd child. What is Omar's position?",
+              "choices": [
+                "1st",
+                "3rd",
+                "4th",
+                "5th"
+              ],
+              "correctIndex": 1,
+              "explanation": "Right after the 2nd child is the 3rd child. (الترتيب الذي يلي الثاني هو الثالث.)",
+              "difficulty": "easy",
+              "skill": "Ordinal Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 2: What's the Position?",
+                "page": 32
+              },
+              "id": "af-pl1_term1_s2-u1-l2-q01"
+            },
+            {
+              "question": "In a row of 7 chairs from left to right, which chair is right in the middle?",
+              "choices": [
+                "2nd chair",
+                "3rd chair",
+                "5th chair",
+                "4th chair"
+              ],
+              "correctIndex": 3,
+              "explanation": "With 3 chairs on the left and 3 chairs on the right, the 4th chair is in the middle. (الكرسي الرابع يتوسط 7 كراسٍ.)",
+              "difficulty": "hard",
+              "skill": "Spatial Reasoning",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 2: What's the Position?",
+                "page": 33
+              },
+              "id": "af-pl1_term1_s2-u1-l2-q02"
+            },
+            {
+              "question": "There are 6 birds on a branch. The red bird is 2nd from the left. How many birds are to its right?",
+              "choices": [
+                "3 birds",
+                "2 birds",
+                "4 birds",
+                "5 birds"
+              ],
+              "correctIndex": 2,
+              "explanation": "Total 6 birds minus the first 2 birds = 4 birds to the right. (6 - 2 = 4 طيور على يمينه.)",
+              "difficulty": "medium",
+              "skill": "Position & Counting",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 2: What's the Position?",
+                "page": 34
+              },
+              "id": "af-pl1_term1_s2-u1-l2-q03"
+            },
+            {
+              "question": "Which positional word is the opposite of 'in front of'?",
+              "choices": [
+                "Above",
+                "Next to",
+                "Inside",
+                "Behind"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Behind' is the opposite of 'in front of'. (خلف عكس أمام.)",
+              "difficulty": "easy",
+              "skill": "Spatial Vocabulary",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Numbers up to 10 and Position (Chapters 1–2)",
+                "lesson": "Chapter 2: What's the Position?",
+                "page": 35
+              },
+              "id": "af-pl1_term1_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+      "lessons": [
+        {
+          "title": "Chapter 3: Addition within 10",
+          "page": 36,
+          "summary": "Adding two numbers whose sum is up to 10 and solving simple addition stories.",
+          "questions": [
+            {
+              "question": "What is 3 + 5?",
+              "choices": [
+                "8",
+                "9",
+                "6",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "Start at 5 and count on 3: 6, 7, 8. So 3 + 5 = 8. (3 + 5 = 8.)",
+              "difficulty": "easy",
+              "skill": "Basic Addition",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 3: Addition within 10",
+                "page": 37
+              },
+              "id": "af-pl1_term1_s2-u2-l1-q01"
+            },
+            {
+              "question": "Brainy has 6 red pencils and 4 blue pencils. How many pencils does Brainy have in all?",
+              "choices": [
+                "11",
+                "8",
+                "10",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 + 4 = 10 pencils in all. (6 + 4 = 10 أقلام.)",
+              "difficulty": "easy",
+              "skill": "Addition Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 3: Addition within 10",
+                "page": 39
+              },
+              "id": "af-pl1_term1_s2-u2-l1-q02"
+            },
+            {
+              "question": "Find the missing number: 2 + ___ = 9.",
+              "choices": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "Since 2 + 7 = 9, the missing addend is 7. (العدد الناقص هو 7 لأن 2 + 7 = 9.)",
+              "difficulty": "medium",
+              "skill": "Missing Addend",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 3: Addition within 10",
+                "page": 41
+              },
+              "id": "af-pl1_term1_s2-u2-l1-q03"
+            },
+            {
+              "question": "Which addition sentence gives the SAME sum as 4 + 3?",
+              "choices": [
+                "5 + 3",
+                "1 + 5",
+                "6 + 2",
+                "2 + 5"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 + 3 = 7 and 2 + 5 = 7. (كلاهما يساوي 7.)",
+              "difficulty": "hard",
+              "skill": "Equivalent Sums",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 3: Addition within 10",
+                "page": 43
+              },
+              "id": "af-pl1_term1_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapter 4: Subtraction within 10",
+          "page": 44,
+          "summary": "Subtracting within 10, finding differences, and solving take-away story problems.",
+          "questions": [
+            {
+              "question": "What is 9 - 4?",
+              "choices": [
+                "6",
+                "4",
+                "3",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "Taking 4 away from 9 leaves 5 (9 - 4 = 5). (9 - 4 = 5.)",
+              "difficulty": "easy",
+              "skill": "Basic Subtraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 4: Subtraction within 10",
+                "page": 45
+              },
+              "id": "af-pl1_term1_s2-u2-l2-q01"
+            },
+            {
+              "question": "There were 8 birds on a tree. 3 birds flew away. How many birds are left?",
+              "choices": [
+                "11",
+                "4",
+                "6",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "8 - 3 = 5 birds left on the tree. (تبقى 5 طيور.)",
+              "difficulty": "easy",
+              "skill": "Subtraction Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 4: Subtraction within 10",
+                "page": 47
+              },
+              "id": "af-pl1_term1_s2-u2-l2-q02"
+            },
+            {
+              "question": "Hana has 10 stickers and Ali has 6 stickers. How many MORE stickers does Hana have than Ali?",
+              "choices": [
+                "16",
+                "5",
+                "3",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "To find how many more, subtract: 10 - 6 = 4 more stickers. (الفرق 10 - 6 = 4 ملصقات.)",
+              "difficulty": "medium",
+              "skill": "Comparison Subtraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 4: Subtraction within 10",
+                "page": 50
+              },
+              "id": "af-pl1_term1_s2-u2-l2-q03"
+            },
+            {
+              "question": "Find the missing number: ___ - 3 = 6.",
+              "choices": [
+                "10",
+                "9",
+                "8",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "Since 9 - 3 = 6, the starting number is 9. (9 - 3 = 6.)",
+              "difficulty": "hard",
+              "skill": "Inverse Reasoning",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Addition and Subtraction (Chapters 3–4)",
+                "lesson": "Chapter 4: Subtraction within 10",
+                "page": 52
+              },
+              "id": "af-pl1_term1_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+      "lessons": [
+        {
+          "title": "Chapter 5: Comparing Lengths",
+          "page": 54,
+          "summary": "Comparing lengths directly (longer/shorter) and using non-standard units like paper clips or blocks.",
+          "questions": [
+            {
+              "question": "To compare the lengths of two pencils fairly, what must you do first?",
+              "choices": [
+                "Count their colors",
+                "Put them in a bag",
+                "Line up one end of each pencil together",
+                "Break one pencil"
+              ],
+              "correctIndex": 2,
+              "explanation": "Always align one endpoint of both objects so you can compare the other ends accurately. (يجب محاذاة طرفي القلمين عند نفس البداية.)",
+              "difficulty": "easy",
+              "skill": "Direct Comparison",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 5: Comparing Lengths",
+                "page": 54
+              },
+              "id": "af-pl1_term1_s2-u3-l1-q01"
+            },
+            {
+              "question": "A blue ribbon is 7 blocks long. A red ribbon is 5 blocks long. Which ribbon is longer and by how many blocks?",
+              "choices": [
+                "Red by 2 blocks",
+                "Blue by 12 blocks",
+                "They are equal",
+                "Blue by 2 blocks"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 > 5 and 7 - 5 = 2, so the blue ribbon is longer by 2 blocks. (الشريط الأزرق أطول بمقدار مكعبين.)",
+              "difficulty": "medium",
+              "skill": "Non-Standard Measurement",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 5: Comparing Lengths",
+                "page": 56
+              },
+              "id": "af-pl1_term1_s2-u3-l1-q02"
+            },
+            {
+              "question": "Pencil A is longer than Pencil B. Pencil B is longer than Pencil C. Which pencil is the SHORTEST?",
+              "choices": [
+                "Pencil C",
+                "Pencil B",
+                "Pencil A",
+                "All are equal"
+              ],
+              "correctIndex": 0,
+              "explanation": "If A > B > C, then Pencil C is the shortest. (القلم C هو الأقصر.)",
+              "difficulty": "medium",
+              "skill": "Ordering Lengths",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 5: Comparing Lengths",
+                "page": 58
+              },
+              "id": "af-pl1_term1_s2-u3-l1-q03"
+            },
+            {
+              "question": "A book is 6 paper clips long, and a notebook is 9 paper clips long. Which statement is TRUE?",
+              "choices": [
+                "The notebook is 3 paper clips longer than the book.",
+                "The book is longer than the notebook.",
+                "Both have the same length.",
+                "The book is 3 paper clips longer."
+              ],
+              "correctIndex": 0,
+              "explanation": "9 - 6 = 3, so the notebook is 3 paper clips longer. (الكراسة أطول بـ 3 مشابك.)",
+              "difficulty": "hard",
+              "skill": "Comparing Measured Lengths",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 5: Comparing Lengths",
+                "page": 59
+              },
+              "id": "af-pl1_term1_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapter 6: Representing Data",
+          "page": 60,
+          "summary": "Sorting objects, counting categories, and reading simple picture graphs and tally tables.",
+          "questions": [
+            {
+              "question": "A fruit chart shows 4 apples, 6 bananas, and 3 oranges. Which fruit has the MOST?",
+              "choices": [
+                "Bananas",
+                "Apples",
+                "Oranges",
+                "All are equal"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 is the largest number, so bananas have the most. (الموز هو الأكثر عدداً: 6.)",
+              "difficulty": "easy",
+              "skill": "Reading Data Charts",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 6: Representing Data",
+                "page": 62
+              },
+              "id": "af-pl1_term1_s2-u3-l2-q01"
+            },
+            {
+              "question": "In a picture graph, each circle stands for 1 pet. Cats have 5 circles and dogs have 3 circles. How many pets are shown in total?",
+              "choices": [
+                "9",
+                "5",
+                "8",
+                "2"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 cats + 3 dogs = 8 pets in total. (المجموع 5 + 3 = 8 حيوانات أليفة.)",
+              "difficulty": "easy",
+              "skill": "Totaling Graph Data",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 6: Representing Data",
+                "page": 65
+              },
+              "id": "af-pl1_term1_s2-u3-l2-q02"
+            },
+            {
+              "question": "A class chart shows 7 students like football and 4 like swimming. How many FEWER students like swimming than football?",
+              "choices": [
+                "11",
+                "2",
+                "4",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 - 4 = 3 fewer students like swimming. (الفرق 7 - 4 = 3 طلاب.)",
+              "difficulty": "medium",
+              "skill": "Comparing Categories",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 6: Representing Data",
+                "page": 68
+              },
+              "id": "af-pl1_term1_s2-u3-l2-q03"
+            },
+            {
+              "question": "Why do we line up pictures neatly from the bottom in a picture graph?",
+              "choices": [
+                "To see quickly which group has more or less",
+                "To make the page heavy",
+                "To erase the data",
+                "To hide some numbers"
+              ],
+              "correctIndex": 0,
+              "explanation": "Aligning items from the same baseline makes it easy to compare heights at a glance. (المحاذاة من الأسفل تسهل مقارنة الأعمدة بسرعة.)",
+              "difficulty": "hard",
+              "skill": "Graphing Concepts",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Comparing Lengths and Representing Data (Chapters 5–6)",
+                "lesson": "Chapter 6: Representing Data",
+                "page": 70
+              },
+              "id": "af-pl1_term1_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+      "lessons": [
+        {
+          "title": "Chapter 7: Numbers Greater than 10",
+          "page": 72,
+          "summary": "Understanding teen numbers (11–20) as 1 ten and some ones, and simple addition/subtraction.",
+          "questions": [
+            {
+              "question": "What number is made of 1 ten and 6 ones?",
+              "choices": [
+                "61",
+                "15",
+                "7",
+                "16"
+              ],
+              "correctIndex": 3,
+              "explanation": "1 ten (10) + 6 ones (6) = 16. (عشرة واحدة و6 آحاد = 16.)",
+              "difficulty": "easy",
+              "skill": "Place Value (Tens & Ones)",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapter 7: Numbers Greater than 10",
+                "page": 74
+              },
+              "id": "af-pl1_term1_s2-u4-l1-q01"
+            },
+            {
+              "question": "What is 10 + 8?",
+              "choices": [
+                "16",
+                "18",
+                "80",
+                "17"
+              ],
+              "correctIndex": 1,
+              "explanation": "Adding 8 ones to 10 makes 18. (10 + 8 = 18.)",
+              "difficulty": "easy",
+              "skill": "Teen Number Addition",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapter 7: Numbers Greater than 10",
+                "page": 78
+              },
+              "id": "af-pl1_term1_s2-u4-l1-q02"
+            },
+            {
+              "question": "What is 17 - 7?",
+              "choices": [
+                "10",
+                "14",
+                "7",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "17 is 10 + 7, so removing 7 leaves 10. (17 - 7 = 10.)",
+              "difficulty": "medium",
+              "skill": "Teen Number Subtraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapter 7: Numbers Greater than 10",
+                "page": 81
+              },
+              "id": "af-pl1_term1_s2-u4-l1-q03"
+            },
+            {
+              "question": "Which number is 2 more than 14?",
+              "choices": [
+                "12",
+                "15",
+                "16",
+                "17"
+              ],
+              "correctIndex": 2,
+              "explanation": "14 + 2 = 16. (العدد الأكبر من 14 بمقدار 2 هو 16.)",
+              "difficulty": "medium",
+              "skill": "Number Line Counting",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapter 7: Numbers Greater than 10",
+                "page": 84
+              },
+              "id": "af-pl1_term1_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapters 8–9: Reading the Clock & Operations with 3 Numbers",
+          "page": 86,
+          "summary": "Telling time to the hour and half-hour, and solving 3-number addition/subtraction expressions.",
+          "questions": [
+            {
+              "question": "On a clock, the short hand points to 4 and the long hand points to 12. What time is it?",
+              "choices": [
+                "4 o'clock",
+                "12 o'clock",
+                "4:30",
+                "8 o'clock"
+              ],
+              "correctIndex": 0,
+              "explanation": "When the long (minute) hand points to 12 and the short (hour) hand points to 4, it is 4 o'clock. (الساعة الرابعة تماماً.)",
+              "difficulty": "easy",
+              "skill": "Telling Time (O'clock)",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapters 8–9: Reading the Clock & Operations with 3 Numbers",
+                "page": 86
+              },
+              "id": "af-pl1_term1_s2-u4-l2-q01"
+            },
+            {
+              "question": "When the minute hand points to 6 and the hour hand is halfway between 2 and 3, what time is it?",
+              "choices": [
+                "2 o'clock",
+                "3 o'clock",
+                "6:00",
+                "2:30 (half past 2)"
+              ],
+              "correctIndex": 3,
+              "explanation": "The minute hand on 6 means 30 minutes (half past), so it is 2:30. (الساعة الثانية والنصف.)",
+              "difficulty": "medium",
+              "skill": "Telling Time (Half Hour)",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapters 8–9: Reading the Clock & Operations with 3 Numbers",
+                "page": 87
+              },
+              "id": "af-pl1_term1_s2-u4-l2-q02"
+            },
+            {
+              "question": "Calculate from left to right: 3 + 4 + 2 = ___",
+              "choices": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "explanation": "First 3 + 4 = 7, then 7 + 2 = 9. (3 + 4 + 2 = 9.)",
+              "difficulty": "medium",
+              "skill": "Adding 3 Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapters 8–9: Reading the Clock & Operations with 3 Numbers",
+                "page": 89
+              },
+              "id": "af-pl1_term1_s2-u4-l2-q03"
+            },
+            {
+              "question": "Calculate: 10 - 3 - 2 = ___",
+              "choices": [
+                "6",
+                "5",
+                "7",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "First 10 - 3 = 7, then 7 - 2 = 5. (10 - 3 - 2 = 5.)",
+              "difficulty": "hard",
+              "skill": "Subtracting 3 Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 1 — الأول الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Numbers Greater than 10, Clock, and 3 Numbers (Chapters 7–9)",
+                "lesson": "Chapters 8–9: Reading the Clock & Operations with 3 Numbers",
+                "page": 93
+              },
+              "id": "af-pl1_term1_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

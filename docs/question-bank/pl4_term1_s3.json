@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 4 — الرابع الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "Science (العلوم لغات)",
+    "core": true,
+    "sourceBook": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+    "bookFilename": "Science-العلوم-بالإنجليزية.pdf",
+    "bookPages": 106,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+      "lessons": [
+        {
+          "title": "Chapter 1: Nature in Our Surroundings & Habitats",
+          "page": 8,
+          "summary": "Distinguishing living organisms from non-living things and observing animals and plants in habitats.",
+          "questions": [
+            {
+              "question": "Which list contains ONLY living organisms?",
+              "choices": [
+                "Soil, air, and bird",
+                "Rock, water, and tree",
+                "Sunlight, ant, and stone",
+                "Grass, butterfly, and cat"
+              ],
+              "correctIndex": 3,
+              "explanation": "Living organisms (plants and animals) eat/make food, breathe, and grow; rocks, water, and air are non-living. (الكائنات الحية تتنفس وتنمو وتتغذى.)",
+              "difficulty": "easy",
+              "skill": "Living vs. Non-Living",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapter 1: Nature in Our Surroundings & Habitats",
+                "page": 8
+              },
+              "id": "af-pl4_term1_s3-u1-l1-q01"
+            },
+            {
+              "question": "Where are you MOST likely to find small insects and earthworms in a schoolyard?",
+              "choices": [
+                "Inside a dry sealed glass jar",
+                "Under damp stones, shaded soil, and near grass",
+                "Floating on bright sunny concrete",
+                "On top of a hot metal roof"
+              ],
+              "correctIndex": 1,
+              "explanation": "Many small organisms prefer moist, shady habitats with food and shelter like under stones or near grass. (تعيش الكائنات الصغيرة قرب العشب وتحت الأحجار الرطبة.)",
+              "difficulty": "medium",
+              "skill": "Habitats",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapter 1: Nature in Our Surroundings & Habitats",
+                "page": 8
+              },
+              "id": "af-pl4_term1_s3-u1-l1-q02"
+            },
+            {
+              "question": "When observing a living organism closely with a magnifying lens, what features should a scientist record?",
+              "choices": [
+                "Nothing at all",
+                "Size, color, body shape, and where it lives",
+                "Only the time of the bell",
+                "Only its favorite name"
+              ],
+              "correctIndex": 1,
+              "explanation": "Careful scientific observation records measurable details like size, color, structure, and habitat. (الملاحظة العلمية تسجل الحجم واللون والشكل والموطن.)",
+              "difficulty": "easy",
+              "skill": "Scientific Observation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapter 1: Nature in Our Surroundings & Habitats",
+                "page": 9
+              },
+              "id": "af-pl4_term1_s3-u1-l1-q03"
+            },
+            {
+              "question": "Why should we handle living organisms gently and return them to their habitat after observing them?",
+              "choices": [
+                "Because they turn into rocks",
+                "Because plants need no sunlight",
+                "To keep them alive and protect nature",
+                "So they never grow"
+              ],
+              "correctIndex": 2,
+              "explanation": "Respecting living organisms preserves ecosystems and prevents harm. (إعادة الكائنات لموطنها يحافظ على حياتها والبيئة.)",
+              "difficulty": "medium",
+              "skill": "Scientific Ethics",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapter 1: Nature in Our Surroundings & Habitats",
+                "page": 16
+              },
+              "id": "af-pl4_term1_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapters 2–3: How Insects Grow & How Plants Grow",
+          "page": 28,
+          "summary": "Insect body structure (head, thorax, abdomen, 6 legs), metamorphosis, and plant growth stages.",
+          "questions": [
+            {
+              "question": "How many legs does an adult insect (such as a butterfly or beetle) have?",
+              "choices": [
+                "8 legs",
+                "10 legs",
+                "4 legs",
+                "6 legs"
+              ],
+              "correctIndex": 3,
+              "explanation": "All adult insects have 3 body parts (head, thorax, abdomen) and 6 legs attached to the thorax. (الحشرة البالغة لها 6 أرجل.)",
+              "difficulty": "easy",
+              "skill": "Insect Anatomy",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapters 2–3: How Insects Grow & How Plants Grow",
+                "page": 28
+              },
+              "id": "af-pl4_term1_s3-u1-l2-q01"
+            },
+            {
+              "question": "What is the correct order of the 4 stages in a butterfly's complete metamorphosis?",
+              "choices": [
+                "Larva → Egg → Adult → Pupa",
+                "Egg → Pupa → Larva → Adult",
+                "Adult → Pupa → Egg → Larva",
+                "Egg → Larva (caterpillar) → Pupa → Adult"
+              ],
+              "correctIndex": 3,
+              "explanation": "Butterflies develop from egg to larva (caterpillar), then pupa (chrysalis), then adult. (بيضة ← يرقة ← عذراء ← حشرة بالغة.)",
+              "difficulty": "medium",
+              "skill": "Insect Life Cycle",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapters 2–3: How Insects Grow & How Plants Grow",
+                "page": 32
+              },
+              "id": "af-pl4_term1_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which part of a flowering plant absorbs water and minerals from the soil and anchors the plant?",
+              "choices": [
+                "The seed coat",
+                "The petal",
+                "The flower",
+                "The root"
+              ],
+              "correctIndex": 3,
+              "explanation": "Roots anchor the plant firmly and absorb water and dissolved nutrients from the soil. (الجذر يثبت النبات ويمتص الماء والأملاح.)",
+              "difficulty": "easy",
+              "skill": "Plant Parts & Functions",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapters 2–3: How Insects Grow & How Plants Grow",
+                "page": 40
+              },
+              "id": "af-pl4_term1_s3-u1-l2-q03"
+            },
+            {
+              "question": "What happens right after a seed germinates and grows leaves?",
+              "choices": [
+                "The leaves use sunlight to make food so the plant grows larger and forms flowers and new seeds",
+                "The roots fall off immediately",
+                "The stem turns into an insect",
+                "The plant stops needing water"
+              ],
+              "correctIndex": 0,
+              "explanation": "Green leaves capture sunlight to produce food, supporting growth to flowering and seed production. (الأوراق تصنع الغذاء بمساعدة ضوء الشمس ليستمر نمو النبات.)",
+              "difficulty": "hard",
+              "skill": "Plant Life Cycle",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Living Organisms, Insects, and Plants (Chapters 1–3)",
+                "lesson": "Chapters 2–3: How Insects Grow & How Plants Grow",
+                "page": 46
+              },
+              "id": "af-pl4_term1_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+      "lessons": [
+        {
+          "title": "Chapter 4: Properties of Light",
+          "page": 50,
+          "summary": "Light traveling in straight lines, reflection from mirrors, shadows, and focusing sunlight with lenses.",
+          "questions": [
+            {
+              "question": "How does light travel through air?",
+              "choices": [
+                "In zigzags around corners",
+                "In straight lines",
+                "In curved circles",
+                "Only upward"
+              ],
+              "correctIndex": 1,
+              "explanation": "Light always travels in straight lines in a uniform medium, which is why opaque objects form shadows. (الضوء يسير في خطوط مستقيمة.)",
+              "difficulty": "easy",
+              "skill": "Rectilinear Propagation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 4: Properties of Light",
+                "page": 52
+              },
+              "id": "af-pl4_term1_s3-u2-l1-q01"
+            },
+            {
+              "question": "When sunlight hits a flat mirror, it bounces back in a new direction. What is this called?",
+              "choices": [
+                "Reflection",
+                "Vibration",
+                "Evaporation",
+                "Germination"
+              ],
+              "correctIndex": 0,
+              "explanation": "Light bouncing off a smooth shiny surface like a mirror is called reflection. (انعكاس الضوء = reflection.)",
+              "difficulty": "easy",
+              "skill": "Light Reflection",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 4: Properties of Light",
+                "page": 54
+              },
+              "id": "af-pl4_term1_s3-u2-l1-q02"
+            },
+            {
+              "question": "If you use a magnifying glass to focus sunlight onto a single tiny spot on black paper, what happens to the temperature at that spot?",
+              "choices": [
+                "The paper freezes",
+                "It stays unchanged",
+                "It gets colder",
+                "It gets much hotter because light energy is concentrated"
+              ],
+              "correctIndex": 3,
+              "explanation": "Concentrating sunlight with a convex lens focuses light and heat energy at one point. (العدسة المكبرة تجمع أشعة الشمس فترتفع الحرارة.)",
+              "difficulty": "medium",
+              "skill": "Concentrating Sunlight",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 4: Properties of Light",
+                "page": 62
+              },
+              "id": "af-pl4_term1_s3-u2-l1-q03"
+            },
+            {
+              "question": "When you reflect sunlight from TWO mirrors onto the exact same spot on a thermometer, how does the temperature compare to using ONE mirror?",
+              "choices": [
+                "It is lower",
+                "It is higher because more light strikes the spot",
+                "It drops to 0°C",
+                "It is impossible to measure"
+              ],
+              "correctIndex": 1,
+              "explanation": "Combining light from two mirrors doubles the light energy hitting the spot, raising the temperature more. (تجميع ضوء مرآتين يرفع درجة الحرارة أكثر.)",
+              "difficulty": "hard",
+              "skill": "Light Energy Investigation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 4: Properties of Light",
+                "page": 60
+              },
+              "id": "af-pl4_term1_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapter 5: Properties of Sound",
+          "page": 68,
+          "summary": "Sound produced by vibrating objects, loudness (vibration size), and sound travel through materials.",
+          "questions": [
+            {
+              "question": "How is EVERY sound produced?",
+              "choices": [
+                "By shining a mirror",
+                "By freezing water",
+                "By keeping an object completely still",
+                "By an object vibrating back and forth"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sound is created whenever an object vibrates (moves rapidly back and forth). (الصوت ينشأ من اهتزاز الأجسام.)",
+              "difficulty": "easy",
+              "skill": "Origin of Sound",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 5: Properties of Sound",
+                "page": 69
+              },
+              "id": "af-pl4_term1_s3-u2-l2-q01"
+            },
+            {
+              "question": "When you strike a drum HARDER, what happens to the drum skin's vibration and the sound?",
+              "choices": [
+                "The vibration stops and the sound is louder",
+                "There is no change",
+                "The vibration is smaller and the sound is louder",
+                "The vibration is larger and the sound is louder"
+              ],
+              "correctIndex": 3,
+              "explanation": "Larger vibrations produce louder sounds; smaller vibrations produce softer sounds. (كلما زاد الاهتزاز زادت شدة الصوت.)",
+              "difficulty": "medium",
+              "skill": "Volume & Vibration Amplitude",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 5: Properties of Sound",
+                "page": 72
+              },
+              "id": "af-pl4_term1_s3-u2-l2-q02"
+            },
+            {
+              "question": "In a string telephone made of two paper cups and a string, how must the string be held so sound travels clearly?",
+              "choices": [
+                "Loose and hanging on the ground",
+                "Pulled tight (taut) so vibrations travel along it",
+                "Buried in dry sand",
+                "Cut in the middle"
+              ],
+              "correctIndex": 1,
+              "explanation": "A tightly stretched string transmits vibrations efficiently from one cup to the other. (يجب شد الخيط جيداً لتنتقل الاهتزازات.)",
+              "difficulty": "medium",
+              "skill": "Sound Transmission",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 5: Properties of Sound",
+                "page": 75
+              },
+              "id": "af-pl4_term1_s3-u2-l2-q03"
+            },
+            {
+              "question": "If you touch a ringing bell firmly with your hand, the sound stops immediately. Why?",
+              "choices": [
+                "The air disappears",
+                "The bell melts",
+                "Your hand stops the bell from vibrating",
+                "Your hand absorbs all light"
+              ],
+              "correctIndex": 2,
+              "explanation": "Stopping the vibration immediately stops the sound. (إيقاف الاهتزاز يوقف الصوت فوراً.)",
+              "difficulty": "hard",
+              "skill": "Applying Sound Concepts",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Properties of Light and Sound (Chapters 4–5)",
+                "lesson": "Chapter 5: Properties of Sound",
+                "page": 76
+              },
+              "id": "af-pl4_term1_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+      "lessons": [
+        {
+          "title": "Chapter 6: The Force of Wind",
+          "page": 78,
+          "summary": "Investigating how stronger wind applies a greater force and moves a sail-car farther.",
+          "questions": [
+            {
+              "question": "In an experiment with a sail-car powered by a fan, what happens when you switch the fan from LOW wind to HIGH wind?",
+              "choices": [
+                "The car moves a shorter distance",
+                "The car stops completely",
+                "The car moves a farther distance because stronger wind pushes with greater force",
+                "The car moves backward"
+              ],
+              "correctIndex": 2,
+              "explanation": "Stronger wind exerts a greater pushing force on the sail, sending the car farther. (الرياح الأقوى تدفع العربة لمسافة أبعد.)",
+              "difficulty": "easy",
+              "skill": "Wind Force & Distance",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 6: The Force of Wind",
+                "page": 79
+              },
+              "id": "af-pl4_term1_s3-u3-l1-q01"
+            },
+            {
+              "question": "What must you keep the SAME in a fair test comparing low wind and high wind on a sail-car?",
+              "choices": [
+                "The same car, same sail, and same starting line",
+                "Change the floor surface each time",
+                "Use a heavier car for high wind",
+                "Change the fan distance randomly"
+              ],
+              "correctIndex": 0,
+              "explanation": "A fair scientific test changes only one variable (wind strength) and keeps everything else constant. (التجربة العادلة تغير عاملاً واحداً فقط.)",
+              "difficulty": "medium",
+              "skill": "Fair Testing",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 6: The Force of Wind",
+                "page": 81
+              },
+              "id": "af-pl4_term1_s3-u3-l1-q02"
+            },
+            {
+              "question": "How does a larger sail affect the wind force acting on a toy boat?",
+              "choices": [
+                "It turns wind into sound",
+                "It catches more moving air, increasing the pushing force",
+                "It makes the wind disappear",
+                "It blocks all air from moving"
+              ],
+              "correctIndex": 1,
+              "explanation": "A larger sail intercepts more wind, creating a stronger push. (الشراع الأكبر يستقبل كمية رياح أكبر فيزيد الدفع.)",
+              "difficulty": "medium",
+              "skill": "Sail Area & Wind Force",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 6: The Force of Wind",
+                "page": 82
+              },
+              "id": "af-pl4_term1_s3-u3-l1-q03"
+            },
+            {
+              "question": "Which real-world Egyptian technology uses the force of wind to generate clean electricity?",
+              "choices": [
+                "Rubber bands",
+                "Flat mirrors",
+                "Wind turbines (such as in Zafarana and Gabal El-Zeit)",
+                "Coal furnaces"
+              ],
+              "correctIndex": 2,
+              "explanation": "Wind turbines spin in the wind to generate clean electrical energy. (توربينات الرياح تحول قوة الرياح إلى كهرباء.)",
+              "difficulty": "hard",
+              "skill": "Real-World Wind Energy",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 6: The Force of Wind",
+                "page": 83
+              },
+              "id": "af-pl4_term1_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Chapter 7: The Force of Rubber",
+          "page": 84,
+          "summary": "Exploring elasticity: how stretching a rubber band farther increases the force that launches an object.",
+          "questions": [
+            {
+              "question": "What happens to the force of a rubber band when you stretch it from 5 cm to 15 cm?",
+              "choices": [
+                "Its force stays exactly zero",
+                "Its pulling force gets stronger, launching a toy car farther",
+                "It turns into wind",
+                "Its pulling force gets weaker"
+              ],
+              "correctIndex": 1,
+              "explanation": "Stretching an elastic rubber band farther stores more elastic energy and produces a greater force. (كلما زاد شد المطاط زادت قوته فاندفعت العربة لمسافة أبعد.)",
+              "difficulty": "easy",
+              "skill": "Elastic Force",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 7: The Force of Rubber",
+                "page": 85
+              },
+              "id": "af-pl4_term1_s3-u3-l2-q01"
+            },
+            {
+              "question": "Why does a rubber band snap back to its original shape after you let go?",
+              "choices": [
+                "Because rubber is a liquid",
+                "Because rubber is magnetic",
+                "Because of light reflection",
+                "Because rubber is an elastic material"
+              ],
+              "correctIndex": 3,
+              "explanation": "Elasticity is the property of returning to original shape after being stretched. (المطاط مادة مرنة تعود لشكلها الأصلي.)",
+              "difficulty": "easy",
+              "skill": "Elasticity",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 7: The Force of Rubber",
+                "page": 87
+              },
+              "id": "af-pl4_term1_s3-u3-l2-q02"
+            },
+            {
+              "question": "In a rubber-band car test, stretching 10 cm moves the car 80 cm. Predict how far it will move if stretched 15 cm:",
+              "choices": [
+                "More than 80 cm",
+                "Less than 50 cm",
+                "Exactly 80 cm",
+                "0 cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "A greater stretch produces a stronger launch force, so the car travels farther than 80 cm. (شد أكبر يعني مسافة أكبر من 80 سم.)",
+              "difficulty": "medium",
+              "skill": "Scientific Prediction",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 7: The Force of Rubber",
+                "page": 88
+              },
+              "id": "af-pl4_term1_s3-u3-l2-q03"
+            },
+            {
+              "question": "If you use TWO identical rubber bands side by side stretched to 10 cm instead of ONE rubber band stretched to 10 cm, what happens?",
+              "choices": [
+                "The force is cut in half",
+                "The car shrinks",
+                "The car will not move at all",
+                "The launching force increases and the car goes farther"
+              ],
+              "correctIndex": 3,
+              "explanation": "Two parallel rubber bands combine their elastic forces, pushing the car with greater force. (مطاطان معاً يعطيان قوة دفع أكبر.)",
+              "difficulty": "hard",
+              "skill": "Combining Forces",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Forces of Wind and Rubber (Chapters 6–7)",
+                "lesson": "Chapter 7: The Force of Rubber",
+                "page": 90
+              },
+              "id": "af-pl4_term1_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Soil Types and Water Drainage",
+          "page": 92,
+          "summary": "Comparing sand, clay, and silt/loam soil particle sizes and how quickly water passes through each.",
+          "questions": [
+            {
+              "question": "Through which type of soil does water drain (pass through) the FASTEST?",
+              "choices": [
+                "Clay soil (tiny tightly packed particles)",
+                "Sandy soil (larger particles with bigger air spaces)",
+                "Plastic sheet",
+                "Solid rock"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sandy soil has larger grains and wider spaces between particles, so water flows through rapidly. (التربة الرملية حبيباتها كبيرة فينفذ الماء خلالها بسرعة.)",
+              "difficulty": "easy",
+              "skill": "Soil Permeability",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 1: Soil Types and Water Drainage",
+                "page": 94
+              },
+              "id": "af-pl4_term1_s3-u4-l1-q01"
+            },
+            {
+              "question": "Which soil type holds water the LONGEST because its particles are very fine and closely packed?",
+              "choices": [
+                "Sandy soil",
+                "Gravel",
+                "Pebbles",
+                "Clay soil"
+              ],
+              "correctIndex": 3,
+              "explanation": "Clay has tiny, tightly packed particles with very narrow spaces, slowing water drainage. (التربة الطينية تحتفظ بالماء أطول فترة.)",
+              "difficulty": "medium",
+              "skill": "Clay Soil Properties",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 1: Soil Types and Water Drainage",
+                "page": 96
+              },
+              "id": "af-pl4_term1_s3-u4-l1-q02"
+            },
+            {
+              "question": "Why does water flow downhill across soil after rain?",
+              "choices": [
+                "Because gravity pulls water from higher places to lower places",
+                "Because light pushes water",
+                "Because wind always blows upward",
+                "Because soil repels water upward"
+              ],
+              "correctIndex": 0,
+              "explanation": "Water naturally flows from higher elevation to lower elevation due to gravity. (يتدفق الماء من المرتفع إلى المنخفض بفعل الجاذبية.)",
+              "difficulty": "easy",
+              "skill": "Water Flow on Land",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 1: Soil Types and Water Drainage",
+                "page": 98
+              },
+              "id": "af-pl4_term1_s3-u4-l1-q03"
+            },
+            {
+              "question": "Which mixture of soil (with sand, silt, clay, and humus) is BEST for growing most farm crops?",
+              "choices": [
+                "Pure dry pebbles",
+                "Broken glass",
+                "Pure salt",
+                "Fertile silt/loam soil that holds enough water while letting excess drain"
+              ],
+              "correctIndex": 3,
+              "explanation": "Fertile loam/silt soil balances water retention, drainage, and nutrients for healthy roots. (التربة الطميية الخصبة مثالية للزراعة لأنها متوازنة في الاحتفاظ بالماء والتصريف.)",
+              "difficulty": "hard",
+              "skill": "Soil Fertility",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 1: Soil Types and Water Drainage",
+                "page": 99
+              },
+              "id": "af-pl4_term1_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Water, the Nile, and Life in Egypt",
+          "page": 100,
+          "summary": "Appreciating the Nile River, fertile Egyptian soil, and water conservation for life in Egypt.",
+          "questions": [
+            {
+              "question": "What is the main source of fresh water for drinking and farming in Egypt?",
+              "choices": [
+                "The Nile River",
+                "The desert sand",
+                "The Red Sea",
+                "The Mediterranean Sea"
+              ],
+              "correctIndex": 0,
+              "explanation": "The Nile River supplies Egypt's primary freshwater for agriculture, homes, and ecosystems. (نهر النيل هو المصدر الرئيسي للمياه العذبة في مصر.)",
+              "difficulty": "easy",
+              "skill": "Water Resources in Egypt",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 2: Water, the Nile, and Life in Egypt",
+                "page": 100
+              },
+              "id": "af-pl4_term1_s3-u4-l2-q01"
+            },
+            {
+              "question": "Why is the Nile Valley and Delta so green and fertile compared to the surrounding desert?",
+              "choices": [
+                "Because deserts have too much clay",
+                "Because the Nile provides fresh water and rich silt soil for growing crops",
+                "Because plants need no water there",
+                "Because it snows every day in Egypt"
+              ],
+              "correctIndex": 1,
+              "explanation": "Fresh river water and mineral-rich Nile silt create ideal conditions for agriculture. (توافر مياه النيل والطمي الخصيب جعل الوادي والدلتا أراضي زراعية.)",
+              "difficulty": "medium",
+              "skill": "Nile Ecosystem",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 2: Water, the Nile, and Life in Egypt",
+                "page": 102
+              },
+              "id": "af-pl4_term1_s3-u4-l2-q02"
+            },
+            {
+              "question": "Which daily action helps conserve Egypt's precious freshwater?",
+              "choices": [
+                "Leaving garden hoses running onto the street",
+                "Throwing plastic into canals",
+                "Washing cars with running water for an hour",
+                "Turning off the tap while brushing your teeth"
+              ],
+              "correctIndex": 3,
+              "explanation": "Closing the tap while brushing saves liters of clean freshwater every day. (غلق الصنبور أثناء غسل الأسنان يوفر الماء العذب.)",
+              "difficulty": "easy",
+              "skill": "Water Conservation",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 2: Water, the Nile, and Life in Egypt",
+                "page": 104
+              },
+              "id": "af-pl4_term1_s3-u4-l2-q03"
+            },
+            {
+              "question": "Why must farmers use modern irrigation methods like drip irrigation in desert reclamation lands?",
+              "choices": [
+                "To flood sandy deserts with sea water",
+                "Because sandy soil drains quickly and drip irrigation delivers water directly to roots with minimal waste",
+                "To remove all soil nutrients",
+                "To stop sunlight from reaching leaves"
+              ],
+              "correctIndex": 1,
+              "explanation": "Drip irrigation reduces evaporation and runoff in fast-draining sandy soil. (الري بالتنقيط يوفر المياه في الأراضي الرملية سريعة التصريف.)",
+              "difficulty": "hard",
+              "skill": "Sustainable Agriculture",
+              "source": {
+                "book": "Science (العلوم لغات) — Primary 4 — الرابع الابتدائي لغات (Science-العلوم-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Soil, Water, and Life in Egypt (Chapter 8)",
+                "lesson": "Lesson 2: Water, the Nile, and Life in Egypt",
+                "page": 105
+              },
+              "id": "af-pl4_term1_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

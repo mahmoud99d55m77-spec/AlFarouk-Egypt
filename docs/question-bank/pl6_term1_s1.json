@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 6 — السادس الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+    "bookFilename": "English-اللغة-الإنجليزية.pdf",
+    "bookPages": 113,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Amazing Places in Egypt",
+      "lessons": [
+        {
+          "title": "Lesson 1: A Day in Egypt — Culture & Heritage",
+          "page": 8,
+          "summary": "Exploring Egyptian cities (Cairo, Damietta, Aswan, Red Sea), cultural activities, and Present Simple.",
+          "questions": [
+            {
+              "question": "Complete the sentence about Egyptian crafts: 'Skilled carpenters ______ famous wooden furniture in Damietta.'",
+              "choices": [
+                "swim",
+                "make",
+                "plant",
+                "lay"
+              ],
+              "correctIndex": 1,
+              "explanation": "Damietta is renowned across Egypt for manufacturing fine wooden furniture. (دمياط مشهورة بصناعة الأثاث.)",
+              "difficulty": "easy",
+              "skill": "Egyptian Culture Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt — Culture & Heritage",
+                "page": 8
+              },
+              "id": "af-pl6_term1_s1-u1-l1-q01"
+            },
+            {
+              "question": "Tourists visit Khan El Khalili in Cairo to ______ traditional Egyptian souvenirs.",
+              "choices": [
+                "buy",
+                "pull out",
+                "fertilize",
+                "unite"
+              ],
+              "correctIndex": 0,
+              "explanation": "Tourists buy souvenirs like brass lanterns and handicrafts at Khan El Khalili. (يشتري تذكارات = buy souvenirs.)",
+              "difficulty": "easy",
+              "skill": "Tourism Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt — Culture & Heritage",
+                "page": 8
+              },
+              "id": "af-pl6_term1_s1-u1-l1-q02"
+            },
+            {
+              "question": "In the Red Sea, colorful ______ provide a home for rich marine life.",
+              "choices": [
+                "coral reefs",
+                "furniture shops",
+                "water weeds",
+                "traffic signs"
+              ],
+              "correctIndex": 0,
+              "explanation": "Red Sea coral reefs host vibrant fish and marine creatures. (الشعاب المرجانية = coral reefs.)",
+              "difficulty": "medium",
+              "skill": "Egypt's Landscapes",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt — Culture & Heritage",
+                "page": 12
+              },
+              "id": "af-pl6_term1_s1-u1-l1-q03"
+            },
+            {
+              "question": "Which closing is MOST appropriate for an INFORMAL email to your friend describing your day at school?",
+              "choices": [
+                "See you soon, / Love, Maged",
+                "To Whom It May Concern,",
+                "Yours faithfully, Ministry Official",
+                "Reference Number 402"
+              ],
+              "correctIndex": 0,
+              "explanation": "Informal emails to friends use warm, friendly greetings and closings like 'See you soon,'. (البريد الإلكتروني غير الرسمي للصديق ينتهي بعبارة ودية.)",
+              "difficulty": "hard",
+              "skill": "Writing — Informal Email",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 1: A Day in Egypt — Culture & Heritage",
+                "page": 18
+              },
+              "id": "af-pl6_term1_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Routines, Syllables & Describing Places",
+          "page": 14,
+          "summary": "Using Present Simple for routines/facts and counting syllables in English words.",
+          "questions": [
+            {
+              "question": "Choose the CORRECT Present Simple sentence describing a habit:",
+              "choices": [
+                "Maged's family visiting ancient sites.",
+                "Maged's family always visit ancient sites on vacation.",
+                "Maged's family are always visits ancient sites.",
+                "Maged's family always visits ancient sites on vacation."
+              ],
+              "correctIndex": 3,
+              "explanation": "Singular collective subject 'Maged's family' takes 'visits' in the Present Simple. (الفاعل المفرد يأخذ s في المضارع البسيط.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Present Simple",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: Routines, Syllables & Describing Places",
+                "page": 15
+              },
+              "id": "af-pl6_term1_s1-u1-l2-q01"
+            },
+            {
+              "question": "How many syllables are in the word 'sou-ve-nir'?",
+              "choices": [
+                "4 syllables",
+                "2 syllables",
+                "3 syllables",
+                "1 syllable"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Sou-ve-nir' has 3 distinct spoken syllables. (الكلمة تتكون من 3 مقاطع صوتية.)",
+              "difficulty": "hard",
+              "skill": "Pronunciation — Syllables",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: Routines, Syllables & Describing Places",
+                "page": 17
+              },
+              "id": "af-pl6_term1_s1-u1-l2-q02"
+            },
+            {
+              "question": "Choose the correct Wh- question: '______ did Maged stand to take a photo of the Nile?'",
+              "choices": [
+                "Where",
+                "How many",
+                "Whose",
+                "Who"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Where' asks about the location where he stood. (أين وقف ماجد؟ = Where.)",
+              "difficulty": "easy",
+              "skill": "Wh- Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: Routines, Syllables & Describing Places",
+                "page": 8
+              },
+              "id": "af-pl6_term1_s1-u1-l2-q03"
+            },
+            {
+              "question": "The museum display taught Maged's family many fascinating facts about Egyptian ______.",
+              "choices": [
+                "fertilizer",
+                "weeds",
+                "history",
+                "bundles"
+              ],
+              "correctIndex": 2,
+              "explanation": "Historical museums preserve and teach Egypt's rich history. (التاريخ المصري = Egyptian history.)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Amazing Places in Egypt",
+                "lesson": "Lesson 2: Routines, Syllables & Describing Places",
+                "page": 9
+              },
+              "id": "af-pl6_term1_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Nature Around Us",
+      "lessons": [
+        {
+          "title": "Lesson 1: Gardening, Herbs, and Natural Care",
+          "page": 24,
+          "summary": "Using gardening vocabulary (hibiscus, basil, weeds, pull out, natural fertilizer) and plant care.",
+          "questions": [
+            {
+              "question": "To help garden herbs like basil and hibiscus grow organically without harsh chemicals, gardeners add ______.",
+              "choices": [
+                "plastic trash",
+                "salty oil",
+                "broken glass",
+                "natural fertilizer"
+              ],
+              "correctIndex": 3,
+              "explanation": "Natural fertilizer enriches soil with safe nutrients for healthy plant growth. (السماد الطبيعي = natural fertilizer.)",
+              "difficulty": "easy",
+              "skill": "Gardening Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 1: Gardening, Herbs, and Natural Care",
+                "page": 25
+              },
+              "id": "af-pl6_term1_s1-u2-l1-q01"
+            },
+            {
+              "question": "Unwanted wild plants that compete with garden flowers for water and nutrients are called ______, and gardeners ______ them.",
+              "choices": [
+                "weeds / pull out",
+                "bundles / carve",
+                "souvenirs / visit",
+                "corals / buy"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pulling out weeds lets cultivated plants like basil and hibiscus thrive. (الأعشاب الضارة نقتلعها = pull out weeds.)",
+              "difficulty": "medium",
+              "skill": "Phrasal Verbs & Context",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 1: Gardening, Herbs, and Natural Care",
+                "page": 27
+              },
+              "id": "af-pl6_term1_s1-u2-l1-q02"
+            },
+            {
+              "question": "In Egypt, dried red ______ flowers are used to make a refreshing traditional drink (karkadeh).",
+              "choices": [
+                "coral",
+                "basil",
+                "hibiscus",
+                "cotton"
+              ],
+              "correctIndex": 2,
+              "explanation": "Hibiscus (karkadeh) is a beloved Egyptian herbal drink. (الكركديه = hibiscus.)",
+              "difficulty": "easy",
+              "skill": "Egyptian Herbs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 1: Gardening, Herbs, and Natural Care",
+                "page": 29
+              },
+              "id": "af-pl6_term1_s1-u2-l1-q03"
+            },
+            {
+              "question": "Fresh green ______ leaves add a wonderful ______ to salads and pasta dishes.",
+              "choices": [
+                "stone / bundle",
+                "sand / wisdom",
+                "weed / traffic",
+                "basil / flavor"
+              ],
+              "correctIndex": 3,
+              "explanation": "Basil is a fragrant herb prized for its fresh flavor. (الريحان يضيف نكهة رائعة = basil / flavor.)",
+              "difficulty": "medium",
+              "skill": "Context Clues",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 1: Gardening, Herbs, and Natural Care",
+                "page": 31
+              },
+              "id": "af-pl6_term1_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Wildlife Habitats and Rare Species",
+          "page": 33,
+          "summary": "Using environmental vocabulary (habitat, survive, shore, lay eggs, rare) and Present Continuous.",
+          "questions": [
+            {
+              "question": "Sea turtles crawl onto quiet sandy ______ at night to ______ their eggs.",
+              "choices": [
+                "roads / unite",
+                "museums / buy",
+                "offices / design",
+                "shores / lay"
+              ],
+              "correctIndex": 3,
+              "explanation": "Female sea turtles lay eggs in nests dug along sandy beaches/shores. (تضع السلاحف بيضها على الشواطئ الرملية.)",
+              "difficulty": "easy",
+              "skill": "Wildlife Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 2: Wildlife Habitats and Rare Species",
+                "page": 34
+              },
+              "id": "af-pl6_term1_s1-u2-l2-q01"
+            },
+            {
+              "question": "An animal that is very uncommon and hard to find in the wild is described as ______.",
+              "choices": [
+                "crowded",
+                "noisy",
+                "rare",
+                "heavy"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Rare' means existing in very small numbers. (نادر = rare.)",
+              "difficulty": "easy",
+              "skill": "Adjectives in Science Texts",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 2: Wildlife Habitats and Rare Species",
+                "page": 36
+              },
+              "id": "af-pl6_term1_s1-u2-l2-q02"
+            },
+            {
+              "question": "Complete the sentence: 'Animals need clean water, food, and shelter to ______ in their habitat.'",
+              "choices": [
+                "donate",
+                "survive",
+                "whisper",
+                "relax"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Survive' means to stay alive despite challenges in the environment. (يبقى على قيد الحياة = survive.)",
+              "difficulty": "medium",
+              "skill": "Academic Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 2: Wildlife Habitats and Rare Species",
+                "page": 38
+              },
+              "id": "af-pl6_term1_s1-u2-l2-q03"
+            },
+            {
+              "question": "Choose the CORRECT Present Continuous sentence about an action happening RIGHT NOW:",
+              "choices": [
+                "Look! The students plant basil right now.",
+                "Look! The students is planting basil in the school garden.",
+                "Look! The students planting basil in the school garden.",
+                "Look! The students are planting basil in the school garden."
+              ],
+              "correctIndex": 3,
+              "explanation": "Present Continuous for plural 'students' uses 'are + verb-ing'. (المضارع المستمر للجمع: are + V-ing.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Present Continuous",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Nature Around Us",
+                "lesson": "Lesson 2: Wildlife Habitats and Rare Species",
+                "page": 40
+              },
+              "id": "af-pl6_term1_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Essential Community Jobs",
+          "page": 46,
+          "summary": "Describing roles of paramedics, architects, water engineers, street cleaners, and traffic officers.",
+          "questions": [
+            {
+              "question": "Who gives urgent medical care to injured people and transports them safely in an ambulance?",
+              "choices": [
+                "A gardener",
+                "An architect",
+                "A carpenter",
+                "A paramedic"
+              ],
+              "correctIndex": 3,
+              "explanation": "Paramedics provide rapid emergency medical treatment. (المسعف = paramedic.)",
+              "difficulty": "easy",
+              "skill": "Community Jobs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 1: Essential Community Jobs",
+                "page": 47
+              },
+              "id": "af-pl6_term1_s1-u3-l1-q01"
+            },
+            {
+              "question": "An ______ designs safe, modern, and eco-friendly buildings and schools.",
+              "choices": [
+                "architect",
+                "traffic officer",
+                "farmer",
+                "paramedic"
+              ],
+              "correctIndex": 0,
+              "explanation": "Architects plan and design structures and buildings. (المهندس المعماري = architect.)",
+              "difficulty": "easy",
+              "skill": "Community Jobs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 1: Essential Community Jobs",
+                "page": 49
+              },
+              "id": "af-pl6_term1_s1-u3-l1-q02"
+            },
+            {
+              "question": "Who ensures that clean drinking water flows safely through pipes to homes and farms?",
+              "choices": [
+                "A baker",
+                "A tour guide",
+                "A water engineer",
+                "A photographer"
+              ],
+              "correctIndex": 2,
+              "explanation": "Water engineers design and maintain clean water systems and treatment plants. (مهندس المياه = water engineer.)",
+              "difficulty": "medium",
+              "skill": "Job Descriptions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 1: Essential Community Jobs",
+                "page": 52
+              },
+              "id": "af-pl6_term1_s1-u3-l1-q03"
+            },
+            {
+              "question": "A ______ directs cars and pedestrians at busy intersections to prevent accidents.",
+              "choices": [
+                "librarian",
+                "paramedic",
+                "traffic officer",
+                "sculptor"
+              ],
+              "correctIndex": 2,
+              "explanation": "Traffic officers keep roads orderly and safe for everyone. (ضابط المرور = traffic officer.)",
+              "difficulty": "medium",
+              "skill": "Road Safety Jobs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 1: Essential Community Jobs",
+                "page": 54
+              },
+              "id": "af-pl6_term1_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Unity Is Strength & Community Solutions",
+          "page": 56,
+          "summary": "Analyzing fables on unity ('The Bundle of Sticks' — wisdom, unite, strength, bundle) and solving local issues.",
+          "questions": [
+            {
+              "question": "In the classic fable of the wise father and his sons, a single stick broke easily, but a tied ______ of sticks could not be broken. What was the lesson?",
+              "choices": [
+                "Sticks should never be collected",
+                "When people unite, they gain great strength",
+                "Working alone is always stronger",
+                "Wisdom is useless"
+              ],
+              "correctIndex": 1,
+              "explanation": "The moral 'Unity is strength' teaches that cooperation makes a family or community strong. (في الاتحاد قوة.)",
+              "difficulty": "easy",
+              "skill": "Fable Moral",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 2: Unity Is Strength & Community Solutions",
+                "page": 58
+              },
+              "id": "af-pl6_term1_s1-u3-l2-q01"
+            },
+            {
+              "question": "Making smart, thoughtful choices based on knowledge and experience shows ______.",
+              "choices": [
+                "litter",
+                "weeds",
+                "wisdom",
+                "traffic"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Wisdom' is deep good judgment and understanding. (الحكمة = wisdom.)",
+              "difficulty": "medium",
+              "skill": "Abstract Nouns",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 2: Unity Is Strength & Community Solutions",
+                "page": 60
+              },
+              "id": "af-pl6_term1_s1-u3-l2-q02"
+            },
+            {
+              "question": "How many syllables are in the word 'com-mu-ni-ty'?",
+              "choices": [
+                "3 syllables",
+                "4 syllables",
+                "5 syllables",
+                "2 syllables"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Com-mu-ni-ty' has 4 syllables. (كلمة community بها 4 مقاطع صوتية.)",
+              "difficulty": "hard",
+              "skill": "Syllable Counting",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 2: Unity Is Strength & Community Solutions",
+                "page": 62
+              },
+              "id": "af-pl6_term1_s1-u3-l2-q03"
+            },
+            {
+              "question": "Which proposal is the BEST solution to reduce litter around a school?",
+              "choices": [
+                "Close the school playground forever",
+                "Hide trash under desks",
+                "Ignore the trash until wind blows it away",
+                "Place clearly labeled recycling bins and organize weekly student clean-up teams"
+              ],
+              "correctIndex": 3,
+              "explanation": "Combining accessible bins with student teamwork solves community litter sustainably. (وضع صناديق التدوير وفرق النظافة حل عملي ومستدام.)",
+              "difficulty": "hard",
+              "skill": "Problem Solving",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: Community Helpers and Teamwork (Unit 3)",
+                "lesson": "Lesson 2: Unity Is Strength & Community Solutions",
+                "page": 64
+              },
+              "id": "af-pl6_term1_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+      "lessons": [
+        {
+          "title": "Unit 4–5: Resources and Industries in Egypt",
+          "page": 72,
+          "summary": "Discussing Egypt's natural and human resources, agriculture, solar parks, and sustainable jobs.",
+          "questions": [
+            {
+              "question": "Why is Benban Solar Park in Aswan an important resource project for Egypt?",
+              "choices": [
+                "It removes water from the Nile",
+                "It harnesses Egypt's abundant sunshine to produce clean renewable electricity",
+                "It grows hibiscus flowers",
+                "It burns coal to make smoke"
+              ],
+              "correctIndex": 1,
+              "explanation": "Benban Solar Park uses solar energy to generate clean electricity sustainably. (محطة بنبان للطاقة الشمسية بأسوان تنتج كهرباء نظيفة.)",
+              "difficulty": "medium",
+              "skill": "Egyptian Resources",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 4–5: Resources and Industries in Egypt",
+                "page": 76
+              },
+              "id": "af-pl6_term1_s1-u4-l1-q01"
+            },
+            {
+              "question": "Choose the correct modal verb for strong environmental responsibility: 'Everyone ______ protect our natural resources for future generations.'",
+              "choices": [
+                "mustn't",
+                "didn't",
+                "wasn't",
+                "must"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Must' expresses strong obligation and civic duty. (يجب على الجميع حماية الموارد الطبيعية.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Modals of Obligation",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 4–5: Resources and Industries in Egypt",
+                "page": 80
+              },
+              "id": "af-pl6_term1_s1-u4-l1-q02"
+            },
+            {
+              "question": "Which sentence correctly describes a CAUSE and EFFECT relationship?",
+              "choices": [
+                "Because chairs are wooden, fish fly.",
+                "Therefore we have books, water is green.",
+                "Although air pollution decreases, sun is yellow.",
+                "Because we use renewable energy, air pollution decreases."
+              ],
+              "correctIndex": 3,
+              "explanation": "'Because + cause, effect' clearly links renewable energy to reduced pollution. (الربط بين السبب والنتيجة بـ Because.)",
+              "difficulty": "hard",
+              "skill": "Reading Skill — Cause & Effect",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 4–5: Resources and Industries in Egypt",
+                "page": 84
+              },
+              "id": "af-pl6_term1_s1-u4-l1-q03"
+            },
+            {
+              "question": "Which job directly helps farmers protect crops and use soil resources wisely?",
+              "choices": [
+                "A watchmaker",
+                "A pilot",
+                "A pianist",
+                "An agricultural engineer"
+              ],
+              "correctIndex": 3,
+              "explanation": "Agricultural engineers apply science to improve farming and resource efficiency. (المهندس الزراعي يساعد على تطوير الزراعة.)",
+              "difficulty": "medium",
+              "skill": "Careers in Egypt",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 4–5: Resources and Industries in Egypt",
+                "page": 88
+              },
+              "id": "af-pl6_term1_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6: Water Savers & Environmental Responsibility",
+          "page": 96,
+          "summary": "Advocating water conservation, reading persuasive texts, and writing action tips.",
+          "questions": [
+            {
+              "question": "What does the title 'Water Savers' encourage Egyptian students to become?",
+              "choices": [
+                "Collectors of salty sand",
+                "People who leave hoses running",
+                "Active protectors who avoid wasting water at home and school",
+                "Swimmers who waste tap water"
+              ],
+              "correctIndex": 2,
+              "explanation": "Water Savers adopt smart daily habits to conserve Egypt's freshwater. (حماة المياه يحافظون على كل قطرة ماء.)",
+              "difficulty": "easy",
+              "skill": "Main Idea & Theme",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 6: Water Savers & Environmental Responsibility",
+                "page": 97
+              },
+              "id": "af-pl6_term1_s1-u4-l2-q01"
+            },
+            {
+              "question": "Which water-saving tip is MOST effective when watering a home garden?",
+              "choices": [
+                "Water plants early in the morning or evening so less water evaporates in the hot sun",
+                "Use boiling water on leaves",
+                "Water plants at noon during peak heat",
+                "Flood the garden until water runs down the street"
+              ],
+              "correctIndex": 0,
+              "explanation": "Watering in cooler morning/evening hours minimizes evaporation loss. (الري صباحاً أو مساءً يقلل التبخر ويوفر الماء.)",
+              "difficulty": "medium",
+              "skill": "Practical Conservation",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 6: Water Savers & Environmental Responsibility",
+                "page": 101
+              },
+              "id": "af-pl6_term1_s1-u4-l2-q02"
+            },
+            {
+              "question": "Complete the persuasive imperative: '______ a leaking pipe right away to save hundreds of liters of water!'",
+              "choices": [
+                "Fixing",
+                "Fixed",
+                "Fix",
+                "Fixes"
+              ],
+              "correctIndex": 2,
+              "explanation": "Imperative sentences start with the base verb ('Fix'). (جملة الأمر تبدأ بالفعل في المصدر.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Persuasive Imperatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 6: Water Savers & Environmental Responsibility",
+                "page": 105
+              },
+              "id": "af-pl6_term1_s1-u4-l2-q03"
+            },
+            {
+              "question": "Which sentence best states the MAIN THEME of Unit 6?",
+              "choices": [
+                "Every small daily action to save water adds up to protect Egypt's future.",
+                "Plants do not need water to grow.",
+                "Water is unlimited so we never need to worry.",
+                "Only engineers can save water."
+              ],
+              "correctIndex": 0,
+              "explanation": "Individual responsibility multiplied across communities safeguards Egypt's water resources. (كل تصرف بسيط لتوفير الماء يحمي مستقبل مصر.)",
+              "difficulty": "hard",
+              "skill": "Identifying Theme",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Resources Around Us and Water Savers (Units 4–6)",
+                "lesson": "Unit 6: Water Savers & Environmental Responsibility",
+                "page": 110
+              },
+              "id": "af-pl6_term1_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

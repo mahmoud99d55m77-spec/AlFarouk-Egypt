@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 6 — السادس الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+    "bookFilename": "Math-الرياضيات-بالإنجليزية.pdf",
+    "bookPages": 122,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+      "lessons": [
+        {
+          "title": "Unit 1: Divisibility, Prime Factorization, GCF Expressions & LCM",
+          "page": 10,
+          "summary": "Using divisibility rules, writing sums with GCF and the distributive property, and finding LCM.",
+          "questions": [
+            {
+              "question": "Using the Greatest Common Factor (GCF), rewrite 24 + 36 in the form GCF × (a + b):",
+              "choices": [
+                "2(12 + 18)",
+                "6(4 + 6)",
+                "12(2 + 3)",
+                "4(6 + 9)"
+              ],
+              "correctIndex": 2,
+              "explanation": "GCF(24, 36) = 12, and 24 + 36 = 12 × 2 + 12 × 3 = 12(2 + 3). (ع.م.أ = 12، فنكتب 12(2 + 3).)",
+              "difficulty": "medium",
+              "skill": "Distributive Property with GCF",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 1: Divisibility, Prime Factorization, GCF Expressions & LCM",
+                "page": 16
+              },
+              "id": "af-pl6_term1_s2-u1-l1-q01"
+            },
+            {
+              "question": "Which number is divisible by BOTH 3 and 5?",
+              "choices": [
+                "140",
+                "135",
+                "125",
+                "132"
+              ],
+              "correctIndex": 1,
+              "explanation": "135 ends in 5 (divisible by 5) and digit sum 1 + 3 + 5 = 9 (divisible by 3). (135 يقبل القسمة على 3 و5 معاً.)",
+              "difficulty": "easy",
+              "skill": "Divisibility Rules",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 1: Divisibility, Prime Factorization, GCF Expressions & LCM",
+                "page": 11
+              },
+              "id": "af-pl6_term1_s2-u1-l1-q02"
+            },
+            {
+              "question": "A food bank has 18 cans of beans and 30 boxes of pasta to make the GREATEST number of identical donation boxes with nothing left over. How many boxes can they make?",
+              "choices": [
+                "12 boxes",
+                "6 boxes",
+                "3 boxes",
+                "9 boxes"
+              ],
+              "correctIndex": 1,
+              "explanation": "GCF(18, 30) = 6 identical donation boxes (each with 3 cans and 5 boxes of pasta). (ع.م.أ للعددين 18 و30 هو 6 صناديق.)",
+              "difficulty": "medium",
+              "skill": "GCF Application",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 1: Divisibility, Prime Factorization, GCF Expressions & LCM",
+                "page": 18
+              },
+              "id": "af-pl6_term1_s2-u1-l1-q03"
+            },
+            {
+              "question": "Find the Least Common Multiple (LCM) of 8 and 14:",
+              "choices": [
+                "56",
+                "112",
+                "42",
+                "28"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 = 2³, 14 = 2 × 7 → LCM = 2³ × 7 = 8 × 7 = 56. (م.م.أ للعددين 8 و14 هو 56.)",
+              "difficulty": "hard",
+              "skill": "Least Common Multiple",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 1: Divisibility, Prime Factorization, GCF Expressions & LCM",
+                "page": 21
+              },
+              "id": "af-pl6_term1_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2: Rational Numbers, Ordering, and Absolute Value",
+          "page": 26,
+          "summary": "Locating integers and rational numbers on number lines, opposites, ordering, and absolute value |x|.",
+          "questions": [
+            {
+              "question": "Which integer represents a submarine diving 45 meters BELOW sea level?",
+              "choices": [
+                "+45",
+                "-45",
+                "0",
+                "|45|"
+              ],
+              "correctIndex": 1,
+              "explanation": "Depth below sea level is represented by a negative integer: -45. (تحت مستوى سطح البحر يُمثَّل بعدد سالب: -45.)",
+              "difficulty": "easy",
+              "skill": "Integers in Real Life",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 2: Rational Numbers, Ordering, and Absolute Value",
+                "page": 27
+              },
+              "id": "af-pl6_term1_s2-u1-l2-q01"
+            },
+            {
+              "question": "Which comparison of negative rational numbers is TRUE?",
+              "choices": [
+                "-1.2 > 0",
+                "-2.5 < -4.1",
+                "-6 < -2",
+                "-8 > -3"
+              ],
+              "correctIndex": 2,
+              "explanation": "On a horizontal number line, -6 lies to the left of -2, so -6 < -2. (-6 أصغر من -2 لأنه على يساره على خط الأعداد.)",
+              "difficulty": "medium",
+              "skill": "Comparing Rational Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 2: Rational Numbers, Ordering, and Absolute Value",
+                "page": 35
+              },
+              "id": "af-pl6_term1_s2-u1-l2-q02"
+            },
+            {
+              "question": "Evaluate: |-9| + |4| =",
+              "choices": [
+                "5",
+                "-5",
+                "13",
+                "-13"
+              ],
+              "correctIndex": 2,
+              "explanation": "Absolute value is distance from zero (always non-negative): |-9| = 9 and |4| = 4; 9 + 4 = 13. (القيمة المطلقة دائماً موجبة: 9 + 4 = 13.)",
+              "difficulty": "easy",
+              "skill": "Absolute Value",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 2: Rational Numbers, Ordering, and Absolute Value",
+                "page": 41
+              },
+              "id": "af-pl6_term1_s2-u1-l2-q03"
+            },
+            {
+              "question": "Which set of rational numbers is ordered from LEAST to GREATEST?",
+              "choices": [
+                "0, -1.5, -2, 0.75",
+                "-2, -1.5, 0, 0.75",
+                "-1.5, -2, 0, 0.75",
+                "0.75, 0, -1.5, -2"
+              ],
+              "correctIndex": 1,
+              "explanation": "From left to right on the number line: -2 < -1.5 < 0 < 0.75. (الترتيب التصاعدي: -2، -1.5، 0، 0.75.)",
+              "difficulty": "hard",
+              "skill": "Ordering Rational Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 1: Divisibility, GCF, LCM, and Rational Numbers (Units 1–2)",
+                "lesson": "Unit 2: Rational Numbers, Ordering, and Absolute Value",
+                "page": 38
+              },
+              "id": "af-pl6_term1_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+      "lessons": [
+        {
+          "title": "Unit 3: Exponents and Algebraic Expressions",
+          "page": 48,
+          "summary": "Evaluating powers/exponents, translating verbal phrases into algebraic expressions, and evaluating.",
+          "questions": [
+            {
+              "question": "Evaluate the expression with an exponent: 2³ + 5 × 4 =",
+              "choices": [
+                "28",
+                "26",
+                "52",
+                "32"
+              ],
+              "correctIndex": 0,
+              "explanation": "Exponent first: 2³ = 8; multiply: 5 × 4 = 20; add: 8 + 20 = 28. (الأس أولاً: 8 + 20 = 28.)",
+              "difficulty": "easy",
+              "skill": "Exponents & Order of Operations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 3: Exponents and Algebraic Expressions",
+                "page": 51
+              },
+              "id": "af-pl6_term1_s2-u2-l1-q01"
+            },
+            {
+              "question": "Translate '5 less than twice a number n' into an algebraic expression:",
+              "choices": [
+                "2n - 5",
+                "2(n - 5)",
+                "5 - 2n",
+                "n² - 5"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Twice a number n' is 2n; '5 less than 2n' subtracts 5 from 2n → 2n - 5. (أقل من ضعف العدد بـ 5 تعني 2n - 5.)",
+              "difficulty": "medium",
+              "skill": "Writing Algebraic Expressions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 3: Exponents and Algebraic Expressions",
+                "page": 56
+              },
+              "id": "af-pl6_term1_s2-u2-l1-q02"
+            },
+            {
+              "question": "Evaluate the algebraic expression 3x² - 4 when x = 3:",
+              "choices": [
+                "77",
+                "23",
+                "5",
+                "14"
+              ],
+              "correctIndex": 1,
+              "explanation": "Substitute x = 3: 3(3²) - 4 = 3(9) - 4 = 27 - 4 = 23. (بالتعويض x=3: 3×9 - 4 = 23.)",
+              "difficulty": "hard",
+              "skill": "Evaluating Algebraic Expressions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 3: Exponents and Algebraic Expressions",
+                "page": 60
+              },
+              "id": "af-pl6_term1_s2-u2-l1-q03"
+            },
+            {
+              "question": "In the algebraic expression 7y + 4, what are the COEFFICIENT and the CONSTANT?",
+              "choices": [
+                "Coefficient = 11, Constant = 0",
+                "Coefficient = 7, Constant = 4",
+                "Coefficient = 4, Constant = 7",
+                "Coefficient = y, Constant = 7"
+              ],
+              "correctIndex": 1,
+              "explanation": "7 multiplies the variable y (coefficient), and 4 stands alone without a variable (constant). (المعامل 7 والثابت 4.)",
+              "difficulty": "easy",
+              "skill": "Parts of an Expression",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 3: Exponents and Algebraic Expressions",
+                "page": 54
+              },
+              "id": "af-pl6_term1_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4: Solving Equations and Inequalities",
+          "page": 68,
+          "summary": "Solving 1-step algebraic equations and representing/solving inequalities on a number line.",
+          "questions": [
+            {
+              "question": "Solve the equation: 4x = 36.",
+              "choices": [
+                "x = 32",
+                "x = 9",
+                "x = 40",
+                "x = 8"
+              ],
+              "correctIndex": 1,
+              "explanation": "Divide both sides by 4: x = 36 ÷ 4 = 9. (بقسمة الطرفين على 4: x = 9.)",
+              "difficulty": "easy",
+              "skill": "Solving 1-Step Equations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 4: Solving Equations and Inequalities",
+                "page": 70
+              },
+              "id": "af-pl6_term1_s2-u2-l2-q01"
+            },
+            {
+              "question": "Solve the equation: y + 12.5 = 20.",
+              "choices": [
+                "y = 7.5",
+                "y = 32.5",
+                "y = 8.5",
+                "y = 6.5"
+              ],
+              "correctIndex": 0,
+              "explanation": "Subtract 12.5 from both sides: y = 20 - 12.5 = 7.5. (y = 20 - 12.5 = 7.5.)",
+              "difficulty": "easy",
+              "skill": "Solving Addition Equations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 4: Solving Equations and Inequalities",
+                "page": 72
+              },
+              "id": "af-pl6_term1_s2-u2-l2-q02"
+            },
+            {
+              "question": "A sign at an amusement ride says: 'Riders must be AT LEAST 120 cm tall.' Which inequality represents valid heights h?",
+              "choices": [
+                "h < 120",
+                "h ≤ 120",
+                "h ≥ 120",
+                "h > 120"
+              ],
+              "correctIndex": 2,
+              "explanation": "'At least 120' means 120 or greater: h ≥ 120. (على الأقل 120 تعني أكبر من أو يساوي ≥.)",
+              "difficulty": "medium",
+              "skill": "Writing Inequalities",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 4: Solving Equations and Inequalities",
+                "page": 76
+              },
+              "id": "af-pl6_term1_s2-u2-l2-q03"
+            },
+            {
+              "question": "Which value of m is a solution to the inequality m < -3?",
+              "choices": [
+                "0",
+                "-1",
+                "-5",
+                "-3"
+              ],
+              "correctIndex": 2,
+              "explanation": "Only -5 is strictly less than -3 (to the left of -3 on the number line). (-5 أصغر من -3.)",
+              "difficulty": "hard",
+              "skill": "Solutions of Inequalities",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 2: Algebraic Expressions, Equations, and Inequalities (Units 3–4)",
+                "lesson": "Unit 4: Solving Equations and Inequalities",
+                "page": 80
+              },
+              "id": "af-pl6_term1_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Dependent and Independent Variables (Unit 5)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Identifying Dependent and Independent Variables",
+          "page": 86,
+          "summary": "Distinguishing cause (independent variable x) and effect (dependent variable y) in real-world relationships.",
+          "questions": [
+            {
+              "question": "In the equation C = 15n, where C is the total cost (in LE) and n is the number of tickets bought, which variable is the DEPENDENT variable?",
+              "choices": [
+                "Neither",
+                "15 (ticket price)",
+                "C (total cost)",
+                "n (number of tickets)"
+              ],
+              "correctIndex": 2,
+              "explanation": "Total cost C depends on how many tickets n you buy, so C is dependent and n is independent. (التكلفة الكلية C متغير تابع يعتمد على عدد التذاكر n.)",
+              "difficulty": "easy",
+              "skill": "Dependent vs. Independent Variables",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 1: Identifying Dependent and Independent Variables",
+                "page": 87
+              },
+              "id": "af-pl6_term1_s2-u3-l1-q01"
+            },
+            {
+              "question": "A car travels at a steady speed of 60 km per hour. Write an equation relating distance d (dependent) and time t hours (independent):",
+              "choices": [
+                "d = 60t",
+                "d = 60 - t",
+                "d = 60 + t",
+                "t = 60d"
+              ],
+              "correctIndex": 0,
+              "explanation": "Distance equals speed times time: d = 60t. (المسافة = السرعة × الزمن: d = 60t.)",
+              "difficulty": "medium",
+              "skill": "Writing Two-Variable Equations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 1: Identifying Dependent and Independent Variables",
+                "page": 90
+              },
+              "id": "af-pl6_term1_s2-u3-l1-q02"
+            },
+            {
+              "question": "If y = 2x + 3, what is the value of y when the independent variable x = 6?",
+              "choices": [
+                "18",
+                "12",
+                "15",
+                "11"
+              ],
+              "correctIndex": 2,
+              "explanation": "Substitute x = 6: y = 2(6) + 3 = 12 + 3 = 15. (y = 2×6 + 3 = 15.)",
+              "difficulty": "easy",
+              "skill": "Evaluating Two-Variable Equations",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 1: Identifying Dependent and Independent Variables",
+                "page": 92
+              },
+              "id": "af-pl6_term1_s2-u3-l1-q03"
+            },
+            {
+              "question": "When graphing a relationship between independent variable x and dependent variable y, on which axis is the INDEPENDENT variable plotted?",
+              "choices": [
+                "Either axis randomly",
+                "The vertical y-axis",
+                "Outside the grid",
+                "The horizontal x-axis"
+              ],
+              "correctIndex": 3,
+              "explanation": "By mathematical convention, the independent variable x is plotted on the horizontal x-axis and dependent y on the vertical y-axis. (المتغير المستقل على المحور الأفقي x.)",
+              "difficulty": "medium",
+              "skill": "Graphing Variables",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 1: Identifying Dependent and Independent Variables",
+                "page": 94
+              },
+              "id": "af-pl6_term1_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Tables, Graphs, and Applications of Variables",
+          "page": 95,
+          "summary": "Representing two-variable linear relationships using tables, equations, and graphs.",
+          "questions": [
+            {
+              "question": "A table shows (x=1, y=5), (x=2, y=8), (x=3, y=11), (x=4, y=14). Which equation matches this table?",
+              "choices": [
+                "y = 5x",
+                "y = x + 4",
+                "y = 3x + 2",
+                "y = 2x + 3"
+              ],
+              "correctIndex": 2,
+              "explanation": "Check: 3(1)+2=5, 3(2)+2=8, 3(3)+2=11, 3(4)+2=14 → y = 3x + 2. (المعادلة المطابقة للجدول هي y = 3x + 2.)",
+              "difficulty": "hard",
+              "skill": "Equation from Table",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 2: Tables, Graphs, and Applications of Variables",
+                "page": 96
+              },
+              "id": "af-pl6_term1_s2-u3-l2-q01"
+            },
+            {
+              "question": "A streaming membership costs 40 LE registration fee plus 10 LE per month (m). What is the total cost (T) after 5 months?",
+              "choices": [
+                "210 LE",
+                "250 LE",
+                "50 LE",
+                "90 LE"
+              ],
+              "correctIndex": 3,
+              "explanation": "T = 10m + 40 = 10(5) + 40 = 50 + 40 = 90 LE. (10 × 5 + 40 = 90 جنيهاً.)",
+              "difficulty": "medium",
+              "skill": "Linear Equation Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 2: Tables, Graphs, and Applications of Variables",
+                "page": 97
+              },
+              "id": "af-pl6_term1_s2-u3-l2-q02"
+            },
+            {
+              "question": "Which ordered pair (x, y) lies on the graph of the equation y = 4x - 1?",
+              "choices": [
+                "(5, 21)",
+                "(2, 9)",
+                "(3, 11)",
+                "(4, 17)"
+              ],
+              "correctIndex": 2,
+              "explanation": "Test (3, 11): 4(3) - 1 = 12 - 1 = 11 ✓. (النقطة (3, 11) تحقق المعادلة.)",
+              "difficulty": "hard",
+              "skill": "Verifying Ordered Pairs",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 2: Tables, Graphs, and Applications of Variables",
+                "page": 98
+              },
+              "id": "af-pl6_term1_s2-u3-l2-q03"
+            },
+            {
+              "question": "In an experiment measuring how plant height changes over days of growth, which is the INDEPENDENT variable?",
+              "choices": [
+                "Color of the pot",
+                "Number of leaves",
+                "Number of days (time)",
+                "Plant height in cm"
+              ],
+              "correctIndex": 2,
+              "explanation": "Time (days) progresses independently and plant height depends on it. (الزمن بالأيام هو المتغير المستقل.)",
+              "difficulty": "easy",
+              "skill": "Real-World Variable Roles",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 3: Dependent and Independent Variables (Unit 5)",
+                "lesson": "Lesson 2: Tables, Graphs, and Applications of Variables",
+                "page": 95
+              },
+              "id": "af-pl6_term1_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+      "lessons": [
+        {
+          "title": "Unit 6: Statistical Questions, Histograms & Box Plots",
+          "page": 100,
+          "summary": "Distinguishing statistical questions, reading histograms, and finding the 5-number summary of a box plot.",
+          "questions": [
+            {
+              "question": "Which of the following is a STATISTICAL question (expecting varied data)?",
+              "choices": [
+                "How old is your math teacher?",
+                "What is 7 × 8?",
+                "How many hours did each Primary 6 student sleep last night?",
+                "What is the capital of Egypt?"
+              ],
+              "correctIndex": 2,
+              "explanation": "A statistical question anticipates variability across multiple respondents. (السؤال الإحصائي ينتج إجابات متنوعة من مجموعة أشخاص.)",
+              "difficulty": "easy",
+              "skill": "Statistical Questions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 6: Statistical Questions, Histograms & Box Plots",
+                "page": 101
+              },
+              "id": "af-pl6_term1_s2-u4-l1-q01"
+            },
+            {
+              "question": "In a box plot (box-and-whisker plot), what are the FIVE values of the 5-number summary?",
+              "choices": [
+                "Minimum, Lower Quartile (Q1), Median, Upper Quartile (Q3), Maximum",
+                "Only Minimum and Maximum",
+                "Mean, Mode, Range, Sum, Count",
+                "Length, Width, Height, Area, Volume"
+              ],
+              "correctIndex": 0,
+              "explanation": "A box plot displays Min, Q1, Median (Q2), Q3, and Max. (ملخص الأعداد الخمسة لمخطط الصندوق.)",
+              "difficulty": "medium",
+              "skill": "Box Plot Summary",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 6: Statistical Questions, Histograms & Box Plots",
+                "page": 107
+              },
+              "id": "af-pl6_term1_s2-u4-l1-q02"
+            },
+            {
+              "question": "How does a HISTOGRAM differ from a regular bar graph?",
+              "choices": [
+                "A histogram groups numerical data into continuous equal intervals with touching bars",
+                "A histogram has no numbers",
+                "A histogram always has wide gaps between every bar",
+                "A histogram only uses letters"
+              ],
+              "correctIndex": 0,
+              "explanation": "Histograms display frequencies of continuous numerical intervals with adjacent bars. (المدرج التكراري يعرض فترات عددية متصلة بأعمدة متلاصقة.)",
+              "difficulty": "medium",
+              "skill": "Histograms vs. Bar Graphs",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 6: Statistical Questions, Histograms & Box Plots",
+                "page": 104
+              },
+              "id": "af-pl6_term1_s2-u4-l1-q03"
+            },
+            {
+              "question": "For the ordered data set {4, 6, 8, 10, 12, 16, 20}, what is the MEDIAN?",
+              "choices": [
+                "10",
+                "12",
+                "11",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "With 7 ordered values, the middle (4th) value is 10. (الوسيط هو القيمة الوسطى = 10.)",
+              "difficulty": "easy",
+              "skill": "Finding Median",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 6: Statistical Questions, Histograms & Box Plots",
+                "page": 108
+              },
+              "id": "af-pl6_term1_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7: Mean, Median, Mode, Range, and Outliers",
+          "page": 111,
+          "summary": "Calculating mean (average), median, mode, range, and analyzing how outliers affect the mean.",
+          "questions": [
+            {
+              "question": "Find the MEAN (average) of the test scores: 14, 16, 18, 20, 22.",
+              "choices": [
+                "17",
+                "19",
+                "16",
+                "18"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sum = 14+16+18+20+22 = 90; Mean = 90 ÷ 5 = 18. (الوسط الحسابي = 90 ÷ 5 = 18.)",
+              "difficulty": "easy",
+              "skill": "Calculating Mean",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 7: Mean, Median, Mode, Range, and Outliers",
+                "page": 112
+              },
+              "id": "af-pl6_term1_s2-u4-l2-q01"
+            },
+            {
+              "question": "Find the MODE and RANGE of the data set: 5, 8, 12, 8, 15, 8, 19.",
+              "choices": [
+                "Mode = 8, Range = 14",
+                "Mode = 12, Range = 19",
+                "Mode = 8, Range = 19",
+                "Mode = 15, Range = 14"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 occurs most often (Mode = 8); Range = Max - Min = 19 - 5 = 14. (المنوال = 8 والمدى = 19 - 5 = 14.)",
+              "difficulty": "medium",
+              "skill": "Mode and Range",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 7: Mean, Median, Mode, Range, and Outliers",
+                "page": 115
+              },
+              "id": "af-pl6_term1_s2-u4-l2-q02"
+            },
+            {
+              "question": "A data set is {10, 11, 12, 13, 54}. How does the extreme OUTLIER (54) affect the MEAN compared to the MEDIAN?",
+              "choices": [
+                "The outlier pulls the mean lower",
+                "The median becomes 54",
+                "The outlier changes neither the mean nor the median",
+                "The outlier pulls the mean much HIGHER than the median"
+              ],
+              "correctIndex": 3,
+              "explanation": "Median = 12, whereas Mean = 100 ÷ 5 = 20; a high outlier inflates the mean significantly. (القيمة المتطرفة الكبيرة ترفع الوسط الحسابي بشكل ملحوظ.)",
+              "difficulty": "hard",
+              "skill": "Effect of Outliers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 7: Mean, Median, Mode, Range, and Outliers",
+                "page": 118
+              },
+              "id": "af-pl6_term1_s2-u4-l2-q03"
+            },
+            {
+              "question": "The mean of 4 numbers is 15. Three of the numbers are 12, 14, and 18. What is the FOURTH number?",
+              "choices": [
+                "17",
+                "15",
+                "16",
+                "14"
+              ],
+              "correctIndex": 2,
+              "explanation": "Total sum must be 4 × 15 = 60; 12 + 14 + 18 = 44; fourth number = 60 - 44 = 16. (المجموع 60، إذن العدد الرابع 60 - 44 = 16.)",
+              "difficulty": "hard",
+              "skill": "Reverse Mean Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-الرياضيات-بالإنجليزية.pdf)",
+                "unit": "Unit 4: Data Displays and Measures of Center & Spread (Units 6–7)",
+                "lesson": "Unit 7: Mean, Median, Mode, Range, and Outliers",
+                "page": 119
+              },
+              "id": "af-pl6_term1_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

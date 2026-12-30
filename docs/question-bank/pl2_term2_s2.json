@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 2 — الثاني الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+    "bookFilename": "Math-Primary2-Term2.pdf",
+    "bookPages": 136,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+      "lessons": [
+        {
+          "title": "Lessons 61–65: Identifying and Composing Egyptian Banknotes",
+          "page": 7,
+          "summary": "Recognizing Egyptian Pound (LE) banknotes (1, 5, 10, 20, 50, 100, 200 LE) and making amounts.",
+          "questions": [
+            {
+              "question": "Which combination of Egyptian banknotes equals 50 LE?",
+              "choices": [
+                "Two 10 LE notes and one 5 LE note",
+                "One 20 LE note and one 20 LE note",
+                "Two 20 LE notes and one 10 LE note",
+                "Five 5 LE notes"
+              ],
+              "correctIndex": 2,
+              "explanation": "20 + 20 + 10 = 50 LE. (ورقتان فئة 20 وورقة فئة 10 = 50 جنيهاً.)",
+              "difficulty": "easy",
+              "skill": "Composing Money Amounts",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 61–65: Identifying and Composing Egyptian Banknotes",
+                "page": 9
+              },
+              "id": "af-pl2_term2_s2-u1-l1-q01"
+            },
+            {
+              "question": "Hana has one 100 LE note, one 50 LE note, and two 10 LE notes. How much money does she have?",
+              "choices": [
+                "180 LE",
+                "152 LE",
+                "170 LE",
+                "160 LE"
+              ],
+              "correctIndex": 2,
+              "explanation": "100 + 50 + 10 + 10 = 170 LE. (100 + 50 + 20 = 170 جنيهاً.)",
+              "difficulty": "medium",
+              "skill": "Counting Banknotes",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 61–65: Identifying and Composing Egyptian Banknotes",
+                "page": 12
+              },
+              "id": "af-pl2_term2_s2-u1-l1-q02"
+            },
+            {
+              "question": "How many 20 LE banknotes make 100 LE?",
+              "choices": [
+                "10 banknotes",
+                "4 banknotes",
+                "6 banknotes",
+                "5 banknotes"
+              ],
+              "correctIndex": 3,
+              "explanation": "20 + 20 + 20 + 20 + 20 = 100 LE (5 notes). (5 أوراق فئة 20 جنيه تساوي 100 جنيه.)",
+              "difficulty": "easy",
+              "skill": "Equivalent Money Values",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 61–65: Identifying and Composing Egyptian Banknotes",
+                "page": 14
+              },
+              "id": "af-pl2_term2_s2-u1-l1-q03"
+            },
+            {
+              "question": "Omar wants to buy a toy that costs 85 LE. He pays with a 100 LE banknote. How much change should he get?",
+              "choices": [
+                "10 LE",
+                "20 LE",
+                "25 LE",
+                "15 LE"
+              ],
+              "correctIndex": 3,
+              "explanation": "100 - 85 = 15 LE change. (الباقي 100 - 85 = 15 جنيهاً.)",
+              "difficulty": "hard",
+              "skill": "Making Change",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 61–65: Identifying and Composing Egyptian Banknotes",
+                "page": 19
+              },
+              "id": "af-pl2_term2_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 66–70: Adding and Subtracting Money in Real Life",
+          "page": 16,
+          "summary": "Solving shopping word problems and budgeting with Egyptian pounds.",
+          "questions": [
+            {
+              "question": "A storybook costs 45 LE and a box of crayons costs 35 LE. What is the total cost?",
+              "choices": [
+                "80 LE",
+                "70 LE",
+                "85 LE",
+                "75 LE"
+              ],
+              "correctIndex": 0,
+              "explanation": "45 + 35 = 80 LE. (45 + 35 = 80 جنيهاً.)",
+              "difficulty": "easy",
+              "skill": "Adding Money",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 66–70: Adding and Subtracting Money in Real Life",
+                "page": 17
+              },
+              "id": "af-pl2_term2_s2-u1-l2-q01"
+            },
+            {
+              "question": "Salma has 200 LE. She buys a backpack for 130 LE and a notebook for 25 LE. How much money does she have left?",
+              "choices": [
+                "55 LE",
+                "45 LE",
+                "65 LE",
+                "70 LE"
+              ],
+              "correctIndex": 1,
+              "explanation": "Total spent: 130 + 25 = 155 LE. Remaining: 200 - 155 = 45 LE. (200 - 155 = 45 جنيهاً.)",
+              "difficulty": "hard",
+              "skill": "Two-Step Money Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 66–70: Adding and Subtracting Money in Real Life",
+                "page": 21
+              },
+              "id": "af-pl2_term2_s2-u1-l2-q02"
+            },
+            {
+              "question": "A juice bottle costs 15 LE. How much do 3 juice bottles cost?",
+              "choices": [
+                "30 LE",
+                "50 LE",
+                "35 LE",
+                "45 LE"
+              ],
+              "correctIndex": 3,
+              "explanation": "15 + 15 + 15 = 45 LE. (15 + 15 + 15 = 45 جنيهاً.)",
+              "difficulty": "medium",
+              "skill": "Repeated Addition with Money",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 66–70: Adding and Subtracting Money in Real Life",
+                "page": 18
+              },
+              "id": "af-pl2_term2_s2-u1-l2-q03"
+            },
+            {
+              "question": "Which banknote has the GREATEST value among Egypt's paper currency?",
+              "choices": [
+                "100 LE",
+                "50 LE",
+                "200 LE",
+                "20 LE"
+              ],
+              "correctIndex": 2,
+              "explanation": "The 200 LE banknote is the highest-value Egyptian banknote. (ورقة الـ 200 جنيه هي الأكبر قيمة.)",
+              "difficulty": "easy",
+              "skill": "Comparing Banknotes",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Egyptian Banknotes and Money (Lessons 61–70)",
+                "lesson": "Lessons 66–70: Adding and Subtracting Money in Real Life",
+                "page": 22
+              },
+              "id": "af-pl2_term2_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+      "lessons": [
+        {
+          "title": "Lessons 71–80: Even & Odd Numbers and Arrays",
+          "page": 24,
+          "summary": "Identifying even and odd numbers, number patterns, and describing arrays with repeated addition.",
+          "questions": [
+            {
+              "question": "Which of the following numbers is an EVEN number?",
+              "choices": [
+                "61",
+                "47",
+                "58",
+                "23"
+              ],
+              "correctIndex": 2,
+              "explanation": "Even numbers end in 0, 2, 4, 6, or 8; 58 ends in 8. (الأعداد الزوجية آحادها 0، 2، 4، 6، 8.)",
+              "difficulty": "easy",
+              "skill": "Even and Odd Numbers",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 71–80: Even & Odd Numbers and Arrays",
+                "page": 25
+              },
+              "id": "af-pl2_term2_s2-u2-l1-q01"
+            },
+            {
+              "question": "If you add an ODD number and an ODD number (like 5 + 7), what kind of number is the sum ALWAYS?",
+              "choices": [
+                "Sometimes odd",
+                "Always zero",
+                "Always even",
+                "Always odd"
+              ],
+              "correctIndex": 2,
+              "explanation": "Odd + Odd = Even (e.g., 5 + 7 = 12, 3 + 9 = 12). (فردي + فردي = زوجي دائماً.)",
+              "difficulty": "hard",
+              "skill": "Even/Odd Properties",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 71–80: Even & Odd Numbers and Arrays",
+                "page": 29
+              },
+              "id": "af-pl2_term2_s2-u2-l1-q02"
+            },
+            {
+              "question": "An array has 3 rows with 4 stars in each row. Which repeated addition equation matches this array?",
+              "choices": [
+                "4 + 4 + 4 + 4 = 16",
+                "4 + 4 + 4 = 12",
+                "3 + 4 = 7",
+                "3 + 3 + 3 = 9"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 rows of 4 stars means 4 + 4 + 4 = 12 stars. (3 صفوف في كل صف 4 نجوم = 12.)",
+              "difficulty": "medium",
+              "skill": "Arrays & Repeated Addition",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 71–80: Even & Odd Numbers and Arrays",
+                "page": 35
+              },
+              "id": "af-pl2_term2_s2-u2-l1-q03"
+            },
+            {
+              "question": "Find the next number in the skip-counting pattern: 15, 20, 25, 30, ___.",
+              "choices": [
+                "40",
+                "32",
+                "35",
+                "34"
+              ],
+              "correctIndex": 2,
+              "explanation": "The pattern rule is +5, so 30 + 5 = 35. (النمط +5، إذن العدد التالي 35.)",
+              "difficulty": "easy",
+              "skill": "Number Patterns",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 71–80: Even & Odd Numbers and Arrays",
+                "page": 32
+              },
+              "id": "af-pl2_term2_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 81–90: Rounding and 3-Digit Addition with Regrouping",
+          "page": 42,
+          "summary": "Rounding to the nearest ten and hundred, and adding 3-digit numbers with regrouping.",
+          "questions": [
+            {
+              "question": "Round 67 to the nearest TEN:",
+              "choices": [
+                "70",
+                "65",
+                "80",
+                "60"
+              ],
+              "correctIndex": 0,
+              "explanation": "The ones digit is 7 (≥ 5), so 67 rounds up to 70. (67 تُقرَّب لأقرب عشرة إلى 70.)",
+              "difficulty": "easy",
+              "skill": "Rounding to Nearest 10",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 81–90: Rounding and 3-Digit Addition with Regrouping",
+                "page": 44
+              },
+              "id": "af-pl2_term2_s2-u2-l2-q01"
+            },
+            {
+              "question": "Round 342 to the nearest HUNDRED:",
+              "choices": [
+                "340",
+                "300",
+                "400",
+                "350"
+              ],
+              "correctIndex": 1,
+              "explanation": "342 is closer to 300 than to 400 (tens digit is 4 < 5). (342 تُقرَّب لأقرب مائة إلى 300.)",
+              "difficulty": "medium",
+              "skill": "Rounding to Nearest 100",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 81–90: Rounding and 3-Digit Addition with Regrouping",
+                "page": 47
+              },
+              "id": "af-pl2_term2_s2-u2-l2-q02"
+            },
+            {
+              "question": "Add with regrouping: 268 + 157 =",
+              "choices": [
+                "415",
+                "425",
+                "435",
+                "325"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 + 7 = 15 (carry 1); 6 + 5 + 1 = 12 (carry 1); 2 + 1 + 1 = 4 → 425. (268 + 157 = 425.)",
+              "difficulty": "medium",
+              "skill": "3-Digit Addition",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 81–90: Rounding and 3-Digit Addition with Regrouping",
+                "page": 56
+              },
+              "id": "af-pl2_term2_s2-u2-l2-q03"
+            },
+            {
+              "question": "Estimate 489 + 214 by rounding each number to the nearest hundred first:",
+              "choices": [
+                "500",
+                "800",
+                "700",
+                "600"
+              ],
+              "correctIndex": 2,
+              "explanation": "489 rounds to 500 and 214 rounds to 200; 500 + 200 = 700. (التقدير: 500 + 200 = 700.)",
+              "difficulty": "hard",
+              "skill": "Front-End & Rounding Estimation",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 2: Even/Odd Numbers, Arrays, and Estimation (Lessons 71–90)",
+                "lesson": "Lessons 81–90: Rounding and 3-Digit Addition with Regrouping",
+                "page": 60
+              },
+              "id": "af-pl2_term2_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+      "lessons": [
+        {
+          "title": "Lessons 91–100: Fact Families and 3-Digit Subtraction",
+          "page": 66,
+          "summary": "Relating addition and subtraction via fact families and subtracting 3-digit numbers.",
+          "questions": [
+            {
+              "question": "Which subtraction fact belongs to the same fact family as 8 + 7 = 15?",
+              "choices": [
+                "15 - 7 = 8",
+                "15 + 7 = 22",
+                "8 - 7 = 1",
+                "15 - 6 = 9"
+              ],
+              "correctIndex": 0,
+              "explanation": "A fact family uses the exact same three numbers (7, 8, 15): 15 - 7 = 8. (عائلة الحقائق تستخدم نفس الأعداد الثلاثة.)",
+              "difficulty": "easy",
+              "skill": "Fact Families",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 91–100: Fact Families and 3-Digit Subtraction",
+                "page": 66
+              },
+              "id": "af-pl2_term2_s2-u3-l1-q01"
+            },
+            {
+              "question": "Subtract with regrouping: 452 - 178 =",
+              "choices": [
+                "374",
+                "274",
+                "264",
+                "284"
+              ],
+              "correctIndex": 1,
+              "explanation": "12 - 8 = 4; 14 - 7 = 7; 3 - 1 = 2 → 274. (452 - 178 = 274.)",
+              "difficulty": "medium",
+              "skill": "3-Digit Subtraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 91–100: Fact Families and 3-Digit Subtraction",
+                "page": 74
+              },
+              "id": "af-pl2_term2_s2-u3-l1-q02"
+            },
+            {
+              "question": "Check your answer: if 346 - 129 = 217, which addition equation verifies it?",
+              "choices": [
+                "217 - 129 = 88",
+                "346 + 217 = 563",
+                "217 + 129 = 346",
+                "346 + 129 = 475"
+              ],
+              "correctIndex": 2,
+              "explanation": "Adding the difference and the subtrahend recovers the minuend: 217 + 129 = 346. (نتحقق بالجمع: 217 + 129 = 346.)",
+              "difficulty": "hard",
+              "skill": "Checking Subtraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 91–100: Fact Families and 3-Digit Subtraction",
+                "page": 78
+              },
+              "id": "af-pl2_term2_s2-u3-l1-q03"
+            },
+            {
+              "question": "A school printed 500 flyers and handed out 265 flyers. How many flyers are left?",
+              "choices": [
+                "245",
+                "225",
+                "235",
+                "335"
+              ],
+              "correctIndex": 2,
+              "explanation": "500 - 265 = 235 flyers left. (500 - 265 = 235 نشرة.)",
+              "difficulty": "medium",
+              "skill": "Subtraction Story Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 91–100: Fact Families and 3-Digit Subtraction",
+                "page": 82
+              },
+              "id": "af-pl2_term2_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 101–110: Understanding Fractions (Halves, Thirds, Fourths)",
+          "page": 86,
+          "summary": "Partitioning shapes and sets into equal parts and naming fractions.",
+          "questions": [
+            {
+              "question": "A pizza is cut into 4 EQUAL slices, and Ali eats 1 slice. What fraction of the pizza did Ali eat?",
+              "choices": [
+                "1/3 (one third)",
+                "1/4 (one fourth)",
+                "1/2 (one half)",
+                "3/4 (three fourths)"
+              ],
+              "correctIndex": 1,
+              "explanation": "1 out of 4 equal parts is 1/4 (one fourth / one quarter). (ربع البيتزا = 1/4.)",
+              "difficulty": "easy",
+              "skill": "Unit Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 101–110: Understanding Fractions (Halves, Thirds, Fourths)",
+                "page": 87
+              },
+              "id": "af-pl2_term2_s2-u3-l2-q01"
+            },
+            {
+              "question": "How many thirds make 1 whole?",
+              "choices": [
+                "4 thirds",
+                "1 third",
+                "3 thirds",
+                "2 thirds"
+              ],
+              "correctIndex": 2,
+              "explanation": "3/3 equals 1 whole. (الواحد الصحيح يساوي ثلاثة أثلاث.)",
+              "difficulty": "easy",
+              "skill": "Whole as a Fraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 101–110: Understanding Fractions (Halves, Thirds, Fourths)",
+                "page": 91
+              },
+              "id": "af-pl2_term2_s2-u3-l2-q02"
+            },
+            {
+              "question": "A chocolate bar has 3 equal pieces. Maya eats 2 pieces. What fraction of the bar did she eat?",
+              "choices": [
+                "1/3",
+                "2/3",
+                "3/2",
+                "2/4"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 out of 3 equal pieces is 2/3 (two thirds). (ثلثان = 2/3.)",
+              "difficulty": "medium",
+              "skill": "Naming Non-Unit Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 101–110: Understanding Fractions (Halves, Thirds, Fourths)",
+                "page": 95
+              },
+              "id": "af-pl2_term2_s2-u3-l2-q03"
+            },
+            {
+              "question": "There are 8 balloons in a bunch. 1/4 of the balloons are red. How many balloons are red?",
+              "choices": [
+                "2 balloons",
+                "6 balloons",
+                "4 balloons",
+                "1 balloon"
+              ],
+              "correctIndex": 0,
+              "explanation": "Divide 8 balloons into 4 equal groups: each group has 2 balloons, so 1/4 of 8 = 2. (ربع العدد 8 هو 2.)",
+              "difficulty": "hard",
+              "skill": "Fraction of a Set",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Subtraction Strategies and Fractions (Lessons 91–110)",
+                "lesson": "Lessons 101–110: Understanding Fractions (Halves, Thirds, Fourths)",
+                "page": 101
+              },
+              "id": "af-pl2_term2_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+      "lessons": [
+        {
+          "title": "Lessons 111–115: Scaled Bar Graphs and Pictographs",
+          "page": 106,
+          "summary": "Interpreting bar graphs with scales of 2, 5, or 10 and pictographs with keys.",
+          "questions": [
+            {
+              "question": "In a pictograph, each star symbol equals 2 books. If Jana has 4 stars, how many books did she read?",
+              "choices": [
+                "10 books",
+                "6 books",
+                "4 books",
+                "8 books"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 stars × 2 books per star = 8 books. (4 × 2 = 8 كتب.)",
+              "difficulty": "easy",
+              "skill": "Pictograph Keys",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 111–115: Scaled Bar Graphs and Pictographs",
+                "page": 107
+              },
+              "id": "af-pl2_term2_s2-u4-l1-q01"
+            },
+            {
+              "question": "A bar graph has a scale counting by 5s (0, 5, 10, 15, 20). The bar for 'Apples' stops at 15 and 'Pears' stops at 10. How many apples and pears in all?",
+              "choices": [
+                "5",
+                "30",
+                "25",
+                "15"
+              ],
+              "correctIndex": 2,
+              "explanation": "15 + 10 = 25 fruits in all. (15 + 10 = 25 ثمرة.)",
+              "difficulty": "medium",
+              "skill": "Reading Scaled Bar Graphs",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 111–115: Scaled Bar Graphs and Pictographs",
+                "page": 112
+              },
+              "id": "af-pl2_term2_s2-u4-l1-q02"
+            },
+            {
+              "question": "In a pictograph where 1 smiley face = 5 votes, how many smiley faces show 20 votes?",
+              "choices": [
+                "5 faces",
+                "10 faces",
+                "2 faces",
+                "4 faces"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 + 5 + 5 + 5 = 20, so 4 smiley faces represent 20 votes. (20 ÷ 5 = 4 رموز.)",
+              "difficulty": "medium",
+              "skill": "Representing Data with Keys",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 111–115: Scaled Bar Graphs and Pictographs",
+                "page": 114
+              },
+              "id": "af-pl2_term2_s2-u4-l1-q03"
+            },
+            {
+              "question": "A bar graph shows favorite subjects: Math = 24, English = 18, Science = 20. How many MORE students chose Math than English?",
+              "choices": [
+                "42",
+                "4",
+                "8",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "24 - 18 = 6 more students chose Math. (الفرق 24 - 18 = 6 طلاب.)",
+              "difficulty": "hard",
+              "skill": "Multi-Category Comparison",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 111–115: Scaled Bar Graphs and Pictographs",
+                "page": 116
+              },
+              "id": "af-pl2_term2_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lessons 116–120: Quarter-Hour Time & Year-End Review",
+          "page": 120,
+          "summary": "Reading quarter past and quarter to the hour and reviewing Primary 2 math skills.",
+          "questions": [
+            {
+              "question": "What digital time matches 'quarter past 6'?",
+              "choices": [
+                "6:05",
+                "6:45",
+                "6:15",
+                "6:30"
+              ],
+              "correctIndex": 2,
+              "explanation": "A quarter of an hour (60 ÷ 4) is 15 minutes, so quarter past 6 is 6:15. (السادسة والربع = 6:15.)",
+              "difficulty": "easy",
+              "skill": "Quarter Past",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 116–120: Quarter-Hour Time & Year-End Review",
+                "page": 121
+              },
+              "id": "af-pl2_term2_s2-u4-l2-q01"
+            },
+            {
+              "question": "What digital time matches 'quarter to 9'?",
+              "choices": [
+                "9:45",
+                "8:45",
+                "8:15",
+                "9:15"
+              ],
+              "correctIndex": 1,
+              "explanation": "15 minutes before 9:00 is 8:45. (التاسعة إلا ربع = 8:45.)",
+              "difficulty": "medium",
+              "skill": "Quarter To",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 116–120: Quarter-Hour Time & Year-End Review",
+                "page": 123
+              },
+              "id": "af-pl2_term2_s2-u4-l2-q02"
+            },
+            {
+              "question": "An array has 4 rows of 5 chairs. How many chairs are in the room?",
+              "choices": [
+                "25 chairs",
+                "20 chairs",
+                "15 chairs",
+                "9 chairs"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 + 5 + 5 + 5 = 20 chairs. (4 صفوف × 5 = 20 كرسياً.)",
+              "difficulty": "easy",
+              "skill": "Arrays Review",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 116–120: Quarter-Hour Time & Year-End Review",
+                "page": 127
+              },
+              "id": "af-pl2_term2_s2-u4-l2-q03"
+            },
+            {
+              "question": "Nour had 150 LE. She bought a game for 75 LE and then earned 30 LE for helping. How much does she have now?",
+              "choices": [
+                "45 LE",
+                "115 LE",
+                "95 LE",
+                "105 LE"
+              ],
+              "correctIndex": 3,
+              "explanation": "150 - 75 = 75 LE, then 75 + 30 = 105 LE. (150 - 75 + 30 = 105 جنيهات.)",
+              "difficulty": "hard",
+              "skill": "Multi-Step Review",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 2 — الثاني الابتدائي لغات (Math-Primary2-Term2.pdf)",
+                "unit": "Unit 4: Data Graphs and Time Review (Lessons 111–120)",
+                "lesson": "Lessons 116–120: Quarter-Hour Time & Year-End Review",
+                "page": 131
+              },
+              "id": "af-pl2_term2_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

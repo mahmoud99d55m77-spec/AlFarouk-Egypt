@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف السادس الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+    "bookFilename": "انجليزي.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Celebrating Creativity",
+      "lessons": [
+        {
+          "title": "Lesson 1: At the Art Gallery (Art Vocabulary)",
+          "page": 8,
+          "summary": "Vocabulary about art and artists (whisper, canvas, paintbrush, palette, carve, sculpture, masterpiece, mural, art gallery).",
+          "questions": [
+            {
+              "question": "In Unit 1 Lesson 1, where did Lily's family take her on Saturday?",
+              "choices": [
+                "To an art gallery",
+                "To the zoo",
+                "To the airport",
+                "To the cinema"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lily's family took her to an art gallery where she felt inspired by the paintings and sculptures.",
+              "difficulty": "easy",
+              "skill": "Listening & Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery (Art Vocabulary)",
+                "page": 8
+              },
+              "id": "af-p6_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "What does the verb 'carve' mean in art?",
+              "choices": [
+                "To erase a pencil line",
+                "To cut or shape wood or stone to make art such as a sculpture",
+                "To speak very quietly",
+                "To wash a paintbrush"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sculptors carve wood, marble, or stone to create statues and sculptures.",
+              "difficulty": "easy",
+              "skill": "Art Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery (Art Vocabulary)",
+                "page": 9
+              },
+              "id": "af-p6_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "Which word refers to a flat board that a painter holds to mix colors on?",
+              "choices": [
+                "A mural",
+                "A sketch",
+                "A palette",
+                "A canvas"
+              ],
+              "correctIndex": 2,
+              "explanation": "A palette holds and mixes paints, while a canvas is the fabric surface painted on.",
+              "difficulty": "medium",
+              "skill": "Art Studio Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery (Art Vocabulary)",
+                "page": 8
+              },
+              "id": "af-p6_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "A truly outstanding, famous work of art created with extraordinary skill is called a ______.",
+              "choices": [
+                "border",
+                "ticket",
+                "whisper",
+                "masterpiece"
+              ],
+              "correctIndex": 3,
+              "explanation": "A 'masterpiece' is an artist's greatest and most impressive work of art.",
+              "difficulty": "easy",
+              "skill": "Vocabulary in Context",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery (Art Vocabulary)",
+                "page": 9
+              },
+              "id": "af-p6_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Conjunction Pairs (either...or / both...and / neither...nor)",
+          "page": 16,
+          "summary": "Using correlative conjunction pairs accurately to connect ideas about art, hobbies, and choices.",
+          "questions": [
+            {
+              "question": "Choose the correct conjunction pair: Mahmoud Mokhtar was ______ talented ______ famous for his Egyptian sculptures.",
+              "choices": [
+                "both / and",
+                "neither / nor",
+                "both / or",
+                "either / or"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Both ... and' links two positive qualities that are both true.",
+              "difficulty": "easy",
+              "skill": "Grammar: both...and",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (either...or / both...and / neither...nor)",
+                "page": 17
+              },
+              "id": "af-p6_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "We can visit ______ the art gallery ______ the museum on Friday—let's pick one!",
+              "choices": [
+                "both / and",
+                "either / or",
+                "either / nor",
+                "neither / and"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Either ... or' is used when presenting a choice between two possibilities.",
+              "difficulty": "medium",
+              "skill": "Grammar: either...or",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (either...or / both...and / neither...nor)",
+                "page": 18
+              },
+              "id": "af-p6_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "Complete the negative sentence: ______ Ali ______ Omar forgot their paintbrushes; both remembered them!",
+              "choices": [
+                "Either / or",
+                "Neither / or",
+                "Neither / nor",
+                "Both / and"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Neither ... nor' joins two negative ideas (not Ali and not Omar).",
+              "difficulty": "medium",
+              "skill": "Grammar: neither...nor",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (either...or / both...and / neither...nor)",
+                "page": 19
+              },
+              "id": "af-p6_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Choose the sentence with the CORRECT conjunction pair:",
+              "choices": [
+                "You can either use blue and green.",
+                "Neither the teacher or the students were late.",
+                "She likes both painting or carving.",
+                "He neither drew a sketch nor painted a mural."
+              ],
+              "correctIndex": 3,
+              "explanation": "The fixed pairs are always 'both...and', 'either...or', and 'neither...nor'.",
+              "difficulty": "hard",
+              "skill": "Grammar Accuracy: Correlative Conjunctions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (either...or / both...and / neither...nor)",
+                "page": 20
+              },
+              "id": "af-p6_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 & 3: Hidden Gems of Egypt",
+      "lessons": [
+        {
+          "title": "Lesson 1: Ancient Discoveries & Monuments Vocabulary",
+          "page": 38,
+          "summary": "Archaeology and heritage vocabulary (archaeologist, mummy, burial, chamber, temple, monument, restore, craftsman, tour guide).",
+          "questions": [
+            {
+              "question": "What do we call a scientist who studies ancient objects, tombs, and monuments to learn about the past?",
+              "choices": [
+                "An archaeologist",
+                "An astronaut",
+                "A pilot",
+                "A mechanic"
+              ],
+              "correctIndex": 0,
+              "explanation": "The Term 2 glossary defines 'archaeologist' as a person who studies old objects and ancient remains.",
+              "difficulty": "easy",
+              "skill": "Ancient Egypt Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 1: Ancient Discoveries & Monuments Vocabulary",
+                "page": 110
+              },
+              "id": "af-p6_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "In an ancient tomb, what is a 'chamber'?",
+              "choices": [
+                "A type of desert plant",
+                "A room, often inside a tomb or temple",
+                "A modern electric bus",
+                "A musical instrument"
+              ],
+              "correctIndex": 1,
+              "explanation": "The glossary defines 'chamber' as a room, often inside a tomb (such as a burial chamber).",
+              "difficulty": "easy",
+              "skill": "Glossary & Reading",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 1: Ancient Discoveries & Monuments Vocabulary",
+                "page": 110
+              },
+              "id": "af-p6_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "Why do experts carefully 'restore' damaged ancient temples and statues?",
+              "choices": [
+                "To replace them with plastic models",
+                "To paint cartoons on them",
+                "To repair and preserve them so future generations can learn from Egypt's heritage",
+                "To hide them underground forever"
+              ],
+              "correctIndex": 2,
+              "explanation": "To restore means to carefully repair and protect historical monuments back to good condition.",
+              "difficulty": "medium",
+              "skill": "Heritage Preservation Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 1: Ancient Discoveries & Monuments Vocabulary",
+                "page": 42
+              },
+              "id": "af-p6_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "Who accompanies tourists at historical sites to explain the stories behind temples and carvings?",
+              "choices": [
+                "A mummy",
+                "A bus ticket",
+                "A border",
+                "A tour guide"
+              ],
+              "correctIndex": 3,
+              "explanation": "A tour guide shares accurate historical facts and guides visitors safely through monuments.",
+              "difficulty": "easy",
+              "skill": "Tourism & Professions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 1: Ancient Discoveries & Monuments Vocabulary",
+                "page": 45
+              },
+              "id": "af-p6_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Present Perfect Tense (Affirmative, Negative & Interrogative)",
+          "page": 48,
+          "summary": "Forming and using the Present Perfect (have/has + past participle) to talk about discoveries and life experiences.",
+          "questions": [
+            {
+              "question": "Archaeologists ______ many amazing chambers in Saqqara and Luxor.",
+              "choices": [
+                "have discovered",
+                "have discover",
+                "has discovered",
+                "discovering"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plural subject 'Archaeologists' takes 'have' + past participle ('discovered').",
+              "difficulty": "easy",
+              "skill": "Grammar: Present Perfect Affirmative",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative & Interrogative)",
+                "page": 49
+              },
+              "id": "af-p6_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "______ you ever visited the Grand Egyptian Museum?",
+              "choices": [
+                "Are",
+                "Have",
+                "Did",
+                "Has"
+              ],
+              "correctIndex": 1,
+              "explanation": "We use 'Have + subject + ever + past participle' to ask about life experiences.",
+              "difficulty": "easy",
+              "skill": "Grammar: Present Perfect Questions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative & Interrogative)",
+                "page": 51
+              },
+              "id": "af-p6_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "Mona ______ finished reading the book about Ancient Egyptian craftsmen yet.",
+              "choices": [
+                "didn't",
+                "haven't",
+                "hasn't",
+                "isn't"
+              ],
+              "correctIndex": 2,
+              "explanation": "With singular 'Mona' and 'yet', we use the present perfect negative 'hasn't + past participle'.",
+              "difficulty": "medium",
+              "skill": "Grammar: Present Perfect Negative",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative & Interrogative)",
+                "page": 52
+              },
+              "id": "af-p6_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Choose the sentence that uses the Present Perfect tense CORRECTLY:",
+              "choices": [
+                "The tour guide have shown us three temples today.",
+                "The tour guide has showed us three temples today.",
+                "The tour guide has show us three temples today.",
+                "The tour guide has shown us three temples today."
+              ],
+              "correctIndex": 3,
+              "explanation": "'Show' is irregular (show - showed - shown), and singular 'The tour guide' takes 'has shown'.",
+              "difficulty": "hard",
+              "skill": "Grammar: Irregular Past Participles",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2 & 3: Hidden Gems of Egypt",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative & Interrogative)",
+                "page": 54
+              },
+              "id": "af-p6_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+      "lessons": [
+        {
+          "title": "Lesson 1: Smart & Eco-Friendly Transportation Vocabulary",
+          "page": 68,
+          "summary": "Modern transport vocabulary (monorail, electric bus, eco-friendly, self-driving, ticket machine, escalator, renewable energy).",
+          "questions": [
+            {
+              "question": "Why are the Cairo Monorail and electric buses described as 'eco-friendly'?",
+              "choices": [
+                "Because they use clean electricity and produce much less air pollution than fuel vehicles",
+                "Because they have no seats for passengers",
+                "Because they burn large amounts of coal",
+                "Because they only travel inside deserts"
+              ],
+              "correctIndex": 0,
+              "explanation": "Eco-friendly transport protects the environment by reducing harmful emissions and noise.",
+              "difficulty": "easy",
+              "skill": "Smart Transportation Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transportation Vocabulary",
+                "page": 70
+              },
+              "id": "af-p6_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "Which smart device at a modern station lets passengers buy a ticket and pay by card quickly?",
+              "choices": [
+                "A paintbrush",
+                "A ticket machine",
+                "A burial chamber",
+                "A palette"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ticket machines allow fast digital ticketing and card payment, reducing waiting lines.",
+              "difficulty": "easy",
+              "skill": "Station Facilities Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transportation Vocabulary",
+                "page": 71
+              },
+              "id": "af-p6_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "What are moving stairs that carry passengers up and down between floors in a metro or monorail station?",
+              "choices": [
+                "Announcements",
+                "Elevators",
+                "Escalators",
+                "LED lights"
+              ],
+              "correctIndex": 2,
+              "explanation": "Escalators are moving staircases, while elevators are enclosed lifts.",
+              "difficulty": "easy",
+              "skill": "Station Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transportation Vocabulary",
+                "page": 72
+              },
+              "id": "af-p6_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "What does 'self-driving' mean when describing a futuristic vehicle?",
+              "choices": [
+                "A train that never stops",
+                "A bicycle with one wheel",
+                "A boat pulled by horses",
+                "A vehicle controlled by smart computers and sensors without needing a human driver"
+              ],
+              "correctIndex": 3,
+              "explanation": "Self-driving (autonomous) vehicles use sensors and AI software to navigate safely.",
+              "difficulty": "medium",
+              "skill": "Future Technology Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transportation Vocabulary",
+                "page": 75
+              },
+              "id": "af-p6_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: First Conditional (If + Present Simple, will / won't + Infinitive)",
+          "page": 78,
+          "summary": "Using the First Conditional to discuss real future results related to smart transport, safety, and the environment.",
+          "questions": [
+            {
+              "question": "Complete the First Conditional sentence: If more people use electric buses, our cities ______ cleaner.",
+              "choices": [
+                "will become",
+                "would became",
+                "became",
+                "become"
+              ],
+              "correctIndex": 0,
+              "explanation": "First Conditional structure: If + Present Simple ('use'), subject + will + base verb ('will become').",
+              "difficulty": "easy",
+              "skill": "Grammar: First Conditional",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will / won't + Infinitive)",
+                "page": 79
+              },
+              "id": "af-p6_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "If we ______ renewable energy, we will reduce air pollution.",
+              "choices": [
+                "using",
+                "use",
+                "will use",
+                "used"
+              ],
+              "correctIndex": 1,
+              "explanation": "In the 'if'-clause of the First Conditional, we use the Present Simple ('use'), NOT 'will'.",
+              "difficulty": "medium",
+              "skill": "Grammar: If-Clause Tense",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will / won't + Infinitive)",
+                "page": 80
+              },
+              "id": "af-p6_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "You will miss the monorail if you ______ hurry to the platform.",
+              "choices": [
+                "won't",
+                "aren't",
+                "don't",
+                "didn't"
+              ],
+              "correctIndex": 2,
+              "explanation": "The 'if'-clause takes Present Simple negative ('don't hurry') with 'you'.",
+              "difficulty": "medium",
+              "skill": "Grammar: Negative First Conditional",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will / won't + Infinitive)",
+                "page": 82
+              },
+              "id": "af-p6_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Which sentence is a grammatically CORRECT First Conditional?",
+              "choices": [
+                "If the smart doors will close, wait for the next train.",
+                "If she takes the elevator, she arrived faster.",
+                "If we don't save energy, the bill would increase.",
+                "If it rains tomorrow, we will take the metro instead of walking."
+              ],
+              "correctIndex": 3,
+              "explanation": "'If it rains (Present Simple), we will take (will + infinitive)' correctly expresses a real future consequence.",
+              "difficulty": "hard",
+              "skill": "Grammar Review: First Conditional",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4 & 5: Safe and Smart Transportation from Egypt's Future",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will / won't + Infinitive)",
+                "page": 84
+              },
+              "id": "af-p6_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Inventions, Tools & Integrated Term Review",
+      "lessons": [
+        {
+          "title": "Lesson 1: Inventions, Design & Accuracy",
+          "page": 94,
+          "summary": "Vocabulary about inventions and engineering (design, accurate, tools, innovation) and reading about problem-solving.",
+          "questions": [
+            {
+              "question": "According to the Term 2 glossary, what does the word 'design' mean?",
+              "choices": [
+                "A plan or drawing of something before it is built",
+                "A type of ancient pyramid",
+                "A loud station announcement",
+                "A mistake in a test"
+              ],
+              "correctIndex": 0,
+              "explanation": "The glossary defines 'design' as a plan or drawing of something.",
+              "difficulty": "easy",
+              "skill": "Inventions & Tools Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 1: Inventions, Design & Accuracy",
+                "page": 110
+              },
+              "id": "af-p6_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "If a scientist's measurements are 'accurate', they are ______.",
+              "choices": [
+                "broken and old",
+                "correct and exact",
+                "guessed and messy",
+                "impossible to check"
+              ],
+              "correctIndex": 1,
+              "explanation": "The glossary defines 'accurate' as correct and exact.",
+              "difficulty": "easy",
+              "skill": "Glossary Definitions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 1: Inventions, Design & Accuracy",
+                "page": 110
+              },
+              "id": "af-p6_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "Why do inventors test their designs carefully before sharing them with the public?",
+              "choices": [
+                "To keep anyone from using it",
+                "To waste materials on purpose",
+                "To make sure the invention is safe, accurate, and solves the problem effectively",
+                "To make the tool heavier and harder to use"
+              ],
+              "correctIndex": 2,
+              "explanation": "Testing and refining a design ensures safety, accuracy, and usefulness.",
+              "difficulty": "medium",
+              "skill": "Critical Thinking & Reading",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 1: Inventions, Design & Accuracy",
+                "page": 98
+              },
+              "id": "af-p6_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Which energy source powers solar panels and is considered 'renewable energy'?",
+              "choices": [
+                "Diesel",
+                "Gasoline",
+                "Coal",
+                "Sunlight"
+              ],
+              "correctIndex": 3,
+              "explanation": "Solar energy from sunlight (along with wind and water power) is renewable and clean.",
+              "difficulty": "easy",
+              "skill": "Science-Integrated Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 1: Inventions, Design & Accuracy",
+                "page": 101
+              },
+              "id": "af-p6_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Comprehensive Term 2 Grammar & Vocabulary Review",
+          "page": 103,
+          "summary": "Integrated review of conjunction pairs, Present Perfect, and First Conditional across all Term 2 themes.",
+          "questions": [
+            {
+              "question": "Choose the right option: Have the engineers ______ the new electric monorail line yet?",
+              "choices": [
+                "tested",
+                "tests",
+                "testing",
+                "test"
+              ],
+              "correctIndex": 0,
+              "explanation": "Present Perfect uses 'have/has + past participle' ('tested').",
+              "difficulty": "easy",
+              "skill": "Grammar Review: Present Perfect",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 2: Comprehensive Term 2 Grammar & Vocabulary Review",
+                "page": 104
+              },
+              "id": "af-p6_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "If the digital screen shows a delay, the station ______ make an announcement.",
+              "choices": [
+                "was",
+                "will",
+                "did",
+                "has"
+              ],
+              "correctIndex": 1,
+              "explanation": "First Conditional result clause uses 'will + base verb' ('will make').",
+              "difficulty": "medium",
+              "skill": "Grammar Review: First Conditional",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 2: Comprehensive Term 2 Grammar & Vocabulary Review",
+                "page": 105
+              },
+              "id": "af-p6_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Neither the sculpture ______ the mural was damaged during the move.",
+              "choices": [
+                "and",
+                "or",
+                "nor",
+                "but"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Neither' always pairs with 'nor'.",
+              "difficulty": "easy",
+              "skill": "Grammar Review: Conjunction Pairs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 2: Comprehensive Term 2 Grammar & Vocabulary Review",
+                "page": 106
+              },
+              "id": "af-p6_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "Which word means 'something unknown or hard to explain' in the Ancient Egypt glossary?",
+              "choices": [
+                "Escalator",
+                "Goods",
+                "Canvas",
+                "Mystery"
+              ],
+              "correctIndex": 3,
+              "explanation": "The Term 2 glossary defines 'mystery' as something unknown or hard to explain.",
+              "difficulty": "medium",
+              "skill": "Glossary Review",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف السادس الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 6: Inventions, Tools & Integrated Term Review",
+                "lesson": "Lesson 2: Comprehensive Term 2 Grammar & Vocabulary Review",
+                "page": 110
+              },
+              "id": "af-p6_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

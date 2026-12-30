@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف الأول الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+    "bookFilename": "رياضيات.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: My Week",
+      "lessons": [
+        {
+          "title": "Lesson 1: Days of the Week",
+          "page": 6,
+          "summary": "Naming the 7 days of the week in order and using 'before' and 'after'.",
+          "questions": [
+            {
+              "question": "How many days are there in a week?",
+              "choices": [
+                "6 days",
+                "7 days",
+                "10 days",
+                "5 days"
+              ],
+              "correctIndex": 1,
+              "explanation": "There are 7 days in a week: Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday. (عدد أيام الأسبوع ٧)",
+              "difficulty": "easy",
+              "skill": "Days of the Week",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 1: Days of the Week",
+                "page": 6
+              },
+              "id": "af-p1_term2_s3-u1-l1-q01"
+            },
+            {
+              "question": "What day comes after Monday?",
+              "choices": [
+                "Friday",
+                "Tuesday",
+                "Saturday",
+                "Sunday"
+              ],
+              "correctIndex": 1,
+              "explanation": "Tuesday comes right after Monday. (يوم الثلاثاء يأتي بعد الاثنين)",
+              "difficulty": "easy",
+              "skill": "Days of the Week",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 1: Days of the Week",
+                "page": 7
+              },
+              "id": "af-p1_term2_s3-u1-l1-q02"
+            },
+            {
+              "question": "What day comes before Saturday?",
+              "choices": [
+                "Monday",
+                "Friday",
+                "Thursday",
+                "Sunday"
+              ],
+              "correctIndex": 1,
+              "explanation": "Friday comes right before Saturday. (يوم الجمعة يأتي قبل السبت)",
+              "difficulty": "medium",
+              "skill": "Days of the Week",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 1: Days of the Week",
+                "page": 7
+              },
+              "id": "af-p1_term2_s3-u1-l1-q03"
+            },
+            {
+              "question": "What day comes after Tuesday and before Thursday?",
+              "choices": [
+                "Monday",
+                "Friday",
+                "Wednesday",
+                "Sunday"
+              ],
+              "correctIndex": 2,
+              "explanation": "Wednesday is between Tuesday and Thursday. (الأربعاء بين الثلاثاء والخميس)",
+              "difficulty": "hard",
+              "skill": "Days of the Week",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 1: Days of the Week",
+                "page": 8
+              },
+              "id": "af-p1_term2_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Weekly Activities & Phonics (Ww, Qq, Vv, Zz)",
+          "page": 14,
+          "summary": "Talking about what we do on each day and recognizing sounds of W, Q, V, Z.",
+          "questions": [
+            {
+              "question": "Complete: 'What do you do on Friday?' — 'I ______ to the park on Friday.'",
+              "choices": [
+                "go",
+                "am",
+                "is",
+                "has"
+              ],
+              "correctIndex": 0,
+              "explanation": "We say 'I go to the park on Friday.' (أذهب إلى الحديقة يوم الجمعة)",
+              "difficulty": "easy",
+              "skill": "Language in Use",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 2: Weekly Activities & Phonics (Ww, Qq, Vv, Zz)",
+                "page": 9
+              },
+              "id": "af-p1_term2_s3-u1-l2-q01"
+            },
+            {
+              "question": "Which word begins with the letter 'Q' sound?",
+              "choices": [
+                "queen",
+                "van",
+                "window",
+                "zebra"
+              ],
+              "correctIndex": 0,
+              "explanation": "'queen' starts with the letters qu- (/kw/). (كلمة queen تبدأ بحرف Q)",
+              "difficulty": "medium",
+              "skill": "Phonics",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 2: Weekly Activities & Phonics (Ww, Qq, Vv, Zz)",
+                "page": 15
+              },
+              "id": "af-p1_term2_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which word starts with the letter 'V'?",
+              "choices": [
+                "vase",
+                "yawn",
+                "sun",
+                "cat"
+              ],
+              "correctIndex": 0,
+              "explanation": "'vase' begins with the letter Vv. (فازة vase تبدأ بحرف V)",
+              "difficulty": "easy",
+              "skill": "Phonics",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 2: Weekly Activities & Phonics (Ww, Qq, Vv, Zz)",
+                "page": 17
+              },
+              "id": "af-p1_term2_s3-u1-l2-q03"
+            },
+            {
+              "question": "Which animal's name begins with the letter 'Z'?",
+              "choices": [
+                "zebra",
+                "cow",
+                "horse",
+                "duck"
+              ],
+              "correctIndex": 0,
+              "explanation": "'zebra' starts with the letter Zz. (الحمار الوحشي zebra يبدأ بحرف Z)",
+              "difficulty": "hard",
+              "skill": "Phonics",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 1: My Week",
+                "lesson": "Lesson 2: Weekly Activities & Phonics (Ww, Qq, Vv, Zz)",
+                "page": 19
+              },
+              "id": "af-p1_term2_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: My Feelings",
+      "lessons": [
+        {
+          "title": "Lesson 1: Expressing Feelings",
+          "page": 28,
+          "summary": "Identifying feelings: happy, sad, angry, tired, scared.",
+          "questions": [
+            {
+              "question": "When you smile and laugh, how do you feel?",
+              "choices": [
+                "tired",
+                "angry",
+                "happy",
+                "scared"
+              ],
+              "correctIndex": 2,
+              "explanation": "Smiling and laughing show that you feel happy. (سعيد happy)",
+              "difficulty": "easy",
+              "skill": "Feelings Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 1: Expressing Feelings",
+                "page": 29
+              },
+              "id": "af-p1_term2_s3-u2-l1-q01"
+            },
+            {
+              "question": "After running and playing for a long time, you want to sleep. You feel ______.",
+              "choices": [
+                "angry",
+                "tired",
+                "hungry",
+                "cold"
+              ],
+              "correctIndex": 1,
+              "explanation": "When you need rest and sleep, you feel tired. (متعب tired)",
+              "difficulty": "easy",
+              "skill": "Feelings Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 1: Expressing Feelings",
+                "page": 31
+              },
+              "id": "af-p1_term2_s3-u2-l1-q02"
+            },
+            {
+              "question": "Complete the sentence: 'We ______ happy today.'",
+              "choices": [
+                "has",
+                "am",
+                "is",
+                "are"
+              ],
+              "correctIndex": 3,
+              "explanation": "We use 'are' with 'We': 'We are happy.' (نستخدم are مع الضمير We)",
+              "difficulty": "medium",
+              "skill": "Grammar (Verb to be)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 1: Expressing Feelings",
+                "page": 33
+              },
+              "id": "af-p1_term2_s3-u2-l1-q03"
+            },
+            {
+              "question": "When a friend feels sad, what is the kind thing to do?",
+              "choices": [
+                "Walk away",
+                "Ask 'Are you okay?' and help them",
+                "Shout loudly",
+                "Laugh at them"
+              ],
+              "correctIndex": 1,
+              "explanation": "Good friends show kindness and care when someone feels sad. (نساعد صديقنا عندما يكون حزينًا)",
+              "difficulty": "hard",
+              "skill": "Values & Empathy",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 1: Expressing Feelings",
+                "page": 35
+              },
+              "id": "af-p1_term2_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Asking About Feelings",
+          "page": 36,
+          "summary": "Asking 'How do you feel?' and answering with I am / He is / She is.",
+          "questions": [
+            {
+              "question": "Choose the right question to ask about someone's feeling:",
+              "choices": [
+                "How old are you?",
+                "What color is it?",
+                "How do you feel?",
+                "Where is the park?"
+              ],
+              "correctIndex": 2,
+              "explanation": "We ask 'How do you feel?' to check someone's feelings. (كيف تشعر؟)",
+              "difficulty": "easy",
+              "skill": "Speaking",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 2: Asking About Feelings",
+                "page": 37
+              },
+              "id": "af-p1_term2_s3-u2-l2-q01"
+            },
+            {
+              "question": "Complete: 'She ______ scared of the big dog.'",
+              "choices": [
+                "do",
+                "am",
+                "is",
+                "are"
+              ],
+              "correctIndex": 2,
+              "explanation": "With 'She', we use 'is': 'She is scared.' (نستخدم is مع She)",
+              "difficulty": "medium",
+              "skill": "Grammar (Verb to be)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 2: Asking About Feelings",
+                "page": 39
+              },
+              "id": "af-p1_term2_s3-u2-l2-q02"
+            },
+            {
+              "question": "Which pair of feelings are opposites?",
+              "choices": [
+                "scared - afraid",
+                "tired - sleepy",
+                "angry - mad",
+                "happy - sad"
+              ],
+              "correctIndex": 3,
+              "explanation": "'happy' and 'sad' are opposite feelings. (سعيد وحزين متضادان)",
+              "difficulty": "medium",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 2: Asking About Feelings",
+                "page": 41
+              },
+              "id": "af-p1_term2_s3-u2-l2-q03"
+            },
+            {
+              "question": "Complete the dialog: 'Are you angry?' — 'No, I ______.'",
+              "choices": [
+                "am not",
+                "do not",
+                "is not",
+                "are not"
+              ],
+              "correctIndex": 0,
+              "explanation": "The short negative answer with 'I' is 'No, I am not.' (لا، لست كذلك)",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 2: My Feelings",
+                "lesson": "Lesson 2: Asking About Feelings",
+                "page": 43
+              },
+              "id": "af-p1_term2_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Months, Weather & My Home",
+      "lessons": [
+        {
+          "title": "Lesson 1: Months & Weather",
+          "page": 52,
+          "summary": "Naming months of the year, asking about birthdays, and describing weather.",
+          "questions": [
+            {
+              "question": "Which is the first month of the year?",
+              "choices": [
+                "January",
+                "December",
+                "May",
+                "June"
+              ],
+              "correctIndex": 0,
+              "explanation": "January is the first month of the year. (يناير هو أول شهور السنة)",
+              "difficulty": "easy",
+              "skill": "Months",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 1: Months & Weather",
+                "page": 53
+              },
+              "id": "af-p1_term2_s3-u3-l1-q01"
+            },
+            {
+              "question": "When rain falls from the clouds, the weather is ______.",
+              "choices": [
+                "sunny",
+                "rainy",
+                "hot",
+                "dry"
+              ],
+              "correctIndex": 1,
+              "explanation": "We call wet weather with falling rain 'rainy'. (ممطر rainy)",
+              "difficulty": "easy",
+              "skill": "Weather",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 1: Months & Weather",
+                "page": 56
+              },
+              "id": "af-p1_term2_s3-u3-l1-q02"
+            },
+            {
+              "question": "What question asks about your birthday?",
+              "choices": [
+                "When is your birthday?",
+                "Who is your teacher?",
+                "Where is the cow?",
+                "What is your bag?"
+              ],
+              "correctIndex": 0,
+              "explanation": "'When is your birthday?' asks for the date or month you were born. (متى عيد ميلادك؟)",
+              "difficulty": "medium",
+              "skill": "Language in Use",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 1: Months & Weather",
+                "page": 58
+              },
+              "id": "af-p1_term2_s3-u3-l1-q03"
+            },
+            {
+              "question": "How many months are there in one year?",
+              "choices": [
+                "15",
+                "7",
+                "10",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "There are 12 months in a year. (في السنة ١٢ شهرًا)",
+              "difficulty": "hard",
+              "skill": "Months",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 1: Months & Weather",
+                "page": 60
+              },
+              "id": "af-p1_term2_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Rooms at Home",
+          "page": 64,
+          "summary": "Naming rooms in a house: living room, dining room, bedroom, kitchen.",
+          "questions": [
+            {
+              "question": "Where do you sleep at night?",
+              "choices": [
+                "In the park",
+                "In the bedroom",
+                "In the street",
+                "In the kitchen"
+              ],
+              "correctIndex": 1,
+              "explanation": "We sleep in the bedroom. (ننام في غرفة النوم)",
+              "difficulty": "easy",
+              "skill": "Home Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 2: Rooms at Home",
+                "page": 65
+              },
+              "id": "af-p1_term2_s3-u3-l2-q01"
+            },
+            {
+              "question": "Where does the family sit together to watch TV and talk?",
+              "choices": [
+                "garden",
+                "living room",
+                "farm",
+                "school"
+              ],
+              "correctIndex": 1,
+              "explanation": "Families relax and talk together in the living room. (غرفة المعيشة)",
+              "difficulty": "easy",
+              "skill": "Home Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 2: Rooms at Home",
+                "page": 67
+              },
+              "id": "af-p1_term2_s3-u3-l2-q02"
+            },
+            {
+              "question": "Where do we eat our meals around a big table?",
+              "choices": [
+                "dining room",
+                "garage",
+                "bathroom",
+                "playground"
+              ],
+              "correctIndex": 0,
+              "explanation": "We eat meals together in the dining room. (غرفة الطعام)",
+              "difficulty": "medium",
+              "skill": "Home Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 2: Rooms at Home",
+                "page": 69
+              },
+              "id": "af-p1_term2_s3-u3-l2-q03"
+            },
+            {
+              "question": "Complete: 'Where is Mom?' — 'She is cooking in the ______.'",
+              "choices": [
+                "kitchen",
+                "tree",
+                "bus",
+                "bedroom"
+              ],
+              "correctIndex": 0,
+              "explanation": "We cook food in the kitchen. (نطهو الطعام في المطبخ)",
+              "difficulty": "hard",
+              "skill": "Home Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 3: Months, Weather & My Home",
+                "lesson": "Lesson 2: Rooms at Home",
+                "page": 71
+              },
+              "id": "af-p1_term2_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Actions & Playtime",
+      "lessons": [
+        {
+          "title": "Lesson 1: Action Verbs",
+          "page": 82,
+          "summary": "Using action verbs: jump, throw, swim, dig, run, eat.",
+          "questions": [
+            {
+              "question": "What action do you do in a swimming pool?",
+              "choices": [
+                "sleep",
+                "write",
+                "swim",
+                "dig"
+              ],
+              "correctIndex": 2,
+              "explanation": "We swim in water or a swimming pool. (نسبح في الماء)",
+              "difficulty": "easy",
+              "skill": "Action Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 1: Action Verbs",
+                "page": 83
+              },
+              "id": "af-p1_term2_s3-u4-l1-q01"
+            },
+            {
+              "question": "When you play with a ball, you can ______ it to your friend.",
+              "choices": [
+                "eat",
+                "throw",
+                "sleep",
+                "smell"
+              ],
+              "correctIndex": 1,
+              "explanation": "We throw and catch a ball when playing. (نرمي الكرة)",
+              "difficulty": "easy",
+              "skill": "Action Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 1: Action Verbs",
+                "page": 85
+              },
+              "id": "af-p1_term2_s3-u4-l1-q02"
+            },
+            {
+              "question": "What can a frog and a kangaroo do very well?",
+              "choices": [
+                "read",
+                "drive",
+                "cook",
+                "jump"
+              ],
+              "correctIndex": 3,
+              "explanation": "Frogs and kangaroos can jump high. (يقفز jump)",
+              "difficulty": "medium",
+              "skill": "Action Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 1: Action Verbs",
+                "page": 88
+              },
+              "id": "af-p1_term2_s3-u4-l1-q03"
+            },
+            {
+              "question": "Complete: 'What do you eat for breakfast?' — 'I eat ______.'",
+              "choices": [
+                "rulers",
+                "eggs",
+                "chairs",
+                "cars"
+              ],
+              "correctIndex": 1,
+              "explanation": "Eggs are healthy food for breakfast. (نأكل البيض في الإفطار)",
+              "difficulty": "hard",
+              "skill": "Language in Use",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 1: Action Verbs",
+                "page": 92
+              },
+              "id": "af-p1_term2_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Review & Everyday Sentences",
+          "page": 98,
+          "summary": "Combining vocabulary from Term 2 in simple sentences and phonics review.",
+          "questions": [
+            {
+              "question": "Choose the correct sentence:",
+              "choices": [
+                "I can swim fast.",
+                "Can swim I fast.",
+                "Fast swim can I.",
+                "I swim can fast."
+              ],
+              "correctIndex": 0,
+              "explanation": "Subject + can + base verb: 'I can swim fast.' (أستطيع أن أسبح بسرعة)",
+              "difficulty": "medium",
+              "skill": "Sentence Building",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 2: Review & Everyday Sentences",
+                "page": 100
+              },
+              "id": "af-p1_term2_s3-u4-l2-q01"
+            },
+            {
+              "question": "Which word rhymes with 'ten'?",
+              "choices": [
+                "cat",
+                "bug",
+                "pen",
+                "dog"
+              ],
+              "correctIndex": 2,
+              "explanation": "'ten' and 'pen' both end with the '-en' sound. (كلمتا ten و pen لهما نفس القافية)",
+              "difficulty": "easy",
+              "skill": "Phonics",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 2: Review & Everyday Sentences",
+                "page": 104
+              },
+              "id": "af-p1_term2_s3-u4-l2-q02"
+            },
+            {
+              "question": "Which word has the short 'u' sound like in 'bug'?",
+              "choices": [
+                "cat",
+                "red",
+                "sun",
+                "sit"
+              ],
+              "correctIndex": 2,
+              "explanation": "'sun' and 'bug' both have the short /u/ vowel sound. (كلتا الكلمتين بهما صوت u القصير)",
+              "difficulty": "medium",
+              "skill": "Phonics",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 2: Review & Everyday Sentences",
+                "page": 107
+              },
+              "id": "af-p1_term2_s3-u4-l2-q03"
+            },
+            {
+              "question": "Read and choose: 'It is sunny and warm today. Let's ______.'",
+              "choices": [
+                "wear a heavy coat",
+                "go to the park",
+                "open an umbrella for rain",
+                "sleep all day"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sunny and warm weather is great for going to the park. (الجو مشمس ودافئ مناسب للذهاب للحديقة)",
+              "difficulty": "hard",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الأول الابتدائي (رياضيات.pdf)",
+                "unit": "Unit 4: Actions & Playtime",
+                "lesson": "Lesson 2: Review & Everyday Sentences",
+                "page": 110
+              },
+              "id": "af-p1_term2_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

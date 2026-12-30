@@ -1,0 +1,1079 @@
+{
+  "metadata": {
+    "stage": "secondary",
+    "grade": "الصف الثالث الثانوي — علمي رياضة (عام كامل)",
+    "semester": "العام الدراسي الكامل",
+    "subject": "اللغة الأجنبية الثانية (الفرنسية)",
+    "core": false,
+    "sourceBook": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+    "bookFilename": "فرنسي.pdf",
+    "bookPages": 133,
+    "totalQuestions": 48
+  },
+  "units": [
+    {
+      "title": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+      "lessons": [
+        {
+          "title": "Leçon 1 : Une nouvelle créatrice & le Curriculum Vitae",
+          "page": 5,
+          "summary": "Présentation professionnelle de Romina Lemercier à l'agence Uni-Pub, lecture d'un CV (études, diplômes, langues parlées) et lexique de l'entreprise.",
+          "questions": [
+            {
+              "question": "Dans la Leçon 1 (p. 5), lors de la réunion hebdomadaire de l'agence de publicité Uni-Pub, quel est le poste de Romina Lemercier ?",
+              "choices": [
+                "Directrice financière",
+                "Nouvelle créatrice",
+                "Secrétaire de direction",
+                "Photographe indépendante"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le directeur de la création présente Romina Lemercier à l'équipe en annonçant : « Romina est notre nouvelle créatrice et je la laisse se présenter » (p. 5).",
+              "difficulty": "easy",
+              "skill": "Compréhension écrite (الموقف والنص)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Leçon 1 : Une nouvelle créatrice & le Curriculum Vitae",
+                "page": 5
+              },
+              "id": "af-h3_math_term1_s8-u1-l1-q01"
+            },
+            {
+              "question": "D'après le Curriculum Vitae de Romina Lemercier (p. 7), dans quelle rubrique trouve-t-on « Baccalauréat, Licence d'anglais, Master en communication » ?",
+              "choices": [
+                "État civil",
+                "Études (Formation)",
+                "Loisirs et sports",
+                "Adresse personnelle"
+              ],
+              "correctIndex": 1,
+              "explanation": "Dans un CV français, les diplômes universitaires et scolaires figurent sous la rubrique « Études » ou « Formation » (ص 7).",
+              "difficulty": "easy",
+              "skill": "Vocabulaire professionnel et lecture d'un CV",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Leçon 1 : Une nouvelle créatrice & le Curriculum Vitae",
+                "page": 7
+              },
+              "id": "af-h3_math_term1_s8-u1-l1-q02"
+            },
+            {
+              "question": "Vous accueillez un nouveau collègue dans votre entreprise pendant une réunion. Que dites-vous ? (تستقبل زميلاً جديداً في اجتماع، ماذا تقول؟)",
+              "choices": [
+                "Je suis ravi(e) de vous accueillir dans notre équipe !",
+                "Au revoir et bon voyage !",
+                "Quel temps fait-il aujourd'hui ?",
+                "Je voudrais l'addition, s'il vous plaît."
+              ],
+              "correctIndex": 0,
+              "explanation": "Pour accueillir poliment un nouveau collègue dans un cadre professionnel, on emploie : « Je suis ravi(e) de vous accueillir dans notre équipe ».",
+              "difficulty": "medium",
+              "skill": "Situations de communication (المواقف اليومية)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Leçon 1 : Une nouvelle créatrice & le Curriculum Vitae",
+                "page": 5
+              },
+              "id": "af-h3_math_term1_s8-u1-l1-q03"
+            },
+            {
+              "question": "Complétez la phrase selon le lexique de l'apprentissage des langues (p. 9) : « Pour améliorer sa prononciation en français, l'activité la plus efficace est ________. »",
+              "choices": [
+                "la conversation orale avec des francophones",
+                "la fermeture du dictionnaire",
+                "l'absence en classe",
+                "le silence complet"
+              ],
+              "correctIndex": 0,
+              "explanation": "Le questionnaire de la page 9 (« Apprendre une langue étrangère ») met l'accent sur la conversation et l'écoute pour développer l'expression orale.",
+              "difficulty": "hard",
+              "skill": "Lexique et compréhension thématique",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Leçon 1 : Une nouvelle créatrice & le Curriculum Vitae",
+                "page": 9
+              },
+              "id": "af-h3_math_term1_s8-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Les pronoms personnels compléments (COD, COI, y, en)",
+          "page": 6,
+          "summary": "Remplacement des compléments directs (le, la, les), indirects (lui, leur), de lieu ou introduits par 'à' (y), et de quantité ou introduits par 'de' (en).",
+          "questions": [
+            {
+              "question": "Choisissez le pronom complément correct : « Tu regardes ce film ce soir ? — Oui, je ________ regarde ce soir. »",
+              "choices": [
+                "lui",
+                "le",
+                "y",
+                "en"
+              ],
+              "correctIndex": 1,
+              "explanation": "« Ce film » est un complément d'objet direct (COD) masculin singulier ; on le remplace par « le » devant le verbe (p. 6).",
+              "difficulty": "easy",
+              "skill": "Grammaire : Pronom COD (الضمير الشخصي المباشر)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Les pronoms personnels compléments (COD, COI, y, en)",
+                "page": 6
+              },
+              "id": "af-h3_math_term1_s8-u1-l2-q01"
+            },
+            {
+              "question": "Complétez avec le pronom convenable : « Tu as téléphoné à tes parents ? — Oui, je ________ ai téléphoné hier soir. »",
+              "choices": [
+                "les",
+                "leur",
+                "y",
+                "en"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le verbe « téléphoner à quelqu'un » prend un complément d'objet indirect (COI) animé pluriel, remplacé par « leur ».",
+              "difficulty": "medium",
+              "skill": "Grammaire : Pronom COI (الضمير غير المباشر)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Les pronoms personnels compléments (COD, COI, y, en)",
+                "page": 6
+              },
+              "id": "af-h3_math_term1_s8-u1-l2-q02"
+            },
+            {
+              "question": "Remplacez le complément souligné : « Romina travaille à Lille depuis deux ans. Elle ________ habite aussi. »",
+              "choices": [
+                "la",
+                "lui",
+                "y",
+                "en"
+              ],
+              "correctIndex": 2,
+              "explanation": "Le pronom « y » remplace un complément de lieu introduit par une préposition autre que « de » (à Lille → y).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Emploi du pronom « y »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Les pronoms personnels compléments (COD, COI, y, en)",
+                "page": 6
+              },
+              "id": "af-h3_math_term1_s8-u1-l2-q03"
+            },
+            {
+              "question": "Choisissez la phrase correcte pour répondre à : « Vous parlez souvent de ce projet ? »",
+              "choices": [
+                "Oui, nous le parlons souvent.",
+                "Oui, nous en parlons souvent.",
+                "Oui, nous y parlons souvent.",
+                "Oui, nous lui parlons souvent."
+              ],
+              "correctIndex": 1,
+              "explanation": "Un complément de chose introduit par la préposition « de » (parler de ce projet) se remplace par le pronom « en » (p. 6).",
+              "difficulty": "hard",
+              "skill": "Grammaire : Emploi du pronom « en »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Les pronoms personnels compléments (COD, COI, y, en)",
+                "page": 6
+              },
+              "id": "af-h3_math_term1_s8-u1-l2-q04"
+            }
+          ]
+        },
+        {
+          "title": "Parler au passé : Passé composé et imparfait",
+          "page": 8,
+          "summary": "Formation du passé composé avec avoir et être, accord du participe passé, et distinction d'emploi entre passé composé et imparfait.",
+          "questions": [
+            {
+              "question": "Choisissez la forme correcte au passé composé (p. 8) : « Hier matin, Mona ________ tôt pour aller à l'université. »",
+              "choices": [
+                "a parti",
+                "est partie",
+                "est parti",
+                "a partie"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le verbe « partir » se conjugue avec l'auxiliaire « être » au passé composé, et le participe passé s'accorde avec le sujet féminin singulier (Mona → est partie).",
+              "difficulty": "easy",
+              "skill": "Conjugaison : Passé composé avec « être »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Parler au passé : Passé composé et imparfait",
+                "page": 8
+              },
+              "id": "af-h3_math_term1_s8-u1-l3-q01"
+            },
+            {
+              "question": "Complétez correctement : « Les étudiants ________ un excellent exposé sur la communication. »",
+              "choices": [
+                "sont préparés",
+                "ont préparé",
+                "ont préparés",
+                "sont préparé"
+              ],
+              "correctIndex": 1,
+              "explanation": "Avec l'auxiliaire « avoir », le participe passé ne s'accorde pas avec le sujet (« Les étudiants ont préparé »).",
+              "difficulty": "easy",
+              "skill": "Conjugaison : Passé composé avec « avoir »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Parler au passé : Passé composé et imparfait",
+                "page": 8
+              },
+              "id": "af-h3_math_term1_s8-u1-l3-q02"
+            },
+            {
+              "question": "Quelle est la règle d'emploi du passé composé par opposition à l'imparfait dans un récit au passé ?",
+              "choices": [
+                "Le passé composé exprime les actions principales limitées dans le temps ; l'imparfait exprime les habitudes et descriptions",
+                "L'imparfait s'emploie uniquement pour les actions futures",
+                "Le passé composé exprime uniquement les descriptions météo",
+                "Les deux temps ont exactement la même valeur"
+              ],
+              "correctIndex": 0,
+              "explanation": "Comme l'indique le tableau de la page 8, le passé composé sert aux actions principales et limitées dans le temps, tandis que l'imparfait décrit le cadre et les habitudes passées.",
+              "difficulty": "medium",
+              "skill": "Grammaire : Valeurs du passé composé et de l'imparfait",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Parler au passé : Passé composé et imparfait",
+                "page": 8
+              },
+              "id": "af-h3_math_term1_s8-u1-l3-q03"
+            },
+            {
+              "question": "Choisissez la phrase où l'accord du participe passé avec COD antéposé est respecté :",
+              "choices": [
+                "Voici les lettres que j'ai écrit hier.",
+                "Voici les lettres que j'ai écrites hier.",
+                "Voici les lettres que je suis écrite hier.",
+                "Voici les lettres que j'ai écrits hier."
+              ],
+              "correctIndex": 1,
+              "explanation": "Avec l'auxiliaire « avoir », le participe passé s'accorde en genre et en nombre avec le COD placé avant le verbe (« les lettres » = féminin pluriel → « écrites »).",
+              "difficulty": "hard",
+              "skill": "Grammaire avancée : Accord du participe passé",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 1 : Se présenter, le travail et les pronoms compléments",
+                "lesson": "Parler au passé : Passé composé et imparfait",
+                "page": 10
+              },
+              "id": "af-h3_math_term1_s8-u1-l3-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 2 : Opinions, science et éducation",
+      "lessons": [
+        {
+          "title": "Leçon 12 : Exprimer une opinion et argumenter",
+          "page": 50,
+          "summary": "Expressions d'opinion (je pense que, à mon avis, je suis pour/contre), accord et désaccord, et connecteurs logiques.",
+          "questions": [
+            {
+              "question": "Vous demandez à votre ami son avis sur un nouveau film documentaire. Que dites-vous ? (تسأل صديقك عن رأيه في فيلم وثائقي)",
+              "choices": [
+                "Que penses-tu de ce film documentaire ?",
+                "Où habite le réalisateur ?",
+                "Combien coûte ce billet de train ?",
+                "À quelle heure part l'avion ?"
+              ],
+              "correctIndex": 0,
+              "explanation": "« Que penses-tu de... ? » ou « Quel est ton avis sur... ? » sont les formules usuelles pour demander une opinion.",
+              "difficulty": "easy",
+              "skill": "Situations : Demander une opinion",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 12 : Exprimer une opinion et argumenter",
+                "page": 50
+              },
+              "id": "af-h3_math_term1_s8-u2-l1-q01"
+            },
+            {
+              "question": "Complétez avec le mode verbal approprié : « Je pense que ce projet ________ très utile pour les jeunes. »",
+              "choices": [
+                "est",
+                "soit",
+                "être",
+                "étant"
+              ],
+              "correctIndex": 0,
+              "explanation": "À la forme affirmative, « penser que / croire que / trouver que » expriment une certitude relative et sont suivis de l'indicatif (« est »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Indicatif après les verbes d'opinion",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 12 : Exprimer une opinion et argumenter",
+                "page": 51
+              },
+              "id": "af-h3_math_term1_s8-u2-l1-q02"
+            },
+            {
+              "question": "Quelle expression permet d'introduire un désaccord poli lors d'un débat ?",
+              "choices": [
+                "Tu as tout à fait raison.",
+                "Je ne partage pas tout à fait ton avis, car...",
+                "C'est une excellente idée !",
+                "Je suis entièrement d'accord."
+              ],
+              "correctIndex": 1,
+              "explanation": "« Je ne partage pas tout à fait ton avis » exprime un désaccord nuancé et courtois dans l'argumentation.",
+              "difficulty": "medium",
+              "skill": "Communication : Exprimer le désaccord",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 12 : Exprimer une opinion et argumenter",
+                "page": 52
+              },
+              "id": "af-h3_math_term1_s8-u2-l1-q03"
+            },
+            {
+              "question": "Choisissez le connecteur logique convenable : « Il a beaucoup d'expérience, ________ il n'a pas encore maîtrisé ce logiciel. »",
+              "choices": [
+                "donc",
+                "pourtant",
+                "parce que",
+                "afin de"
+              ],
+              "correctIndex": 1,
+              "explanation": "« Pourtant » (ou « mais / cependant ») marque une opposition logique entre deux faits.",
+              "difficulty": "hard",
+              "skill": "Cohésion textuelle : Connecteurs d'opposition",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 12 : Exprimer une opinion et argumenter",
+                "page": 53
+              },
+              "id": "af-h3_math_term1_s8-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 13 : Un chercheur — Une vie pour la science",
+          "page": 56,
+          "summary": "Lexique de la recherche scientifique, découvertes, laboratoire, pronoms relatifs (qui, que, dont, où) et parcours d'un savant.",
+          "questions": [
+            {
+              "question": "Quel mot désigne le lieu équipé où un chercheur réalise ses expériences scientifiques ?",
+              "choices": [
+                "Un laboratoire",
+                "Une boulangerie",
+                "Un stade",
+                "Une librairie"
+              ],
+              "correctIndex": 0,
+              "explanation": "Un chercheur mène ses expériences et analyses dans un laboratoire de recherche (Leçon 13, p. 56).",
+              "difficulty": "easy",
+              "skill": "Vocabulaire : Science et recherche",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 13 : Un chercheur — Une vie pour la science",
+                "page": 56
+              },
+              "id": "af-h3_math_term1_s8-u2-l2-q01"
+            },
+            {
+              "question": "Complétez avec le pronom relatif exact : « C'est le savant égyptien ________ a consacré toute sa vie à la chimie. »",
+              "choices": [
+                "que",
+                "qui",
+                "dont",
+                "où"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le pronom relatif « qui » remplace un sujet devant le verbe (« le savant a consacré » → « qui a consacré »).",
+              "difficulty": "easy",
+              "skill": "Grammaire : Pronom relatif sujet « qui »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 13 : Un chercheur — Une vie pour la science",
+                "page": 57
+              },
+              "id": "af-h3_math_term1_s8-u2-l2-q02"
+            },
+            {
+              "question": "Choisissez le pronom relatif convenable : « La découverte ________ tout le monde parle a révolutionné la médecine moderne. »",
+              "choices": [
+                "qui",
+                "que",
+                "dont",
+                "où"
+              ],
+              "correctIndex": 2,
+              "explanation": "On dit « parler de quelque chose » ; le pronom relatif « dont » remplace un complément introduit par la préposition « de ».",
+              "difficulty": "medium",
+              "skill": "Grammaire : Pronom relatif « dont »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 13 : Un chercheur — Une vie pour la science",
+                "page": 58
+              },
+              "id": "af-h3_math_term1_s8-u2-l2-q03"
+            },
+            {
+              "question": "Complétez la phrase : « L'année ________ ce chercheur a reçu le prix Nobel reste mémorable. »",
+              "choices": [
+                "dont",
+                "où",
+                "qui",
+                "ce que"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le pronom relatif « où » s'emploie aussi bien pour un antécédent de lieu que pour un antécédent de temps (« l'année où... »).",
+              "difficulty": "hard",
+              "skill": "Grammaire : Pronom relatif de temps « où »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 13 : Un chercheur — Une vie pour la science",
+                "page": 59
+              },
+              "id": "af-h3_math_term1_s8-u2-l2-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 14 : Écoles — La parole est aux parents",
+          "page": 60,
+          "summary": "Système scolaire, relations parents-enseignants, réussite éducative, et expression de l'obligation (il faut que, devoir).",
+          "questions": [
+            {
+              "question": "Dans le thème « Écoles : la parole est aux parents » (p. 60), quelle est la principale préoccupation exprimée par les parents d'élèves ?",
+              "choices": [
+                "La réussite scolaire, le bien-être et l'avenir professionnel de leurs enfants",
+                "La couleur des murs de la gare",
+                "Les résultats des matchs de football uniquement",
+                "Le prix des billets d'opéra"
+              ],
+              "correctIndex": 0,
+              "explanation": "Les parents souhaitent un enseignement de qualité qui accompagne l'épanouissement intellectuel et l'orientation future des élèves.",
+              "difficulty": "easy",
+              "skill": "Compréhension thématique : Éducation",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 14 : Écoles — La parole est aux parents",
+                "page": 60
+              },
+              "id": "af-h3_math_term1_s8-u2-l3-q01"
+            },
+            {
+              "question": "Complétez avec le verbe « devoir » au présent : « Les élèves ________ préparer sérieusement leurs examens finaux. »",
+              "choices": [
+                "doit",
+                "doivent",
+                "devons",
+                "devez"
+              ],
+              "correctIndex": 1,
+              "explanation": "Avec le sujet pluriel « Les élèves » (3e personne du pluriel), le verbe « devoir » se conjugue « doivent ».",
+              "difficulty": "easy",
+              "skill": "Conjugaison : Verbe « devoir »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 14 : Écoles — La parole est aux parents",
+                "page": 61
+              },
+              "id": "af-h3_math_term1_s8-u2-l3-q02"
+            },
+            {
+              "question": "Transformez en utilisant « Il faut que + subjonctif » : « Les parents doivent dialoguer avec les professeurs. »",
+              "choices": [
+                "Il faut que les parents dialoguent avec les professeurs.",
+                "Il faut que les parents dialoguer avec les professeurs.",
+                "Il faut que les parents ont dialogué avec les professeurs.",
+                "Il faut que les parents dialogueront avec les professeurs."
+              ],
+              "correctIndex": 0,
+              "explanation": "L'expression impersonnelle d'obligation « Il faut que » exige le subjonctif présent (« qu'ils dialoguent »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Obligation et subjonctif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 14 : Écoles — La parole est aux parents",
+                "page": 62
+              },
+              "id": "af-h3_math_term1_s8-u2-l3-q03"
+            },
+            {
+              "question": "Un parent demande conseil au professeur principal pour aider son fils en mathématiques. Quelle phrase est la plus appropriée ?",
+              "choices": [
+                "Comment puis-je aider mon fils à progresser en mathématiques ?",
+                "Fermez la porte tout de suite !",
+                "Je vends un vélo d'occasion.",
+                "Où se trouve la pharmacie la plus proche ?"
+              ],
+              "correctIndex": 0,
+              "explanation": "« Comment puis-je aider... ? » est une formulation polie et précise pour solliciter un conseil pédagogique.",
+              "difficulty": "hard",
+              "skill": "Situations : Dialogue parents-professeurs",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 2 : Opinions, science et éducation",
+                "lesson": "Leçon 14 : Écoles — La parole est aux parents",
+                "page": 63
+              },
+              "id": "af-h3_math_term1_s8-u2-l3-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 3 : Projets de quartier et environnement",
+      "lessons": [
+        {
+          "title": "Leçon 15 : Projets pour une meilleure qualité de vie dans votre quartier",
+          "page": 64,
+          "summary": "Aménagement urbain, espaces verts, pistes cyclables, vie associative, et expression du projet au futur simple.",
+          "questions": [
+            {
+              "question": "Parmi les propositions suivantes, laquelle améliore directement la qualité de vie dans un quartier (Leçon 15, p. 64) ?",
+              "choices": [
+                "Créer des jardins publics, des pistes cyclables et une bibliothèque municipale",
+                "Supprimer tous les trottoirs piétons",
+                "Augmenter le bruit de la circulation la nuit",
+                "Abandonner le ramassage des déchets"
+              ],
+              "correctIndex": 0,
+              "explanation": "Les espaces verts, les équipements culturels et les transports doux améliorent la santé, la convivialité et la qualité de vie urbaine.",
+              "difficulty": "easy",
+              "skill": "Vocabulaire urbain et civisme",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 15 : Projets pour une meilleure qualité de vie dans votre quartier",
+                "page": 64
+              },
+              "id": "af-h3_math_term1_s8-u3-l1-q01"
+            },
+            {
+              "question": "Conjuguez au futur simple : « L'année prochaine, la mairie ________ un nouveau parc au centre du quartier. »",
+              "choices": [
+                "construira",
+                "construisait",
+                "a construit",
+                "construit"
+              ],
+              "correctIndex": 0,
+              "explanation": "L'indicateur « L'année prochaine » demande le futur simple : le futur de « construire » à la 3e personne du singulier est « construira ».",
+              "difficulty": "easy",
+              "skill": "Conjugaison : Futur simple",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 15 : Projets pour une meilleure qualité de vie dans votre quartier",
+                "page": 65
+              },
+              "id": "af-h3_math_term1_s8-u3-l1-q02"
+            },
+            {
+              "question": "Quel verbe irrégulier au futur simple complète correctement : « Grâce à ce projet, les habitants ________ plus d'espaces verts. » ?",
+              "choices": [
+                "averont",
+                "auront",
+                "ont eu",
+                "avaient"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le radical irrégulier du verbe « avoir » au futur simple est « aur- », donc « ils auront ».",
+              "difficulty": "medium",
+              "skill": "Conjugaison : Futurs irréguliers",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 15 : Projets pour une meilleure qualité de vie dans votre quartier",
+                "page": 66
+              },
+              "id": "af-h3_math_term1_s8-u3-l1-q03"
+            },
+            {
+              "question": "Vous proposez à vos voisins de planter des arbres dans la rue. Quelle tournure exprime une proposition polie ?",
+              "choices": [
+                "Et si nous plantions des arbres le long de notre rue ?",
+                "Ne plantez jamais d'arbres ici !",
+                "Hier, nous avons oublié les clés.",
+                "Le magasin est fermé le dimanche."
+              ],
+              "correctIndex": 0,
+              "explanation": "La structure « Et si + imparfait » sert en français à formuler une suggestion ou une proposition conviviale.",
+              "difficulty": "hard",
+              "skill": "Communication : Proposer un projet collectif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 15 : Projets pour une meilleure qualité de vie dans votre quartier",
+                "page": 67
+              },
+              "id": "af-h3_math_term1_s8-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 16 : La terre se réchauffe — Effets du réchauffement",
+          "page": 68,
+          "summary": "Changement climatique, pollution, énergies renouvelables, fonte des glaciers, et expression de la cause et de la conséquence.",
+          "questions": [
+            {
+              "question": "D'après la Leçon 16 (« La terre se réchauffe », p. 68), quelle est l'une des conséquences majeures du réchauffement climatique ?",
+              "choices": [
+                "La fonte des glaciers et la montée du niveau des mers",
+                "La disparition totale du soleil",
+                "Le refroidissement permanent des déserts",
+                "La diminution des océans en un jour"
+              ],
+              "correctIndex": 0,
+              "explanation": "La hausse moyenne des températures provoque la fonte des glaces polaires, l'élévation du niveau marin et des phénomènes météo extrêmes.",
+              "difficulty": "easy",
+              "skill": "Compréhension : Environnement et climat",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 16 : La terre se réchauffe — Effets du réchauffement",
+                "page": 68
+              },
+              "id": "af-h3_math_term1_s8-u3-l2-q01"
+            },
+            {
+              "question": "Choisissez la préposition de cause appropriée (cause négative) : « La pollution atmosphérique augmente ________ émissions excessives de gaz à effet de serre. »",
+              "choices": [
+                "grâce aux",
+                "à cause des",
+                "pour les",
+                "malgré les"
+              ],
+              "correctIndex": 1,
+              "explanation": "« À cause de » introduit une cause défavorable ou négative, tandis que « grâce à » introduit une cause positive.",
+              "difficulty": "medium",
+              "skill": "Grammaire : Cause positive vs négative",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 16 : La terre se réchauffe — Effets du réchauffement",
+                "page": 69
+              },
+              "id": "af-h3_math_term1_s8-u3-l2-q02"
+            },
+            {
+              "question": "Complétez avec l'expression de cause positive : « ________ énergies renouvelables (solaire et éolienne), nous pouvons réduire les émissions de CO2. »",
+              "choices": [
+                "À cause des",
+                "Grâce aux",
+                "Faute de",
+                "Sans les"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le développement des énergies propres est un facteur positif ; on emploie donc « Grâce aux ».",
+              "difficulty": "medium",
+              "skill": "Grammaire : Emploi de « grâce à »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 16 : La terre se réchauffe — Effets du réchauffement",
+                "page": 69
+              },
+              "id": "af-h3_math_term1_s8-u3-l2-q03"
+            },
+            {
+              "question": "Reliez la cause et la conséquence : « Les températures augmentent rapidement ; ________, plusieurs régions souffrent de sécheresse. »",
+              "choices": [
+                "car",
+                "par conséquent",
+                "puisque",
+                "bien que"
+              ],
+              "correctIndex": 1,
+              "explanation": "« Par conséquent » (comme « donc / c'est pourquoi ») introduit la conséquence logique du fait énoncé.",
+              "difficulty": "hard",
+              "skill": "Cohésion : Expression de la conséquence",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Leçon 16 : La terre se réchauffe — Effets du réchauffement",
+                "page": 69
+              },
+              "id": "af-h3_math_term1_s8-u3-l2-q04"
+            }
+          ]
+        },
+        {
+          "title": "Exprimer l'hypothèse (si + temps) et le but",
+          "page": 70,
+          "summary": "Les phrases conditionnelles avec « si » (réel et potentiel) et l'expression du but avec « pour / afin de + infinitif » et « pour que + subjonctif ».",
+          "questions": [
+            {
+              "question": "Complétez la phrase conditionnelle (hypothèse réalisable) : « Si nous économisons l'eau dès maintenant, nous ________ notre planète. »",
+              "choices": [
+                "protégerons",
+                "protégions",
+                "avons protégé",
+                "protégerions"
+              ],
+              "correctIndex": 0,
+              "explanation": "La règle de l'hypothèse réelle dans le futur est : Si + présent → futur simple (ou impératif).",
+              "difficulty": "easy",
+              "skill": "Grammaire : Si + présent → futur simple",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Exprimer l'hypothèse (si + temps) et le but",
+                "page": 70
+              },
+              "id": "af-h3_math_term1_s8-u3-l3-q01"
+            },
+            {
+              "question": "Complétez la phrase d'hypothèse potentielle : « Si tout le monde utilisait les transports en commun, la ville ________ beaucoup moins polluée. »",
+              "choices": [
+                "sera",
+                "serait",
+                "est",
+                "a été"
+              ],
+              "correctIndex": 1,
+              "explanation": "La structure de l'hypothèse imaginaire ou potentielle est : Si + imparfait → conditionnel présent (« serait »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Si + imparfait → conditionnel présent",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Exprimer l'hypothèse (si + temps) et le but",
+                "page": 70
+              },
+              "id": "af-h3_math_term1_s8-u3-l3-q02"
+            },
+            {
+              "question": "Choisissez la bonne tournure pour exprimer le but (même sujet) : « Les bénévoles nettoient la plage ________ protéger la vie marine. »",
+              "choices": [
+                "pour que",
+                "afin de",
+                "parce que",
+                "malgré"
+              ],
+              "correctIndex": 1,
+              "explanation": "Quand les deux verbes ont le même sujet, on emploie « pour » ou « afin de » suivi de l'infinitif (« afin de protéger »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Expression du but (infinitif)",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Exprimer l'hypothèse (si + temps) et le but",
+                "page": 71
+              },
+              "id": "af-h3_math_term1_s8-u3-l3-q03"
+            },
+            {
+              "question": "Complétez avec deux sujets différents : « Nous recyclons nos déchets ________ les générations futures ________ vivre dans un environnement sain. »",
+              "choices": [
+                "pour que / puissent",
+                "afin de / peuvent",
+                "pour que / peuvent",
+                "pour / puissent"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lorsque les sujets diffèrent (« nous » vs « les générations futures »), on utilise « pour que / afin que + subjonctif » (« puissent »).",
+              "difficulty": "hard",
+              "skill": "Grammaire : « Pour que » + subjonctif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 3 : Projets de quartier et environnement",
+                "lesson": "Exprimer l'hypothèse (si + temps) et le but",
+                "page": 71
+              },
+              "id": "af-h3_math_term1_s8-u3-l3-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unité 4 : Générations, services et grammaire avancée",
+      "lessons": [
+        {
+          "title": "Leçon 17 : Deux femmes, deux générations",
+          "page": 72,
+          "summary": "Dialogue intergénérationnel entre parents et jeunes, évolution des modes de vie, et expressions de comparaison.",
+          "questions": [
+            {
+              "question": "Le thème central de la Leçon 17 (« Deux femmes, deux générations », p. 72) porte sur :",
+              "choices": [
+                "La comparaison entre les modes de vie, les valeurs et les aspirations des parents et des jeunes d'aujourd'hui",
+                "La fabrication des voitures électriques",
+                "Les règles du tennis professionnel",
+                "La géographie des Alpes"
+              ],
+              "correctIndex": 0,
+              "explanation": "La leçon 17 compare les paroles de parents et de jeunes afin de réfléchir aux évolutions familiales et sociales entre générations.",
+              "difficulty": "easy",
+              "skill": "Compréhension thématique : Société",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 17 : Deux femmes, deux générations",
+                "page": 72
+              },
+              "id": "af-h3_math_term1_s8-u4-l1-q01"
+            },
+            {
+              "question": "Complétez la comparaison de supériorité : « Aujourd'hui, les jeunes communiquent ________ rapidement ________ autrefois grâce à Internet. »",
+              "choices": [
+                "plus / que",
+                "aussi / de",
+                "moins / comme",
+                "autant / que"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pour comparer avec un adverbe ou adjectif en supériorité, on emploie « plus + adjectif/adverbe + que ».",
+              "difficulty": "easy",
+              "skill": "Grammaire : Le comparatif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 17 : Deux femmes, deux générations",
+                "page": 73
+              },
+              "id": "af-h3_math_term1_s8-u4-l1-q02"
+            },
+            {
+              "question": "Choisissez la forme comparative correcte de l'adjectif « bon » : « Le dialogue familial est ________ que les malentendus. »",
+              "choices": [
+                "plus bon",
+                "meilleur",
+                "mieux",
+                "très meilleur"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le comparatif de supériorité de l'adjectif « bon » est toujours « meilleur » (jamais « plus bon »), tandis que « mieux » est le comparatif de l'adverbe « bien ».",
+              "difficulty": "medium",
+              "skill": "Grammaire : Comparatif irrégulier « meilleur »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 17 : Deux femmes, deux générations",
+                "page": 74
+              },
+              "id": "af-h3_math_term1_s8-u4-l1-q03"
+            },
+            {
+              "question": "Complétez avec « autant de » (comparaison de quantité) : « Ma grand-mère avait ________ courage ________ détermination dans sa jeunesse. »",
+              "choices": [
+                "aussi / que",
+                "autant de / que de",
+                "plus / comme",
+                "très / que"
+              ],
+              "correctIndex": 1,
+              "explanation": "Devant un nom, le comparatif d'égalité est « autant de + nom + que de + nom ».",
+              "difficulty": "hard",
+              "skill": "Grammaire : Comparaison portant sur un nom",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 17 : Deux femmes, deux générations",
+                "page": 75
+              },
+              "id": "af-h3_math_term1_s8-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Leçon 18 : Un petit service et la politesse",
+          "page": 76,
+          "summary": "Demander et rendre un service avec le conditionnel de politesse, s'excuser d'une maladresse (Les maladresses de Valentine), et impératif.",
+          "questions": [
+            {
+              "question": "Vous demandez poliment un petit service à votre voisin. Quelle formule utilise le conditionnel de politesse (Leçon 18, p. 76) ?",
+              "choices": [
+                "Pourriez-vous arroser mes plantes pendant mon voyage ?",
+                "Arrose mes plantes immédiatement !",
+                "Tu as arrosé mes plantes hier ?",
+                "J'arrose mes plantes chaque matin."
+              ],
+              "correctIndex": 0,
+              "explanation": "Le conditionnel présent (« Pourriez-vous... ? / Auriez-vous la gentillesse de... ? ») atténue la demande et marque la politesse.",
+              "difficulty": "easy",
+              "skill": "Situations : Demander un service poliment",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 18 : Un petit service et la politesse",
+                "page": 76
+              },
+              "id": "af-h3_math_term1_s8-u4-l2-q01"
+            },
+            {
+              "question": "Dans « Les maladresses de Valentine » (p. 78), que dit-on pour s'excuser après avoir involontairement cassé un objet chez quelqu'un ?",
+              "choices": [
+                "Je suis vraiment désolé(e), je ne l'ai pas fait exprès !",
+                "Félicitations pour ce succès !",
+                "Avec plaisir, à bientôt !",
+                "Bon appétit à tous !"
+              ],
+              "correctIndex": 0,
+              "explanation": "« Je suis vraiment désolé(e), je ne l'ai pas fait exprès » est l'expression idiomatique pour présenter ses excuses après une maladresse.",
+              "difficulty": "easy",
+              "skill": "Situations : S'excuser d'une maladresse",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 18 : Un petit service et la politesse",
+                "page": 78
+              },
+              "id": "af-h3_math_term1_s8-u4-l2-q02"
+            },
+            {
+              "question": "Mettez le pronom correctement à l'impératif affirmatif : « Donne ce livre à ton frère ! → ________ ! »",
+              "choices": [
+                "Lui donne-le",
+                "Donne-le-lui",
+                "Le lui donne",
+                "Donne-lui-le"
+              ],
+              "correctIndex": 1,
+              "explanation": "À l'impératif affirmatif, les pronoms se placent après le verbe avec trait d'union dans l'ordre COD puis COI : « Donne-le-lui ! ».",
+              "difficulty": "hard",
+              "skill": "Grammaire : Double pronom à l'impératif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 18 : Un petit service et la politesse",
+                "page": 79
+              },
+              "id": "af-h3_math_term1_s8-u4-l2-q03"
+            },
+            {
+              "question": "Quelqu'un vous remercie chaleureusement pour un service rendu : « Merci infiniment pour votre aide ! » Que répondez-vous ?",
+              "choices": [
+                "Je vous en prie, c'était avec plaisir !",
+                "Pardon, où est la gare ?",
+                "Excusez-moi de mon retard.",
+                "Quel dommage !"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pour répondre poliment à un remerciement, on dit : « Je vous en prie / De rien / C'était avec plaisir ».",
+              "difficulty": "medium",
+              "skill": "Communication : Répondre à un remerciement",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Leçon 18 : Un petit service et la politesse",
+                "page": 77
+              },
+              "id": "af-h3_math_term1_s8-u4-l2-q04"
+            }
+          ]
+        },
+        {
+          "title": "Subjonctif, discours rapporté et révision grammaticale",
+          "page": 95,
+          "summary": "Synthèse du Précis grammatical (p. 83–130) : discours indirect au présent et au passé, négation avancée et voix passive.",
+          "questions": [
+            {
+              "question": "Transformez au discours indirect au présent : Le directeur dit aux employés : « Envoyez le rapport avant midi. »",
+              "choices": [
+                "Le directeur dit aux employés d'envoyer le rapport avant midi.",
+                "Le directeur dit aux employés qu'ils envoient hier le rapport.",
+                "Le directeur demande aux employés si envoyer le rapport.",
+                "Le directeur dit aux employés envoyé le rapport."
+              ],
+              "correctIndex": 0,
+              "explanation": "Au discours indirect, une phrase impérative se transforme en « de + infinitif » (« dit aux employés d'envoyer... »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : Discours rapporté de l'impératif",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Subjonctif, discours rapporté et révision grammaticale",
+                "page": 96
+              },
+              "id": "af-h3_math_term1_s8-u4-l3-q01"
+            },
+            {
+              "question": "Choisissez la négation appropriée pour répondre négativement : « Tu es déjà allé à Paris ? — Non, je ________ suis ________ allé à Paris. »",
+              "choices": [
+                "ne / plus",
+                "n'y / jamais",
+                "ne / rien",
+                "ne / personne"
+              ],
+              "correctIndex": 1,
+              "explanation": "L'adverbe « déjà » a pour contraire négatif « ne... jamais », et le lieu « à Paris » est repris par le pronom « y » (« je n'y suis jamais allé »).",
+              "difficulty": "medium",
+              "skill": "Grammaire : La négation particulière",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Subjonctif, discours rapporté et révision grammaticale",
+                "page": 102
+              },
+              "id": "af-h3_math_term1_s8-u4-l3-q02"
+            },
+            {
+              "question": "Mettez cette phrase à la voix passive : « Les chercheurs publieront les résultats demain. »",
+              "choices": [
+                "Les résultats sont publiés par les chercheurs demain.",
+                "Les résultats seront publiés par les chercheurs demain.",
+                "Les résultats étaient publiés par les chercheurs demain.",
+                "Les résultats ont été publiés demain."
+              ],
+              "correctIndex": 1,
+              "explanation": "À la voix passive, l'auxiliaire « être » prend le même temps que le verbe actif (futur simple : « seront ») + participe passé accordé (« publiés »).",
+              "difficulty": "hard",
+              "skill": "Grammaire : Transformation à la voix passive",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Subjonctif, discours rapporté et révision grammaticale",
+                "page": 108
+              },
+              "id": "af-h3_math_term1_s8-u4-l3-q03"
+            },
+            {
+              "question": "Complétez avec la forme correcte du subjonctif présent : « Bien qu'il ________ très occupé, il participe toujours aux activités bénévoles. »",
+              "choices": [
+                "est",
+                "soit",
+                "sera",
+                "était"
+              ],
+              "correctIndex": 1,
+              "explanation": "La conjonction de concession « Bien que » est toujours suivie du subjonctif ; le subjonctif présent d'« être » à la 3e personne du singulier est « soit ».",
+              "difficulty": "hard",
+              "skill": "Grammaire : Subjonctif après « bien que »",
+              "source": {
+                "book": "اللغة الأجنبية الثانية (الفرنسية) — الصف الثالث الثانوي (فرنسي.pdf)",
+                "unit": "Unité 4 : Générations, services et grammaire avancée",
+                "lesson": "Subjonctif, discours rapporté et révision grammaticale",
+                "page": 115
+              },
+              "id": "af-h3_math_term1_s8-u4-l3-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

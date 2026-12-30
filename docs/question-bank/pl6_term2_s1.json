@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 6 — السادس الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+    "bookFilename": "English-Primary6-Term2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Celebrating Creativity",
+      "lessons": [
+        {
+          "title": "Lesson 1: At the Art Gallery — Art Vocabulary",
+          "page": 8,
+          "summary": "Using art vocabulary (canvas, paintbrush, palette, carve, sculpture, masterpiece, mural, whisper).",
+          "questions": [
+            {
+              "question": "In the listening passage, where did Lily's family take her on Saturday, and how did she feel afterward?",
+              "choices": [
+                "To a supermarket, and she felt angry",
+                "To an art gallery, and she felt inspired",
+                "To a train station, and she felt bored",
+                "To a clinic, and she felt tired"
+              ],
+              "correctIndex": 1,
+              "explanation": "Visiting the art gallery inspired Lily so much that she wished she had her paintbrush and palette. (زارت ليلى معرضاً فنياً وشعرت بالإلهام.)",
+              "difficulty": "easy",
+              "skill": "Reading/Listening Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery — Art Vocabulary",
+                "page": 8
+              },
+              "id": "af-pl6_term2_s1-u1-l1-q01"
+            },
+            {
+              "question": "To cut or shape wood or stone carefully into a statue or design is to ______.",
+              "choices": [
+                "restore",
+                "whisper",
+                "announce",
+                "carve"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sculptors carve wood, marble, or stone to create sculptures. (ينحت = carve.)",
+              "difficulty": "easy",
+              "skill": "Art Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery — Art Vocabulary",
+                "page": 9
+              },
+              "id": "af-pl6_term2_s1-u1-l1-q02"
+            },
+            {
+              "question": "An extraordinary, unforgettable work of art by a talented artist is called a ______.",
+              "choices": [
+                "ticket machine",
+                "masterpiece",
+                "border",
+                "palette"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Masterpiece' refers to a supreme, outstanding artistic creation. (تحفة فنية = masterpiece.)",
+              "difficulty": "medium",
+              "skill": "Art Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery — Art Vocabulary",
+                "page": 9
+              },
+              "id": "af-pl6_term2_s1-u1-l1-q03"
+            },
+            {
+              "question": "A large painting created directly on an outdoor or indoor wall is called a ______.",
+              "choices": [
+                "monorail",
+                "chamber",
+                "mural",
+                "mummy"
+              ],
+              "correctIndex": 2,
+              "explanation": "Murals are large-scale artworks painted right onto walls. (جدارية فنية = mural.)",
+              "difficulty": "medium",
+              "skill": "Art Genres",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 1: At the Art Gallery — Art Vocabulary",
+                "page": 12
+              },
+              "id": "af-pl6_term2_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Conjunction Pairs (both–and / either–or / neither–nor)",
+          "page": 14,
+          "summary": "Combining ideas accurately using correlative conjunction pairs.",
+          "questions": [
+            {
+              "question": "Complete the sentence: 'The talented artist can ______ paint landscapes ______ carve stone sculptures.'",
+              "choices": [
+                "neither / or",
+                "both / or",
+                "either / nor",
+                "both / and"
+              ],
+              "correctIndex": 3,
+              "explanation": "The correct correlative pair for two positive abilities is 'both ... and'. (كلا من ... و... = both ... and.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Correlative Conjunctions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (both–and / either–or / neither–nor)",
+                "page": 15
+              },
+              "id": "af-pl6_term2_s1-u1-l2-q01"
+            },
+            {
+              "question": "Choose the grammatically CORRECT sentence using 'either ... or':",
+              "choices": [
+                "We can visit either the art gallery nor the museum today.",
+                "We can visit either the art gallery or the museum today.",
+                "Either we can visit the gallery but museum.",
+                "We can visit either the art gallery and the museum."
+              ],
+              "correctIndex": 1,
+              "explanation": "'Either' ALWAYS pairs with 'or' to present two choices. (إما ... أو ... = either ... or.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Either / Or",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (both–and / either–or / neither–nor)",
+                "page": 16
+              },
+              "id": "af-pl6_term2_s1-u1-l2-q02"
+            },
+            {
+              "question": "Complete the negative sentence: '______ Omar ______ Karim forgot their paintbrushes; both brought them!'",
+              "choices": [
+                "Either / or",
+                "Both / and",
+                "Neither / or",
+                "Neither / nor"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Neither ... nor' joins two negative subjects ('neither Omar nor Karim'). (لا ... ولا ... = neither ... nor.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Neither / Nor",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (both–and / either–or / neither–nor)",
+                "page": 18
+              },
+              "id": "af-pl6_term2_s1-u1-l2-q03"
+            },
+            {
+              "question": "Why should visitors ______ quietly instead of shouting inside an art gallery?",
+              "choices": [
+                "restore",
+                "sketch",
+                "carve",
+                "whisper"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Whisper' means speaking very softly so other visitors can enjoy the art peacefully. (يهمس بصوت خافت = whisper.)",
+              "difficulty": "easy",
+              "skill": "Context Clues",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Celebrating Creativity",
+                "lesson": "Lesson 2: Conjunction Pairs (both–and / either–or / neither–nor)",
+                "page": 8
+              },
+              "id": "af-pl6_term2_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Archaeologists and Ancient Discoveries",
+          "page": 36,
+          "summary": "Using archaeology vocabulary (archaeologist, burial, chamber, temple, monument, restore, craftsman, pattern).",
+          "questions": [
+            {
+              "question": "A scientist who studies ancient civilizations by excavating tombs, temples, and artifacts is an ______.",
+              "choices": [
+                "electrician",
+                "archaeologist",
+                "escalator",
+                "sculptor"
+              ],
+              "correctIndex": 1,
+              "explanation": "Archaeologists uncover and analyze historical monuments and objects. (عالم الآثار = archaeologist.)",
+              "difficulty": "easy",
+              "skill": "Archaeology Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 1: Archaeologists and Ancient Discoveries",
+                "page": 37
+              },
+              "id": "af-pl6_term2_s1-u2-l1-q01"
+            },
+            {
+              "question": "Experts carefully ______ damaged ancient murals and statues so future generations can admire them.",
+              "choices": [
+                "pollute",
+                "restore",
+                "whisper",
+                "carve away"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Restore' means repairing historical artifacts carefully back toward their original condition. (يرمّم الآثار = restore.)",
+              "difficulty": "medium",
+              "skill": "Heritage Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 1: Archaeologists and Ancient Discoveries",
+                "page": 41
+              },
+              "id": "af-pl6_term2_s1-u2-l1-q02"
+            },
+            {
+              "question": "Inside the ancient pyramid, researchers discovered a hidden underground burial ______.",
+              "choices": [
+                "ticket",
+                "chamber",
+                "monorail",
+                "palette"
+              ],
+              "correctIndex": 1,
+              "explanation": "A 'burial chamber' is the inner room of an ancient tomb. (حجرة الدفن = burial chamber.)",
+              "difficulty": "easy",
+              "skill": "Ancient Egypt Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 1: Archaeologists and Ancient Discoveries",
+                "page": 38
+              },
+              "id": "af-pl6_term2_s1-u2-l1-q03"
+            },
+            {
+              "question": "A skilled ______ hand-painted intricate geometric ______ onto wooden boxes in Old Cairo.",
+              "choices": [
+                "mummy / announcements",
+                "ruler / elevators",
+                "border / murals",
+                "craftsman / patterns"
+              ],
+              "correctIndex": 3,
+              "explanation": "Traditional craftsmen create decorative patterns on wood, pottery, and textiles. (الحرفي يصنع زخارف ونقوشاً = craftsman / patterns.)",
+              "difficulty": "medium",
+              "skill": "Cultural Heritage",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 1: Archaeologists and Ancient Discoveries",
+                "page": 44
+              },
+              "id": "af-pl6_term2_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Present Perfect Tense (Affirmative, Negative, Interrogative)",
+          "page": 46,
+          "summary": "Using 'have/has + past participle' (ever, never, already, yet) to describe life experiences and discoveries.",
+          "questions": [
+            {
+              "question": "Choose the CORRECT Present Perfect sentence:",
+              "choices": [
+                "Egyptian archaeologists have discovered a new ancient tomb.",
+                "Egyptian archaeologists discovering a new tomb.",
+                "Egyptian archaeologists have discover a new tomb.",
+                "Egyptian archaeologists has discovered a new ancient tomb."
+              ],
+              "correctIndex": 0,
+              "explanation": "Plural subject 'archaeologists' takes 'have + past participle (discovered)'. (المضارع التام للجمع: have + التصريف الثالث.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Present Perfect",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative, Interrogative)",
+                "page": 47
+              },
+              "id": "af-pl6_term2_s1-u2-l2-q01"
+            },
+            {
+              "question": "Complete the question: '______ you ever visited Abu Simbel Temple in Aswan?'",
+              "choices": [
+                "Did",
+                "Are",
+                "Have",
+                "Has"
+              ],
+              "correctIndex": 2,
+              "explanation": "With 'ever' asking about life experience up to now, use 'Have + you + past participle'. (هل سبق لك؟ = Have you ever...?)",
+              "difficulty": "medium",
+              "skill": "Present Perfect Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative, Interrogative)",
+                "page": 49
+              },
+              "id": "af-pl6_term2_s1-u2-l2-q02"
+            },
+            {
+              "question": "Complete the negative sentence: 'The team ______ finished restoring the statue yet.'",
+              "choices": [
+                "haven't",
+                "isn't",
+                "didn't",
+                "hasn't"
+              ],
+              "correctIndex": 3,
+              "explanation": "'The team' (singular) + 'yet' takes 'hasn't + past participle (finished)'. (مع الفاعل المفرد و yet نستخدم hasn't.)",
+              "difficulty": "hard",
+              "skill": "Present Perfect with Yet",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative, Interrogative)",
+                "page": 51
+              },
+              "id": "af-pl6_term2_s1-u2-l2-q03"
+            },
+            {
+              "question": "Choose the correct past participle to complete: 'Tourists have ______ thousands of photos of the Great Sphinx.'",
+              "choices": [
+                "take",
+                "taking",
+                "took",
+                "taken"
+              ],
+              "correctIndex": 3,
+              "explanation": "The past participle of 'take' is 'taken' (take – took – taken). (التصريف الثالث من take هو taken.)",
+              "difficulty": "medium",
+              "skill": "Irregular Past Participles",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Hidden Gems of Egypt (Units 2–3)",
+                "lesson": "Lesson 2: Present Perfect Tense (Affirmative, Negative, Interrogative)",
+                "page": 53
+              },
+              "id": "af-pl6_term2_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Smart & Eco-Friendly Transit in Egypt",
+          "page": 68,
+          "summary": "Exploring modern transit vocabulary (monorail, electric bus, smart doors, ticket machine, escalator, eco-friendly).",
+          "questions": [
+            {
+              "question": "Egypt's new ______ runs smoothly on a single elevated track using electricity, reducing traffic jams and air pollution.",
+              "choices": [
+                "wooden raft",
+                "monorail",
+                "sailboat",
+                "camel"
+              ],
+              "correctIndex": 1,
+              "explanation": "The Cairo Monorail is a modern, electric, elevated transit system. (المونوريل قطار كهربائي أحادي السكة حديث وصديق للبيئة.)",
+              "difficulty": "easy",
+              "skill": "Modern Transport in Egypt",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transit in Egypt",
+                "page": 70
+              },
+              "id": "af-pl6_term2_s1-u3-l1-q01"
+            },
+            {
+              "question": "An ______ bus runs on rechargeable batteries instead of gasoline, making it ______.",
+              "choices": [
+                "crowded / noisy",
+                "electric / eco-friendly",
+                "broken / polluted",
+                "ancient / greedy"
+              ],
+              "correctIndex": 1,
+              "explanation": "Electric buses produce zero tailpipe exhaust, protecting city air quality. (الحافلة الكهربائية صديقة للبيئة.)",
+              "difficulty": "easy",
+              "skill": "Green Transport Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transit in Egypt",
+                "page": 73
+              },
+              "id": "af-pl6_term2_s1-u3-l1-q02"
+            },
+            {
+              "question": "At a smart metro station, passengers buy passes at a digital ______ and ride the moving ______ to the upper platform.",
+              "choices": [
+                "palette / canvas",
+                "ticket machine / escalator",
+                "temple / mummy",
+                "border / sculpture"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ticket machines issue transit cards and escalators carry passengers between station floors. (ماكينة التذاكر والسلم الكهربائي.)",
+              "difficulty": "medium",
+              "skill": "Station Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transit in Egypt",
+                "page": 75
+              },
+              "id": "af-pl6_term2_s1-u3-l1-q03"
+            },
+            {
+              "question": "Why are LED lights and digital screens used in Egypt's modern smart stations?",
+              "choices": [
+                "Digital screens hide train schedules",
+                "LED lights save energy and digital screens show clear real-time arrival announcements",
+                "LED lights use ten times more coal",
+                "They replace all elevators"
+              ],
+              "correctIndex": 1,
+              "explanation": "LED lighting cuts electricity consumption and digital displays keep passengers informed. (مصابيح LED توفر الطاقة والشاشات الرقمية توضح المواعيد.)",
+              "difficulty": "hard",
+              "skill": "Smart Infrastructure",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 1: Smart & Eco-Friendly Transit in Egypt",
+                "page": 78
+              },
+              "id": "af-pl6_term2_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: First Conditional (If + Present Simple, will + Base Verb)",
+          "page": 80,
+          "summary": "Using the First Conditional to predict real future outcomes of smart transportation and eco-choices.",
+          "questions": [
+            {
+              "question": "Complete the First Conditional sentence: 'If more people ride electric buses, air pollution ______.'",
+              "choices": [
+                "would decreasing",
+                "will decrease",
+                "decreases",
+                "decreased"
+              ],
+              "correctIndex": 1,
+              "explanation": "First Conditional structure: If + Present Simple, Subject + will + base verb. (الشرطية الأولى: If + مضارع بسيط، will + مصدر.)",
+              "difficulty": "easy",
+              "skill": "Grammar — First Conditional",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will + Base Verb)",
+                "page": 81
+              },
+              "id": "af-pl6_term2_s1-u3-l2-q01"
+            },
+            {
+              "question": "Choose the CORRECT First Conditional sentence:",
+              "choices": [
+                "If you paying by smart card, the doors will open.",
+                "If you pay by smart card, the smart doors will open quickly.",
+                "If you will pay by smart card, the doors open.",
+                "If you paid by smart card, the doors will open."
+              ],
+              "correctIndex": 1,
+              "explanation": "Never put 'will' in the 'if' clause; use Present Simple ('pay') in the if-clause and 'will open' in the main clause. (لا نضع will بعد if في الشرطية الأولى.)",
+              "difficulty": "medium",
+              "skill": "First Conditional Rules",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will + Base Verb)",
+                "page": 83
+              },
+              "id": "af-pl6_term2_s1-u3-l2-q02"
+            },
+            {
+              "question": "Complete with the negative First Conditional: 'If we don't use renewable energy, our cities ______ cleaner.'",
+              "choices": [
+                "aren't become",
+                "doesn't become",
+                "won't become",
+                "will became"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Won't' (= will not) + base verb ('become') forms the negative main clause. (النفي في جواب الشرط: won't + المصدر.)",
+              "difficulty": "hard",
+              "skill": "First Conditional Negatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will + Base Verb)",
+                "page": 85
+              },
+              "id": "af-pl6_term2_s1-u3-l2-q03"
+            },
+            {
+              "question": "What does 'self-driving' mean when describing a future shuttle bus?",
+              "choices": [
+                "Passengers have to push it",
+                "It only runs on coal",
+                "It has no wheels at all",
+                "It navigates safely using smart sensors and computers without a human steering it"
+              ],
+              "correctIndex": 3,
+              "explanation": "Autonomous (self-driving) vehicles use AI and sensors to travel safely. (القيادة الذاتية = self-driving.)",
+              "difficulty": "medium",
+              "skill": "Future Tech Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Safe and Smart Transportation from Egypt's Future (Units 4–5)",
+                "lesson": "Lesson 2: First Conditional (If + Present Simple, will + Base Verb)",
+                "page": 87
+              },
+              "id": "af-pl6_term2_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Connecting Art, Heritage, and Innovation",
+          "page": 94,
+          "summary": "Synthesizing vocabulary and reading strategies across culture, history, and sustainability.",
+          "questions": [
+            {
+              "question": "How does Egypt connect its ancient heritage with its modern future?",
+              "choices": [
+                "By closing all art galleries",
+                "By forgetting history completely",
+                "By preserving temples and museums while building eco-friendly smart transport and renewable energy",
+                "By replacing solar energy with smoke"
+              ],
+              "correctIndex": 2,
+              "explanation": "Egypt honors its cultural monuments while investing in green technology and smart infrastructure. (تجمع مصر بين صون التراث وبناء المستقبل الأخضر الذكي.)",
+              "difficulty": "easy",
+              "skill": "Cross-Unit Synthesis",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 1: Connecting Art, Heritage, and Innovation",
+                "page": 96
+              },
+              "id": "af-pl6_term2_s1-u4-l1-q01"
+            },
+            {
+              "question": "Choose the sentence that combines BOTH Present Perfect and a clear detail:",
+              "choices": [
+                "I already am visited the museum.",
+                "I have already visit the museum yesterday.",
+                "I has already visited the museum.",
+                "I have already visited the Grand Egyptian Museum and admired its masterpieces."
+              ],
+              "correctIndex": 3,
+              "explanation": "'Have already + past participle (visited)' is accurate Present Perfect usage. (استخدام صحيح للمضارع التام مع already.)",
+              "difficulty": "medium",
+              "skill": "Grammar Review",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 1: Connecting Art, Heritage, and Innovation",
+                "page": 100
+              },
+              "id": "af-pl6_term2_s1-u4-l1-q02"
+            },
+            {
+              "question": "Read the short paragraph: 'Smart trains run on renewable power, carry thousands of passengers daily, and keep city air fresh.' What is the MAIN IDEA?",
+              "choices": [
+                "Air pollution increases with electric trains.",
+                "Smart renewable-powered trains make city travel efficient and environmentally friendly.",
+                "No one likes traveling in cities.",
+                "Trains are made only of wood."
+              ],
+              "correctIndex": 1,
+              "explanation": "The paragraph highlights efficiency and clean air as key benefits of smart transit. (الفكرة الرئيسية: القطارات الذكية فعالة وصديقة للبيئة.)",
+              "difficulty": "medium",
+              "skill": "Identifying Main Idea",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 1: Connecting Art, Heritage, and Innovation",
+                "page": 102
+              },
+              "id": "af-pl6_term2_s1-u4-l1-q03"
+            },
+            {
+              "question": "Which transition phrase best introduces a final recommendation in an essay?",
+              "choices": [
+                "Meanwhile in 1900,",
+                "Once upon a time,",
+                "First of all,",
+                "In conclusion,"
+              ],
+              "correctIndex": 3,
+              "explanation": "'In conclusion,' signals a well-structured closing summary or recommendation. (في الختام = In conclusion.)",
+              "difficulty": "hard",
+              "skill": "Essay Writing Skills",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 1: Connecting Art, Heritage, and Innovation",
+                "page": 106
+              },
+              "id": "af-pl6_term2_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Comprehensive Grammar & Writing Mastery",
+          "page": 107,
+          "summary": "Mastering conjunction pairs, Present Perfect vs. Past Simple, and First Conditional in context.",
+          "questions": [
+            {
+              "question": "Choose the correct verb tense: 'Last summer, our class ______ a mural on the school wall, and it still looks amazing!'",
+              "choices": [
+                "painted",
+                "will paint",
+                "have painted",
+                "paints"
+              ],
+              "correctIndex": 0,
+              "explanation": "A finished specific past time ('Last summer') requires Past Simple ('painted'), NOT Present Perfect. (مع زمن ماضٍ محدد مثل Last summer نستخدم الماضي البسيط.)",
+              "difficulty": "hard",
+              "skill": "Past Simple vs. Present Perfect",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 2: Comprehensive Grammar & Writing Mastery",
+                "page": 108
+              },
+              "id": "af-pl6_term2_s1-u4-l2-q01"
+            },
+            {
+              "question": "Complete the sentence: '______ you press the green button, the digital screen will display the next monorail time.'",
+              "choices": [
+                "Neither",
+                "While",
+                "Since",
+                "If"
+              ],
+              "correctIndex": 3,
+              "explanation": "Condition + future result ('will display') takes 'If' (First Conditional). (الشرط بـ If.)",
+              "difficulty": "easy",
+              "skill": "Grammar Review",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 2: Comprehensive Grammar & Writing Mastery",
+                "page": 109
+              },
+              "id": "af-pl6_term2_s1-u4-l2-q02"
+            },
+            {
+              "question": "Identify the sentence with ZERO grammar errors:",
+              "choices": [
+                "Either the bus nor the train is late.",
+                "Both the bus or the train were late today.",
+                "Neither the bus or the train was late today.",
+                "Neither the bus nor the train was late today."
+              ],
+              "correctIndex": 3,
+              "explanation": "'Neither ... nor' with two singular subjects takes singular verb 'was'. (Neither ... nor مع مفردين تأخذ فعلاً مفرداً.)",
+              "difficulty": "hard",
+              "skill": "Error Detection",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 2: Comprehensive Grammar & Writing Mastery",
+                "page": 110
+              },
+              "id": "af-pl6_term2_s1-u4-l2-q03"
+            },
+            {
+              "question": "When writing a short report about a school project, what should you do BEFORE submitting it?",
+              "choices": [
+                "Remove all periods and commas",
+                "Proofread for spelling, capitalization, punctuation, and clear paragraph order",
+                "Write everything in one giant run-on sentence",
+                "Delete the title and conclusion"
+              ],
+              "correctIndex": 1,
+              "explanation": "Proofreading ensures accurate grammar, punctuation, and readability. (المراجعة والتدقيق يضمنان جودة الكتابة وخلوها من الأخطاء.)",
+              "difficulty": "easy",
+              "skill": "Writing Process",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 6 — السادس الابتدائي لغات (English-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Global Citizenship, Heritage & Review (Unit 6)",
+                "lesson": "Lesson 2: Comprehensive Grammar & Writing Mastery",
+                "page": 111
+              },
+              "id": "af-pl6_term2_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

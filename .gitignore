@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+workorders/
+_tmp_*.js
+egypt_books_full_audit.json
+egypt_compressed_report.json
+alfarouk_seed_bundle.json
+drive_egypt_scan.json
+raw_inventory.txt
+*.log

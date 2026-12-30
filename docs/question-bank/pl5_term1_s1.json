@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 5 — الخامس الابتدائي لغات",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+    "bookFilename": "English-اللغة-الإنجليزية.pdf",
+    "bookPages": 113,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Food, Nature, and Culture",
+      "lessons": [
+        {
+          "title": "Lesson 1: Where Life Flows — The Nile River Ecosystem",
+          "page": 8,
+          "summary": "Exploring Nile River wildlife (crocodile, water weeds, insects, fish, birds) and food relationships.",
+          "questions": [
+            {
+              "question": "In the dialog between Ahmed and Laila, what do small fish in the Nile River eat?",
+              "choices": [
+                "Big rocks",
+                "Desert sand",
+                "Water weeds",
+                "Crocodiles"
+              ],
+              "correctIndex": 2,
+              "explanation": "Small fish eat aquatic plants called water weeds in the Nile River. (الأسماك الصغيرة تأكل النباتات المائية = water weeds.)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 1: Where Life Flows — The Nile River Ecosystem",
+                "page": 9
+              },
+              "id": "af-pl5_term1_s1-u1-l1-q01"
+            },
+            {
+              "question": "Large predators like Nile crocodiles ______ smaller animals near the riverbanks.",
+              "choices": [
+                "hunt",
+                "whisper",
+                "decorate",
+                "recycle"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Hunt' means to chase and catch other animals for food. (يصطاد = hunt.)",
+              "difficulty": "easy",
+              "skill": "Nature Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 1: Where Life Flows — The Nile River Ecosystem",
+                "page": 8
+              },
+              "id": "af-pl5_term1_s1-u1-l1-q02"
+            },
+            {
+              "question": "Which adverb of frequency means '100% of the time'?",
+              "choices": [
+                "Never",
+                "Sometimes",
+                "Always",
+                "Rarely"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Always' indicates an action happens every single time (100%). (دائماً = always.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Adverbs of Frequency",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 1: Where Life Flows — The Nile River Ecosystem",
+                "page": 13
+              },
+              "id": "af-pl5_term1_s1-u1-l1-q03"
+            },
+            {
+              "question": "Choose the sentence with the CORRECT position of the adverb of frequency:",
+              "choices": [
+                "Laila always goes to the river park on Friday.",
+                "Laila goes always to the river park on Friday.",
+                "Always Laila goes to the river park.",
+                "Laila goes to always the river park."
+              ],
+              "correctIndex": 0,
+              "explanation": "Adverbs of frequency go BEFORE main verbs ('Laila always goes...'). (ظرف التكرار يأتي قبل الفعل الأساسي.)",
+              "difficulty": "medium",
+              "skill": "Word Order — Adverbs",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 1: Where Life Flows — The Nile River Ecosystem",
+                "page": 14
+              },
+              "id": "af-pl5_term1_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Trees, Sharing, and Recipes",
+          "page": 16,
+          "summary": "Understanding tree parts (trunk, branch, crown, shade), story morals (care for vs. selfish), and writing recipes.",
+          "questions": [
+            {
+              "question": "On a hot sunny afternoon, travelers sit under a tree's wide leafy ______ to enjoy cool ______.",
+              "choices": [
+                "cargo / digger",
+                "crown / shade",
+                "drought / wildfire",
+                "storm / flood"
+              ],
+              "correctIndex": 1,
+              "explanation": "A tree's leafy top (crown) provides cooling shade beneath it. (تاج الشجرة وظلها = crown / shade.)",
+              "difficulty": "medium",
+              "skill": "Nature Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 2: Trees, Sharing, and Recipes",
+                "page": 17
+              },
+              "id": "af-pl5_term1_s1-u1-l2-q01"
+            },
+            {
+              "question": "In a story about a generous tree and a boy, someone who thinks only about themselves and never gives back is ______.",
+              "choices": [
+                "selfish",
+                "peaceful",
+                "fertile",
+                "grateful"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Selfish' means caring only about one's own desires. (أناني = selfish.)",
+              "difficulty": "easy",
+              "skill": "Character Traits",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 2: Trees, Sharing, and Recipes",
+                "page": 19
+              },
+              "id": "af-pl5_term1_s1-u1-l2-q02"
+            },
+            {
+              "question": "Which text type lists ingredients and step-by-step instructions to cook an Egyptian dish like koshari?",
+              "choices": [
+                "A compass",
+                "A recipe",
+                "A drought",
+                "A traffic sign"
+              ],
+              "correctIndex": 1,
+              "explanation": "A recipe provides ingredients and ordered steps using sequence words. (وصفة طعام = recipe.)",
+              "difficulty": "easy",
+              "skill": "Text Types",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 2: Trees, Sharing, and Recipes",
+                "page": 22
+              },
+              "id": "af-pl5_term1_s1-u1-l2-q03"
+            },
+            {
+              "question": "In literature, what is the 'climax' of a story?",
+              "choices": [
+                "The quiet introduction of the setting",
+                "The list of vocabulary words",
+                "The most exciting turning point of the story",
+                "The title on the front cover"
+              ],
+              "correctIndex": 2,
+              "explanation": "The climax is the peak moment of tension or excitement in a plot. (ذروة الأحداث في القصة = climax.)",
+              "difficulty": "hard",
+              "skill": "Literary Elements",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 1: Food, Nature, and Culture",
+                "lesson": "Lesson 2: Trees, Sharing, and Recipes",
+                "page": 111
+              },
+              "id": "af-pl5_term1_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Balanced Meals and Healthy Choices",
+          "page": 28,
+          "summary": "Describing healthy habits, balanced nutrition, and how often we do healthy activities.",
+          "questions": [
+            {
+              "question": "How do you ask a classmate how often they exercise?",
+              "choices": [
+                "Where often do you exercise?",
+                "How many do you exercise?",
+                "What often do you exercise?",
+                "How often do you exercise?"
+              ],
+              "correctIndex": 3,
+              "explanation": "'How often...?' asks about frequency. (كم مرة؟ = How often...?)",
+              "difficulty": "easy",
+              "skill": "Frequency Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 1: Balanced Meals and Healthy Choices",
+                "page": 30
+              },
+              "id": "af-pl5_term1_s1-u2-l1-q01"
+            },
+            {
+              "question": "Choose the correct sentence using the verb 'to be' with an adverb of frequency:",
+              "choices": [
+                "Fruit is a snack always healthy.",
+                "Fruit always is a healthy snack.",
+                "Fruit never is unhealthy.",
+                "Fruit is always a healthy snack."
+              ],
+              "correctIndex": 3,
+              "explanation": "Adverbs of frequency come AFTER the verb 'to be' ('is always'). (ظرف التكرار يأتي بعد verb to be.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Adverb Placement with Be",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 1: Balanced Meals and Healthy Choices",
+                "page": 33
+              },
+              "id": "af-pl5_term1_s1-u2-l1-q02"
+            },
+            {
+              "question": "Drinking enough clean water and sleeping 8–9 hours every night helps students stay ______.",
+              "choices": [
+                "angry and bored",
+                "weak and dizzy",
+                "selfish and greedy",
+                "focused and energetic"
+              ],
+              "correctIndex": 3,
+              "explanation": "Hydration and sleep maintain concentration and energy. (الماء والنوم الجيد يعززان التركيز والنشاط.)",
+              "difficulty": "easy",
+              "skill": "Health Reading",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 1: Balanced Meals and Healthy Choices",
+                "page": 35
+              },
+              "id": "af-pl5_term1_s1-u2-l1-q03"
+            },
+            {
+              "question": "Which type of writing tells a story with characters, a setting, and a plot?",
+              "choices": [
+                "A narrative",
+                "A receipt",
+                "A map key",
+                "A timetable"
+              ],
+              "correctIndex": 0,
+              "explanation": "A narrative is a story with characters, setting, plot, and ending. (السرد القصصي = narrative.)",
+              "difficulty": "medium",
+              "skill": "Writing Genres",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 1: Balanced Meals and Healthy Choices",
+                "page": 111
+              },
+              "id": "af-pl5_term1_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Organizing a Narrative Paragraph",
+          "page": 38,
+          "summary": "Using sequence words, transition phrases, and strong endings in stories.",
+          "questions": [
+            {
+              "question": "Which sequence word is best for introducing the LAST event of a story?",
+              "choices": [
+                "First",
+                "Finally",
+                "Next",
+                "Before"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Finally' signals the concluding event. (أخيراً = Finally.)",
+              "difficulty": "easy",
+              "skill": "Sequence Connectors",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 2: Organizing a Narrative Paragraph",
+                "page": 39
+              },
+              "id": "af-pl5_term1_s1-u2-l2-q01"
+            },
+            {
+              "question": "What does the 'plot' of a story mean?",
+              "choices": [
+                "The sequence of main events from beginning to end",
+                "The picture on page 1",
+                "Only one character's name",
+                "The number of verbs"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plot refers to the connected chain of events in a story. (حبكة وتسلسل أحداث القصة = plot.)",
+              "difficulty": "medium",
+              "skill": "Story Structure",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 2: Organizing a Narrative Paragraph",
+                "page": 111
+              },
+              "id": "af-pl5_term1_s1-u2-l2-q02"
+            },
+            {
+              "question": "Choose the sentence with the clearest descriptive detail:",
+              "choices": [
+                "The bird was there.",
+                "A bright green bird flew swiftly over the peaceful Nile.",
+                "It was a thing.",
+                "Bird fly Nile."
+              ],
+              "correctIndex": 1,
+              "explanation": "Specific adjectives ('bright green', 'peaceful') and adverbs ('swiftly') make writing vivid. (الصفة والظرف يجعلان الوصف حياً ودقيقاً.)",
+              "difficulty": "medium",
+              "skill": "Descriptive Writing",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 2: Organizing a Narrative Paragraph",
+                "page": 43
+              },
+              "id": "af-pl5_term1_s1-u2-l2-q03"
+            },
+            {
+              "question": "Why does a strong story ending matter?",
+              "choices": [
+                "It resolves the problem and leaves the reader with a clear moral or feeling",
+                "It removes the setting",
+                "It adds unrelated characters",
+                "It stops halfway through a sentence"
+              ],
+              "correctIndex": 0,
+              "explanation": "An effective ending brings closure and reinforces the theme. (النهاية الجيدة تحل المشكلة وتوضح المغزى.)",
+              "difficulty": "hard",
+              "skill": "Writing Craft",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 2: Healthy Living & Story Writing (Unit 2)",
+                "lesson": "Lesson 2: Organizing a Narrative Paragraph",
+                "page": 45
+              },
+              "id": "af-pl5_term1_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: When Nature Changes (Units 3–4)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Extreme Weather Events",
+          "page": 50,
+          "summary": "Identifying natural hazards (storm, flood, drought, wildfire, heatwave) and staying safe.",
+          "questions": [
+            {
+              "question": "When there is no rain for a very long time and crops dry up, this extreme weather event is called a ______.",
+              "choices": [
+                "waterfall",
+                "drought",
+                "storm",
+                "flood"
+              ],
+              "correctIndex": 1,
+              "explanation": "A drought is a prolonged shortage of rainfall causing dry land. (الجفاف = drought.)",
+              "difficulty": "easy",
+              "skill": "Weather Hazards",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 1: Extreme Weather Events",
+                "page": 52
+              },
+              "id": "af-pl5_term1_s1-u3-l1-q01"
+            },
+            {
+              "question": "Heavy rainfall caused the river to overflow onto streets and farms. This is a ______.",
+              "choices": [
+                "breeze",
+                "drought",
+                "flood",
+                "heatwave"
+              ],
+              "correctIndex": 2,
+              "explanation": "A flood occurs when excess water covers normally dry land. (الفيضان = flood.)",
+              "difficulty": "easy",
+              "skill": "Weather Hazards",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 1: Extreme Weather Events",
+                "page": 53
+              },
+              "id": "af-pl5_term1_s1-u3-l1-q02"
+            },
+            {
+              "question": "A dangerously long period of unusually hot weather is called a ______.",
+              "choices": [
+                "flood",
+                "snowstorm",
+                "heatwave",
+                "pond"
+              ],
+              "correctIndex": 2,
+              "explanation": "A heatwave brings extreme temperatures for days or weeks. (موجة حارة = heatwave.)",
+              "difficulty": "medium",
+              "skill": "Weather Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 1: Extreme Weather Events",
+                "page": 55
+              },
+              "id": "af-pl5_term1_s1-u3-l1-q03"
+            },
+            {
+              "question": "During a severe heatwave, what should people do to stay safe?",
+              "choices": [
+                "Start a campfire in dry woods",
+                "Drink plenty of water and stay in cool shaded places",
+                "Wear heavy winter coats",
+                "Run outdoors at noon without water"
+              ],
+              "correctIndex": 1,
+              "explanation": "Hydration and shade prevent heatstroke during heatwaves. (شرب الماء والبقاء في الظل يحميان من الموجة الحارة.)",
+              "difficulty": "medium",
+              "skill": "Weather Safety",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 1: Extreme Weather Events",
+                "page": 58
+              },
+              "id": "af-pl5_term1_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Past Simple — Affirmative, Negative & Wh- Questions",
+          "page": 60,
+          "summary": "Forming Past Simple negatives (didn't + base verb) and questions (Did / Wh- + did).",
+          "questions": [
+            {
+              "question": "Choose the CORRECT negative Past Simple sentence:",
+              "choices": [
+                "The storm didn't damage the school.",
+                "The storm didn't damaged the school.",
+                "The storm not damaged the school.",
+                "The storm doesn't damage the school yesterday."
+              ],
+              "correctIndex": 0,
+              "explanation": "After 'didn't', always use the BASE form of the verb ('didn't damage'). (بعد didn't نستخدم الفعل في المصدر.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Past Simple Negative",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 2: Past Simple — Affirmative, Negative & Wh- Questions",
+                "page": 61
+              },
+              "id": "af-pl5_term1_s1-u3-l2-q01"
+            },
+            {
+              "question": "Form a Past Simple Wh- question: '______ did the frogs leap when their pond dried up?'",
+              "choices": [
+                "How many",
+                "What",
+                "Who",
+                "Where"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Where' asks about the place the frogs went. (أين قفزت الضفادع؟ = Where.)",
+              "difficulty": "easy",
+              "skill": "Past Simple Wh- Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 2: Past Simple — Affirmative, Negative & Wh- Questions",
+                "page": 64
+              },
+              "id": "af-pl5_term1_s1-u3-l2-q02"
+            },
+            {
+              "question": "Complete the Yes/No past question: '______ the villagers stay safely indoors during the storm?' — 'Yes, they did.'",
+              "choices": [
+                "Did",
+                "Do",
+                "Does",
+                "Were"
+              ],
+              "correctIndex": 0,
+              "explanation": "Past simple questions with an action verb ('stay') start with 'Did'. (السؤال في الماضي مع فعل أساسي يبدأ بـ Did.)",
+              "difficulty": "medium",
+              "skill": "Past Simple Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 2: Past Simple — Affirmative, Negative & Wh- Questions",
+                "page": 66
+              },
+              "id": "af-pl5_term1_s1-u3-l2-q03"
+            },
+            {
+              "question": "In the story of the two frogs, why didn't the wise frog jump straight into the deep well?",
+              "choices": [
+                "Because if the well dried up, they would not be able to climb back out",
+                "Because the pond was frozen",
+                "Because it could fly",
+                "Because it hated water"
+              ],
+              "correctIndex": 0,
+              "explanation": "Thinking ahead before acting ('Look before you leap') is the wise moral of the fable. (الحكمة هي التفكير في العواقب قبل التصرف.)",
+              "difficulty": "hard",
+              "skill": "Fable Moral & Inference",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 3: When Nature Changes (Units 3–4)",
+                "lesson": "Lesson 2: Past Simple — Affirmative, Negative & Wh- Questions",
+                "page": 69
+              },
+              "id": "af-pl5_term1_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Our World, Our Resources (Units 5–6)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Egypt's Natural Resources",
+          "page": 76,
+          "summary": "Learning about natural resources (sunlight, water, soil, wind, minerals, cotton, fossil fuel) and fertile land.",
+          "questions": [
+            {
+              "question": "Which list contains ONLY renewable natural resources abundant in Egypt?",
+              "choices": [
+                "Coal, plastic, and oil",
+                "Gasoline, smoke, and trash",
+                "Iron, coal, and natural gas",
+                "Sunlight, wind, and Nile water"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sunlight, wind, and flowing water naturally replenish themselves. (ضوء الشمس والرياح والمياه موارد طبيعية متجددة.)",
+              "difficulty": "easy",
+              "skill": "Natural Resources",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 1: Egypt's Natural Resources",
+                "page": 78
+              },
+              "id": "af-pl5_term1_s1-u4-l1-q01"
+            },
+            {
+              "question": "Egyptian ______ is world-famous for making soft, high-quality clothes and textiles.",
+              "choices": [
+                "wildfire",
+                "cotton",
+                "cargo",
+                "drought"
+              ],
+              "correctIndex": 1,
+              "explanation": "Long-staple Egyptian cotton is renowned worldwide for fine fabrics. (القطن المصري مشهور عالمياً بجودته.)",
+              "difficulty": "easy",
+              "skill": "Egypt's Resources",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 1: Egypt's Natural Resources",
+                "page": 81
+              },
+              "id": "af-pl5_term1_s1-u4-l1-q02"
+            },
+            {
+              "question": "Land that has rich nutrients and can grow healthy crops easily is described as ______.",
+              "choices": [
+                "selfish",
+                "empty",
+                "noisy",
+                "fertile"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Fertile soil' supports abundant plant growth. (تربة خصبة = fertile.)",
+              "difficulty": "medium",
+              "skill": "Academic Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 1: Egypt's Natural Resources",
+                "page": 83
+              },
+              "id": "af-pl5_term1_s1-u4-l1-q03"
+            },
+            {
+              "question": "Large ships carry heavy ______ (goods) along the Suez Canal to countries around the world.",
+              "choices": [
+                "shades",
+                "weeds",
+                "insects",
+                "cargo"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Cargo' means goods transported by ship, plane, or truck. (بضائع الشحن = cargo.)",
+              "difficulty": "medium",
+              "skill": "Trade Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 1: Egypt's Natural Resources",
+                "page": 87
+              },
+              "id": "af-pl5_term1_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Comparative Adjectives & Perseverance",
+          "page": 92,
+          "summary": "Forming and using comparative adjectives (-er than / more ... than) and reading stories on perseverance.",
+          "questions": [
+            {
+              "question": "Choose the CORRECT comparative sentence:",
+              "choices": [
+                "Solar energy is more cleaner than coal.",
+                "Solar energy is cleaner than coal.",
+                "Solar energy is clean than coal.",
+                "Solar energy is cleanest than coal."
+              ],
+              "correctIndex": 1,
+              "explanation": "One-syllable adjective 'clean' adds '-er + than' → 'cleaner than'. (المقارنة بالصفة القصيرة: cleaner than.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Short Comparatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 2: Comparative Adjectives & Perseverance",
+                "page": 94
+              },
+              "id": "af-pl5_term1_s1-u4-l2-q01"
+            },
+            {
+              "question": "Complete the sentence with the comparative form of 'expensive': 'Gold is ______ than iron.'",
+              "choices": [
+                "most expensive",
+                "more expensive",
+                "expensive more",
+                "expensiver"
+              ],
+              "correctIndex": 1,
+              "explanation": "Multi-syllable adjectives use 'more + adjective + than'. (المقارنة بالصفة الطويلة: more expensive than.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Long Comparatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 2: Comparative Adjectives & Perseverance",
+                "page": 96
+              },
+              "id": "af-pl5_term1_s1-u4-l2-q02"
+            },
+            {
+              "question": "Choose the IRREGULAR comparative form of 'good': 'Renewable energy is ______ for our planet than fossil fuels.'",
+              "choices": [
+                "gooder",
+                "better",
+                "best",
+                "more good"
+              ],
+              "correctIndex": 1,
+              "explanation": "The irregular comparative of 'good' is 'better' (and superlative is 'best'). (صيغة المقارنة الشاذة من good هي better.)",
+              "difficulty": "hard",
+              "skill": "Irregular Comparatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 2: Comparative Adjectives & Perseverance",
+                "page": 99
+              },
+              "id": "af-pl5_term1_s1-u4-l2-q03"
+            },
+            {
+              "question": "Even when the path was steep and the load was heavy, the little digger did not ______ and worked cheerfully.",
+              "choices": [
+                "go green",
+                "fall down",
+                "give up",
+                "run out"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Give up' means to quit; not giving up shows perseverance and determination. (عدم الاستسلام = not give up.)",
+              "difficulty": "medium",
+              "skill": "Phrasal Verbs & Values",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-اللغة-الإنجليزية.pdf)",
+                "unit": "Unit 4: Our World, Our Resources (Units 5–6)",
+                "lesson": "Lesson 2: Comparative Adjectives & Perseverance",
+                "page": 104
+              },
+              "id": "af-pl5_term1_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

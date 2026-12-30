@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 2 — الثاني الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+    "bookFilename": "English-Primary2-Term2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Our Environment",
+      "lessons": [
+        {
+          "title": "Lesson 1: At the Park & Protecting Nature",
+          "page": 6,
+          "summary": "Naming park elements (flower, tree, river, bench, bin) and caring for the environment.",
+          "questions": [
+            {
+              "question": "In the story, Omar sits on a ______ in the park.",
+              "choices": [
+                "bee",
+                "bench",
+                "flower",
+                "river"
+              ],
+              "correctIndex": 1,
+              "explanation": "A bench is a long seat in a park. (مقعد الحديقة = bench.)",
+              "difficulty": "easy",
+              "skill": "Park Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 1: At the Park & Protecting Nature",
+                "page": 6
+              },
+              "id": "af-pl2_term2_s1-u1-l1-q01"
+            },
+            {
+              "question": "Sara says: 'Let's not pick the flowers.' Why does Sara say this?",
+              "choices": [
+                "Because she dislikes parks",
+                "Because flowers are heavy",
+                "To keep the park beautiful for everyone",
+                "To throw them in the river"
+              ],
+              "correctIndex": 2,
+              "explanation": "Not picking flowers protects plants and keeps the park beautiful. (عدم قطف الزهور يحافظ على جمال الحديقة.)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 1: At the Park & Protecting Nature",
+                "page": 6
+              },
+              "id": "af-pl2_term2_s1-u1-l1-q02"
+            },
+            {
+              "question": "Where should you throw your rubbish in the park?",
+              "choices": [
+                "Under a bench",
+                "Into the river",
+                "On the grass",
+                "In the rubbish bin"
+              ],
+              "correctIndex": 3,
+              "explanation": "Throwing rubbish in the bin keeps our environment clean. (نضع القمامة في سلة المهملات = rubbish bin.)",
+              "difficulty": "easy",
+              "skill": "Environmental Care",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 1: At the Park & Protecting Nature",
+                "page": 11
+              },
+              "id": "af-pl2_term2_s1-u1-l1-q03"
+            },
+            {
+              "question": "Choose the correct sentence using 'There is / There isn't':",
+              "choices": [
+                "There isn't two trees in the park.",
+                "There is many flowers.",
+                "There are a bench.",
+                "There isn't a river near the park."
+              ],
+              "correctIndex": 3,
+              "explanation": "'There isn't' is used with singular countable nouns ('a river'). (مع المفرد النفي نستخدم There isn't.)",
+              "difficulty": "medium",
+              "skill": "Grammar — There is/isn't",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 1: At the Park & Protecting Nature",
+                "page": 14
+              },
+              "id": "af-pl2_term2_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Long Vowel Sounds in Sentences",
+          "page": 16,
+          "summary": "Recognizing long vowel patterns (ee, ea, a_e, o_e) in environment words.",
+          "questions": [
+            {
+              "question": "Which word has a LONG 'e' vowel sound like 'tree'?",
+              "choices": [
+                "bed",
+                "bee",
+                "pen",
+                "red"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Bee' and 'tree' both have the long /iː/ sound spelled 'ee'. (كلمة bee بها صوت e طويل مثل tree.)",
+              "difficulty": "medium",
+              "skill": "Phonics — Long Vowels",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 2: Long Vowel Sounds in Sentences",
+                "page": 16
+              },
+              "id": "af-pl2_term2_s1-u1-l2-q01"
+            },
+            {
+              "question": "Complete the sentence: 'A yellow ______ is buzzing near the flowers.'",
+              "choices": [
+                "book",
+                "bee",
+                "bin",
+                "bench"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bees make a buzzing sound as they fly around flowers. (النحلة تصدر طنيناً = bee buzzing.)",
+              "difficulty": "easy",
+              "skill": "Context Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 2: Long Vowel Sounds in Sentences",
+                "page": 17
+              },
+              "id": "af-pl2_term2_s1-u1-l2-q02"
+            },
+            {
+              "question": "Which word means the OPPOSITE of 'dirty'?",
+              "choices": [
+                "Clean",
+                "Short",
+                "Small",
+                "Sad"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Clean' is the opposite of 'dirty'. (نظيف عكس متسخ = clean.)",
+              "difficulty": "easy",
+              "skill": "Antonyms",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 2: Long Vowel Sounds in Sentences",
+                "page": 18
+              },
+              "id": "af-pl2_term2_s1-u1-l2-q03"
+            },
+            {
+              "question": "Read: 'We must keep our rivers clean so fish can live safely.' What happens if we pollute rivers?",
+              "choices": [
+                "Fish and plants can get harmed",
+                "Water turns into grass",
+                "Benches disappear",
+                "Fish grow faster"
+              ],
+              "correctIndex": 0,
+              "explanation": "Polluted water harms fish and aquatic plants. (تلوث الأنهار يضر بالأسماك والنباتات.)",
+              "difficulty": "hard",
+              "skill": "Cause & Effect",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 1: Our Environment",
+                "lesson": "Lesson 2: Long Vowel Sounds in Sentences",
+                "page": 20
+              },
+              "id": "af-pl2_term2_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: At the Store",
+      "lessons": [
+        {
+          "title": "Lesson 1: Stationery Shop and Clothes Store",
+          "page": 24,
+          "summary": "Naming school stationery (scissors, ruler, coloring pencils) and clothing items (T-shirt, skirt, jacket).",
+          "questions": [
+            {
+              "question": "Where can you buy a pencil case, scissors, and coloring pencils?",
+              "choices": [
+                "At the stationery shop",
+                "At the bakery",
+                "At the zoo",
+                "At the hospital"
+              ],
+              "correctIndex": 0,
+              "explanation": "A stationery shop sells school supplies like pens, rulers, and scissors. (محل الأدوات المكتبية = stationery shop.)",
+              "difficulty": "easy",
+              "skill": "Store Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 1: Stationery Shop and Clothes Store",
+                "page": 24
+              },
+              "id": "af-pl2_term2_s1-u2-l1-q01"
+            },
+            {
+              "question": "In winter, when the weather is cold, you wear a warm ______.",
+              "choices": [
+                "scissors",
+                "jacket",
+                "shelf",
+                "ruler"
+              ],
+              "correctIndex": 1,
+              "explanation": "A jacket keeps your body warm in cool weather. (السترة / الجاكيت = jacket.)",
+              "difficulty": "easy",
+              "skill": "Clothes Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 1: Stationery Shop and Clothes Store",
+                "page": 28
+              },
+              "id": "af-pl2_term2_s1-u2-l1-q02"
+            },
+            {
+              "question": "At a clothes store, you want to see if a T-shirt fits you. What do you ask?",
+              "choices": [
+                "Can I pick the flowers?",
+                "Can I swim here?",
+                "Where is the river?",
+                "Can I try this on, please?"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Try on' means putting clothes on to check the size. (يجرب الملابس = try on.)",
+              "difficulty": "medium",
+              "skill": "Shopping Expressions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 1: Stationery Shop and Clothes Store",
+                "page": 31
+              },
+              "id": "af-pl2_term2_s1-u2-l1-q03"
+            },
+            {
+              "question": "Which item is usually sold in a PAIR (two together)?",
+              "choices": [
+                "A ruler",
+                "A jacket",
+                "Shoes",
+                "A bag"
+              ],
+              "correctIndex": 2,
+              "explanation": "Shoes always come as a pair (left and right). (الحذاء يأتي زوجاً = shoes.)",
+              "difficulty": "medium",
+              "skill": "Vocabulary Classification",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 1: Stationery Shop and Clothes Store",
+                "page": 33
+              },
+              "id": "af-pl2_term2_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Asking Prices & Describing Choices",
+          "page": 35,
+          "summary": "Asking 'How much is...?' and giving compliments like 'Great choice!'.",
+          "questions": [
+            {
+              "question": "Which question do you ask to find out the price of a blue skirt?",
+              "choices": [
+                "Who is the blue skirt?",
+                "How much is the blue skirt?",
+                "How many is the blue skirt?",
+                "When is the blue skirt?"
+              ],
+              "correctIndex": 1,
+              "explanation": "We use 'How much is...?' to ask the price of one item. (كم سعر؟ = How much is...?)",
+              "difficulty": "medium",
+              "skill": "Shopping Dialog",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 2: Asking Prices & Describing Choices",
+                "page": 35
+              },
+              "id": "af-pl2_term2_s1-u2-l2-q01"
+            },
+            {
+              "question": "Hana picks a neat school bag. Her mother smiles and says: '______!'",
+              "choices": [
+                "Good night!",
+                "Great choice!",
+                "Stand up!",
+                "Don't touch!"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Great choice!' praises someone for picking something good. (اختيار رائع = Great choice!)",
+              "difficulty": "easy",
+              "skill": "Everyday Expressions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 2: Asking Prices & Describing Choices",
+                "page": 37
+              },
+              "id": "af-pl2_term2_s1-u2-l2-q02"
+            },
+            {
+              "question": "The coloring pencils are on the top ______ in the store.",
+              "choices": [
+                "sky",
+                "shelf",
+                "river",
+                "grass"
+              ],
+              "correctIndex": 1,
+              "explanation": "Stores display items neatly on shelves. (الرف = shelf.)",
+              "difficulty": "medium",
+              "skill": "Store Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 2: Asking Prices & Describing Choices",
+                "page": 38
+              },
+              "id": "af-pl2_term2_s1-u2-l2-q03"
+            },
+            {
+              "question": "Choose the correct plural question about shoes:",
+              "choices": [
+                "How many are this shoes?",
+                "How much am these shoes?",
+                "How much are these shoes?",
+                "How much is these shoes?"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Shoes' is plural, so we use 'are these shoes'. (مع الجمع نستخدم are these.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Singular/Plural",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 2: At the Store",
+                "lesson": "Lesson 2: Asking Prices & Describing Choices",
+                "page": 40
+              },
+              "id": "af-pl2_term2_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Sports and Transportation (Units 3–4)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Favorite Sports",
+          "page": 44,
+          "summary": "Talking about sports (football, basketball, tennis, swimming) and using 'I like playing...'.",
+          "questions": [
+            {
+              "question": "In which sport do players kick a ball into a goal?",
+              "choices": [
+                "Tennis",
+                "Basketball",
+                "Football",
+                "Swimming"
+              ],
+              "correctIndex": 2,
+              "explanation": "In football (soccer), players kick the ball with their feet. (كرة القدم = football.)",
+              "difficulty": "easy",
+              "skill": "Sports Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 1: Favorite Sports",
+                "page": 44
+              },
+              "id": "af-pl2_term2_s1-u3-l1-q01"
+            },
+            {
+              "question": "In basketball, you bounce the ball and throw it into a high ______.",
+              "choices": [
+                "bench",
+                "river",
+                "shelf",
+                "basket (hoop)"
+              ],
+              "correctIndex": 3,
+              "explanation": "Players score in basketball by shooting the ball through the basket. (كرة السلة = basketball.)",
+              "difficulty": "easy",
+              "skill": "Sports Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 1: Favorite Sports",
+                "page": 48
+              },
+              "id": "af-pl2_term2_s1-u3-l1-q02"
+            },
+            {
+              "question": "Complete the sentence: 'Omar likes ______ tennis with his friend.'",
+              "choices": [
+                "play",
+                "played",
+                "playing",
+                "plays"
+              ],
+              "correctIndex": 2,
+              "explanation": "After 'likes', we use the verb + -ing: 'likes playing'. (بعد like نستخدم الفعل + ing.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Like + V-ing",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 1: Favorite Sports",
+                "page": 52
+              },
+              "id": "af-pl2_term2_s1-u3-l1-q03"
+            },
+            {
+              "question": "Why is playing sports good for children?",
+              "choices": [
+                "It makes us tired all year.",
+                "It keeps our bodies healthy and strong.",
+                "It stops us from drinking water.",
+                "It makes us angry."
+              ],
+              "correctIndex": 1,
+              "explanation": "Regular sports and exercise strengthen muscles and keep us healthy. (الرياضة تجعل أجسامنا صحية وقوية.)",
+              "difficulty": "hard",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 1: Favorite Sports",
+                "page": 56
+              },
+              "id": "af-pl2_term2_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Transportation Around Us",
+          "page": 62,
+          "summary": "Naming modes of transport (bus, train, car, bike, plane, boat) and how we travel.",
+          "questions": [
+            {
+              "question": "Which means of transportation flies high in the sky between countries?",
+              "choices": [
+                "A boat",
+                "A plane",
+                "A bike",
+                "A train"
+              ],
+              "correctIndex": 1,
+              "explanation": "An airplane (plane) travels through the sky. (الطائرة = plane.)",
+              "difficulty": "easy",
+              "skill": "Transportation Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 2: Transportation Around Us",
+                "page": 62
+              },
+              "id": "af-pl2_term2_s1-u3-l2-q01"
+            },
+            {
+              "question": "A ______ travels on water, such as the Nile River.",
+              "choices": [
+                "car",
+                "bike",
+                "boat",
+                "bus"
+              ],
+              "correctIndex": 2,
+              "explanation": "Boats sail on rivers and seas. (القارب = boat.)",
+              "difficulty": "easy",
+              "skill": "Transportation Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 2: Transportation Around Us",
+                "page": 66
+              },
+              "id": "af-pl2_term2_s1-u3-l2-q02"
+            },
+            {
+              "question": "Complete the sentence: 'I go to school ______ bus every morning.'",
+              "choices": [
+                "by",
+                "on",
+                "in",
+                "at"
+              ],
+              "correctIndex": 0,
+              "explanation": "We use 'by' before transport nouns without an article: 'by bus', 'by car', 'by train'. (مع وسائل المواصلات نستخدم by.)",
+              "difficulty": "medium",
+              "skill": "Prepositions of Transport",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 2: Transportation Around Us",
+                "page": 70
+              },
+              "id": "af-pl2_term2_s1-u3-l2-q03"
+            },
+            {
+              "question": "Which transport is eco-friendly and gives you exercise without using fuel?",
+              "choices": [
+                "A ship",
+                "A plane",
+                "A bicycle (bike)",
+                "A truck"
+              ],
+              "correctIndex": 2,
+              "explanation": "Riding a bike uses pedal power, produces no smoke, and keeps you fit. (الدراجة صديقة للبيئة وتفيد الصحة.)",
+              "difficulty": "hard",
+              "skill": "Critical Thinking",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 3: Sports and Transportation (Units 3–4)",
+                "lesson": "Lesson 2: Transportation Around Us",
+                "page": 74
+              },
+              "id": "af-pl2_term2_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Visiting the Pyramids",
+          "page": 80,
+          "summary": "Learning about Egypt's Pyramids, the Sphinx, desert, camels, and Egyptian heritage.",
+          "questions": [
+            {
+              "question": "Where are the famous Great Pyramids located in Egypt?",
+              "choices": [
+                "In a forest",
+                "In a classroom",
+                "In Giza",
+                "In the sea"
+              ],
+              "correctIndex": 2,
+              "explanation": "The Great Pyramids and the Sphinx stand on the Giza Plateau in Egypt. (الأهرامات في الجيزة.)",
+              "difficulty": "easy",
+              "skill": "Egyptian Heritage",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 1: Visiting the Pyramids",
+                "page": 80
+              },
+              "id": "af-pl2_term2_s1-u4-l1-q01"
+            },
+            {
+              "question": "Which animal is famous for walking easily across the hot desert sand near the Pyramids?",
+              "choices": [
+                "A penguin",
+                "A duck",
+                "A dolphin",
+                "A camel"
+              ],
+              "correctIndex": 3,
+              "explanation": "Camels are well suited to desert travel. (الجمل يعيش في الصحراء = camel.)",
+              "difficulty": "easy",
+              "skill": "Desert Animals",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 1: Visiting the Pyramids",
+                "page": 84
+              },
+              "id": "af-pl2_term2_s1-u4-l1-q02"
+            },
+            {
+              "question": "Tourists from all over the world visit Egypt to see our ______ Pyramids.",
+              "choices": [
+                "amazing",
+                "sleepy",
+                "quiet",
+                "hungry"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Amazing' describes something wonderful and impressive. (رائع / مدهش = amazing.)",
+              "difficulty": "medium",
+              "skill": "Adjectives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 1: Visiting the Pyramids",
+                "page": 88
+              },
+              "id": "af-pl2_term2_s1-u4-l1-q03"
+            },
+            {
+              "question": "What should you do when you visit a historical site like the Pyramids?",
+              "choices": [
+                "Respect the monuments and keep the site clean",
+                "Write on the stones",
+                "Climb on ancient statues",
+                "Throw trash on the sand"
+              ],
+              "correctIndex": 0,
+              "explanation": "Good citizens protect and respect Egypt's ancient monuments. (يجب الحفاظ على آثار مصر ونظافتها.)",
+              "difficulty": "hard",
+              "skill": "Citizenship Values",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 1: Visiting the Pyramids",
+                "page": 92
+              },
+              "id": "af-pl2_term2_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: A Day with My Family",
+          "page": 98,
+          "summary": "Describing family weekend outings, meals together, and simple time expressions.",
+          "questions": [
+            {
+              "question": "On Friday, my family has a nice picnic together. Who is in my family?",
+              "choices": [
+                "Trees and benches",
+                "Mom, Dad, my brother, and my sister",
+                "Cars and trains",
+                "Only tables and chairs"
+              ],
+              "correctIndex": 1,
+              "explanation": "Family members include parents and siblings. (الأسرة تضم الوالدين والإخوة.)",
+              "difficulty": "easy",
+              "skill": "Family Outings",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 2: A Day with My Family",
+                "page": 98
+              },
+              "id": "af-pl2_term2_s1-u4-l2-q01"
+            },
+            {
+              "question": "Complete the sentence: 'In the evening, we ______ dinner together.'",
+              "choices": [
+                "eating",
+                "is eat",
+                "eats",
+                "eat"
+              ],
+              "correctIndex": 3,
+              "explanation": "With the pronoun 'we', we use the base verb 'eat'. (مع الضمير we نستخدم eat.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Present Simple",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 2: A Day with My Family",
+                "page": 102
+              },
+              "id": "af-pl2_term2_s1-u4-l2-q02"
+            },
+            {
+              "question": "Which sentence uses correct capitalization and punctuation?",
+              "choices": [
+                "we love egypt",
+                "we Love Egypt?",
+                "We love Egypt.",
+                "We love egypt!"
+              ],
+              "correctIndex": 2,
+              "explanation": "Start a sentence with a capital letter, capitalize country names ('Egypt'), and end a statement with a period. (نبدأ بحرف كبير ونكتب أسماء الدول بحرف كبير.)",
+              "difficulty": "hard",
+              "skill": "Writing Mechanics",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 2: A Day with My Family",
+                "page": 106
+              },
+              "id": "af-pl2_term2_s1-u4-l2-q03"
+            },
+            {
+              "question": "At the end of a fun family day, what do we feel?",
+              "choices": [
+                "Grateful and happy",
+                "Mean and loud",
+                "Bored and rude",
+                "Angry and sad"
+              ],
+              "correctIndex": 0,
+              "explanation": "Spending quality time with family makes us feel happy and grateful. (قضاء الوقت مع الأسرة يشعرنا بالسعادة والامتنان.)",
+              "difficulty": "easy",
+              "skill": "Story Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 2 — الثاني الابتدائي لغات (English-Primary2-Term2.pdf)",
+                "unit": "Unit 4: The Pyramids and A Day with My Family (Units 5–6)",
+                "lesson": "Lesson 2: A Day with My Family",
+                "page": 110
+              },
+              "id": "af-pl2_term2_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

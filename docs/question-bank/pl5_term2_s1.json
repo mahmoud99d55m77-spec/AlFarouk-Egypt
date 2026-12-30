@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 5 — الخامس الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "English (اللغة الإنجليزية)",
+    "core": true,
+    "sourceBook": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+    "bookFilename": "English-Primary5-Term2.pdf",
+    "bookPages": 120,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Hobbies Make Us Shine!",
+      "lessons": [
+        {
+          "title": "Lesson 1: Show Your Talent — Hobbies & Abilities",
+          "page": 6,
+          "summary": "Naming hobbies (painting, cycling, skating, solving puzzles, crafting) and using can/can't/could/couldn't.",
+          "questions": [
+            {
+              "question": "In the class talent show dialog, what does Adam plan to perform?",
+              "choices": [
+                "Fishing and cooking",
+                "Playing football",
+                "Cycling and skating",
+                "Playing the piano and singing a song"
+              ],
+              "correctIndex": 3,
+              "explanation": "Adam says: 'I think I'll perform by playing the piano and singing a song.' (آدم سيعزف على البيانو ويغني.)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent — Hobbies & Abilities",
+                "page": 8
+              },
+              "id": "af-pl5_term2_s1-u1-l1-q01"
+            },
+            {
+              "question": "Where does Maya enjoy cycling and skating on weekends?",
+              "choices": [
+                "In the library",
+                "In the cinema",
+                "In the park",
+                "In the kitchen"
+              ],
+              "correctIndex": 2,
+              "explanation": "Maya says she loves cycling and skating in the park on weekends. (مايا تحب ركوب الدراجة والتزلج في الحديقة.)",
+              "difficulty": "easy",
+              "skill": "Detail Retrieval",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent — Hobbies & Abilities",
+                "page": 9
+              },
+              "id": "af-pl5_term2_s1-u1-l1-q02"
+            },
+            {
+              "question": "Complete the sentence about a PAST ability: 'When I was 4 years old, I ______ ride a bicycle, but now I can!'",
+              "choices": [
+                "can",
+                "can't",
+                "must",
+                "couldn't"
+              ],
+              "correctIndex": 3,
+              "explanation": "We use 'couldn't' for something we were unable to do in the past. (للتعبير عن عدم القدرة في الماضي نستخدم couldn't.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Could / Couldn't",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent — Hobbies & Abilities",
+                "page": 12
+              },
+              "id": "af-pl5_term2_s1-u1-l1-q03"
+            },
+            {
+              "question": "Which word correctly uses the suffix '-ment' or '-ship' to form a noun?",
+              "choices": [
+                "friendment",
+                "paintship",
+                "skateship",
+                "friendship"
+              ],
+              "correctIndex": 3,
+              "explanation": "'Friend' + '-ship' forms the noun 'friendship' (and 'enjoy' + '-ment' = 'enjoyment'). (اللاحقة -ship تكوّن الاسم friendship.)",
+              "difficulty": "hard",
+              "skill": "Word Formation (-ment / -ship)",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 1: Show Your Talent — Hobbies & Abilities",
+                "page": 15
+              },
+              "id": "af-pl5_term2_s1-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Storytelling & Hobbies Paragraph Writing",
+          "page": 17,
+          "summary": "Using sequencing words and expressing opinions about hobbies clearly.",
+          "questions": [
+            {
+              "question": "Nour enjoys solving puzzles and playing ______ with her family.",
+              "choices": [
+                "suitcases",
+                "temples",
+                "planets",
+                "board games"
+              ],
+              "correctIndex": 3,
+              "explanation": "Board games (like chess or Monopoly) are fun family indoor hobbies. (ألعاب الطاولة = board games.)",
+              "difficulty": "easy",
+              "skill": "Hobby Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Storytelling & Hobbies Paragraph Writing",
+                "page": 8
+              },
+              "id": "af-pl5_term2_s1-u1-l2-q01"
+            },
+            {
+              "question": "Choose the grammatically CORRECT question about a past ability:",
+              "choices": [
+                "Did you could swim when you were seven?",
+                "Could you swim when you were seven?",
+                "Could you to swim when you were seven?",
+                "Can you swam when you were seven?"
+              ],
+              "correctIndex": 1,
+              "explanation": "Past ability questions use 'Could + subject + base verb...?'. (السؤال عن القدرة في الماضي: Could + فاعل + مصدر.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Past Ability Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Storytelling & Hobbies Paragraph Writing",
+                "page": 19
+              },
+              "id": "af-pl5_term2_s1-u1-l2-q02"
+            },
+            {
+              "question": "Adding '-ment' to the verb 'excite' creates the noun ______.",
+              "choices": [
+                "excitement",
+                "exciteship",
+                "excitingly",
+                "excited"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Excite' + '-ment' = 'excitement'. (إضافة -ment للفعل excite تكوّن الاسم excitement.)",
+              "difficulty": "medium",
+              "skill": "Suffixes (-ment)",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Storytelling & Hobbies Paragraph Writing",
+                "page": 21
+              },
+              "id": "af-pl5_term2_s1-u1-l2-q03"
+            },
+            {
+              "question": "Why does the unit title say 'Hobbies Make Us Shine'?",
+              "choices": [
+                "Because practicing hobbies builds creativity, confidence, and joy",
+                "Because hobbies require no effort",
+                "Because hobbies make us stop studying",
+                "Because hobbies are only for adults"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hobbies help young learners discover talents and feel proud and happy. (الهوايات تنمّي الإبداع والثقة بالنفس.)",
+              "difficulty": "easy",
+              "skill": "Main Idea",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 1: Hobbies Make Us Shine!",
+                "lesson": "Lesson 2: Storytelling & Hobbies Paragraph Writing",
+                "page": 22
+              },
+              "id": "af-pl5_term2_s1-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Helping at Home, Clinic & Charity Donations",
+          "page": 28,
+          "summary": "Using health/charity vocabulary (waiting room, examination, first aid, donate, donations) and 'have to'.",
+          "questions": [
+            {
+              "question": "Patients sit quietly in the ______ before the doctor calls them for an ______.",
+              "choices": [
+                "waiting room / examination",
+                "solar system / gaming",
+                "board game / puzzle",
+                "Nile cruise / suitcase"
+              ],
+              "correctIndex": 0,
+              "explanation": "In a clinic or hospital, patients wait in the waiting room before their medical examination. (غرفة الانتظار والفحص الطبي.)",
+              "difficulty": "easy",
+              "skill": "Health & Clinic Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 1: Helping at Home, Clinic & Charity Donations",
+                "page": 30
+              },
+              "id": "af-pl5_term2_s1-u2-l1-q01"
+            },
+            {
+              "question": "When we give clothes, books, or food to help families in need, we ______ them as ______.",
+              "choices": [
+                "skate / puzzles",
+                "pack / suitcases",
+                "donate / donations",
+                "whisper / stars"
+              ],
+              "correctIndex": 2,
+              "explanation": "'Donate' is the verb and 'donations' is the noun for charitable gifts. (يتبرع / تبرعات = donate / donations.)",
+              "difficulty": "easy",
+              "skill": "Volunteering Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 1: Helping at Home, Clinic & Charity Donations",
+                "page": 34
+              },
+              "id": "af-pl5_term2_s1-u2-l1-q02"
+            },
+            {
+              "question": "Complete the obligation sentence: 'A doctor ______ examine patients carefully and keep a first aid kit ready.'",
+              "choices": [
+                "have to",
+                "having to",
+                "has to",
+                "are have to"
+              ],
+              "correctIndex": 2,
+              "explanation": "With singular subject 'A doctor' (he/she), we use 'has to + base verb'. (مع المفرد نستخدم has to + المصدر.)",
+              "difficulty": "medium",
+              "skill": "Grammar — Have to / Has to",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 1: Helping at Home, Clinic & Charity Donations",
+                "page": 38
+              },
+              "id": "af-pl5_term2_s1-u2-l1-q03"
+            },
+            {
+              "question": "What is a 'first aid kit' used for?",
+              "choices": [
+                "Watching planets in space",
+                "Packing clothes for a vacation",
+                "Playing music at a show",
+                "Treating minor cuts and injuries quickly before professional medical help arrives"
+              ],
+              "correctIndex": 3,
+              "explanation": "First aid provides immediate care for minor injuries or emergencies. (صندوق الإسعافات الأولية لعلاج الإصابات البسيطة سريعاً.)",
+              "difficulty": "medium",
+              "skill": "Safety & First Aid",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 1: Helping at Home, Clinic & Charity Donations",
+                "page": 40
+              },
+              "id": "af-pl5_term2_s1-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Future Plans with 'Going to'",
+          "page": 42,
+          "summary": "Expressing planned future actions using 'am/is/are + going to + base verb'.",
+          "questions": [
+            {
+              "question": "Choose the CORRECT sentence expressing a future plan:",
+              "choices": [
+                "We are going to donate old books tomorrow.",
+                "We are going donating old books.",
+                "We is going to donate old books tomorrow.",
+                "We going to donate old books tomorrow."
+              ],
+              "correctIndex": 0,
+              "explanation": "Future plans use 'subject + am/is/are + going to + base verb'. (للمستقبل المخطط: are going to + المصدر.)",
+              "difficulty": "easy",
+              "skill": "Grammar — Going to Future",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 2: Future Plans with 'Going to'",
+                "page": 44
+              },
+              "id": "af-pl5_term2_s1-u2-l2-q01"
+            },
+            {
+              "question": "Complete the question: 'What ______ you going to do for Charity Day?'",
+              "choices": [
+                "am",
+                "are",
+                "do",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "With 'you', use 'are': 'What are you going to do...?'. (مع الضمير you نستخدم are.)",
+              "difficulty": "medium",
+              "skill": "Future Questions",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 2: Future Plans with 'Going to'",
+                "page": 46
+              },
+              "id": "af-pl5_term2_s1-u2-l2-q02"
+            },
+            {
+              "question": "Which chore shows caring for younger family members?",
+              "choices": [
+                "Making a mess in the hallway",
+                "Helping a little sister tidy her toys and read a story",
+                "Refusing to share anything",
+                "Ignoring everyone"
+              ],
+              "correctIndex": 1,
+              "explanation": "Caring means noticing others' needs and lending a kind hand. (مساعدة الإخوة الصغار تعبّر عن الاهتمام واللطف.)",
+              "difficulty": "easy",
+              "skill": "Values — Caring",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 2: Future Plans with 'Going to'",
+                "page": 48
+              },
+              "id": "af-pl5_term2_s1-u2-l2-q03"
+            },
+            {
+              "question": "Choose the correct negative sentence with 'have to':",
+              "choices": [
+                "You don't has to shout.",
+                "You haven't to shout.",
+                "You don't have to shout; I can hear you clearly.",
+                "You doesn't have to shout."
+              ],
+              "correctIndex": 2,
+              "explanation": "Negative of 'have to' for 'you' is 'don't have to + base verb'. (النفي: don't have to + المصدر.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Don't Have to",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 2: Caring for Others & Volunteering (Unit 2)",
+                "lesson": "Lesson 2: Future Plans with 'Going to'",
+                "page": 50
+              },
+              "id": "af-pl5_term2_s1-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+      "lessons": [
+        {
+          "title": "Unit 3: Traveling in Egypt & Airport/Cruise Vocabulary",
+          "page": 56,
+          "summary": "Using travel words (suitcase, pack, check-in, crowded, Nile cruise, temples) in context.",
+          "questions": [
+            {
+              "question": "Before flying at the airport, passengers show their passports and tickets at the ______ desk.",
+              "choices": [
+                "waiting room",
+                "check-in",
+                "first aid",
+                "board game"
+              ],
+              "correctIndex": 1,
+              "explanation": "Travelers complete boarding procedures at the check-in desk. (مكتب تسجيل الوصول بالمطار = check-in.)",
+              "difficulty": "easy",
+              "skill": "Travel Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 3: Traveling in Egypt & Airport/Cruise Vocabulary",
+                "page": 58
+              },
+              "id": "af-pl5_term2_s1-u3-l1-q01"
+            },
+            {
+              "question": "Remember to ______ your clothes, hat, and camera in your ______ before our trip to Luxor.",
+              "choices": [
+                "skate / park",
+                "pack / suitcase",
+                "donate / clinic",
+                "solve / puzzle"
+              ],
+              "correctIndex": 1,
+              "explanation": "We pack travel belongings inside a suitcase. (يحزم الحقيبة = pack a suitcase.)",
+              "difficulty": "easy",
+              "skill": "Travel Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 3: Traveling in Egypt & Airport/Cruise Vocabulary",
+                "page": 60
+              },
+              "id": "af-pl5_term2_s1-u3-l1-q02"
+            },
+            {
+              "question": "Many tourists take a relaxing ______ between Luxor and Aswan to visit ancient Egyptian ______.",
+              "choices": [
+                "Nile cruise / temples",
+                "first aid / waiting rooms",
+                "board game / rockets",
+                "Wi-Fi / keyboards"
+              ],
+              "correctIndex": 0,
+              "explanation": "A Nile cruise sails along the Nile stopping at historic temples like Karnak, Edfu, and Philae. (رحلة نيلية لمعابد الأقصر وأسوان.)",
+              "difficulty": "medium",
+              "skill": "Egyptian Tourism",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 3: Traveling in Egypt & Airport/Cruise Vocabulary",
+                "page": 64
+              },
+              "id": "af-pl5_term2_s1-u3-l1-q03"
+            },
+            {
+              "question": "The market was so ______ that it was hard to walk through all the people.",
+              "choices": [
+                "silent",
+                "crowded",
+                "empty",
+                "lonely"
+              ],
+              "correctIndex": 1,
+              "explanation": "'Crowded' means full of many people packed closely together. (مزدحم = crowded.)",
+              "difficulty": "medium",
+              "skill": "Descriptive Adjectives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 3: Traveling in Egypt & Airport/Cruise Vocabulary",
+                "page": 68
+              },
+              "id": "af-pl5_term2_s1-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4: Protecting Wild Animals and Their Habitats",
+          "page": 74,
+          "summary": "Discussing endangered wildlife, animal habitats, and using Past Continuous / Past Simple.",
+          "questions": [
+            {
+              "question": "Conservationists work hard to protect endangered animals from illegal hunting and habitat loss. What does 'conservation' mean?",
+              "choices": [
+                "Selling wild animals",
+                "Protecting nature and wildlife carefully for the future",
+                "Ignoring polluted rivers",
+                "Destroying forests for malls"
+              ],
+              "correctIndex": 1,
+              "explanation": "Conservation safeguards wildlife species and their natural habitats. (الحفاظ على البيئة والحياة البرية = conservation.)",
+              "difficulty": "medium",
+              "skill": "Conservation Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 4: Protecting Wild Animals and Their Habitats",
+                "page": 76
+              },
+              "id": "af-pl5_term2_s1-u3-l2-q01"
+            },
+            {
+              "question": "Complete the sentence: 'While the guide ______ about sea turtles, a bright fish swam past the boat.'",
+              "choices": [
+                "was talking",
+                "is talking",
+                "talks",
+                "talked"
+              ],
+              "correctIndex": 0,
+              "explanation": "After 'While', an ongoing background action in the past uses Past Continuous ('was talking'). (بعد While نستخدم الماضي المستمر للحدث المستمر.)",
+              "difficulty": "hard",
+              "skill": "Grammar — Past Continuous",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 4: Protecting Wild Animals and Their Habitats",
+                "page": 81
+              },
+              "id": "af-pl5_term2_s1-u3-l2-q02"
+            },
+            {
+              "question": "Which habitat is home to elegant flamingoes and migratory birds along Egypt's northern lakes?",
+              "choices": [
+                "Wetlands and lakes",
+                "Outer space",
+                "Airport runways",
+                "Computer rooms"
+              ],
+              "correctIndex": 0,
+              "explanation": "Egypt's coastal wetlands and lakes host migratory waterbirds every year. (البحيرات والأراضي الرطبة موطن للطيور المهاجرة.)",
+              "difficulty": "easy",
+              "skill": "Habitats in Egypt",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 4: Protecting Wild Animals and Their Habitats",
+                "page": 78
+              },
+              "id": "af-pl5_term2_s1-u3-l2-q03"
+            },
+            {
+              "question": "Why should tourists follow a wildlife guide's rules in a nature reserve?",
+              "choices": [
+                "So animals leave the reserve",
+                "To make loud noises",
+                "To stay safe and avoid disturbing animals in their natural habitat",
+                "To pick rare plants"
+              ],
+              "correctIndex": 2,
+              "explanation": "Following reserve guidelines protects both visitors and wildlife. (اتباع إرشادات المرشد يحمي الزوار والحيوانات.)",
+              "difficulty": "medium",
+              "skill": "Responsible Eco-Tourism",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 3: Travel Adventures & Wildlife Conservation (Units 3–4)",
+                "lesson": "Unit 4: Protecting Wild Animals and Their Habitats",
+                "page": 84
+              },
+              "id": "af-pl5_term2_s1-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+      "lessons": [
+        {
+          "title": "Unit 5: Our Solar System and the Milky Way",
+          "page": 90,
+          "summary": "Learning space vocabulary (Solar System, Milky Way, Jupiter, Saturn, planets, stars) and superlatives.",
+          "questions": [
+            {
+              "question": "What is the name of the galaxy that contains our Solar System?",
+              "choices": [
+                "The Milky Way",
+                "The Nile River",
+                "Saturn",
+                "The Red Sea"
+              ],
+              "correctIndex": 0,
+              "explanation": "Earth and our Solar System belong to the Milky Way galaxy. (مجرة درب التبانة = The Milky Way.)",
+              "difficulty": "easy",
+              "skill": "Space Vocabulary",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 5: Our Solar System and the Milky Way",
+                "page": 91
+              },
+              "id": "af-pl5_term2_s1-u4-l1-q01"
+            },
+            {
+              "question": "Which planet is the LARGEST planet in our Solar System?",
+              "choices": [
+                "Mercury",
+                "Jupiter",
+                "Mars",
+                "Earth"
+              ],
+              "correctIndex": 1,
+              "explanation": "Jupiter is the biggest planet in the Solar System. (كوكب المشتري هو أكبر كواكب المجموعة الشمسية.)",
+              "difficulty": "easy",
+              "skill": "Solar System Facts",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 5: Our Solar System and the Milky Way",
+                "page": 93
+              },
+              "id": "af-pl5_term2_s1-u4-l1-q02"
+            },
+            {
+              "question": "Which planet is famous for its bright, wide icy rings?",
+              "choices": [
+                "Saturn",
+                "Mercury",
+                "Venus",
+                "Mars"
+              ],
+              "correctIndex": 0,
+              "explanation": "Saturn is renowned for its prominent ring system. (كوكب زحل يشتهر بحلقاته اللامعة.)",
+              "difficulty": "easy",
+              "skill": "Solar System Facts",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 5: Our Solar System and the Milky Way",
+                "page": 94
+              },
+              "id": "af-pl5_term2_s1-u4-l1-q03"
+            },
+            {
+              "question": "Choose the grammatically CORRECT comparison of planets:",
+              "choices": [
+                "Jupiter is biggest than Saturn.",
+                "Jupiter is more big than Earth.",
+                "Jupiter is bigger than Earth, and it is the biggest planet in the Solar System.",
+                "Jupiter is the bigger planet of all."
+              ],
+              "correctIndex": 2,
+              "explanation": "Short adjective 'big' doubles 'g': comparative 'bigger than', superlative 'the biggest'. (bigger than للمقارنة و the biggest للتفضيل.)",
+              "difficulty": "hard",
+              "skill": "Comparatives & Superlatives",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 5: Our Solar System and the Milky Way",
+                "page": 97
+              },
+              "id": "af-pl5_term2_s1-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6: Balanced Digital Life and Healthy Gaming",
+          "page": 104,
+          "summary": "Balancing Wi-Fi/gaming with offline friendships, avoiding loneliness, and making brochures.",
+          "questions": [
+            {
+              "question": "If a student spends ALL day gaming alone on Wi-Fi instead of talking to friends and family, how might they begin to feel?",
+              "choices": [
+                "Lonely and tired",
+                "More athletic",
+                "Stronger and well-rested",
+                "Closer to nature"
+              ],
+              "correctIndex": 0,
+              "explanation": "Excessive screen time isolates people and can cause loneliness and eye strain. (الإفراط في الألعاب الإلكترونية قد يسبب الوحدة والإرهاق.)",
+              "difficulty": "easy",
+              "skill": "Digital Wellbeing",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 6: Balanced Digital Life and Healthy Gaming",
+                "page": 106
+              },
+              "id": "af-pl5_term2_s1-u4-l2-q01"
+            },
+            {
+              "question": "Which habit shows a HEALTHY balance between technology and real life?",
+              "choices": [
+                "Never going outside",
+                "Eating every meal in front of a screen",
+                "Setting a daily gaming time limit and playing sports or reading with friends",
+                "Skipping sleep to pass a game level"
+              ],
+              "correctIndex": 2,
+              "explanation": "Balancing limited screen time with physical activity and real friendships keeps life healthy. (تنظيم وقت الشاشة وممارسة الرياضة والأنشطة الواقعية.)",
+              "difficulty": "medium",
+              "skill": "Healthy Digital Habits",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 6: Balanced Digital Life and Healthy Gaming",
+                "page": 109
+              },
+              "id": "af-pl5_term2_s1-u4-l2-q02"
+            },
+            {
+              "question": "What is a 'brochure'?",
+              "choices": [
+                "A computer cable",
+                "A small folded booklet giving clear facts and tips about a topic or place",
+                "A hospital bed",
+                "A type of giant planet"
+              ],
+              "correctIndex": 1,
+              "explanation": "A brochure presents organized, eye-catching information for readers. (مطوية / كتيب تعريفي = brochure.)",
+              "difficulty": "medium",
+              "skill": "Writing Formats",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 6: Balanced Digital Life and Healthy Gaming",
+                "page": 114
+              },
+              "id": "af-pl5_term2_s1-u4-l2-q03"
+            },
+            {
+              "question": "Complete the advice: 'When you finish one level of a game, you should take a break ______ your eyes stay healthy.'",
+              "choices": [
+                "so that",
+                "because of",
+                "before of",
+                "neither"
+              ],
+              "correctIndex": 0,
+              "explanation": "'So that' introduces a purpose (the goal of taking a break). (لكي = so that للغرض.)",
+              "difficulty": "hard",
+              "skill": "Conjunctions of Purpose",
+              "source": {
+                "book": "English (اللغة الإنجليزية) — Primary 5 — الخامس الابتدائي لغات (English-Primary5-Term2.pdf)",
+                "unit": "Unit 4: Exploring Space & Smart Digital Life (Units 5–6)",
+                "lesson": "Unit 6: Balanced Digital Life and Healthy Gaming",
+                "page": 116
+              },
+              "id": "af-pl5_term2_s1-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

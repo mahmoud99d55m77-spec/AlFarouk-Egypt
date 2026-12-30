@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_lang",
+    "grade": "Primary 6 — السادس الابتدائي لغات",
+    "semester": "الفصل الدراسي الثاني",
+    "subject": "Mathematics (الرياضيات لغات)",
+    "core": true,
+    "sourceBook": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+    "bookFilename": "Math-Primary6-Term2.pdf",
+    "bookPages": 112,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+      "lessons": [
+        {
+          "title": "Lessons 1–3: Dividing Fractions Using Models and Reciprocals",
+          "page": 9,
+          "summary": "Modeling fraction division with paper folding/tape diagrams and multiplying by the reciprocal.",
+          "questions": [
+            {
+              "question": "To divide 3/4 ÷ 2/5, multiply 3/4 by the RECIPROCAL of 2/5. What is the quotient in simplest form?",
+              "choices": [
+                "8/15",
+                "5/6",
+                "6/20",
+                "15/8 (or 1 7/8)"
+              ],
+              "correctIndex": 3,
+              "explanation": "3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8 = 1 7/8. (نضرب في المقلوب: 3/4 × 5/2 = 15/8.)",
+              "difficulty": "medium",
+              "skill": "Dividing Fractions",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lessons 1–3: Dividing Fractions Using Models and Reciprocals",
+                "page": 14
+              },
+              "id": "af-pl6_term2_s2-u1-l1-q01"
+            },
+            {
+              "question": "Calculate: 6 ÷ 3/4 =",
+              "choices": [
+                "2",
+                "18/4",
+                "9/2",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8. (6 × 4/3 = 8.)",
+              "difficulty": "easy",
+              "skill": "Whole Number ÷ Fraction",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lessons 1–3: Dividing Fractions Using Models and Reciprocals",
+                "page": 10
+              },
+              "id": "af-pl6_term2_s2-u1-l1-q02"
+            },
+            {
+              "question": "A camper has 3/5 kg of trail mix and divides it equally into 3 snack bags. How much mix is in each bag?",
+              "choices": [
+                "1/3 kg",
+                "1/5 kg",
+                "3/15 of 3 kg",
+                "9/5 kg"
+              ],
+              "correctIndex": 1,
+              "explanation": "3/5 ÷ 3 = 3/5 × 1/3 = 3/15 = 1/5 kg per bag. (3/5 ÷ 3 = 1/5 كجم.)",
+              "difficulty": "easy",
+              "skill": "Fraction Division Word Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lessons 1–3: Dividing Fractions Using Models and Reciprocals",
+                "page": 12
+              },
+              "id": "af-pl6_term2_s2-u1-l1-q03"
+            },
+            {
+              "question": "What is the product of any non-zero fraction a/b and its RECIPROCAL b/a?",
+              "choices": [
+                "0",
+                "a + b",
+                "1",
+                "2"
+              ],
+              "correctIndex": 2,
+              "explanation": "A number multiplied by its reciprocal always equals 1 (e.g., 3/7 × 7/3 = 1). (حاصل ضرب الكسر في مقلوبه يساوي 1 دائماً.)",
+              "difficulty": "medium",
+              "skill": "Reciprocal Property",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lessons 1–3: Dividing Fractions Using Models and Reciprocals",
+                "page": 15
+              },
+              "id": "af-pl6_term2_s2-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4: Multiplying and Dividing Decimals",
+          "page": 17,
+          "summary": "Fluently multiplying and dividing multi-digit decimals in real-world scenarios.",
+          "questions": [
+            {
+              "question": "Calculate: 1.25 × 0.4 =",
+              "choices": [
+                "1.65",
+                "0.5",
+                "0.05",
+                "5.0"
+              ],
+              "correctIndex": 1,
+              "explanation": "125 × 4 = 500; 3 total decimal places → 0.500 = 0.5. (1.25 × 0.4 = 0.5.)",
+              "difficulty": "easy",
+              "skill": "Multiplying Decimals",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lesson 4: Multiplying and Dividing Decimals",
+                "page": 18
+              },
+              "id": "af-pl6_term2_s2-u1-l2-q01"
+            },
+            {
+              "question": "Calculate: 7.56 ÷ 0.6 =",
+              "choices": [
+                "12.6",
+                "1.26",
+                "0.126",
+                "126"
+              ],
+              "correctIndex": 0,
+              "explanation": "Shift both decimal points 1 place right: 75.6 ÷ 6 = 12.6. (75.6 ÷ 6 = 12.6.)",
+              "difficulty": "medium",
+              "skill": "Dividing Decimals",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lesson 4: Multiplying and Dividing Decimals",
+                "page": 20
+              },
+              "id": "af-pl6_term2_s2-u1-l2-q02"
+            },
+            {
+              "question": "A ribbon 4.5 m long is cut into equal pieces of length 0.75 m each. How many pieces are cut?",
+              "choices": [
+                "4 pieces",
+                "8 pieces",
+                "5 pieces",
+                "6 pieces"
+              ],
+              "correctIndex": 3,
+              "explanation": "4.5 ÷ 0.75 = 450 ÷ 75 = 6 pieces. (450 ÷ 75 = 6 قطع.)",
+              "difficulty": "hard",
+              "skill": "Decimal Division Story",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lesson 4: Multiplying and Dividing Decimals",
+                "page": 21
+              },
+              "id": "af-pl6_term2_s2-u1-l2-q03"
+            },
+            {
+              "question": "Which expression has the EXACT same quotient as 3.6 ÷ 0.12?",
+              "choices": [
+                "360 ÷ 12",
+                "360 ÷ 120",
+                "36 ÷ 12",
+                "3.6 ÷ 12"
+              ],
+              "correctIndex": 0,
+              "explanation": "Multiplying both dividend and divisor by 100 gives 360 ÷ 12 = 30. (بضرب الحدين في 100 نحصل على 360 ÷ 12.)",
+              "difficulty": "hard",
+              "skill": "Equivalent Decimal Quotients",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 1: Operations on Fractions & Decimals (Unit 8)",
+                "lesson": "Lesson 4: Multiplying and Dividing Decimals",
+                "page": 22
+              },
+              "id": "af-pl6_term2_s2-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+      "lessons": [
+        {
+          "title": "Unit 9: Ratios, Equivalent Ratios, and Tape Diagrams",
+          "page": 25,
+          "summary": "Representing ratios in three ways (a:b, a to b, a/b), finding equivalent ratios, and solving with tape diagrams.",
+          "questions": [
+            {
+              "question": "In a class of 12 boys and 18 girls, what is the ratio of boys to girls in SIMPLEST form?",
+              "choices": [
+                "2 : 5",
+                "3 : 2",
+                "2 : 3",
+                "12 : 30"
+              ],
+              "correctIndex": 2,
+              "explanation": "Divide both terms of 12 : 18 by GCF = 6 → 2 : 3. (نبسّط النسبة بالقسمة على 6: 2 : 3.)",
+              "difficulty": "easy",
+              "skill": "Simplifying Ratios",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 9: Ratios, Equivalent Ratios, and Tape Diagrams",
+                "page": 28
+              },
+              "id": "af-pl6_term2_s2-u2-l1-q01"
+            },
+            {
+              "question": "Find the missing value in the equivalent ratio: 3 : 5 = ___ : 35.",
+              "choices": [
+                "21",
+                "25",
+                "15",
+                "18"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 × 7 = 35, so multiply 3 × 7 = 21 → 21 : 35. (5×7=35 إذن 3×7=21.)",
+              "difficulty": "easy",
+              "skill": "Equivalent Ratios",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 9: Ratios, Equivalent Ratios, and Tape Diagrams",
+                "page": 31
+              },
+              "id": "af-pl6_term2_s2-u2-l1-q02"
+            },
+            {
+              "question": "A tape diagram shows the ratio of red paint to blue paint is 2 : 3. If the total mixture is 25 liters, how many liters of BLUE paint are used?",
+              "choices": [
+                "12 liters",
+                "15 liters",
+                "18 liters",
+                "10 liters"
+              ],
+              "correctIndex": 1,
+              "explanation": "Total parts = 2 + 3 = 5 parts; 1 part = 25 ÷ 5 = 5 L; Blue = 3 × 5 = 15 liters. (قيمة الجزء 5 لتر، والأزرق 3 × 5 = 15 لتراً.)",
+              "difficulty": "hard",
+              "skill": "Tape Diagram Ratio Problem",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 9: Ratios, Equivalent Ratios, and Tape Diagrams",
+                "page": 35
+              },
+              "id": "af-pl6_term2_s2-u2-l1-q03"
+            },
+            {
+              "question": "A car travels 240 km in 3 hours. What is its UNIT RATE (speed in km per hour)?",
+              "choices": [
+                "60 km/h",
+                "90 km/h",
+                "70 km/h",
+                "80 km/h"
+              ],
+              "correctIndex": 3,
+              "explanation": "Unit rate = 240 ÷ 3 = 80 km per 1 hour. (معدل الوحدة = 240 ÷ 3 = 80 كم/ساعة.)",
+              "difficulty": "medium",
+              "skill": "Unit Rate",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 9: Ratios, Equivalent Ratios, and Tape Diagrams",
+                "page": 40
+              },
+              "id": "af-pl6_term2_s2-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 10: Understanding and Applying Percent",
+          "page": 45,
+          "summary": "Converting between fractions, decimals, and percents, and finding the part, whole, or percent.",
+          "questions": [
+            {
+              "question": "Express the fraction 3/5 as a PERCENT:",
+              "choices": [
+                "60%",
+                "35%",
+                "75%",
+                "50%"
+              ],
+              "correctIndex": 0,
+              "explanation": "3/5 = 60/100 = 60%. (3/5 = 60/100 = 60%.)",
+              "difficulty": "easy",
+              "skill": "Fraction to Percent",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 10: Understanding and Applying Percent",
+                "page": 46
+              },
+              "id": "af-pl6_term2_s2-u2-l2-q01"
+            },
+            {
+              "question": "Find 25% of 80:",
+              "choices": [
+                "40",
+                "15",
+                "20",
+                "25"
+              ],
+              "correctIndex": 2,
+              "explanation": "25% = 1/4, and 1/4 of 80 = 20. (25% من 80 = ربع 80 = 20.)",
+              "difficulty": "easy",
+              "skill": "Finding the Part",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 10: Understanding and Applying Percent",
+                "page": 49
+              },
+              "id": "af-pl6_term2_s2-u2-l2-q02"
+            },
+            {
+              "question": "18 students represent 30% of the school club. How many students are in the WHOLE club?",
+              "choices": [
+                "54 students",
+                "45 students",
+                "60 students",
+                "90 students"
+              ],
+              "correctIndex": 2,
+              "explanation": "If 30% = 18, then 10% = 6, so 100% (whole) = 60 students (or 18 ÷ 0.30 = 60). (18 ÷ 0.30 = 60 طالباً.)",
+              "difficulty": "hard",
+              "skill": "Finding the Whole",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 10: Understanding and Applying Percent",
+                "page": 53
+              },
+              "id": "af-pl6_term2_s2-u2-l2-q03"
+            },
+            {
+              "question": "A jacket originally priced at 400 LE is on sale for 20% OFF. What is the SALE PRICE?",
+              "choices": [
+                "360 LE",
+                "80 LE",
+                "320 LE",
+                "380 LE"
+              ],
+              "correctIndex": 2,
+              "explanation": "Discount = 20% of 400 = 80 LE; Sale price = 400 - 80 = 320 LE. (الخصم 80 جنيهاً، والسعر بعد الخصم 320 جنيهاً.)",
+              "difficulty": "medium",
+              "skill": "Percent Discount Application",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 2: Ratios, Unit Rates, and Percent (Units 9–10)",
+                "lesson": "Unit 10: Understanding and Applying Percent",
+                "page": 59
+              },
+              "id": "af-pl6_term2_s2-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+      "lessons": [
+        {
+          "title": "Unit 11: The 4-Quadrant Coordinate Plane & Reflections",
+          "page": 64,
+          "summary": "Locating points in all 4 quadrants, reflecting across the x- and y-axes, and finding distances.",
+          "questions": [
+            {
+              "question": "In which QUADRANT does the point (-4, 5) lie?",
+              "choices": [
+                "Quadrant IV",
+                "Quadrant I",
+                "Quadrant III",
+                "Quadrant II"
+              ],
+              "correctIndex": 3,
+              "explanation": "Negative x and positive y (-, +) lie in Quadrant II. (x سالب و y موجب يقع في الربع الثاني.)",
+              "difficulty": "easy",
+              "skill": "Four Quadrants",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 11: The 4-Quadrant Coordinate Plane & Reflections",
+                "page": 66
+              },
+              "id": "af-pl6_term2_s2-u3-l1-q01"
+            },
+            {
+              "question": "What are the coordinates of the reflection of point (3, -6) across the X-AXIS?",
+              "choices": [
+                "(-3, -6)",
+                "(3, 6)",
+                "(-3, 6)",
+                "(-6, 3)"
+              ],
+              "correctIndex": 1,
+              "explanation": "Reflecting across the x-axis keeps x the same and negates y: (3, -6) → (3, 6). (الانعكاس في محور x يغير إشارة y فقط: (3, 6).)",
+              "difficulty": "medium",
+              "skill": "Reflections Across Axes",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 11: The 4-Quadrant Coordinate Plane & Reflections",
+                "page": 70
+              },
+              "id": "af-pl6_term2_s2-u3-l1-q02"
+            },
+            {
+              "question": "Find the distance between point A(-3, 4) and point B(5, 4) on the coordinate plane:",
+              "choices": [
+                "2 units",
+                "5 units",
+                "8 units",
+                "9 units"
+              ],
+              "correctIndex": 2,
+              "explanation": "Both have y = 4; horizontal distance across the y-axis = |-3| + |5| = 3 + 5 = 8 units. (المسافة = |−3| + |5| = 8 وحدات.)",
+              "difficulty": "medium",
+              "skill": "Distance Across Axes",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 11: The 4-Quadrant Coordinate Plane & Reflections",
+                "page": 74
+              },
+              "id": "af-pl6_term2_s2-u3-l1-q03"
+            },
+            {
+              "question": "A point is located on the Y-AXIS, 7 units below the origin. What are its coordinates?",
+              "choices": [
+                "(0, -7)",
+                "(0, 7)",
+                "(-7, 0)",
+                "(7, -7)"
+              ],
+              "correctIndex": 0,
+              "explanation": "Points on the y-axis have x = 0; 7 units below origin gives y = -7 → (0, -7). (النقطة على محور y أسفل الأصل هي (0, -7).)",
+              "difficulty": "hard",
+              "skill": "Points on Axes",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 11: The 4-Quadrant Coordinate Plane & Reflections",
+                "page": 68
+              },
+              "id": "af-pl6_term2_s2-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Unit 12: Area of Parallelograms, Triangles, and Trapeziums",
+          "page": 80,
+          "summary": "Applying area formulas: A = b × h (parallelogram), A = 1/2 × b × h (triangle), and decomposing trapeziums.",
+          "questions": [
+            {
+              "question": "A parallelogram has a base of 11 cm and a corresponding perpendicular height of 6 cm. What is its AREA?",
+              "choices": [
+                "66 sq cm",
+                "34 sq cm",
+                "33 sq cm",
+                "17 sq cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "Area of parallelogram = base × height = 11 × 6 = 66 cm². (مساحة متوازي الأضلاع = القاعدة × الارتفاع = 66 سم².)",
+              "difficulty": "easy",
+              "skill": "Area of Parallelogram",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 12: Area of Parallelograms, Triangles, and Trapeziums",
+                "page": 82
+              },
+              "id": "af-pl6_term2_s2-u3-l2-q01"
+            },
+            {
+              "question": "Find the area of a triangle with base 10 cm and height 7 cm:",
+              "choices": [
+                "35 sq cm",
+                "70 sq cm",
+                "140 sq cm",
+                "17 sq cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "Area of triangle = 1/2 × b × h = 1/2 × 10 × 7 = 35 cm². (مساحة المثلث = نصف القاعدة × الارتفاع = 35 سم².)",
+              "difficulty": "easy",
+              "skill": "Area of Triangle",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 12: Area of Parallelograms, Triangles, and Trapeziums",
+                "page": 86
+              },
+              "id": "af-pl6_term2_s2-u3-l2-q02"
+            },
+            {
+              "question": "A triangle has an area of 24 sq cm and a base of 8 cm. What is its perpendicular HEIGHT?",
+              "choices": [
+                "12 cm",
+                "3 cm",
+                "4 cm",
+                "6 cm"
+              ],
+              "correctIndex": 3,
+              "explanation": "Since 1/2 × 8 × h = 24 → 4h = 24 → h = 6 cm. (الارتفاع = (2 × 24) ÷ 8 = 6 سم.)",
+              "difficulty": "hard",
+              "skill": "Missing Dimension of Triangle",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 12: Area of Parallelograms, Triangles, and Trapeziums",
+                "page": 89
+              },
+              "id": "af-pl6_term2_s2-u3-l2-q03"
+            },
+            {
+              "question": "Find the area of a trapezium with parallel bases 6 cm and 10 cm and height 5 cm:",
+              "choices": [
+                "50 sq cm",
+                "40 sq cm",
+                "30 sq cm",
+                "80 sq cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "Area = 1/2 × (b1 + b2) × h = 1/2 × (6 + 10) × 5 = 8 × 5 = 40 cm². (مساحة شبه المنحرف = نصف مجموع القاعدتين × الارتفاع = 40 سم².)",
+              "difficulty": "medium",
+              "skill": "Area of Trapezium",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 3: Four-Quadrant Coordinate Plane & Area of Polygons (Units 11–12)",
+                "lesson": "Unit 12: Area of Parallelograms, Triangles, and Trapeziums",
+                "page": 92
+              },
+              "id": "af-pl6_term2_s2-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+      "lessons": [
+        {
+          "title": "Concept 13.1: Surface Area Using Nets",
+          "page": 96,
+          "summary": "Computing total surface area of cubes, cuboids (rectangular prisms), and square pyramids.",
+          "questions": [
+            {
+              "question": "A cube has an edge length of 5 cm. What is its TOTAL SURFACE AREA?",
+              "choices": [
+                "150 sq cm",
+                "25 sq cm",
+                "125 sq cm",
+                "100 sq cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "A cube has 6 square faces: SA = 6 × (5 × 5) = 6 × 25 = 150 cm². (المساحة الكلية للمكعب = 6 × 25 = 150 سم².)",
+              "difficulty": "easy",
+              "skill": "Surface Area of a Cube",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.1: Surface Area Using Nets",
+                "page": 98
+              },
+              "id": "af-pl6_term2_s2-u4-l1-q01"
+            },
+            {
+              "question": "Find the total surface area of a cuboid (rectangular prism) with length 4 cm, width 3 cm, and height 2 cm:",
+              "choices": [
+                "24 sq cm",
+                "52 sq cm",
+                "48 sq cm",
+                "26 sq cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "SA = 2(lw + lh + wh) = 2(12 + 8 + 6) = 2(26) = 52 cm². (المساحة الكلية لمتوازي المستطيلات = 52 سم².)",
+              "difficulty": "medium",
+              "skill": "Surface Area of Cuboid",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.1: Surface Area Using Nets",
+                "page": 100
+              },
+              "id": "af-pl6_term2_s2-u4-l1-q02"
+            },
+            {
+              "question": "A square pyramid has a square base of side 6 cm, and each of its 4 triangular faces has base 6 cm and slant height 5 cm. What is its TOTAL surface area?",
+              "choices": [
+                "120 sq cm",
+                "96 sq cm",
+                "156 sq cm",
+                "66 sq cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "Base area = 6×6 = 36 cm²; 4 triangles = 4 × (1/2 × 6 × 5) = 4 × 15 = 60 cm²; Total SA = 36 + 60 = 96 cm². (مساحة القاعدة 36 + المثلثات 60 = 96 سم².)",
+              "difficulty": "hard",
+              "skill": "Surface Area of Square Pyramid",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.1: Surface Area Using Nets",
+                "page": 103
+              },
+              "id": "af-pl6_term2_s2-u4-l1-q03"
+            },
+            {
+              "question": "How many total faces appear in the flat net of a triangular prism?",
+              "choices": [
+                "5 faces (2 triangles and 3 rectangles)",
+                "6 faces",
+                "3 faces",
+                "4 faces"
+              ],
+              "correctIndex": 0,
+              "explanation": "A triangular prism has 2 triangular bases and 3 rectangular lateral faces = 5 faces. (المنشور الثلاثي له 5 أوجه: مثلثان و3 مستطيلات.)",
+              "difficulty": "medium",
+              "skill": "Nets of 3D Solids",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.1: Surface Area Using Nets",
+                "page": 102
+              },
+              "id": "af-pl6_term2_s2-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Concept 13.2: Volume of Cuboids & Known Dimension Ratios",
+          "page": 106,
+          "summary": "Computing volume with fractional dimensions and analyzing how doubling dimensions scales volume.",
+          "questions": [
+            {
+              "question": "A lunch box shaped like a cuboid has length 20 cm, width 15 cm, and height 10 cm. What is its volume?",
+              "choices": [
+                "450 cubic cm",
+                "3,000 cubic cm",
+                "6,000 cubic cm",
+                "1,500 cubic cm"
+              ],
+              "correctIndex": 1,
+              "explanation": "V = 20 × 15 × 10 = 3,000 cm³. (الحجم = 20 × 15 × 10 = 3000 سم³.)",
+              "difficulty": "easy",
+              "skill": "Cuboid Volume",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.2: Volume of Cuboids & Known Dimension Ratios",
+                "page": 111
+              },
+              "id": "af-pl6_term2_s2-u4-l2-q01"
+            },
+            {
+              "question": "If you DOUBLE ONE dimension of a cuboid (leaving the other two unchanged), what is the ratio of the NEW volume to the ORIGINAL volume?",
+              "choices": [
+                "8 : 1",
+                "6 : 1",
+                "2 : 1",
+                "4 : 1"
+              ],
+              "correctIndex": 2,
+              "explanation": "Doubling 1 dimension multiplies volume by 2 → ratio 2 : 1. (مضاعفة بُعد واحد تضاعف الحجم مرتين: 2 : 1.)",
+              "difficulty": "medium",
+              "skill": "Volume Scaling (1 Dimension)",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.2: Volume of Cuboids & Known Dimension Ratios",
+                "page": 111
+              },
+              "id": "af-pl6_term2_s2-u4-l2-q02"
+            },
+            {
+              "question": "If you DOUBLE ALL THREE dimensions (length, width, AND height) of a cuboid, how many times larger does its volume become?",
+              "choices": [
+                "4 times (4 : 1)",
+                "6 times (6 : 1)",
+                "8 times (8 : 1)",
+                "2 times (2 : 1)"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 × 2 × 2 = 8, so the new volume is 8 times the original (ratio 8 : 1). (مضاعفة الأبعاد الثلاثة تزيد الحجم 2×2×2 = 8 مرات.)",
+              "difficulty": "hard",
+              "skill": "Volume Scaling (3 Dimensions)",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.2: Volume of Cuboids & Known Dimension Ratios",
+                "page": 111
+              },
+              "id": "af-pl6_term2_s2-u4-l2-q03"
+            },
+            {
+              "question": "Find the volume of a rectangular prism with dimensions 4 cm, 2.5 cm, and 3 cm:",
+              "choices": [
+                "30 cubic cm",
+                "32 cubic cm",
+                "9.5 cubic cm",
+                "24 cubic cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "V = 4 × 2.5 × 3 = 10 × 3 = 30 cm³. (4 × 2.5 × 3 = 30 سم³.)",
+              "difficulty": "medium",
+              "skill": "Volume with Decimals",
+              "source": {
+                "book": "Mathematics (الرياضيات لغات) — Primary 6 — السادس الابتدائي لغات (Math-Primary6-Term2.pdf)",
+                "unit": "Unit 4: Surface Area and Volume of Solids (Unit 13)",
+                "lesson": "Concept 13.2: Volume of Cuboids & Known Dimension Ratios",
+                "page": 108
+              },
+              "id": "af-pl6_term2_s2-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "stage": "primary_ar",
+    "grade": "الصف الثالث الابتدائي (عربي)",
+    "semester": "الفصل الدراسي الأول",
+    "subject": "اللغة الإنجليزية",
+    "core": true,
+    "sourceBook": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+    "bookFilename": "انجليزي.pdf",
+    "bookPages": 120,
+    "totalQuestions": 32
+  },
+  "units": [
+    {
+      "title": "Unit 1: Let's Learn Together!",
+      "lessons": [
+        {
+          "title": "Lesson 1: Greetings and Introductions",
+          "page": 6,
+          "summary": "Greeting friends politely, asking 'How are you?', and introducing oneself (Lina & Sara).",
+          "questions": [
+            {
+              "question": "Lina asks: 'How are you?' What is the best reply?",
+              "choices": [
+                "Good night!",
+                "See you later!",
+                "I am fine, thank you.",
+                "My name is Egypt."
+              ],
+              "correctIndex": 2,
+              "explanation": "The polite answer to 'How are you?' is 'I am fine, thank you.' (أنا بخير شكرًا لك)",
+              "difficulty": "easy",
+              "skill": "Greetings",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 6
+              },
+              "id": "af-p3_term1_s3-u1-l1-q01"
+            },
+            {
+              "question": "Complete the introduction: 'I am 8 ______ old. I am in Primary 3.'",
+              "choices": [
+                "names",
+                "years",
+                "days",
+                "books"
+              ],
+              "correctIndex": 1,
+              "explanation": "We express age with 'I am 8 years old.' (عمري ٨ سنوات)",
+              "difficulty": "easy",
+              "skill": "Introducing Yourself",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 7
+              },
+              "id": "af-p3_term1_s3-u1-l1-q02"
+            },
+            {
+              "question": "Sara says: 'See you later!' What can Lina reply?",
+              "choices": [
+                "Goodbye!",
+                "I am from Egypt.",
+                "How old are you?",
+                "Good morning!"
+              ],
+              "correctIndex": 0,
+              "explanation": "'Goodbye!' is the natural closing response to 'See you later!' (إلى اللقاء / وداعًا)",
+              "difficulty": "medium",
+              "skill": "Greetings",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 9
+              },
+              "id": "af-p3_term1_s3-u1-l1-q03"
+            },
+            {
+              "question": "Complete: 'Nice to meet you, Nada!' — '______'",
+              "choices": [
+                "Nice to meet you, too.",
+                "I am 8 years old.",
+                "Good morning!",
+                "Good night!"
+              ],
+              "correctIndex": 0,
+              "explanation": "We reply 'Nice to meet you, too.' when meeting someone new. (سررت بلقائك أيضًا)",
+              "difficulty": "hard",
+              "skill": "Speaking",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 1: Greetings and Introductions",
+                "page": 9
+              },
+              "id": "af-p3_term1_s3-u1-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Daily Routines & Classroom Rules",
+          "page": 14,
+          "summary": "Describing daily habits, following class rules, and pronouncing digraphs.",
+          "questions": [
+            {
+              "question": "Which sentence describes a good classroom rule?",
+              "choices": [
+                "Shout during reading time.",
+                "Drop papers on the floor.",
+                "Run around the desks.",
+                "Listen to your teacher and raise your hand."
+              ],
+              "correctIndex": 3,
+              "explanation": "Listening carefully and raising our hand are important classroom rules. (الاستماع للمعلم ورفع اليد من قواعد الفصل)",
+              "difficulty": "easy",
+              "skill": "Classroom Rules",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 2: Daily Routines & Classroom Rules",
+                "page": 15
+              },
+              "id": "af-p3_term1_s3-u1-l2-q01"
+            },
+            {
+              "question": "Complete the daily routine: 'Every morning, I ______ my teeth and eat breakfast.'",
+              "choices": [
+                "fly",
+                "swim",
+                "sleep",
+                "brush"
+              ],
+              "correctIndex": 3,
+              "explanation": "We brush our teeth every morning and night. (أغسل أسناني بالفرشاة)",
+              "difficulty": "easy",
+              "skill": "Daily Routines",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 2: Daily Routines & Classroom Rules",
+                "page": 17
+              },
+              "id": "af-p3_term1_s3-u1-l2-q02"
+            },
+            {
+              "question": "Which word contains the 'sh' digraph sound?",
+              "choices": [
+                "share",
+                "cat",
+                "desk",
+                "park"
+              ],
+              "correctIndex": 0,
+              "explanation": "'share' begins with the /ʃ/ sound spelled 'sh'. (كلمة share تبدأ بالمقطع الصوتي sh)",
+              "difficulty": "medium",
+              "skill": "Phonics (Digraphs)",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 2: Daily Routines & Classroom Rules",
+                "page": 19
+              },
+              "id": "af-p3_term1_s3-u1-l2-q03"
+            },
+            {
+              "question": "Choose the correct sentence in the present simple:",
+              "choices": [
+                "He going to school at 7:30.",
+                "He are go to school.",
+                "He go to school at 7:30.",
+                "He goes to school at 7:30."
+              ],
+              "correctIndex": 3,
+              "explanation": "With 'He/She/It', we add '-es' to 'go' -> 'He goes'. (نضيف es للفعل مع He)",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 1: Let's Learn Together!",
+                "lesson": "Lesson 2: Daily Routines & Classroom Rules",
+                "page": 21
+              },
+              "id": "af-p3_term1_s3-u1-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: My Family and I",
+      "lessons": [
+        {
+          "title": "Lesson 1: My Extended Family",
+          "page": 26,
+          "summary": "Naming extended family members: aunt, uncle, cousin, grandparents.",
+          "questions": [
+            {
+              "question": "Who is your mother's or father's sister?",
+              "choices": [
+                "grandmother",
+                "uncle",
+                "cousin",
+                "aunt"
+              ],
+              "correctIndex": 3,
+              "explanation": "Your parent's sister is your aunt. (العمة أو الخالة aunt)",
+              "difficulty": "easy",
+              "skill": "Family Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 1: My Extended Family",
+                "page": 27
+              },
+              "id": "af-p3_term1_s3-u2-l1-q01"
+            },
+            {
+              "question": "Who is the child of your aunt or uncle?",
+              "choices": [
+                "sister",
+                "cousin",
+                "brother",
+                "grandfather"
+              ],
+              "correctIndex": 1,
+              "explanation": "Your aunt's or uncle's son or daughter is your cousin. (ابن أو ابنة العم/الخال cousin)",
+              "difficulty": "easy",
+              "skill": "Family Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 1: My Extended Family",
+                "page": 28
+              },
+              "id": "af-p3_term1_s3-u2-l1-q02"
+            },
+            {
+              "question": "Who is your father's brother?",
+              "choices": [
+                "aunt",
+                "cousin",
+                "doctor",
+                "uncle"
+              ],
+              "correctIndex": 3,
+              "explanation": "Your father's or mother's brother is your uncle. (العم أو الخال uncle)",
+              "difficulty": "medium",
+              "skill": "Family Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 1: My Extended Family",
+                "page": 30
+              },
+              "id": "af-p3_term1_s3-u2-l1-q03"
+            },
+            {
+              "question": "Complete: 'My grandparents ______ very kind to all of us.'",
+              "choices": [
+                "was",
+                "am",
+                "is",
+                "are"
+              ],
+              "correctIndex": 3,
+              "explanation": "'My grandparents' is plural (grandfather + grandmother), so we use 'are'. (الجدان جمع لذا نستخدم are)",
+              "difficulty": "hard",
+              "skill": "Grammar",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 1: My Extended Family",
+                "page": 32
+              },
+              "id": "af-p3_term1_s3-u2-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Jobs & Community Helpers",
+          "page": 36,
+          "summary": "Identifying jobs: doctor, teacher, baker, farmer, pilot.",
+          "questions": [
+            {
+              "question": "Who bakes fresh bread and delicious cakes?",
+              "choices": [
+                "doctor",
+                "farmer",
+                "baker",
+                "pilot"
+              ],
+              "correctIndex": 2,
+              "explanation": "A baker makes bread and cakes in a bakery. (الخباز baker)",
+              "difficulty": "easy",
+              "skill": "Jobs Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 2: Jobs & Community Helpers",
+                "page": 37
+              },
+              "id": "af-p3_term1_s3-u2-l2-q01"
+            },
+            {
+              "question": "Who flies an airplane to carry passengers safely?",
+              "choices": [
+                "baker",
+                "farmer",
+                "teacher",
+                "pilot"
+              ],
+              "correctIndex": 3,
+              "explanation": "A pilot flies airplanes. (الطيار pilot)",
+              "difficulty": "easy",
+              "skill": "Jobs Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 2: Jobs & Community Helpers",
+                "page": 38
+              },
+              "id": "af-p3_term1_s3-u2-l2-q02"
+            },
+            {
+              "question": "Who checks sick people and gives them medicine to get better?",
+              "choices": [
+                "pilot",
+                "baker",
+                "doctor",
+                "farmer"
+              ],
+              "correctIndex": 2,
+              "explanation": "A doctor helps sick people feel better. (الطبيب doctor)",
+              "difficulty": "medium",
+              "skill": "Jobs Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 2: Jobs & Community Helpers",
+                "page": 40
+              },
+              "id": "af-p3_term1_s3-u2-l2-q03"
+            },
+            {
+              "question": "Complete: 'A ______ grows wheat, fruit, and vegetables on a farm.'",
+              "choices": [
+                "baker",
+                "doctor",
+                "pilot",
+                "farmer"
+              ],
+              "correctIndex": 3,
+              "explanation": "A farmer works on a farm to grow food for everyone. (المزارع farmer)",
+              "difficulty": "hard",
+              "skill": "Jobs Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 2: My Family and I",
+                "lesson": "Lesson 2: Jobs & Community Helpers",
+                "page": 42
+              },
+              "id": "af-p3_term1_s3-u2-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: New Adventures",
+      "lessons": [
+        {
+          "title": "Lesson 1: Places Around Town",
+          "page": 50,
+          "summary": "Naming community places: museum, supermarket, park, library, train station.",
+          "questions": [
+            {
+              "question": "Where can you see ancient Egyptian statues and treasures?",
+              "choices": [
+                "museum",
+                "train station",
+                "bakery",
+                "supermarket"
+              ],
+              "correctIndex": 0,
+              "explanation": "A museum displays ancient artifacts and historical objects. (المتحف museum)",
+              "difficulty": "easy",
+              "skill": "Places Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 1: Places Around Town",
+                "page": 51
+              },
+              "id": "af-p3_term1_s3-u3-l1-q01"
+            },
+            {
+              "question": "Where does your family go to buy groceries, milk, and fruit?",
+              "choices": [
+                "museum",
+                "supermarket",
+                "library",
+                "train station"
+              ],
+              "correctIndex": 1,
+              "explanation": "We buy food and household items at a supermarket. (السوبر ماركت)",
+              "difficulty": "easy",
+              "skill": "Places Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 1: Places Around Town",
+                "page": 53
+              },
+              "id": "af-p3_term1_s3-u3-l1-q02"
+            },
+            {
+              "question": "Where do people wait to get on a train?",
+              "choices": [
+                "train station",
+                "museum",
+                "library",
+                "park"
+              ],
+              "correctIndex": 0,
+              "explanation": "Passengers catch trains at the train station. (محطة القطار)",
+              "difficulty": "medium",
+              "skill": "Places Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 1: Places Around Town",
+                "page": 55
+              },
+              "id": "af-p3_term1_s3-u3-l1-q03"
+            },
+            {
+              "question": "Complete: 'Be quiet! We are reading books in the ______.'",
+              "choices": [
+                "park",
+                "supermarket",
+                "train station",
+                "library"
+              ],
+              "correctIndex": 3,
+              "explanation": "We stay quiet so everyone can read in the library. (المكتبة library)",
+              "difficulty": "hard",
+              "skill": "Places Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 1: Places Around Town",
+                "page": 57
+              },
+              "id": "af-p3_term1_s3-u3-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Community Awareness & Directions",
+          "page": 60,
+          "summary": "Asking 'Where is...?' and practicing good citizenship in public places.",
+          "questions": [
+            {
+              "question": "Choose the right question to ask for a location:",
+              "choices": [
+                "How old is the museum?",
+                "Where is the museum?",
+                "What color is your name?",
+                "Who are you?"
+              ],
+              "correctIndex": 1,
+              "explanation": "We use 'Where is...?' to ask about the location of a place. (أين يقع المتحف؟)",
+              "difficulty": "easy",
+              "skill": "Asking Directions",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 2: Community Awareness & Directions",
+                "page": 61
+              },
+              "id": "af-p3_term1_s3-u3-l2-q01"
+            },
+            {
+              "question": "Complete: 'The park is ______ to the school.'",
+              "choices": [
+                "next",
+                "under",
+                "inside",
+                "between"
+              ],
+              "correctIndex": 0,
+              "explanation": "We say 'next to' to show something is right beside another place. (بجوار next to)",
+              "difficulty": "medium",
+              "skill": "Prepositions of Place",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 2: Community Awareness & Directions",
+                "page": 63
+              },
+              "id": "af-p3_term1_s3-u3-l2-q02"
+            },
+            {
+              "question": "Complete: 'The supermarket is ______ the library and the bakery.'",
+              "choices": [
+                "at",
+                "next",
+                "on",
+                "between"
+              ],
+              "correctIndex": 3,
+              "explanation": "We use 'between' when a place is in the middle of two other places. (بين between)",
+              "difficulty": "medium",
+              "skill": "Prepositions of Place",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 2: Community Awareness & Directions",
+                "page": 65
+              },
+              "id": "af-p3_term1_s3-u3-l2-q03"
+            },
+            {
+              "question": "How do you show good community awareness at a museum?",
+              "choices": [
+                "Run loudly in the halls",
+                "Drop snacks on the floor",
+                "Look at the treasures without touching them",
+                "Draw on the walls"
+              ],
+              "correctIndex": 2,
+              "explanation": "Good visitors protect artifacts by looking respectfully without touching them. (نحافظ على الآثار ولا نلمسها)",
+              "difficulty": "hard",
+              "skill": "Community Awareness",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 3: New Adventures",
+                "lesson": "Lesson 2: Community Awareness & Directions",
+                "page": 68
+              },
+              "id": "af-p3_term1_s3-u3-l2-q04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Feelings & Tell Stories!",
+      "lessons": [
+        {
+          "title": "Lesson 1: Feelings and Emotions",
+          "page": 74,
+          "summary": "Expressing feelings: excited, shy, scared, angry, tired, happy, sad.",
+          "questions": [
+            {
+              "question": "You are going on a fun school trip tomorrow! You feel very ______.",
+              "choices": [
+                "angry",
+                "scared",
+                "excited",
+                "sad"
+              ],
+              "correctIndex": 2,
+              "explanation": "We feel excited when we look forward to something fun and special. (متحمس excited)",
+              "difficulty": "easy",
+              "skill": "Feelings",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 1: Feelings and Emotions",
+                "page": 75
+              },
+              "id": "af-p3_term1_s3-u4-l1-q01"
+            },
+            {
+              "question": "A new student feels quiet and nervous talking to many people. They feel ______.",
+              "choices": [
+                "excited",
+                "angry",
+                "hungry",
+                "shy"
+              ],
+              "correctIndex": 3,
+              "explanation": "'shy' describes feeling quiet or nervous around new people. (خجول shy)",
+              "difficulty": "medium",
+              "skill": "Feelings",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 1: Feelings and Emotions",
+                "page": 78
+              },
+              "id": "af-p3_term1_s3-u4-l1-q02"
+            },
+            {
+              "question": "Complete: 'Why is Rami ______?' — 'Because he lost his favorite toy.'",
+              "choices": [
+                "proud",
+                "excited",
+                "sad",
+                "happy"
+              ],
+              "correctIndex": 2,
+              "explanation": "Losing a favorite toy usually makes someone feel sad. (حزين sad)",
+              "difficulty": "easy",
+              "skill": "Reading Comprehension",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 1: Feelings and Emotions",
+                "page": 82
+              },
+              "id": "af-p3_term1_s3-u4-l1-q03"
+            },
+            {
+              "question": "What should you do when you feel angry?",
+              "choices": [
+                "Shout at your friends",
+                "Break your toys",
+                "Hit your desk",
+                "Take a deep breath and calm down"
+              ],
+              "correctIndex": 3,
+              "explanation": "Taking deep breaths helps us calm down safely. (التنفس العميق يساعد على الهدوء)",
+              "difficulty": "hard",
+              "skill": "Life Skills",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 1: Feelings and Emotions",
+                "page": 86
+              },
+              "id": "af-p3_term1_s3-u4-l1-q04"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Chores, Sharing & Teamwork",
+          "page": 92,
+          "summary": "Using teamwork vocabulary: chores, tidy up, share, care, win.",
+          "questions": [
+            {
+              "question": "Helping make your bed and washing dishes at home are called ______.",
+              "choices": [
+                "museums",
+                "chores",
+                "trains",
+                "stations"
+              ],
+              "correctIndex": 1,
+              "explanation": "Daily helpful tasks at home are called chores. (الأعمال المنزلية chores)",
+              "difficulty": "easy",
+              "skill": "Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 2: Chores, Sharing & Teamwork",
+                "page": 93
+              },
+              "id": "af-p3_term1_s3-u4-l2-q01"
+            },
+            {
+              "question": "After playing with toys, we must ______ the room so it is neat.",
+              "choices": [
+                "hide",
+                "tidy up",
+                "throw away",
+                "break"
+              ],
+              "correctIndex": 1,
+              "explanation": "'tidy up' means putting things back in their proper places. (نرتب الغرفة tidy up)",
+              "difficulty": "easy",
+              "skill": "Phrasal Verbs",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 2: Chores, Sharing & Teamwork",
+                "page": 96
+              },
+              "id": "af-p3_term1_s3-u4-l2-q02"
+            },
+            {
+              "question": "Complete: 'Good friends ______ their toys and ______ about each other.'",
+              "choices": [
+                "fight / shout",
+                "share / care",
+                "hide / run",
+                "break / lose"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sharing and caring build strong friendships. (المشاركة والاهتمام)",
+              "difficulty": "medium",
+              "skill": "Values & Vocabulary",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 2: Chores, Sharing & Teamwork",
+                "page": 100
+              },
+              "id": "af-p3_term1_s3-u4-l2-q03"
+            },
+            {
+              "question": "When a team works together kindly in a game, they have a better chance to ______.",
+              "choices": [
+                "forget",
+                "cry",
+                "sleep",
+                "win"
+              ],
+              "correctIndex": 3,
+              "explanation": "Teamwork helps everyone do their best and win fairly. (الفوز بروح الفريق)",
+              "difficulty": "hard",
+              "skill": "Teamwork",
+              "source": {
+                "book": "اللغة الإنجليزية — الصف الثالث الابتدائي (انجليزي.pdf)",
+                "unit": "Unit 4: Feelings & Tell Stories!",
+                "lesson": "Lesson 2: Chores, Sharing & Teamwork",
+                "page": 106
+              },
+              "id": "af-p3_term1_s3-u4-l2-q04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
