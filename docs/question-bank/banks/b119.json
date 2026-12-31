@@ -1,0 +1,5678 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الخامس الابتدائي",
+  "track": "لغات",
+  "term": 2,
+  "subject": "Math",
+  "sourceBook": "Math-Primary5-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary5/Math-Primary5-Term2.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Unit 7: Adding and Subtracting Fractions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Finding Like Denominators Using the LCM",
+     "page": 3,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "Which number is prime?",
+       "options": [
+        "12",
+        "24",
+        "14",
+        "19"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأولي له عاملان فقط: 1 ونفسه.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الأولية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "Which number is a multiple of 11?",
+       "options": [
+        "67",
+        "65",
+        "78",
+        "66"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 66=11×6.",
+       "difficulty": "سهل",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "Which number is a factor of 48?",
+       "options": [
+        "5",
+        "2",
+        "9",
+        "14"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 48÷2=24 دون باقٍ.",
+       "difficulty": "متوسط",
+       "skill": "العوامل",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "Which number is a multiple of 4?",
+       "options": [
+        "12",
+        "13",
+        "11",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "لأن 12=4×3.",
+       "difficulty": "متوسط",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "What is the greatest common factor (GCF) of 12 and 24?",
+       "options": [
+        "1",
+        "12",
+        "14",
+        "24"
+       ],
+       "correctIndex": 1,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "صعب",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+       "question": "Which number is a multiple of 7?",
+       "options": [
+        "43",
+        "35",
+        "36",
+        "34"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 35=7×5.",
+       "difficulty": "سهل",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 1: Finding Like Denominators Using the LCM",
+        "page": 3
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+     "page": 5,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Subtract: 1/2 − 2/5 = ?",
+       "options": [
+        "0",
+        "1/5",
+        "1/10",
+        "1/20"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Multiply: 2/4 × 4/6 = ?",
+       "options": [
+        "2/3",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Add: 1/2 + 1/4 = ?",
+       "options": [
+        "1",
+        "1/2",
+        "3/4",
+        "1 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Divide: 5 ÷ 3/4 = ?",
+       "options": [
+        "7",
+        "6 1/3",
+        "13 1/3",
+        "6 2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Subtract: 1/2 − 1/3 = ?",
+       "options": [
+        "1/6",
+        "1/3",
+        "1/12",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+       "question": "Divide: 2 ÷ 1/3 = ?",
+       "options": [
+        "5 1/2",
+        "6 1/2",
+        "6",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 2: Using Models to Add and Subtract Fractions with Unlike Denominators",
+        "page": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+     "page": 7,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Divide: 5 ÷ 4/5 = ?",
+       "options": [
+        "12 1/2",
+        "6 1/4",
+        "6",
+        "6 1/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Multiply: 1/2 × 2/3 = ?",
+       "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Subtract: 2/3 − 1/2 = ?",
+       "options": [
+        "1/12",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Subtract: 2/3 − 1/4 = ?",
+       "options": [
+        "5/12",
+        "1/3",
+        "5/6",
+        "1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Subtract: 2/5 − 3/10 = ?",
+       "options": [
+        "0",
+        "1/5",
+        "1/10",
+        "1/20"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Subtract: 3/5 − 1/2 = ?",
+       "options": [
+        "1/5",
+        "1/10",
+        "1/20",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 3: Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 7
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+     "page": 9,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Add: 1/2 + 2/3 = ?",
+       "options": [
+        "1",
+        "2 1/3",
+        "1 1/6",
+        "1 1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Add: 3/4 + 3/8 = ?",
+       "options": [
+        "1 1/8",
+        "1 1/4",
+        "1",
+        "2 1/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Add: 1/3 + 1/4 = ?",
+       "options": [
+        "7/12",
+        "1 1/6",
+        "2/3",
+        "1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Subtract: 4/5 − 2/3 = ?",
+       "options": [
+        "1/15",
+        "1/5",
+        "2/15",
+        "4/15"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Multiply: 1/2 × 1/3 = ?",
+       "options": [
+        "0",
+        "1/6",
+        "1/3",
+        "1/12"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "صعب",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 7: Adding and Subtracting Fractions",
+       "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+       "question": "Multiply: 3/5 × 8/10 = ?",
+       "options": [
+        "11/25",
+        "12/25",
+        "24/25",
+        "13/25"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 7: Adding and Subtracting Fractions",
+        "lesson": "Lesson 4: More of Adding and Subtracting Fractions with Unlike Denominators",
+        "page": 9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 8: Adding and Subtracting Mixed Numbers",
+   "lessons": [
+    {
+     "title": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+     "page": 12,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Write 4 3/6 as an improper fraction.",
+       "options": [
+        "27/6",
+        "27/7",
+        "7/6",
+        "26/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 4×6+3=27.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Add: 5 1/2 + 5 1/2 = ?",
+       "options": [
+        "10 1/2",
+        "11 1/2",
+        "11",
+        "22"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Write 13/4 as a mixed number.",
+       "options": [
+        "3 1/4",
+        "4 1/4",
+        "3 2/4",
+        "1 3/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 13 على 4 فيكون الناتج 3 والباقي 1.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Write 4 2/5 as an improper fraction.",
+       "options": [
+        "22/5",
+        "22/6",
+        "6/5",
+        "21/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 4×5+2=22.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Write 5 2/3 as an improper fraction.",
+       "options": [
+        "7/3",
+        "16/3",
+        "17/3",
+        "17/4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 5×3+2=17.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+       "question": "Write 16/3 as a mixed number.",
+       "options": [
+        "1 5/3",
+        "5 1/3",
+        "6 1/3",
+        "5 2/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 16 على 3 فيكون الناتج 5 والباقي 1.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 1: Adding and Subtracting Mixed Numbers with Like Denominators",
+        "page": 12
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+       "question": "Add: 1 1/5 + 5 1/5 = ?",
+       "options": [
+        "12 4/5",
+        "6 2/5",
+        "6 3/5",
+        "6 1/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+       "question": "Write 14/4 as a mixed number.",
+       "options": [
+        "2 3/4",
+        "3 2/4",
+        "4 2/4",
+        "3 3/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 14 على 4 فيكون الناتج 3 والباقي 2.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+       "question": "Add: 5 4/5 + 4 4/5 = ?",
+       "options": [
+        "21 1/5",
+        "10 3/5",
+        "10 2/5",
+        "10 4/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+       "question": "Write 21/4 as a mixed number.",
+       "options": [
+        "6 1/4",
+        "5 2/4",
+        "1 5/4",
+        "5 1/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 21 على 4 فيكون الناتج 5 والباقي 1.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+       "question": "Write 6/4 as a mixed number.",
+       "options": [
+        "1 3/4",
+        "2 1/4",
+        "1 2/4",
+        "2 2/4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 6 على 4 فيكون الناتج 1 والباقي 2.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 2: Finding Like Denominators of the Mixed Numbers",
+        "page": 14
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+       "question": "Add: 4 2/3 + 4 2/3 = ?",
+       "options": [
+        "9",
+        "9 1/3",
+        "9 2/3",
+        "18 2/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+       "question": "Write 4 1/3 as an improper fraction.",
+       "options": [
+        "13/3",
+        "13/4",
+        "5/3",
+        "12/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 4×3+1=13.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+       "question": "Write 17/5 as a mixed number.",
+       "options": [
+        "2 3/5",
+        "3 2/5",
+        "4 2/5",
+        "3 3/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 17 على 5 فيكون الناتج 3 والباقي 2.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+       "question": "Write 1 4/5 as an improper fraction.",
+       "options": [
+        "5/5",
+        "8/5",
+        "9/5",
+        "9/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 1×5+4=9.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+       "question": "Add: 3 1/2 + 3 1/2 = ?",
+       "options": [
+        "7 1/2",
+        "14",
+        "6 1/2",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 3: Using Models to Add and Subtract Mixed Numbers",
+        "page": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Adding and Subtracting Mixed Numbers",
+     "page": 20,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+       "question": "Add: 2 3/5 + 1 3/5 = ?",
+       "options": [
+        "4 2/5",
+        "4",
+        "8 2/5",
+        "4 1/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+       "question": "Write 5 2/4 as an improper fraction.",
+       "options": [
+        "22/5",
+        "7/4",
+        "21/4",
+        "22/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 5×4+2=22.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+       "question": "Write 15/6 as a mixed number.",
+       "options": [
+        "2 4/6",
+        "3 2/6",
+        "2 3/6",
+        "3 3/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 15 على 6 فيكون الناتج 2 والباقي 3.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+       "question": "Write 10/3 as a mixed number.",
+       "options": [
+        "1 3/3",
+        "3 1/3",
+        "4 1/3",
+        "3 2/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 10 على 3 فيكون الناتج 3 والباقي 1.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+       "question": "Add: 1 3/6 + 5 3/6 = ?",
+       "options": [
+        "7 1/2",
+        "14",
+        "6 1/2",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 4: Adding and Subtracting Mixed Numbers",
+        "page": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+       "question": "Add: 6 1/2 + 4 1/2 = ?",
+       "options": [
+        "11",
+        "22",
+        "10 1/2",
+        "11 1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+       "question": "Write 11/6 as a mixed number.",
+       "options": [
+        "5 1/6",
+        "1 5/6",
+        "2 5/6",
+        "1 1/6"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 11 على 6 فيكون الناتج 1 والباقي 5.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+       "question": "Write 11/3 as a mixed number.",
+       "options": [
+        "3 2/3",
+        "4 2/3",
+        "3 1/3",
+        "2 3/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 11 على 3 فيكون الناتج 3 والباقي 2.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+       "question": "Write 13/3 as a mixed number.",
+       "options": [
+        "5 1/3",
+        "4 2/3",
+        "1 4/3",
+        "4 1/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 13 على 3 فيكون الناتج 4 والباقي 1.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+       "question": "Add: 4 1/3 + 5 1/3 = ?",
+       "options": [
+        "9 1/3",
+        "19 1/3",
+        "10",
+        "9 2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 5: More of Adding and Subtracting Mixed Numbers",
+        "page": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Story Problems with Mixed Numbers",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+       "question": "Write 1 2/4 as an improper fraction.",
+       "options": [
+        "6/4",
+        "6/5",
+        "3/4",
+        "5/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 1×4+2=6.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+       "question": "Add: 1 1/5 + 3 1/5 = ?",
+       "options": [
+        "4 2/5",
+        "4 1/5",
+        "4 3/5",
+        "8 4/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+       "question": "Write 32/5 as a mixed number.",
+       "options": [
+        "6 2/5",
+        "7 2/5",
+        "6 3/5",
+        "2 6/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 32 على 5 فيكون الناتج 6 والباقي 2.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+       "question": "Write 2 3/4 as an improper fraction.",
+       "options": [
+        "11/4",
+        "11/5",
+        "5/4",
+        "10/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 2×4+3=11.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+       "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+       "question": "Write 5 3/4 as an improper fraction.",
+       "options": [
+        "23/5",
+        "8/4",
+        "22/4",
+        "23/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 5×4+3=23.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 8: Adding and Subtracting Mixed Numbers",
+        "lesson": "Lesson 6: Story Problems with Mixed Numbers",
+        "page": 24
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 9: Multiplying and Dividing Fractions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+       "question": "Multiply: 2/5 × 2/10 = ?",
+       "options": [
+        "3/25",
+        "1/25",
+        "4/25",
+        "2/25"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+       "question": "Multiply: 2/3 × 1/4 = ?",
+       "options": [
+        "1/12",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+       "question": "Multiply: 1/3 × 2/6 = ?",
+       "options": [
+        "2/9",
+        "1/9",
+        "1/18",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+       "question": "Multiply: 1/3 × 3/5 = ?",
+       "options": [
+        "1/5",
+        "2/5",
+        "0",
+        "1/10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+       "question": "Divide: 5 ÷ 2/3 = ?",
+       "options": [
+        "7",
+        "7 1/2",
+        "15",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "صعب",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 1: Multiplying a Fraction or Mixed Number by a Whole Number",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Multiplying Fractions Using Models",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 2: Multiplying Fractions Using Models",
+       "question": "Divide: 3 ÷ 1/6 = ?",
+       "options": [
+        "36",
+        "17 1/2",
+        "18",
+        "18 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 2: Multiplying Fractions Using Models",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 2: Multiplying Fractions Using Models",
+       "question": "Subtract: 9/10 − 3/5 = ?",
+       "options": [
+        "3/10",
+        "3/5",
+        "2/5",
+        "1/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 2: Multiplying Fractions Using Models",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 2: Multiplying Fractions Using Models",
+       "question": "Subtract: 3/4 − 1/6 = ?",
+       "options": [
+        "1 1/6",
+        "2/3",
+        "1/2",
+        "7/12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 2: Multiplying Fractions Using Models",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 2: Multiplying Fractions Using Models",
+       "question": "Subtract: 4/6 − 1/4 = ?",
+       "options": [
+        "5/6",
+        "1/2",
+        "5/12",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 2: Multiplying Fractions Using Models",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 2: Multiplying Fractions Using Models",
+       "question": "Multiply: 1/3 × 1/5 = ?",
+       "options": [
+        "0",
+        "2/15",
+        "1/15",
+        "1/30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "صعب",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 2: Multiplying Fractions Using Models",
+        "page": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Multiplying Fractions by Fractions",
+     "page": 32,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+       "question": "Subtract: 2/4 − 1/6 = ?",
+       "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+       "question": "Multiply: 1/3 × 3/4 = ?",
+       "options": [
+        "0",
+        "1/4",
+        "1/8",
+        "1/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+       "question": "Multiply: 2/3 × 4/5 = ?",
+       "options": [
+        "1 1/15",
+        "7/15",
+        "8/15",
+        "3/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+       "question": "Add: 2/3 + 5/6 = ?",
+       "options": [
+        "1 1/2",
+        "2",
+        "1",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+       "question": "Subtract: 2/3 − 1/5 = ?",
+       "options": [
+        "7/15",
+        "2/5",
+        "8/15",
+        "14/15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 3: Multiplying Fractions by Fractions",
+        "page": 32
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+     "page": 34,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+       "question": "Add: 1/3 + 2/5 = ?",
+       "options": [
+        "1 7/15",
+        "2/3",
+        "4/5",
+        "11/15"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+       "question": "Add: 2/4 + 1/6 = ?",
+       "options": [
+        "1 1/3",
+        "2/3",
+        "1/3",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+       "question": "Divide: 3 ÷ 1/3 = ?",
+       "options": [
+        "18",
+        "8 1/2",
+        "9",
+        "9 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+       "question": "Subtract: 3/4 − 1/2 = ?",
+       "options": [
+        "0",
+        "1/4",
+        "1/8",
+        "1/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+       "question": "Subtract: 2/6 − 1/4 = ?",
+       "options": [
+        "1/6",
+        "1/12",
+        "1/24",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 4: Multiplying Fractions and Mixed Numbers",
+        "page": 34
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+       "question": "Add: 5 1/2 + 4 1/2 = ?",
+       "options": [
+        "9 1/2",
+        "10 1/2",
+        "20",
+        "10"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+       "question": "Add: 2 1/6 + 3 1/6 = ?",
+       "options": [
+        "5 1/3",
+        "10 2/3",
+        "5",
+        "5 2/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+       "question": "Add: 1 3/4 + 1 3/4 = ?",
+       "options": [
+        "3 1/2",
+        "3",
+        "4",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+       "question": "Write 3 3/5 as an improper fraction.",
+       "options": [
+        "6/5",
+        "17/5",
+        "18/5",
+        "18/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 3×5+3=18.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+       "question": "Write 4 2/3 as an improper fraction.",
+       "options": [
+        "14/3",
+        "14/4",
+        "6/3",
+        "13/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 4×3+2=14.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 5: Multiplying Mixed Numbers Using Improper Fractions",
+        "page": 36
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+     "page": 38,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+       "question": "Subtract: 4/5 − 1/2 = ?",
+       "options": [
+        "3/10",
+        "3/5",
+        "2/5",
+        "1/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+       "question": "Multiply: 3/4 × 7/8 = ?",
+       "options": [
+        "5/8",
+        "1 5/16",
+        "11/16",
+        "21/32"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+       "question": "Subtract: 2/3 − 2/5 = ?",
+       "options": [
+        "4/15",
+        "1/3",
+        "8/15",
+        "1/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+       "question": "Subtract: 5/8 − 2/4 = ?",
+       "options": [
+        "1/16",
+        "1/4",
+        "0",
+        "1/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+       "question": "Subtract: 1/2 − 1/5 = ?",
+       "options": [
+        "3/10",
+        "3/5",
+        "2/5",
+        "1/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 6: Story Problems Involving Multiplication of Fractions and Mixed Numbers",
+        "page": 38
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Fractions as Division",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 7: Fractions as Division",
+       "question": "Divide: 21 ÷ 7 = ?",
+       "options": [
+        "4",
+        "2",
+        "7",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 7×3=21.",
+       "difficulty": "سهل",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 7: Fractions as Division",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 7: Fractions as Division",
+       "question": "60 oranges are shared equally among 5 children. How many does each child get?",
+       "options": [
+        "55",
+        "11",
+        "12",
+        "13"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 60÷5=12.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 7: Fractions as Division",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 7: Fractions as Division",
+       "question": "Divide: 54 ÷ 6 = ?",
+       "options": [
+        "6",
+        "9",
+        "10",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 6×9=54.",
+       "difficulty": "متوسط",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 7: Fractions as Division",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 7: Fractions as Division",
+       "question": "Divide: □ ÷ 5 = 9. What is the missing number?",
+       "options": [
+        "50",
+        "40",
+        "9",
+        "45"
+       ],
+       "correctIndex": 3,
+       "explanation": "المقسوم = 5×9=45.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 7: Fractions as Division",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 7: Fractions as Division",
+       "question": "88 books are shared equally among 8 children. How many does each child get?",
+       "options": [
+        "11",
+        "12",
+        "80",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 88÷8=11.",
+       "difficulty": "صعب",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 7: Fractions as Division",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+     "page": 42,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+       "question": "Add: 2/3 + 1/6 = ?",
+       "options": [
+        "1 2/3",
+        "1",
+        "2/3",
+        "5/6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+       "question": "Add: 1/4 + 2/8 = ?",
+       "options": [
+        "0",
+        "1/2",
+        "1",
+        "1/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+       "question": "Divide: 7 ÷ 1/6 = ?",
+       "options": [
+        "41 1/2",
+        "42 1/2",
+        "42",
+        "84"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+       "question": "Subtract: 1/2 − 1/4 = ?",
+       "options": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+       "question": "Divide: 4 ÷ 1/4 = ?",
+       "options": [
+        "32",
+        "16 1/2",
+        "16",
+        "15 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "صعب",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 8: Dividing Unit Fractions by Whole Numbers",
+        "page": 42
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+     "page": 44,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+       "question": "Divide: 8 ÷ 2/4 = ?",
+       "options": [
+        "16",
+        "15 1/2",
+        "32",
+        "16 1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+       "question": "Add: 1/2 + 1/5 = ?",
+       "options": [
+        "1 2/5",
+        "7/10",
+        "3/5",
+        "4/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+       "question": "Multiply: 2/4 × 1/8 = ?",
+       "options": [
+        "0",
+        "1/16",
+        "1/32",
+        "1/8"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+       "question": "Subtract: 4/6 − 2/4 = ?",
+       "options": [
+        "1/3",
+        "1/12",
+        "0",
+        "1/6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+       "question": "Add: 1/4 + 3/6 = ?",
+       "options": [
+        "1/2",
+        "3/4",
+        "1 1/2",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "صعب",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 9: Dividing Whole Numbers by Unit Fractions",
+        "page": 44
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+       "question": "Divide: 7 ÷ 3/6 = ?",
+       "options": [
+        "13 1/2",
+        "14 1/2",
+        "14",
+        "28"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+       "question": "Multiply: 2/3 × 3/6 = ?",
+       "options": [
+        "2/3",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+       "question": "Divide: 2 ÷ 3/5 = ?",
+       "options": [
+        "6 2/3",
+        "3 1/3",
+        "3 2/3",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+       "question": "Divide: 8 ÷ 1/2 = ?",
+       "options": [
+        "32",
+        "16 1/2",
+        "16",
+        "15 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Multiplying and Dividing Fractions",
+       "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+       "question": "Add: 1/2 + 1/3 = ?",
+       "options": [
+        "1",
+        "2/3",
+        "5/6",
+        "1 2/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "صعب",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 9: Multiplying and Dividing Fractions",
+        "lesson": "Lesson 10: Story Problems Involving Division of Whole Numbers and Unit Fractions",
+        "page": 46
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+   "lessons": [
+    {
+     "title": "Lesson 1: Categories of Shapes",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 1: Categories of Shapes",
+       "question": "Which shape has no sides and no corners?",
+       "options": [
+        "triangle",
+        "rectangle",
+        "circle",
+        "square"
+       ],
+       "correctIndex": 2,
+       "explanation": "الدائرة ليس لها أضلاع ولا رؤوس.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 1: Categories of Shapes",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 1: Categories of Shapes",
+       "question": "Which solid shape is a can of juice most like?",
+       "options": [
+        "cylinder",
+        "sphere",
+        "cube",
+        "cuboid"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشكل الأقرب هو cylinder.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 1: Categories of Shapes",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 1: Categories of Shapes",
+       "question": "Which solid shape is an ice-cream cone most like?",
+       "options": [
+        "cube",
+        "cone",
+        "sphere",
+        "cylinder"
+       ],
+       "correctIndex": 1,
+       "explanation": "الشكل الأقرب هو cone.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 1: Categories of Shapes",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 1: Categories of Shapes",
+       "question": "Which solid shape is a dice most like?",
+       "options": [
+        "sphere",
+        "cylinder",
+        "cuboid",
+        "cube"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشكل الأقرب هو cube.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 1: Categories of Shapes",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 1: Categories of Shapes",
+       "question": "How many sides does a triangle have?",
+       "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "للشكل triangle عدد 3 من الأضلاع.",
+       "difficulty": "صعب",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 1: Categories of Shapes",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Tricky Triangles",
+     "page": 54,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 2: Tricky Triangles",
+       "question": "Lines that meet at a right angle are called ...",
+       "options": [
+        "equal lines",
+        "perpendicular lines",
+        "parallel lines",
+        "curved lines"
+       ],
+       "correctIndex": 1,
+       "explanation": "الخطان المتعامدان يتقاطعان بزاوية قائمة.",
+       "difficulty": "سهل",
+       "skill": "الخطوط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 2: Tricky Triangles",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 2: Tricky Triangles",
+       "question": "A circle has radius 5 cm. What is its diameter?",
+       "options": [
+        "5 cm",
+        "12 cm",
+        "25 cm",
+        "10 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 2: Tricky Triangles",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 2: Tricky Triangles",
+       "question": "How many degrees are in a full turn around a point?",
+       "options": [
+        "180°",
+        "90°",
+        "270°",
+        "360°"
+       ],
+       "correctIndex": 3,
+       "explanation": "الدورة الكاملة 360 درجة.",
+       "difficulty": "متوسط",
+       "skill": "الزوايا والدائرة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 2: Tricky Triangles",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 2: Tricky Triangles",
+       "question": "Which pair of lines never meet, however far they are extended?",
+       "options": [
+        "parallel lines",
+        "perpendicular lines",
+        "intersecting lines",
+        "curved lines"
+       ],
+       "correctIndex": 0,
+       "explanation": "الخطان المتوازيان لا يتقاطعان أبدًا.",
+       "difficulty": "متوسط",
+       "skill": "الخطوط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 2: Tricky Triangles",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 2: Tricky Triangles",
+       "question": "A circle has radius 12 cm. What is its diameter?",
+       "options": [
+        "144 cm",
+        "24 cm",
+        "12 cm",
+        "26 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "صعب",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 2: Tricky Triangles",
+        "page": 54
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Using Tiling to Calculate Area",
+     "page": 59,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 3: Using Tiling to Calculate Area",
+       "question": "A square has side length 11 cm. What is its area?",
+       "options": [
+        "132 square centimetres",
+        "121 square centimetres",
+        "44 square centimetres",
+        "22 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساحة المربع = 11×11=121.",
+       "difficulty": "سهل",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 3: Using Tiling to Calculate Area",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 3: Using Tiling to Calculate Area",
+       "question": "A rectangle is 5 m long and 12 m wide. What is its area?",
+       "options": [
+        "34 square metres",
+        "17 square metres",
+        "61 square metres",
+        "60 square metres"
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحة = الطول×العرض = 5×12=60.",
+       "difficulty": "سهل",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 3: Using Tiling to Calculate Area",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 3: Using Tiling to Calculate Area",
+       "question": "A rectangle is 3 cm long and 3 cm wide. What is its perimeter?",
+       "options": [
+        "6 cm",
+        "14 cm",
+        "12 cm",
+        "9 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "المحيط = 2×(3+3)=12 سم.",
+       "difficulty": "متوسط",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 3: Using Tiling to Calculate Area",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 3: Using Tiling to Calculate Area",
+       "question": "A square has side length 6 cm. What is its perimeter?",
+       "options": [
+        "28 cm",
+        "24 cm",
+        "36 cm",
+        "12 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "محيط المربع = 4×6=24.",
+       "difficulty": "متوسط",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 3: Using Tiling to Calculate Area",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 3: Using Tiling to Calculate Area",
+       "question": "A rectangle is 5 m long and 9 m wide. What is its area?",
+       "options": [
+        "46 square metres",
+        "45 square metres",
+        "28 square metres",
+        "14 square metres"
+       ],
+       "correctIndex": 1,
+       "explanation": "المساحة = الطول×العرض = 5×9=45.",
+       "difficulty": "صعب",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 3: Using Tiling to Calculate Area",
+        "page": 59
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Applying the Area Formula",
+     "page": 63,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 4: Applying the Area Formula",
+       "question": "A rectangle is 10 cm long and 10 cm wide. What is its perimeter?",
+       "options": [
+        "20 cm",
+        "42 cm",
+        "40 cm",
+        "100 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "المحيط = 2×(10+10)=40 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 4: Applying the Area Formula",
+        "page": 63
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 4: Applying the Area Formula",
+       "question": "A square has side length 8 cm. What is its area?",
+       "options": [
+        "72 square centimetres",
+        "64 square centimetres",
+        "32 square centimetres",
+        "16 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساحة المربع = 8×8=64.",
+       "difficulty": "سهل",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 4: Applying the Area Formula",
+        "page": 63
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 4: Applying the Area Formula",
+       "question": "A rectangle is 5 m long and 6 m wide. What is its area?",
+       "options": [
+        "22 square metres",
+        "11 square metres",
+        "31 square metres",
+        "30 square metres"
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحة = الطول×العرض = 5×6=30.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 4: Applying the Area Formula",
+        "page": 63
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 4: Applying the Area Formula",
+       "question": "A square has side length 7 cm. What is its perimeter?",
+       "options": [
+        "49 cm",
+        "14 cm",
+        "32 cm",
+        "28 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "محيط المربع = 4×7=28.",
+       "difficulty": "متوسط",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 4: Applying the Area Formula",
+        "page": 63
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 4: Applying the Area Formula",
+       "question": "A rectangle is 5 cm long and 2 cm wide. What is its perimeter?",
+       "options": [
+        "7 cm",
+        "16 cm",
+        "14 cm",
+        "10 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "المحيط = 2×(5+2)=14 سم.",
+       "difficulty": "صعب",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 4: Applying the Area Formula",
+        "page": 63
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Introduction to Coordinate Planes",
+     "page": 66,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 5: Introduction to Coordinate Planes",
+       "question": "In the ordered pair (negative 5, 1), what is the x-coordinate?",
+       "options": [
+        "negative 4",
+        "2",
+        "negative 5",
+        "1"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 5: Introduction to Coordinate Planes",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 5: Introduction to Coordinate Planes",
+       "question": "In the ordered pair (8, negative 3), what is the x-coordinate?",
+       "options": [
+        "negative 3",
+        "9",
+        "negative 2",
+        "8"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 5: Introduction to Coordinate Planes",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 5: Introduction to Coordinate Planes",
+       "question": "A point is 1 units right and 2 units up from the origin. What are its coordinates?",
+       "options": [
+        "(2, 2)",
+        "(1, 2)",
+        "(2, 1)",
+        "(1, 3)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 5: Introduction to Coordinate Planes",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 5: Introduction to Coordinate Planes",
+       "question": "A point is 1 units right and 5 units up from the origin. What are its coordinates?",
+       "options": [
+        "(1, 6)",
+        "(2, 5)",
+        "(1, 5)",
+        "(5, 1)"
+       ],
+       "correctIndex": 2,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 5: Introduction to Coordinate Planes",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 5: Introduction to Coordinate Planes",
+       "question": "A point is 5 units right and 2 units up from the origin. What are its coordinates?",
+       "options": [
+        "(6, 2)",
+        "(5, 2)",
+        "(2, 5)",
+        "(5, 3)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 5: Introduction to Coordinate Planes",
+        "page": 66
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Plotting Points on a Coordinate Plane",
+     "page": 69,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+       "question": "What is the distance between the points (5, 6) and (9, 6)?",
+       "options": [
+        "6",
+        "8",
+        "4",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+       "question": "What is the distance between the points (9, 1) and (13, 1)?",
+       "options": [
+        "1",
+        "8",
+        "4",
+        "9"
+       ],
+       "correctIndex": 2,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+       "question": "What is the distance between the points (2, 6) and (6, 6)?",
+       "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+       "question": "In the ordered pair (5, 3), what is the x-coordinate?",
+       "options": [
+        "4",
+        "5",
+        "3",
+        "6"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+       "question": "In the ordered pair (negative 4, 3), what is the x-coordinate?",
+       "options": [
+        "negative 3",
+        "4",
+        "negative 4",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 6: Plotting Points on a Coordinate Plane",
+        "page": 69
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Coordinate Designs",
+     "page": 73,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 7: Coordinate Designs",
+       "question": "What is the distance between the points (6, 9) and (10, 9)?",
+       "options": [
+        "9",
+        "8",
+        "4",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 7: Coordinate Designs",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 7: Coordinate Designs",
+       "question": "In the ordered pair (4, negative 5), what is the x-coordinate?",
+       "options": [
+        "5",
+        "negative 4",
+        "4",
+        "negative 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 7: Coordinate Designs",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 7: Coordinate Designs",
+       "question": "In the ordered pair (4, negative 3), what is the x-coordinate?",
+       "options": [
+        "negative 3",
+        "5",
+        "negative 2",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 7: Coordinate Designs",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 7: Coordinate Designs",
+       "question": "In the ordered pair (negative 5, 0), what is the x-coordinate?",
+       "options": [
+        "1",
+        "negative 5",
+        "0",
+        "negative 4"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 7: Coordinate Designs",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 7: Coordinate Designs",
+       "question": "In the ordered pair (negative 1, 5), what is the x-coordinate?",
+       "options": [
+        "negative 1",
+        "5",
+        "0",
+        "6"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 7: Coordinate Designs",
+        "page": 73
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Representing Points and Creating Patterns",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 8: Representing Points and Creating Patterns",
+       "question": "What comes next in the pattern 7, 10, 13, 16, ...?",
+       "options": [
+        "20",
+        "16",
+        "13",
+        "19"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نضيف 3.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 8: Representing Points and Creating Patterns",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 8: Representing Points and Creating Patterns",
+       "question": "What is the missing number? 10, 20, □, 40",
+       "options": [
+        "40",
+        "30",
+        "31",
+        "29"
+       ],
+       "correctIndex": 1,
+       "explanation": "النمط يتغير بمقدار 10 كل مرة.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 8: Representing Points and Creating Patterns",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 8: Representing Points and Creating Patterns",
+       "question": "What is the missing number? 18, 21, □, 27",
+       "options": [
+        "25",
+        "23",
+        "27",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "النمط يتغير بمقدار 3 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 8: Representing Points and Creating Patterns",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 8: Representing Points and Creating Patterns",
+       "question": "What comes next in the pattern 7, 12, 17, 22, ...?",
+       "options": [
+        "27",
+        "28",
+        "22",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "كل مرة نضيف 5.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 8: Representing Points and Creating Patterns",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 8: Representing Points and Creating Patterns",
+       "question": "What comes next in the pattern 3, 6, 9, 12, ...?",
+       "options": [
+        "12",
+        "9",
+        "15",
+        "16"
+       ],
+       "correctIndex": 2,
+       "explanation": "كل مرة نضيف 3.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 8: Representing Points and Creating Patterns",
+        "page": 78
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Graphing Real-World Data",
+     "page": 83,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 9: Graphing Real-World Data",
+       "question": "A chart shows — oranges: 11, apples: 15, grapes: 2. How many fewer oranges than apples are there?",
+       "options": [
+        "5",
+        "15",
+        "4",
+        "26"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 9: Graphing Real-World Data",
+        "page": 83
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 9: Graphing Real-World Data",
+       "question": "A chart shows favourite fruits — mangoes: 13, bananas: 8, apples: 11. Which fruit is most popular?",
+       "options": [
+        "apples",
+        "pears",
+        "mangoes",
+        "bananas"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 9: Graphing Real-World Data",
+        "page": 83
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 9: Graphing Real-World Data",
+       "question": "A chart shows favourite fruits — mangoes: 12, apples: 3, bananas: 7. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "pears",
+        "mangoes",
+        "apples"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 9: Graphing Real-World Data",
+        "page": 83
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 9: Graphing Real-World Data",
+       "question": "A chart shows — oranges: 9, apples: 7, mangoes: 13. How many more oranges than apples are there?",
+       "options": [
+        "2",
+        "16",
+        "3",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 9: Graphing Real-World Data",
+        "page": 83
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+       "lesson": "Lesson 9: Graphing Real-World Data",
+       "question": "A chart shows — bananas: 10, apples: 11, oranges: 6. How many fewer bananas than apples are there?",
+       "options": [
+        "1",
+        "21",
+        "2",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 10: Two-Dimensional Figures and Coordinate Planes",
+        "lesson": "Lesson 9: Graphing Real-World Data",
+        "page": 83
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 11: Volume",
+   "lessons": [
+    {
+     "title": "Lesson 1: Geometric Shapes Around Us",
+     "page": 88,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 1: Geometric Shapes Around Us",
+       "question": "How many faces does a triangular prism have?",
+       "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "للمجسم triangular prism عدد 5 من الأوجه.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 1: Geometric Shapes Around Us",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 1: Geometric Shapes Around Us",
+       "question": "Which shape has 4 equal sides and 4 right angles?",
+       "options": [
+        "square",
+        "rectangle",
+        "triangle",
+        "circle"
+       ],
+       "correctIndex": 0,
+       "explanation": "المربع له 4 أضلاع متساوية و4 زوايا قائمة.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 1: Geometric Shapes Around Us",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 1: Geometric Shapes Around Us",
+       "question": "How many faces does a cube have?",
+       "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمجسم cube عدد 6 من الأوجه.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 1: Geometric Shapes Around Us",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 1: Geometric Shapes Around Us",
+       "question": "Which solid shape is a football most like?",
+       "options": [
+        "sphere",
+        "cylinder",
+        "cube",
+        "cuboid"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشكل الأقرب هو sphere.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 1: Geometric Shapes Around Us",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 1: Geometric Shapes Around Us",
+       "question": "Which solid shape is a shoe box most like?",
+       "options": [
+        "cube",
+        "cuboid",
+        "sphere",
+        "cylinder"
+       ],
+       "correctIndex": 1,
+       "explanation": "الشكل الأقرب هو cuboid.",
+       "difficulty": "صعب",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 1: Geometric Shapes Around Us",
+        "page": 88
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Measuring Volume",
+     "page": 93,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 2: Measuring Volume",
+       "question": "A cube has side length 7 cm. What is its surface area?",
+       "options": [
+        "343 square centimetres",
+        "196 square centimetres",
+        "42 square centimetres",
+        "294 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 2: Measuring Volume",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 2: Measuring Volume",
+       "question": "A cube has side length 2 cm. What is its surface area?",
+       "options": [
+        "24 square centimetres",
+        "8 square centimetres",
+        "16 square centimetres",
+        "12 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 2: Measuring Volume",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 2: Measuring Volume",
+       "question": "What is the surface area of a cuboid 7 cm by 4 cm by 2 cm?",
+       "options": [
+        "26 square centimetres",
+        "100 square centimetres",
+        "56 square centimetres",
+        "50 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 2: Measuring Volume",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 2: Measuring Volume",
+       "question": "A cuboid is 9 cm long, 3 cm wide and 5 cm high. What is its volume?",
+       "options": [
+        "135 cubic centimetres",
+        "27 cubic centimetres",
+        "174 cubic centimetres",
+        "17 cubic centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 9×3×5.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 2: Measuring Volume",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 2: Measuring Volume",
+       "question": "A cuboid is 3 cm long, 7 cm wide and 6 cm high. What is its volume?",
+       "options": [
+        "126 cubic centimetres",
+        "21 cubic centimetres",
+        "162 cubic centimetres",
+        "16 cubic centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 3×7×6.",
+       "difficulty": "صعب",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 2: Measuring Volume",
+        "page": 93
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Same Volume, Different Shape",
+     "page": 96,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 3: Same Volume, Different Shape",
+       "question": "A cube has side length 5 cm. What is its surface area?",
+       "options": [
+        "125 square centimetres",
+        "100 square centimetres",
+        "30 square centimetres",
+        "150 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 3: Same Volume, Different Shape",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 3: Same Volume, Different Shape",
+       "question": "A cuboid is 10 cm long, 6 cm wide and 3 cm high. What is its volume?",
+       "options": [
+        "60 cubic centimetres",
+        "216 cubic centimetres",
+        "19 cubic centimetres",
+        "180 cubic centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 10×6×3.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 3: Same Volume, Different Shape",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 3: Same Volume, Different Shape",
+       "question": "A cuboid is 2 cm long, 7 cm wide and 4 cm high. What is its volume?",
+       "options": [
+        "100 cubic centimetres",
+        "13 cubic centimetres",
+        "56 cubic centimetres",
+        "14 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 2×7×4.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 3: Same Volume, Different Shape",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 3: Same Volume, Different Shape",
+       "question": "What is the surface area of a cuboid 8 cm by 6 cm by 4 cm?",
+       "options": [
+        "104 square centimetres",
+        "36 square centimetres",
+        "208 square centimetres",
+        "192 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 3: Same Volume, Different Shape",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 3: Same Volume, Different Shape",
+       "question": "A cube has side length 8 cm. What is its surface area?",
+       "options": [
+        "384 square centimetres",
+        "512 square centimetres",
+        "256 square centimetres",
+        "48 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 3: Same Volume, Different Shape",
+        "page": 96
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Finding a Formula",
+     "page": 100,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 4: Finding a Formula",
+       "question": "What is the surface area of a cuboid 4 cm by 7 cm by 5 cm?",
+       "options": [
+        "83 square centimetres",
+        "32 square centimetres",
+        "166 square centimetres",
+        "140 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 4: Finding a Formula",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 4: Finding a Formula",
+       "question": "What is the surface area of a cuboid 7 cm by 4 cm by 3 cm?",
+       "options": [
+        "122 square centimetres",
+        "84 square centimetres",
+        "61 square centimetres",
+        "28 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 4: Finding a Formula",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 4: Finding a Formula",
+       "question": "What is the surface area of a cuboid 7 cm by 4 cm by 5 cm?",
+       "options": [
+        "166 square centimetres",
+        "140 square centimetres",
+        "83 square centimetres",
+        "32 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 4: Finding a Formula",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 4: Finding a Formula",
+       "question": "A cube has side length 9 cm. What is its surface area?",
+       "options": [
+        "729 square centimetres",
+        "324 square centimetres",
+        "54 square centimetres",
+        "486 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 4: Finding a Formula",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 4: Finding a Formula",
+       "question": "What is the surface area of a cuboid 8 cm by 5 cm by 2 cm?",
+       "options": [
+        "80 square centimetres",
+        "66 square centimetres",
+        "30 square centimetres",
+        "132 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 4: Finding a Formula",
+        "page": 100
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Using a Formula to Find Volume",
+     "page": 104,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 5: Using a Formula to Find Volume",
+       "question": "A cuboid is 6 cm long, 5 cm wide and 5 cm high. What is its volume?",
+       "options": [
+        "16 cubic centimetres",
+        "150 cubic centimetres",
+        "30 cubic centimetres",
+        "170 cubic centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 6×5×5.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 5: Using a Formula to Find Volume",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 5: Using a Formula to Find Volume",
+       "question": "What is the surface area of a cuboid 6 cm by 5 cm by 5 cm?",
+       "options": [
+        "170 square centimetres",
+        "150 square centimetres",
+        "85 square centimetres",
+        "32 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 5: Using a Formula to Find Volume",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 5: Using a Formula to Find Volume",
+       "question": "A cuboid is 8 cm long, 4 cm wide and 3 cm high. What is its volume?",
+       "options": [
+        "15 cubic centimetres",
+        "96 cubic centimetres",
+        "32 cubic centimetres",
+        "136 cubic centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 8×4×3.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 5: Using a Formula to Find Volume",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 5: Using a Formula to Find Volume",
+       "question": "A cuboid is 6 cm long, 7 cm wide and 5 cm high. What is its volume?",
+       "options": [
+        "214 cubic centimetres",
+        "18 cubic centimetres",
+        "210 cubic centimetres",
+        "42 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 6×7×5.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 5: Using a Formula to Find Volume",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 5: Using a Formula to Find Volume",
+       "question": "What is the surface area of a cuboid 9 cm by 7 cm by 4 cm?",
+       "options": [
+        "127 square centimetres",
+        "40 square centimetres",
+        "254 square centimetres",
+        "252 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 5: Using a Formula to Find Volume",
+        "page": 104
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Finding the Volume of Compound Shapes",
+     "page": 108,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+       "question": "A cuboid is 10 cm long, 2 cm wide and 3 cm high. What is its volume?",
+       "options": [
+        "20 cubic centimetres",
+        "112 cubic centimetres",
+        "15 cubic centimetres",
+        "60 cubic centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 10×2×3.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+       "question": "A cuboid is 3 cm long, 3 cm wide and 5 cm high. What is its volume?",
+       "options": [
+        "45 cubic centimetres",
+        "9 cubic centimetres",
+        "78 cubic centimetres",
+        "11 cubic centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 3×3×5.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+       "question": "A cuboid is 8 cm long, 7 cm wide and 3 cm high. What is its volume?",
+       "options": [
+        "202 cubic centimetres",
+        "18 cubic centimetres",
+        "168 cubic centimetres",
+        "56 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 8×7×3.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+       "question": "What is the surface area of a cuboid 6 cm by 7 cm by 3 cm?",
+       "options": [
+        "126 square centimetres",
+        "81 square centimetres",
+        "32 square centimetres",
+        "162 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+       "question": "What is the surface area of a cuboid 9 cm by 5 cm by 2 cm?",
+       "options": [
+        "90 square centimetres",
+        "73 square centimetres",
+        "32 square centimetres",
+        "146 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 6: Finding the Volume of Compound Shapes",
+        "page": 108
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Solving Real-World Volume Story Problems",
+     "page": 111,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+       "question": "What is the surface area of a cuboid 7 cm by 4 cm by 4 cm?",
+       "options": [
+        "112 square centimetres",
+        "72 square centimetres",
+        "30 square centimetres",
+        "144 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+       "question": "What is the surface area of a cuboid 6 cm by 5 cm by 2 cm?",
+       "options": [
+        "104 square centimetres",
+        "60 square centimetres",
+        "52 square centimetres",
+        "26 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+       "question": "A cuboid is 10 cm long, 6 cm wide and 2 cm high. What is its volume?",
+       "options": [
+        "120 cubic centimetres",
+        "60 cubic centimetres",
+        "184 cubic centimetres",
+        "18 cubic centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 10×6×2.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+       "question": "A cuboid is 4 cm long, 2 cm wide and 6 cm high. What is its volume?",
+       "options": [
+        "8 cubic centimetres",
+        "88 cubic centimetres",
+        "12 cubic centimetres",
+        "48 cubic centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 4×2×6.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Volume",
+       "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+       "question": "What is the surface area of a cuboid 6 cm by 2 cm by 5 cm?",
+       "options": [
+        "104 square centimetres",
+        "60 square centimetres",
+        "52 square centimetres",
+        "26 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 11: Volume",
+        "lesson": "Lesson 7: Solving Real-World Volume Story Problems",
+        "page": 111
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 12: Pie Charts",
+   "lessons": [
+    {
+     "title": "Lesson 1: Exploring Pie Charts",
+     "page": 115,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 1: Exploring Pie Charts",
+       "question": "A chart shows — grapes: 4, mangoes: 2, bananas: 10. How many more grapes than mangoes are there?",
+       "options": [
+        "6",
+        "3",
+        "10",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 1: Exploring Pie Charts",
+        "page": 115
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 1: Exploring Pie Charts",
+       "question": "A chart shows — mangoes: 5, grapes: 10, oranges: 8. How many items are there in total?",
+       "options": [
+        "22",
+        "10",
+        "23",
+        "24"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 5+10+8=23.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 1: Exploring Pie Charts",
+        "page": 115
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 1: Exploring Pie Charts",
+       "question": "A chart shows — mangoes: 4, grapes: 11, bananas: 2. How many items are there in total?",
+       "options": [
+        "16",
+        "11",
+        "17",
+        "18"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 4+11+2=17.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 1: Exploring Pie Charts",
+        "page": 115
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 1: Exploring Pie Charts",
+       "question": "A chart shows favourite fruits — apples: 14, grapes: 8, mangoes: 14. Which fruit is most popular?",
+       "options": [
+        "grapes",
+        "mangoes",
+        "pears",
+        "apples"
+       ],
+       "correctIndex": 3,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 1: Exploring Pie Charts",
+        "page": 115
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 1: Exploring Pie Charts",
+       "question": "A chart shows — bananas: 14, apples: 15, mangoes: 4. How many fewer bananas than apples are there?",
+       "options": [
+        "2",
+        "15",
+        "1",
+        "29"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 1: Exploring Pie Charts",
+        "page": 115
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Interpreting Data in a Pie Chart",
+     "page": 122,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+       "question": "A chart shows favourite fruits — oranges: 4, mangoes: 14, bananas: 11. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "mangoes",
+        "oranges",
+        "bananas"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+       "question": "A chart shows favourite fruits — apples: 7, mangoes: 5, oranges: 13. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "oranges",
+        "apples",
+        "mangoes"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+       "question": "A chart shows — grapes: 13, mangoes: 14, oranges: 9. How many items are there in total?",
+       "options": [
+        "14",
+        "36",
+        "37",
+        "35"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 13+14+9=36.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+       "question": "A chart shows — apples: 14, mangoes: 9, bananas: 12. How many more apples than mangoes are there?",
+       "options": [
+        "14",
+        "5",
+        "23",
+        "6"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+       "question": "A chart shows — apples: 14, bananas: 11, grapes: 2. How many more apples than bananas are there?",
+       "options": [
+        "14",
+        "3",
+        "25",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 2: Interpreting Data in a Pie Chart",
+        "page": 122
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Making Pie Charts",
+     "page": 126,
+     "questions": [
+      {
+       "id": "eg-p5-math-lang-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 3: Making Pie Charts",
+       "question": "A car travels 60 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "40 km per hour",
+        "60 km per hour",
+        "2 km per hour",
+        "30 km per hour"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم المسافة على الزمن: 60÷2=30.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 3: Making Pie Charts",
+        "page": 126
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 3: Making Pie Charts",
+       "question": "What is 75% of 200?",
+       "options": [
+        "160",
+        "50",
+        "75",
+        "150"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب 75/100 × 200 = 150.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 3: Making Pie Charts",
+        "page": 126
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 3: Making Pie Charts",
+       "question": "What is 10% of 400?",
+       "options": [
+        "50",
+        "360",
+        "10",
+        "40"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب 10/100 × 400 = 40.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 3: Making Pie Charts",
+        "page": 126
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 3: Making Pie Charts",
+       "question": "What is 25% of 250?",
+       "options": [
+        "62",
+        "72",
+        "188",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 25/100 × 250 = 62.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 3: Making Pie Charts",
+        "page": 126
+       }
+      },
+      {
+       "id": "eg-p5-math-lang-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الخامس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Pie Charts",
+       "lesson": "Lesson 3: Making Pie Charts",
+       "question": "30 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "15%",
+        "20%",
+        "30%",
+        "85%"
+       ],
+       "correctIndex": 0,
+       "explanation": "النسبة = 30/200×100 = 15%.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary5-Term2.pdf",
+        "unit": "Unit 12: Pie Charts",
+        "lesson": "Lesson 3: Making Pie Charts",
+        "page": 126
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

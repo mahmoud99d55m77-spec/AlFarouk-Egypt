@@ -1,0 +1,5705 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الرابع الابتدائي",
+  "track": "لغات",
+  "term": 2,
+  "subject": "Math",
+  "sourceBook": "Math-Primary4-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary4/Math-Primary4-Term2.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Unit 9: Fractions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Unit Fractions",
+     "page": 2,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 1: Unit Fractions",
+       "question": "Subtract: 2/10 − 1/10 = ?",
+       "options": [
+        "1/5",
+        "1/10",
+        "1/20",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح البسطين ويبقى المقام 10.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 1: Unit Fractions",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 1: Unit Fractions",
+       "question": "A shape is divided into 6 equal parts and 1 parts are shaded. What fraction is shaded?",
+       "options": [
+        "2/6",
+        "1/6",
+        "6/1",
+        "1/7"
+       ],
+       "correctIndex": 1,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 1: Unit Fractions",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 1: Unit Fractions",
+       "question": "A shape is divided into 4 equal parts and 2 parts are shaded. What fraction is shaded?",
+       "options": [
+        "2/5",
+        "3/4",
+        "2/4",
+        "4/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 1: Unit Fractions",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 1: Unit Fractions",
+       "question": "Which fraction is greater: 7/8 or 5/8?",
+       "options": [
+        "They are equal",
+        "7/9",
+        "7/8",
+        "5/8"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 1: Unit Fractions",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 1: Unit Fractions",
+       "question": "Which fraction is equivalent to 1/3?",
+       "options": [
+        "1/12",
+        "5/12",
+        "4/12",
+        "4/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 4.",
+       "difficulty": "صعب",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 1: Unit Fractions",
+        "page": 2
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Decomposing Fractions",
+     "page": 5,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 2: Decomposing Fractions",
+       "question": "Subtract: 3/5 − 2/5 = ?",
+       "options": [
+        "2/5",
+        "0",
+        "1/10",
+        "1/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 2: Decomposing Fractions",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 2: Decomposing Fractions",
+       "question": "Which fraction is greater: 2/5 or 4/5?",
+       "options": [
+        "They are equal",
+        "4/6",
+        "4/5",
+        "2/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 2: Decomposing Fractions",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 2: Decomposing Fractions",
+       "question": "Which fraction is greater: 5/6 or 2/6?",
+       "options": [
+        "5/7",
+        "5/6",
+        "2/6",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 2: Decomposing Fractions",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 2: Decomposing Fractions",
+       "question": "Subtract: 6/8 − 5/8 = ?",
+       "options": [
+        "1/16",
+        "1/4",
+        "0",
+        "1/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 2: Decomposing Fractions",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 2: Decomposing Fractions",
+       "question": "Subtract: 10/12 − 2/12 = ?",
+       "options": [
+        "1/3",
+        "1",
+        "1 1/3",
+        "2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 2: Decomposing Fractions",
+        "page": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: More of Decomposing Fractions",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 3: More of Decomposing Fractions",
+       "question": "Subtract: 9/12 − 6/12 = ?",
+       "options": [
+        "1/2",
+        "0",
+        "1/4",
+        "1/8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 3: More of Decomposing Fractions",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 3: More of Decomposing Fractions",
+       "question": "Add: 3/8 + 4/8 = ?",
+       "options": [
+        "1 3/4",
+        "7/8",
+        "1",
+        "3/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 3: More of Decomposing Fractions",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 3: More of Decomposing Fractions",
+       "question": "Subtract: 3/5 − 1/5 = ?",
+       "options": [
+        "3/5",
+        "4/5",
+        "1/5",
+        "2/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 3: More of Decomposing Fractions",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 3: More of Decomposing Fractions",
+       "question": "Which fraction is equivalent to 1/6?",
+       "options": [
+        "1/30",
+        "6/30",
+        "5/30",
+        "5/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 5.",
+       "difficulty": "متوسط",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 3: More of Decomposing Fractions",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 3: More of Decomposing Fractions",
+       "question": "A shape is divided into 5 equal parts and 1 parts are shaded. What fraction is shaded?",
+       "options": [
+        "1/6",
+        "2/5",
+        "1/5",
+        "5/1"
+       ],
+       "correctIndex": 2,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "صعب",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 3: More of Decomposing Fractions",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Fractions and Mixed Numbers",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 4: Fractions and Mixed Numbers",
+       "question": "Write 1 1/3 as an improper fraction.",
+       "options": [
+        "2/3",
+        "3/3",
+        "4/3",
+        "4/4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 1×3+1=4.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 4: Fractions and Mixed Numbers",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 4: Fractions and Mixed Numbers",
+       "question": "Add: 5 3/4 + 5 3/4 = ?",
+       "options": [
+        "11 1/2",
+        "11",
+        "23",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 4: Fractions and Mixed Numbers",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 4: Fractions and Mixed Numbers",
+       "question": "Write 5/3 as a mixed number.",
+       "options": [
+        "2 2/3",
+        "1 1/3",
+        "2 1/3",
+        "1 2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 5 على 3 فيكون الناتج 1 والباقي 2.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 4: Fractions and Mixed Numbers",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 4: Fractions and Mixed Numbers",
+       "question": "Write 10/6 as a mixed number.",
+       "options": [
+        "1 4/6",
+        "2 4/6",
+        "1 5/6",
+        "4 1/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 10 على 6 فيكون الناتج 1 والباقي 4.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 4: Fractions and Mixed Numbers",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 4: Fractions and Mixed Numbers",
+       "question": "Write 1 2/5 as an improper fraction.",
+       "options": [
+        "6/5",
+        "7/5",
+        "7/6",
+        "3/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 1×5+2=7.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 4: Fractions and Mixed Numbers",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Adding and Subtracting Fractions",
+     "page": 11,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 5: Adding and Subtracting Fractions",
+       "question": "Which fraction is equivalent to 1/2?",
+       "options": [
+        "5/8",
+        "4/8",
+        "4/2",
+        "1/8"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط والمقام في 4.",
+       "difficulty": "سهل",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 5: Adding and Subtracting Fractions",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 5: Adding and Subtracting Fractions",
+       "question": "Which fraction is greater: 3/8 or 1/8?",
+       "options": [
+        "They are equal",
+        "3/9",
+        "3/8",
+        "1/8"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 5: Adding and Subtracting Fractions",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 5: Adding and Subtracting Fractions",
+       "question": "Which fraction is greater: 5/8 or 6/8?",
+       "options": [
+        "6/8",
+        "5/8",
+        "They are equal",
+        "6/9"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 5: Adding and Subtracting Fractions",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 5: Adding and Subtracting Fractions",
+       "question": "Which fraction is greater: 2/3 or 3/3?",
+       "options": [
+        "3/3",
+        "2/3",
+        "They are equal",
+        "3/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 5: Adding and Subtracting Fractions",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 5: Adding and Subtracting Fractions",
+       "question": "Which fraction is equivalent to 1/4?",
+       "options": [
+        "1/16",
+        "5/16",
+        "4/16",
+        "4/4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 4.",
+       "difficulty": "صعب",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 5: Adding and Subtracting Fractions",
+        "page": 11
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Adding Mixed Numbers",
+     "page": 13,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 6: Adding Mixed Numbers",
+       "question": "Add: 4 1/4 + 2 1/4 = ?",
+       "options": [
+        "13",
+        "7",
+        "6",
+        "6 1/2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 6: Adding Mixed Numbers",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 6: Adding Mixed Numbers",
+       "question": "Add: 5 3/4 + 4 3/4 = ?",
+       "options": [
+        "21",
+        "10",
+        "10 1/2",
+        "11"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 6: Adding Mixed Numbers",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 6: Adding Mixed Numbers",
+       "question": "Add: 4 1/5 + 1 1/5 = ?",
+       "options": [
+        "10 4/5",
+        "5 1/5",
+        "5 3/5",
+        "5 2/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 6: Adding Mixed Numbers",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 6: Adding Mixed Numbers",
+       "question": "Write 33/5 as a mixed number.",
+       "options": [
+        "7 3/5",
+        "6 4/5",
+        "3 6/5",
+        "6 3/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 33 على 5 فيكون الناتج 6 والباقي 3.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 6: Adding Mixed Numbers",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 6: Adding Mixed Numbers",
+       "question": "Write 1 4/6 as an improper fraction.",
+       "options": [
+        "10/6",
+        "10/7",
+        "5/6",
+        "9/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب العدد الصحيح في المقام ونضيف البسط: 1×6+4=10.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 6: Adding Mixed Numbers",
+        "page": 13
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Subtracting Mixed Numbers",
+     "page": 15,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 7: Subtracting Mixed Numbers",
+       "question": "Write 21/5 as a mixed number.",
+       "options": [
+        "1 4/5",
+        "4 1/5",
+        "5 1/5",
+        "4 2/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 21 على 5 فيكون الناتج 4 والباقي 1.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 7: Subtracting Mixed Numbers",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 7: Subtracting Mixed Numbers",
+       "question": "Add: 5 1/5 + 3 1/5 = ?",
+       "options": [
+        "8 1/5",
+        "16 4/5",
+        "8 2/5",
+        "8 3/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 7: Subtracting Mixed Numbers",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 7: Subtracting Mixed Numbers",
+       "question": "Add: 2 1/4 + 4 1/4 = ?",
+       "options": [
+        "6",
+        "6 1/2",
+        "13",
+        "7"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 7: Subtracting Mixed Numbers",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 7: Subtracting Mixed Numbers",
+       "question": "Add: 5 1/3 + 2 1/3 = ?",
+       "options": [
+        "8",
+        "7 1/3",
+        "15 1/3",
+        "7 2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 7: Subtracting Mixed Numbers",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 7: Subtracting Mixed Numbers",
+       "question": "Add: 3 3/5 + 2 3/5 = ?",
+       "options": [
+        "6",
+        "6 1/5",
+        "6 2/5",
+        "12 2/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد الصحيحة والكسور معًا.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الكسرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 7: Subtracting Mixed Numbers",
+        "page": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+       "question": "Add: 1/8 + 3/8 = ?",
+       "options": [
+        "0",
+        "1/2",
+        "1",
+        "1/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+       "question": "Subtract: 9/12 − 3/12 = ?",
+       "options": [
+        "1/2",
+        "1",
+        "1/4",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+       "question": "Which fraction is greater: 2/6 or 5/6?",
+       "options": [
+        "5/6",
+        "2/6",
+        "They are equal",
+        "5/7"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+       "question": "Subtract: 4/5 − 1/5 = ?",
+       "options": [
+        "4/5",
+        "3/5",
+        "1 1/5",
+        "2/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+       "question": "A shape is divided into 4 equal parts and 1 parts are shaded. What fraction is shaded?",
+       "options": [
+        "4/1",
+        "1/5",
+        "2/4",
+        "1/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "صعب",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 8: Comparing Fractions with Like Denominators or Numerators",
+        "page": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Same Fraction, Different Ways",
+     "page": 20,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 9: Same Fraction, Different Ways",
+       "question": "Add: 2/8 + 2/8 = ?",
+       "options": [
+        "0",
+        "1/2",
+        "1",
+        "1/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 9: Same Fraction, Different Ways",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 9: Same Fraction, Different Ways",
+       "question": "Add: 6/8 + 1/8 = ?",
+       "options": [
+        "3/4",
+        "1 3/4",
+        "7/8",
+        "1"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 9: Same Fraction, Different Ways",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 9: Same Fraction, Different Ways",
+       "question": "Add: 1/10 + 6/10 = ?",
+       "options": [
+        "3/5",
+        "4/5",
+        "1 2/5",
+        "7/10"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع البسطين ويبقى المقام 10.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 9: Same Fraction, Different Ways",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 9: Same Fraction, Different Ways",
+       "question": "Subtract: 5/6 − 4/6 = ?",
+       "options": [
+        "1/3",
+        "1/12",
+        "0",
+        "1/6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 6.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 9: Same Fraction, Different Ways",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 9: Same Fraction, Different Ways",
+       "question": "Subtract: 2/6 − 1/6 = ?",
+       "options": [
+        "1/6",
+        "1/3",
+        "1/12",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح البسطين ويبقى المقام 6.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 9: Same Fraction, Different Ways",
+        "page": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 10: Benchmark Fractions",
+     "page": 23,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 10: Benchmark Fractions",
+       "question": "Which fraction is greater: 3/5 or 4/5?",
+       "options": [
+        "4/5",
+        "3/5",
+        "They are equal",
+        "4/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 10: Benchmark Fractions",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 10: Benchmark Fractions",
+       "question": "Which fraction is greater: 1/6 or 2/6?",
+       "options": [
+        "2/6",
+        "1/6",
+        "They are equal",
+        "2/7"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 10: Benchmark Fractions",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 10: Benchmark Fractions",
+       "question": "Which fraction is greater: 2/4 or 3/4?",
+       "options": [
+        "2/4",
+        "They are equal",
+        "3/5",
+        "3/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 10: Benchmark Fractions",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 10: Benchmark Fractions",
+       "question": "Subtract: 8/10 − 4/10 = ?",
+       "options": [
+        "3/5",
+        "4/5",
+        "1/5",
+        "2/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 10.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 10: Benchmark Fractions",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 10: Benchmark Fractions",
+       "question": "Add: 6/12 + 3/12 = ?",
+       "options": [
+        "1/2",
+        "3/4",
+        "1 1/2",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 12.",
+       "difficulty": "صعب",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 10: Benchmark Fractions",
+        "page": 23
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 11: Applications on the Benchmark Fractions",
+     "page": 25,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+       "question": "Add: 5/8 + 2/8 = ?",
+       "options": [
+        "1",
+        "3/4",
+        "1 3/4",
+        "7/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+       "question": "A shape is divided into 8 equal parts and 1 parts are shaded. What fraction is shaded?",
+       "options": [
+        "8/1",
+        "1/9",
+        "2/8",
+        "1/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+       "question": "Which fraction is greater: 1/8 or 3/8?",
+       "options": [
+        "1/8",
+        "They are equal",
+        "3/9",
+        "3/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+       "question": "Add: 6/12 + 4/12 = ?",
+       "options": [
+        "5/6",
+        "1 2/3",
+        "1",
+        "2/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع البسطين ويبقى المقام 12.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+       "question": "A shape is divided into 2 equal parts and 1 parts are shaded. What fraction is shaded?",
+       "options": [
+        "1/3",
+        "2/2",
+        "1/2",
+        "2/1"
+       ],
+       "correctIndex": 2,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "صعب",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 11: Applications on the Benchmark Fractions",
+        "page": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 12: Equivalent Fractions Using the Identity Property",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+       "question": "A shape is divided into 6 equal parts and 3 parts are shaded. What fraction is shaded?",
+       "options": [
+        "4/6",
+        "3/6",
+        "6/3",
+        "3/7"
+       ],
+       "correctIndex": 1,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+       "question": "Subtract: 5/8 − 3/8 = ?",
+       "options": [
+        "1/8",
+        "1/2",
+        "0",
+        "1/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+       "question": "Subtract: 2/5 − 1/5 = ?",
+       "options": [
+        "1/10",
+        "1/5",
+        "2/5",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+       "question": "Subtract: 7/10 − 5/10 = ?",
+       "options": [
+        "2/5",
+        "0",
+        "1/10",
+        "1/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 10.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+       "question": "Which fraction is greater: 1/3 or 2/3?",
+       "options": [
+        "2/4",
+        "2/3",
+        "1/3",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 12: Equivalent Fractions Using the Identity Property",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+     "page": 31,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+       "question": "Subtract: 9/12 − 7/12 = ?",
+       "options": [
+        "1/6",
+        "1/3",
+        "1/12",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+       "question": "Which fraction is greater: 2/5 or 3/5?",
+       "options": [
+        "3/6",
+        "3/5",
+        "2/5",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+       "question": "A shape is divided into 6 equal parts and 4 parts are shaded. What fraction is shaded?",
+       "options": [
+        "4/6",
+        "6/4",
+        "4/7",
+        "5/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+       "question": "Which fraction is greater: 3/4 or 4/4?",
+       "options": [
+        "4/4",
+        "3/4",
+        "They are equal",
+        "4/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+       "question": "Which fraction is greater: 6/8 or 1/8?",
+       "options": [
+        "They are equal",
+        "6/9",
+        "6/8",
+        "1/8"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 13: Equivalent Fractions Using Multiplication and Division",
+        "page": 31
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 14: Finding the Missing in Equivalent Fractions",
+     "page": 33,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+       "question": "A shape is divided into 4 equal parts and 3 parts are shaded. What fraction is shaded?",
+       "options": [
+        "3/4",
+        "4/3",
+        "3/5",
+        "4/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+       "question": "Subtract: 4/12 − 2/12 = ?",
+       "options": [
+        "1/12",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+       "question": "Which fraction is greater: 2/4 or 1/4?",
+       "options": [
+        "2/4",
+        "1/4",
+        "They are equal",
+        "2/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+       "question": "Add: 2/6 + 1/6 = ?",
+       "options": [
+        "0",
+        "1/2",
+        "1",
+        "1/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 6.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+       "question": "Subtract: 6/12 − 3/12 = ?",
+       "options": [
+        "1/8",
+        "1/2",
+        "0",
+        "1/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 14: Finding the Missing in Equivalent Fractions",
+        "page": 33
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 15: Multiplying by a Whole",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 15: Multiplying by a Whole",
+       "question": "A shape is divided into 10 equal parts and 6 parts are shaded. What fraction is shaded?",
+       "options": [
+        "6/11",
+        "7/10",
+        "6/10",
+        "10/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 15: Multiplying by a Whole",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 15: Multiplying by a Whole",
+       "question": "Which fraction is greater: 2/6 or 4/6?",
+       "options": [
+        "4/6",
+        "2/6",
+        "They are equal",
+        "4/7"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 15: Multiplying by a Whole",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 15: Multiplying by a Whole",
+       "question": "Subtract: 8/12 − 3/12 = ?",
+       "options": [
+        "5/6",
+        "1/2",
+        "5/12",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 15: Multiplying by a Whole",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 15: Multiplying by a Whole",
+       "question": "Subtract: 4/5 − 3/5 = ?",
+       "options": [
+        "1/5",
+        "2/5",
+        "0",
+        "1/10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 15: Multiplying by a Whole",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Fractions",
+       "lesson": "Lesson 15: Multiplying by a Whole",
+       "question": "Which fraction is greater: 5/8 or 2/8?",
+       "options": [
+        "2/8",
+        "They are equal",
+        "5/9",
+        "5/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 9: Fractions",
+        "lesson": "Lesson 15: Multiplying by a Whole",
+        "page": 36
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 10: Decimals",
+   "lessons": [
+    {
+     "title": "Lesson 1: Let's Explore Decimals",
+     "page": 39,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 1: Let's Explore Decimals",
+       "question": "Multiply: 0.7 × 0.8 = ?",
+       "options": [
+        "0.56",
+        "5.6",
+        "0.056",
+        "1.5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 1: Let's Explore Decimals",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 1: Let's Explore Decimals",
+       "question": "Multiply: 7.7 × 100 = ?",
+       "options": [
+        "107.7",
+        "770",
+        "7700",
+        "77"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند الضرب في 100 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "سهل",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 1: Let's Explore Decimals",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 1: Let's Explore Decimals",
+       "question": "Add: 22.68 + 8.91 = ?",
+       "options": [
+        "31.59",
+        "32.59",
+        "31.49",
+        "13.77"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 1: Let's Explore Decimals",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 1: Let's Explore Decimals",
+       "question": "Add: 4.2 + 28.44 = ?",
+       "options": [
+        "24.24",
+        "32.64",
+        "33.64",
+        "32.54"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 1: Let's Explore Decimals",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 1: Let's Explore Decimals",
+       "question": "Multiply: 5.4 × 10 = ?",
+       "options": [
+        "540",
+        "5.4",
+        "15.4",
+        "54"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "صعب",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 1: Let's Explore Decimals",
+        "page": 39
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Hundredths",
+     "page": 41,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 2: Hundredths",
+       "question": "Multiply: 8.7 × 10 = ?",
+       "options": [
+        "18.7",
+        "87",
+        "870",
+        "8.7"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "سهل",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 2: Hundredths",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 2: Hundredths",
+       "question": "Write 3/4 as a decimal.",
+       "options": [
+        "1",
+        "0.75",
+        "0.85",
+        "0.6"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 3 على 4.",
+       "difficulty": "سهل",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 2: Hundredths",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 2: Hundredths",
+       "question": "Subtract: 30.45 − 7.45 = ?",
+       "options": [
+        "37.9",
+        "22.9",
+        "23",
+        "24"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 2: Hundredths",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 2: Hundredths",
+       "question": "Add: 41.82 + 12.16 = ?",
+       "options": [
+        "54.98",
+        "53.88",
+        "29.66",
+        "53.98"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 2: Hundredths",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 2: Hundredths",
+       "question": "Add: 11.86 + 17.79 = ?",
+       "options": [
+        "29.65",
+        "30.65",
+        "29.55",
+        "5.93"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 2: Hundredths",
+        "page": 41
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: The Place Value",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 3: The Place Value",
+       "question": "Multiply: 0.4 × 0.3 = ?",
+       "options": [
+        "0.12",
+        "1.2",
+        "0.012",
+        "0.7"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 3: The Place Value",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 3: The Place Value",
+       "question": "Add: 22.84 + 24.1 = ?",
+       "options": [
+        "46.84",
+        "1.26",
+        "46.94",
+        "47.94"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 3: The Place Value",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 3: The Place Value",
+       "question": "Write 6/25 as a decimal.",
+       "options": [
+        "0.231",
+        "0.28",
+        "0.24",
+        "0.34"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 6 على 25.",
+       "difficulty": "متوسط",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 3: The Place Value",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 3: The Place Value",
+       "question": "Multiply: 8.4 × 1000 = ?",
+       "options": [
+        "84000",
+        "840",
+        "1008.4",
+        "8400"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند الضرب في 1000 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 3: The Place Value",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 3: The Place Value",
+       "question": "Add: 31.12 + 0.63 = ?",
+       "options": [
+        "32.75",
+        "31.65",
+        "30.49",
+        "31.75"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 3: The Place Value",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Decimals in Different Forms",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 4: Decimals in Different Forms",
+       "question": "Subtract: 43.66 − 4.8 = ?",
+       "options": [
+        "39.86",
+        "48.46",
+        "38.76",
+        "38.86"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 4: Decimals in Different Forms",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 4: Decimals in Different Forms",
+       "question": "Write 3/25 as a decimal.",
+       "options": [
+        "0.22",
+        "0.115",
+        "0.16",
+        "0.12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 3 على 25.",
+       "difficulty": "سهل",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 4: Decimals in Different Forms",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 4: Decimals in Different Forms",
+       "question": "Add: 34.2 + 0.8 = ?",
+       "options": [
+        "36",
+        "34.9",
+        "33.4",
+        "35"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 4: Decimals in Different Forms",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 4: Decimals in Different Forms",
+       "question": "Subtract: 46.61 − 7.37 = ?",
+       "options": [
+        "39.14",
+        "39.24",
+        "40.24",
+        "53.98"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 4: Decimals in Different Forms",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 4: Decimals in Different Forms",
+       "question": "Write 14/25 as a decimal.",
+       "options": [
+        "0.56",
+        "0.66",
+        "0.538",
+        "0.6"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 14 على 25.",
+       "difficulty": "صعب",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 4: Decimals in Different Forms",
+        "page": 46
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Same Value, Different Ways",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 5: Same Value, Different Ways",
+       "question": "Add: 6.1 + 6.3 = ?",
+       "options": [
+        "0.2",
+        "12.4",
+        "13.4",
+        "12.3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 5: Same Value, Different Ways",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 5: Same Value, Different Ways",
+       "question": "Multiply: 0.8 × 0.9 = ?",
+       "options": [
+        "7.2",
+        "0.072",
+        "1.7",
+        "0.72"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 5: Same Value, Different Ways",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 5: Same Value, Different Ways",
+       "question": "Add: 16.3 + 14.74 = ?",
+       "options": [
+        "32.04",
+        "30.94",
+        "1.56",
+        "31.04"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 5: Same Value, Different Ways",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 5: Same Value, Different Ways",
+       "question": "Add: 40.02 + 11.44 = ?",
+       "options": [
+        "51.36",
+        "28.58",
+        "51.46",
+        "52.46"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 5: Same Value, Different Ways",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 5: Same Value, Different Ways",
+       "question": "Add: 3.11 + 18.76 = ?",
+       "options": [
+        "21.77",
+        "15.65",
+        "21.87",
+        "22.87"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 5: Same Value, Different Ways",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: The Whole Breakdown",
+     "page": 53,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 6: The Whole Breakdown",
+       "question": "Subtract: 59.23 − 3.11 = ?",
+       "options": [
+        "57.12",
+        "62.34",
+        "56.02",
+        "56.12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 6: The Whole Breakdown",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 6: The Whole Breakdown",
+       "question": "Multiply: 0.4 × 0.5 = ?",
+       "options": [
+        "0.2",
+        "2",
+        "0.02",
+        "0.9"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 6: The Whole Breakdown",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 6: The Whole Breakdown",
+       "question": "Add: 29.7 + 16.7 = ?",
+       "options": [
+        "46.4",
+        "47.4",
+        "46.3",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 6: The Whole Breakdown",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 6: The Whole Breakdown",
+       "question": "Subtract: 34.62 − 3.06 = ?",
+       "options": [
+        "31.46",
+        "31.56",
+        "32.56",
+        "37.68"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 6: The Whole Breakdown",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 6: The Whole Breakdown",
+       "question": "Add: 39 + 3.07 = ?",
+       "options": [
+        "42.07",
+        "43.07",
+        "41.97",
+        "35.93"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 6: The Whole Breakdown",
+        "page": 53
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: All Things Equal",
+     "page": 55,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 7: All Things Equal",
+       "question": "Subtract: 21.74 − 1.54 = ?",
+       "options": [
+        "23.28",
+        "20.1",
+        "20.2",
+        "21.2"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 7: All Things Equal",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 7: All Things Equal",
+       "question": "Multiply: 0.6 × 0.8 = ?",
+       "options": [
+        "0.048",
+        "1.4",
+        "0.48",
+        "4.8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 7: All Things Equal",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 7: All Things Equal",
+       "question": "Multiply: 0.6 × 0.3 = ?",
+       "options": [
+        "1.8",
+        "0.018",
+        "0.9",
+        "0.18"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 7: All Things Equal",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 7: All Things Equal",
+       "question": "Multiply: 2.8 × 100 = ?",
+       "options": [
+        "28",
+        "102.8",
+        "280",
+        "2800"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند الضرب في 100 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 7: All Things Equal",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 7: All Things Equal",
+       "question": "Multiply: 0.6 × 0.2 = ?",
+       "options": [
+        "1.2",
+        "0.012",
+        "0.8",
+        "0.12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "صعب",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 7: All Things Equal",
+        "page": 55
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Comparing Decimals",
+     "page": 58,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 8: Comparing Decimals",
+       "question": "Write 6/50 as a decimal.",
+       "options": [
+        "0.12",
+        "0.22",
+        "0.118",
+        "0.14"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 6 على 50.",
+       "difficulty": "سهل",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 8: Comparing Decimals",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 8: Comparing Decimals",
+       "question": "Subtract: 42.99 − 1.49 = ?",
+       "options": [
+        "41.5",
+        "42.5",
+        "44.48",
+        "41.4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 8: Comparing Decimals",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 8: Comparing Decimals",
+       "question": "Multiply: 2.7 × 10 = ?",
+       "options": [
+        "2.7",
+        "12.7",
+        "27",
+        "270"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 8: Comparing Decimals",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 8: Comparing Decimals",
+       "question": "Add: 40.3 + 16.56 = ?",
+       "options": [
+        "56.76",
+        "23.74",
+        "56.86",
+        "57.86"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 8: Comparing Decimals",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 8: Comparing Decimals",
+       "question": "Multiply: 3.2 × 100 = ?",
+       "options": [
+        "320",
+        "3200",
+        "32",
+        "103.2"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند الضرب في 100 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "صعب",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 8: Comparing Decimals",
+        "page": 58
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Comparing Fractions and Decimals",
+     "page": 62,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 9: Comparing Fractions and Decimals",
+       "question": "Multiply: 0.3 × 0.9 = ?",
+       "options": [
+        "2.7",
+        "0.027",
+        "1.2",
+        "0.27"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 9: Comparing Fractions and Decimals",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 9: Comparing Fractions and Decimals",
+       "question": "Write 39/50 as a decimal.",
+       "options": [
+        "0.78",
+        "0.88",
+        "0.765",
+        "0.8"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 39 على 50.",
+       "difficulty": "سهل",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 9: Comparing Fractions and Decimals",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 9: Comparing Fractions and Decimals",
+       "question": "Subtract: 37.62 − 3.84 = ?",
+       "options": [
+        "33.78",
+        "34.78",
+        "41.46",
+        "33.68"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 9: Comparing Fractions and Decimals",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 9: Comparing Fractions and Decimals",
+       "question": "Subtract: 57.26 − 4.46 = ?",
+       "options": [
+        "61.72",
+        "52.7",
+        "52.8",
+        "53.8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 9: Comparing Fractions and Decimals",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 9: Comparing Fractions and Decimals",
+       "question": "Multiply: 0.4 × 0.4 = ?",
+       "options": [
+        "1.6",
+        "0.016",
+        "0.8",
+        "0.16"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "صعب",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 9: Comparing Fractions and Decimals",
+        "page": 62
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+       "question": "Subtract: 2/8 − 1/8 = ?",
+       "options": [
+        "1/4",
+        "0",
+        "1/8",
+        "1/16"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+       "question": "A shape is divided into 8 equal parts and 5 parts are shaded. What fraction is shaded?",
+       "options": [
+        "5/8",
+        "8/5",
+        "5/9",
+        "6/8"
+       ],
+       "correctIndex": 0,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "سهل",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+       "question": "Which fraction is greater: 4/5 or 1/5?",
+       "options": [
+        "4/5",
+        "1/5",
+        "They are equal",
+        "4/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+       "question": "A shape is divided into 6 equal parts and 5 parts are shaded. What fraction is shaded?",
+       "options": [
+        "5/6",
+        "6/5",
+        "5/7",
+        "6/6"
+       ],
+       "correctIndex": 0,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+       "question": "Subtract: 7/8 − 1/8 = ?",
+       "options": [
+        "1 1/2",
+        "1",
+        "1/2",
+        "3/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 10: Adding Fractions with Denominators 10 and 100 Using Models",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+     "page": 67,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+       "question": "Multiply: 8.3 × 10 = ?",
+       "options": [
+        "18.3",
+        "83",
+        "830",
+        "8.3"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "سهل",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+       "question": "Multiply: 0.2 × 10 = ?",
+       "options": [
+        "10.2",
+        "2",
+        "20",
+        "0.2"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "سهل",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+       "question": "Add: 44.21 + 26.62 = ?",
+       "options": [
+        "70.73",
+        "17.59",
+        "70.83",
+        "71.83"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+       "question": "Multiply: 8 × 10 = ?",
+       "options": [
+        "8",
+        "18",
+        "80",
+        "800"
+       ],
+       "correctIndex": 2,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Decimals",
+       "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+       "question": "Multiply: 6.3 × 10 = ?",
+       "options": [
+        "16.3",
+        "63",
+        "630",
+        "6.3"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند الضرب في 10 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "صعب",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 10: Decimals",
+        "lesson": "Lesson 11: Adding Two Fractions with Denominators 10 and 100",
+        "page": 67
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 11: Data with Fractions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Different Graphs",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 1: Different Graphs",
+       "question": "A chart shows — apples: 9, mangoes: 11, grapes: 2. How many items are there in total?",
+       "options": [
+        "22",
+        "23",
+        "21",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 9+11+2=22.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 1: Different Graphs",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 1: Different Graphs",
+       "question": "A chart shows favourite fruits — oranges: 5, mangoes: 7, grapes: 2. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "mangoes",
+        "oranges",
+        "grapes"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 1: Different Graphs",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 1: Different Graphs",
+       "question": "A chart shows — mangoes: 6, oranges: 5, bananas: 8. How many items are there in total?",
+       "options": [
+        "18",
+        "8",
+        "19",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 6+5+8=19.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 1: Different Graphs",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 1: Different Graphs",
+       "question": "A chart shows — apples: 6, bananas: 12, mangoes: 14. How many fewer apples than bananas are there?",
+       "options": [
+        "18",
+        "7",
+        "14",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 1: Different Graphs",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 1: Different Graphs",
+       "question": "A chart shows — mangoes: 14, apples: 8, grapes: 9. How many more mangoes than apples are there?",
+       "options": [
+        "6",
+        "22",
+        "7",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 1: Different Graphs",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Plotting Along",
+     "page": 77,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 2: Plotting Along",
+       "question": "A chart shows favourite fruits — oranges: 15, bananas: 15, mangoes: 5. Which fruit is most popular?",
+       "options": [
+        "mangoes",
+        "pears",
+        "oranges",
+        "bananas"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 2: Plotting Along",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 2: Plotting Along",
+       "question": "A chart shows — oranges: 14, bananas: 6, mangoes: 10. How many items are there in total?",
+       "options": [
+        "29",
+        "14",
+        "30",
+        "31"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 14+6+10=30.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 2: Plotting Along",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 2: Plotting Along",
+       "question": "A chart shows favourite fruits — apples: 9, grapes: 7, oranges: 3. Which fruit is most popular?",
+       "options": [
+        "apples",
+        "grapes",
+        "oranges",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 2: Plotting Along",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 2: Plotting Along",
+       "question": "A chart shows — mangoes: 15, bananas: 9, grapes: 7. How many more mangoes than bananas are there?",
+       "options": [
+        "6",
+        "24",
+        "7",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 2: Plotting Along",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 2: Plotting Along",
+       "question": "A chart shows — mangoes: 3, apples: 6, bananas: 10. How many items are there in total?",
+       "options": [
+        "18",
+        "10",
+        "19",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 3+6+10=19.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 2: Plotting Along",
+        "page": 77
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Breaking the Bar",
+     "page": 80,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 3: Breaking the Bar",
+       "question": "A chart shows — mangoes: 5, oranges: 9, apples: 15. How many items are there in total?",
+       "options": [
+        "15",
+        "29",
+        "30",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 5+9+15=29.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 3: Breaking the Bar",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 3: Breaking the Bar",
+       "question": "A chart shows — oranges: 7, grapes: 13, mangoes: 8. How many fewer oranges than grapes are there?",
+       "options": [
+        "20",
+        "7",
+        "13",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 3: Breaking the Bar",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 3: Breaking the Bar",
+       "question": "A chart shows favourite fruits — mangoes: 15, bananas: 10, oranges: 10. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "pears",
+        "mangoes",
+        "bananas"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 3: Breaking the Bar",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 3: Breaking the Bar",
+       "question": "A chart shows — bananas: 4, grapes: 11, mangoes: 8. How many items are there in total?",
+       "options": [
+        "24",
+        "22",
+        "11",
+        "23"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 4+11+8=23.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 3: Breaking the Bar",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Data with Fractions",
+       "lesson": "Lesson 3: Breaking the Bar",
+       "question": "A chart shows — bananas: 9, grapes: 8, mangoes: 5. How many more bananas than grapes are there?",
+       "options": [
+        "17",
+        "2",
+        "9",
+        "1"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 11: Data with Fractions",
+        "lesson": "Lesson 3: Breaking the Bar",
+        "page": 80
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 12: Geometry",
+   "lessons": [
+    {
+     "title": "Lesson 1: Points, Lines, Line Segments, and Rays",
+     "page": 86,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+       "question": "How many degrees are in a full turn around a point?",
+       "options": [
+        "360°",
+        "180°",
+        "90°",
+        "270°"
+       ],
+       "correctIndex": 0,
+       "explanation": "الدورة الكاملة 360 درجة.",
+       "difficulty": "سهل",
+       "skill": "الزوايا والدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+       "question": "A isosceles triangle has ...",
+       "options": [
+        "3 equal sides",
+        "one right angle",
+        "4 equal sides",
+        "2 equal sides"
+       ],
+       "correctIndex": 3,
+       "explanation": "حسب تعريف نوع المثلث.",
+       "difficulty": "سهل",
+       "skill": "تصنيف المثلثات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+       "question": "Which pair of lines never meet, however far they are extended?",
+       "options": [
+        "curved lines",
+        "parallel lines",
+        "perpendicular lines",
+        "intersecting lines"
+       ],
+       "correctIndex": 1,
+       "explanation": "الخطان المتوازيان لا يتقاطعان أبدًا.",
+       "difficulty": "متوسط",
+       "skill": "الخطوط",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+       "question": "A right-angled triangle has ...",
+       "options": [
+        "3 equal sides",
+        "2 equal sides",
+        "4 equal sides",
+        "one right angle"
+       ],
+       "correctIndex": 3,
+       "explanation": "حسب تعريف نوع المثلث.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف المثلثات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+       "question": "Lines that meet at a right angle are called ...",
+       "options": [
+        "equal lines",
+        "perpendicular lines",
+        "parallel lines",
+        "curved lines"
+       ],
+       "correctIndex": 1,
+       "explanation": "الخطان المتعامدان يتقاطعان بزاوية قائمة.",
+       "difficulty": "صعب",
+       "skill": "الخطوط",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 1: Points, Lines, Line Segments, and Rays",
+        "page": 86
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: The Relation between Two Lines",
+     "page": 89,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 2: The Relation between Two Lines",
+       "question": "A circle has radius 13 cm. What is its diameter?",
+       "options": [
+        "28 cm",
+        "169 cm",
+        "26 cm",
+        "13 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 2: The Relation between Two Lines",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 2: The Relation between Two Lines",
+       "question": "A circle has radius 8 cm. What is its diameter?",
+       "options": [
+        "18 cm",
+        "64 cm",
+        "16 cm",
+        "8 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 2: The Relation between Two Lines",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 2: The Relation between Two Lines",
+       "question": "A circle has radius 7 cm. What is its diameter?",
+       "options": [
+        "16 cm",
+        "49 cm",
+        "14 cm",
+        "7 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 2: The Relation between Two Lines",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 2: The Relation between Two Lines",
+       "question": "A circle has radius 5 cm. What is its diameter?",
+       "options": [
+        "12 cm",
+        "25 cm",
+        "10 cm",
+        "5 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 2: The Relation between Two Lines",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 2: The Relation between Two Lines",
+       "question": "A equilateral triangle has ...",
+       "options": [
+        "one right angle",
+        "4 equal sides",
+        "3 equal sides",
+        "2 equal sides"
+       ],
+       "correctIndex": 2,
+       "explanation": "حسب تعريف نوع المثلث.",
+       "difficulty": "صعب",
+       "skill": "تصنيف المثلثات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 2: The Relation between Two Lines",
+        "page": 89
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Symmetry",
+     "page": 91,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 3: Symmetry",
+       "question": "How many vertices (corners) does a triangle have?",
+       "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 3.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 3: Symmetry",
+        "page": 91
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 3: Symmetry",
+       "question": "Which solid shape is a can of juice most like?",
+       "options": [
+        "cube",
+        "cuboid",
+        "cylinder",
+        "sphere"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشكل الأقرب هو cylinder.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 3: Symmetry",
+        "page": 91
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 3: Symmetry",
+       "question": "Which solid shape is a dice most like?",
+       "options": [
+        "cuboid",
+        "cube",
+        "sphere",
+        "cylinder"
+       ],
+       "correctIndex": 1,
+       "explanation": "الشكل الأقرب هو cube.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 3: Symmetry",
+        "page": 91
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 3: Symmetry",
+       "question": "Which solid shape is an ice-cream cone most like?",
+       "options": [
+        "cube",
+        "cone",
+        "sphere",
+        "cylinder"
+       ],
+       "correctIndex": 1,
+       "explanation": "الشكل الأقرب هو cone.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 3: Symmetry",
+        "page": 91
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 3: Symmetry",
+       "question": "How many faces does a square pyramid have?",
+       "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "للمجسم square pyramid عدد 5 من الأوجه.",
+       "difficulty": "صعب",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 3: Symmetry",
+        "page": 91
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Real-World Geometry",
+     "page": 93,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 4: Real-World Geometry",
+       "question": "A circle has radius 4 cm. What is its diameter?",
+       "options": [
+        "16 cm",
+        "8 cm",
+        "4 cm",
+        "10 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 4: Real-World Geometry",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 4: Real-World Geometry",
+       "question": "A circle has radius 3 cm. What is its diameter?",
+       "options": [
+        "9 cm",
+        "6 cm",
+        "3 cm",
+        "8 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 4: Real-World Geometry",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 4: Real-World Geometry",
+       "question": "A circle has radius 6 cm. What is its diameter?",
+       "options": [
+        "14 cm",
+        "36 cm",
+        "12 cm",
+        "6 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 4: Real-World Geometry",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 4: Real-World Geometry",
+       "question": "A circle has radius 12 cm. What is its diameter?",
+       "options": [
+        "24 cm",
+        "12 cm",
+        "26 cm",
+        "144 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 4: Real-World Geometry",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 4: Real-World Geometry",
+       "question": "A circle has radius 10 cm. What is its diameter?",
+       "options": [
+        "100 cm",
+        "20 cm",
+        "10 cm",
+        "22 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "صعب",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 4: Real-World Geometry",
+        "page": 93
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Classifying Angles",
+     "page": 95,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 5: Classifying Angles",
+       "question": "In a triangle, two angles measure 50° and 25°. What is the third angle?",
+       "options": [
+        "50°",
+        "105°",
+        "130°",
+        "65°"
+       ],
+       "correctIndex": 1,
+       "explanation": "مجموع زوايا المثلث 180 درجة.",
+       "difficulty": "سهل",
+       "skill": "زوايا المثلث",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 5: Classifying Angles",
+        "page": 95
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 5: Classifying Angles",
+       "question": "Two angles form a straight line. One measures 75°. What is the other?",
+       "options": [
+        "105°",
+        "15°",
+        "115°",
+        "75°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموعهما 180، فالآخر 105.",
+       "difficulty": "سهل",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 5: Classifying Angles",
+        "page": 95
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 5: Classifying Angles",
+       "question": "In a triangle, two angles measure 100° and 50°. What is the third angle?",
+       "options": [
+        "30°",
+        "80°",
+        "40°",
+        "100°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموع زوايا المثلث 180 درجة.",
+       "difficulty": "متوسط",
+       "skill": "زوايا المثلث",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 5: Classifying Angles",
+        "page": 95
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 5: Classifying Angles",
+       "question": "An angle measures 60°. What type of angle is it?",
+       "options": [
+        "straight",
+        "acute",
+        "right",
+        "obtuse"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 5: Classifying Angles",
+        "page": 95
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 5: Classifying Angles",
+       "question": "Two angles form a right angle. One measures 20°. What is the other?",
+       "options": [
+        "160°",
+        "80°",
+        "20°",
+        "70°"
+       ],
+       "correctIndex": 3,
+       "explanation": "مجموعهما 90، فالآخر 70.",
+       "difficulty": "صعب",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 5: Classifying Angles",
+        "page": 95
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Drawing Angles",
+     "page": 97,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 6: Drawing Angles",
+       "question": "An angle measures 40°. What type of angle is it?",
+       "options": [
+        "straight",
+        "acute",
+        "right",
+        "obtuse"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "سهل",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 6: Drawing Angles",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 6: Drawing Angles",
+       "question": "Two angles form a right angle. One measures 30°. What is the other?",
+       "options": [
+        "70°",
+        "30°",
+        "60°",
+        "150°"
+       ],
+       "correctIndex": 2,
+       "explanation": "مجموعهما 90، فالآخر 60.",
+       "difficulty": "سهل",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 6: Drawing Angles",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 6: Drawing Angles",
+       "question": "An angle measures 30°. What type of angle is it?",
+       "options": [
+        "obtuse",
+        "straight",
+        "acute",
+        "right"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 6: Drawing Angles",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 6: Drawing Angles",
+       "question": "Two angles form a straight line. One measures 110°. What is the other?",
+       "options": [
+        "110°",
+        "70°",
+        "20°",
+        "80°"
+       ],
+       "correctIndex": 1,
+       "explanation": "مجموعهما 180، فالآخر 70.",
+       "difficulty": "متوسط",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 6: Drawing Angles",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 6: Drawing Angles",
+       "question": "Two angles form a right angle. One measures 70°. What is the other?",
+       "options": [
+        "20°",
+        "110°",
+        "30°",
+        "70°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموعهما 90، فالآخر 20.",
+       "difficulty": "صعب",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 6: Drawing Angles",
+        "page": 97
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Classifying Triangles",
+     "page": 99,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 7: Classifying Triangles",
+       "question": "A circle has radius 9 cm. What is its diameter?",
+       "options": [
+        "18 cm",
+        "9 cm",
+        "20 cm",
+        "81 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 7: Classifying Triangles",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 7: Classifying Triangles",
+       "question": "A circle has radius 15 cm. What is its diameter?",
+       "options": [
+        "15 cm",
+        "32 cm",
+        "225 cm",
+        "30 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "سهل",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 7: Classifying Triangles",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 7: Classifying Triangles",
+       "question": "A circle has radius 11 cm. What is its diameter?",
+       "options": [
+        "11 cm",
+        "24 cm",
+        "121 cm",
+        "22 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 7: Classifying Triangles",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 7: Classifying Triangles",
+       "question": "A circle has radius 14 cm. What is its diameter?",
+       "options": [
+        "28 cm",
+        "14 cm",
+        "30 cm",
+        "196 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "القطر يساوي ضعف نصف القطر.",
+       "difficulty": "متوسط",
+       "skill": "الدائرة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 7: Classifying Triangles",
+        "page": 99
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Drawing Triangles",
+     "page": 102,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 8: Drawing Triangles",
+       "question": "Two angles form a straight line. One measures 150°. What is the other?",
+       "options": [
+        "150°",
+        "30°",
+        "60°",
+        "40°"
+       ],
+       "correctIndex": 1,
+       "explanation": "مجموعهما 180، فالآخر 30.",
+       "difficulty": "صعب",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 8: Drawing Triangles",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 8: Drawing Triangles",
+       "question": "An angle measures 180°. What type of angle is it?",
+       "options": [
+        "obtuse",
+        "straight",
+        "acute",
+        "right"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "سهل",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 8: Drawing Triangles",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 8: Drawing Triangles",
+       "question": "Two angles form a right angle. One measures 80°. What is the other?",
+       "options": [
+        "10°",
+        "100°",
+        "20°",
+        "80°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموعهما 90، فالآخر 10.",
+       "difficulty": "سهل",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 8: Drawing Triangles",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 8: Drawing Triangles",
+       "question": "An angle measures 120°. What type of angle is it?",
+       "options": [
+        "acute",
+        "right",
+        "straight",
+        "obtuse"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 8: Drawing Triangles",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 8: Drawing Triangles",
+       "question": "An angle measures 45°. What type of angle is it?",
+       "options": [
+        "obtuse",
+        "straight",
+        "acute",
+        "right"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 8: Drawing Triangles",
+        "page": 102
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Classifying Quadrilaterals",
+     "page": 104,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 9: Classifying Quadrilaterals",
+       "question": "Which shape has 4 equal sides and 4 right angles?",
+       "options": [
+        "square",
+        "rectangle",
+        "triangle",
+        "circle"
+       ],
+       "correctIndex": 0,
+       "explanation": "المربع له 4 أضلاع متساوية و4 زوايا قائمة.",
+       "difficulty": "صعب",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 9: Classifying Quadrilaterals",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 9: Classifying Quadrilaterals",
+       "question": "How many vertices (corners) does a pentagon have?",
+       "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 5.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 9: Classifying Quadrilaterals",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 9: Classifying Quadrilaterals",
+       "question": "How many vertices (corners) does a hexagon have?",
+       "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 6.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 9: Classifying Quadrilaterals",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 9: Classifying Quadrilaterals",
+       "question": "How many vertices (corners) does a square have?",
+       "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 4.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 9: Classifying Quadrilaterals",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Geometry",
+       "lesson": "Lesson 9: Classifying Quadrilaterals",
+       "question": "Which solid shape is a football most like?",
+       "options": [
+        "cylinder",
+        "cube",
+        "cuboid",
+        "sphere"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشكل الأقرب هو sphere.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 12: Geometry",
+        "lesson": "Lesson 9: Classifying Quadrilaterals",
+        "page": 104
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 13: Angles and the Circle",
+   "lessons": [
+    {
+     "title": "Lesson 1: The Circle and the Degrees",
+     "page": 108,
+     "questions": []
+    },
+    {
+     "title": "Lesson 2: Measuring Angles Using a Circle Model",
+     "page": 111,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+       "question": "An angle measures 150°. What type of angle is it?",
+       "options": [
+        "straight",
+        "obtuse",
+        "acute",
+        "right"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "صعب",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+       "question": "In a triangle, two angles measure 40° and 20°. What is the third angle?",
+       "options": [
+        "120°",
+        "140°",
+        "70°",
+        "40°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموع زوايا المثلث 180 درجة.",
+       "difficulty": "سهل",
+       "skill": "زوايا المثلث",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+       "question": "Two angles form a straight line. One measures 60°. What is the other?",
+       "options": [
+        "130°",
+        "60°",
+        "120°",
+        "30°"
+       ],
+       "correctIndex": 2,
+       "explanation": "مجموعهما 180، فالآخر 120.",
+       "difficulty": "سهل",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+       "question": "Two angles form a straight line. One measures 30°. What is the other?",
+       "options": [
+        "150°",
+        "60°",
+        "160°",
+        "30°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموعهما 180، فالآخر 150.",
+       "difficulty": "متوسط",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+       "question": "An angle measures 135°. What type of angle is it?",
+       "options": [
+        "straight",
+        "obtuse",
+        "acute",
+        "right"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "متوسط",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 2: Measuring Angles Using a Circle Model",
+        "page": 111
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Using Protractors",
+     "page": 113,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 3: Using Protractors",
+       "question": "Two angles form a right angle. One measures 40°. What is the other?",
+       "options": [
+        "50°",
+        "140°",
+        "60°",
+        "40°"
+       ],
+       "correctIndex": 0,
+       "explanation": "مجموعهما 90، فالآخر 50.",
+       "difficulty": "صعب",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 3: Using Protractors",
+        "page": 113
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 3: Using Protractors",
+       "question": "Two angles form a straight line. One measures 130°. What is the other?",
+       "options": [
+        "40°",
+        "60°",
+        "130°",
+        "50°"
+       ],
+       "correctIndex": 3,
+       "explanation": "مجموعهما 180، فالآخر 50.",
+       "difficulty": "سهل",
+       "skill": "الزوايا المتكاملة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 3: Using Protractors",
+        "page": 113
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 3: Using Protractors",
+       "question": "In a triangle, two angles measure 80° and 40°. What is the third angle?",
+       "options": [
+        "100°",
+        "50°",
+        "80°",
+        "60°"
+       ],
+       "correctIndex": 3,
+       "explanation": "مجموع زوايا المثلث 180 درجة.",
+       "difficulty": "سهل",
+       "skill": "زوايا المثلث",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 3: Using Protractors",
+        "page": 113
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 3: Using Protractors",
+       "question": "In a triangle, two angles measure 70° and 35°. What is the third angle?",
+       "options": [
+        "55°",
+        "70°",
+        "75°",
+        "110°"
+       ],
+       "correctIndex": 2,
+       "explanation": "مجموع زوايا المثلث 180 درجة.",
+       "difficulty": "متوسط",
+       "skill": "زوايا المثلث",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 3: Using Protractors",
+        "page": 113
+       }
+      },
+      {
+       "id": "eg-p4-math-lang-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 3: Using Protractors",
+       "question": "Two angles form a right angle. One measures 60°. What is the other?",
+       "options": [
+        "60°",
+        "30°",
+        "120°",
+        "40°"
+       ],
+       "correctIndex": 1,
+       "explanation": "مجموعهما 90، فالآخر 30.",
+       "difficulty": "متوسط",
+       "skill": "الزوايا المتتامة",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 3: Using Protractors",
+        "page": 113
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Measuring Angles",
+     "page": 116,
+     "questions": [
+      {
+       "id": "eg-p4-math-lang-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Angles and the Circle",
+       "lesson": "Lesson 4: Measuring Angles",
+       "question": "An angle measures 90°. What type of angle is it?",
+       "options": [
+        "straight",
+        "right",
+        "acute",
+        "obtuse"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحادة أقل من 90، والقائمة 90، والمنفرجة بين 90 و180.",
+       "difficulty": "صعب",
+       "skill": "تصنيف الزوايا",
+       "source": {
+        "book": "Math-Primary4-Term2.pdf",
+        "unit": "Unit 13: Angles and the Circle",
+        "lesson": "Lesson 4: Measuring Angles",
+        "page": 116
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Drawing Angles",
+     "page": 118,
+     "questions": []
+    },
+    {
+     "title": "Lesson 6: Drawing Angles with a Protractor",
+     "page": 121,
+     "questions": []
+    },
+    {
+     "title": "Lesson 7: Classifying Triangles Using Geometric Tools",
+     "page": 124,
+     "questions": []
+    }
+   ]
+  }
+ ]
+}

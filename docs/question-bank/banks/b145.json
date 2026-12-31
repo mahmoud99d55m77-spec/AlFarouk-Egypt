@@ -1,0 +1,2636 @@
+{
+ "metadata": {
+  "stage": "المرحلة الثانوية",
+  "grade": "الصف الأول الثانوي",
+  "track": "مشترك",
+  "term": 1,
+  "subject": "اللغة الفرنسية",
+  "sourceBook": "اللغة الفرنسية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الثانوية/اول ثانوي/اللغة الفرنسية.pdf",
+  "totalQuestions": 94
+ },
+ "units": [
+  {
+   "title": "Unité 1: Le Club de ma classe",
+   "lessons": [
+    {
+     "title": "Leçon 1: Saluer et se présenter",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0001",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "Pour saluer un professeur le matin, on dit :",
+       "options": [
+        "Bonjour, monsieur !",
+        "Salut, ça va ? (familier)",
+        "Bonne nuit !",
+        "Au revoir !"
+       ],
+       "correctIndex": 0,
+       "explanation": "تحية رسمية صباحية.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0002",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "« Je m'appelle Mathilde » signifie :",
+       "options": [
+        "أحب ماتيلد",
+        "اسمي ماتيلد",
+        "عمري ماتيلد",
+        "أنا من ماتيلد"
+       ],
+       "correctIndex": 1,
+       "explanation": "تقديم النفس بالاسم.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0003",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "Pour demander le nom de quelqu'un :",
+       "options": [
+        "Comment ça va ?",
+        "Comment tu t'appelles ?",
+        "Quel âge as-tu ?",
+        "Où habites-tu ?"
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال عن الاسم.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0004",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "« J'ai 15 ans » exprime :",
+       "options": [
+        "العمر",
+        "الاسم",
+        "الجنسية",
+        "المهنة"
+       ],
+       "correctIndex": 0,
+       "explanation": "avoir + العمر.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0005",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "Réponse à « Comment ça va ? » :",
+       "options": [
+        "Je m'appelle Ali.",
+        "J'ai 15 ans.",
+        "Je suis égyptien.",
+        "Très bien, merci !"
+       ],
+       "correctIndex": 3,
+       "explanation": "الرد على التحية.",
+       "difficulty": "صعب",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0006",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "Pour présenter un ami :",
+       "options": [
+        "Voici mon copain Alex.",
+        "Je suis Alex.",
+        "Tu es Alex ?",
+        "Il s'appelle comment ?"
+       ],
+       "correctIndex": 0,
+       "explanation": "تقديم شخص آخر.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0007",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "Le verbe s'appeler à la première personne :",
+       "options": [
+        "je s'appelle",
+        "je nous appelons",
+        "je m'appelle",
+        "je t'appelles"
+       ],
+       "correctIndex": 2,
+       "explanation": "تصريف s'appeler.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0008",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 1: Saluer et se présenter",
+       "question": "« Salut » est une salutation familière entre amis.",
+       "options": [
+        "خطأ",
+        "صح"
+       ],
+       "correctIndex": 1,
+       "explanation": "تحية غير رسمية للأصدقاء.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 1: Saluer et se présenter",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0009",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "Le nombre 17 en français :",
+       "options": [
+        "dix",
+        "dix-sept",
+        "sept-dix",
+        "soixante"
+       ],
+       "correctIndex": 1,
+       "explanation": "17 = dix-sept.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0010",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "Le nombre 30 en français :",
+       "options": [
+        "trente",
+        "treize",
+        "trois",
+        "trente-trois"
+       ],
+       "correctIndex": 0,
+       "explanation": "30 = trente.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0011",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "Le nombre 50 en français :",
+       "options": [
+        "quinze",
+        "cinq",
+        "soixante",
+        "cinquante"
+       ],
+       "correctIndex": 3,
+       "explanation": "50 = cinquante.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0012",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "La couleur du ciel en jour clair :",
+       "options": [
+        "noir",
+        "bleu",
+        "rouge",
+        "vert"
+       ],
+       "correctIndex": 1,
+       "explanation": "أزرق.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0013",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "Le mélange du rouge et du blanc donne :",
+       "options": [
+        "orange",
+        "gris",
+        "rose",
+        "violet"
+       ],
+       "correctIndex": 2,
+       "explanation": "وردي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0014",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "La première lettre de l'alphabet français :",
+       "options": [
+        "A",
+        "B",
+        "Z",
+        "M"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأبجدية تبدأ بـ A.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0015",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "« Rouge » est la couleur :",
+       "options": [
+        "الأحمر",
+        "الأخضر",
+        "الأصفر",
+        "الأزرق"
+       ],
+       "correctIndex": 0,
+       "explanation": "rouge = أحمر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0016",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+       "question": "Le nombre 42 :",
+       "options": [
+        "quatre-deux",
+        "vingt-deux",
+        "quarante-deux",
+        "quatorze"
+       ],
+       "correctIndex": 2,
+       "explanation": "42 = quarante-deux.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 2: Les nombres, les couleurs et l'alphabet",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 3: Grammaire — être, articles et adjectifs",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0017",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Je ______ égyptien.",
+       "options": [
+        "es",
+        "est",
+        "sommes",
+        "suis"
+       ],
+       "correctIndex": 3,
+       "explanation": "être مع je = suis.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0018",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Tu ______ sympathique.",
+       "options": [
+        "êtes",
+        "es",
+        "suis",
+        "est"
+       ],
+       "correctIndex": 1,
+       "explanation": "être مع tu = es.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0019",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Elle ______ professeure.",
+       "options": [
+        "est",
+        "suis",
+        "es",
+        "sont"
+       ],
+       "correctIndex": 0,
+       "explanation": "être مع elle = est.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0020",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Nous ______ en classe.",
+       "options": [
+        "sommes",
+        "êtes",
+        "sont",
+        "suis"
+       ],
+       "correctIndex": 0,
+       "explanation": "être مع nous = sommes.",
+       "difficulty": "صعب",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0021",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Un garçon, ______ fille.",
+       "options": [
+        "des",
+        "le",
+        "une",
+        "un"
+       ],
+       "correctIndex": 2,
+       "explanation": "أداة نكرة مؤنثة une.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0022",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "______ livres sont sur la table. (indéfini pluriel)",
+       "options": [
+        "La",
+        "Des",
+        "Un",
+        "Une"
+       ],
+       "correctIndex": 1,
+       "explanation": "des للجمع النكرة.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0023",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "Le féminin de « sportif » :",
+       "options": [
+        "sportive",
+        "sportife",
+        "sportifes",
+        "sportivee"
+       ],
+       "correctIndex": 0,
+       "explanation": "مؤنث sportif هو sportive.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0024",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1: Le Club de ma classe",
+       "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+       "question": "C'est ______ Alex. (présenter)",
+       "options": [
+        "Tu",
+        "Il",
+        "Voici",
+        "Je"
+       ],
+       "correctIndex": 2,
+       "explanation": "Voici لتقديم شخص.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 1: Le Club de ma classe",
+        "lesson": "Leçon 3: Grammaire — être, articles et adjectifs",
+        "page": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 2: Le Club des artistes",
+   "lessons": [
+    {
+     "title": "Leçon 1: Les fournitures scolaires et les objets",
+     "page": 20,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0025",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "Pour écrire, j'utilise :",
+       "options": [
+        "un stylo",
+        "une gomme",
+        "une règle",
+        "un sac"
+       ],
+       "correctIndex": 0,
+       "explanation": "قلم للكتابة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0026",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "Pour effacer, j'utilise :",
+       "options": [
+        "une gomme",
+        "un crayon",
+        "un cahier",
+        "une trousse"
+       ],
+       "correctIndex": 0,
+       "explanation": "ممحاة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0027",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "Les livres et les cahiers sont dans :",
+       "options": [
+        "la poche",
+        "le bureau seulement",
+        "le sac à dos",
+        "la trousse"
+       ],
+       "correctIndex": 2,
+       "explanation": "حقيبة الظهر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0028",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "« Une règle » sert à :",
+       "options": [
+        "effacer",
+        "couper",
+        "tracer des lignes droites",
+        "colorier"
+       ],
+       "correctIndex": 2,
+       "explanation": "مسطرة للخطوط.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0029",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "Le pluriel de « un cahier » :",
+       "options": [
+        "les cahier",
+        "des cahiers",
+        "des cahier",
+        "un cahiers"
+       ],
+       "correctIndex": 1,
+       "explanation": "جمع بإضافة s.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0030",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "C'est ______ trousse. (féminin)",
+       "options": [
+        "un",
+        "des",
+        "le",
+        "une"
+       ],
+       "correctIndex": 3,
+       "explanation": "trousse مؤنثة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0031",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "Pour colorier, on utilise :",
+       "options": [
+        "une carte",
+        "des crayons de couleur",
+        "une calculatrice",
+        "un dictionnaire"
+       ],
+       "correctIndex": 1,
+       "explanation": "أقلام ملونة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0032",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+       "question": "« Un dictionnaire » sert à chercher le sens des mots.",
+       "options": [
+        "خطأ",
+        "صح"
+       ],
+       "correctIndex": 1,
+       "explanation": "قاموس لمعاني الكلمات.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 1: Les fournitures scolaires et les objets",
+        "page": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 2: L'âge, l'anniversaire et les mois",
+     "page": 25,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0033",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Pour demander l'âge :",
+       "options": [
+        "Comment tu t'appelles ?",
+        "Où es-tu ?",
+        "Quel jour sommes-nous ?",
+        "Quel âge as-tu ?"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال عن العمر.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0034",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "« Mon anniversaire est en mai » : mai est :",
+       "options": [
+        "شهر مايو",
+        "يوم الاثنين",
+        "فصل الربيع",
+        "عيد"
+       ],
+       "correctIndex": 0,
+       "explanation": "mai = مايو.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0035",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Le premier mois de l'année :",
+       "options": [
+        "janvier",
+        "décembre",
+        "mars",
+        "juin"
+       ],
+       "correctIndex": 0,
+       "explanation": "يناير أول السنة.",
+       "difficulty": "صعب",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0036",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Le mois de la rentrée scolaire en Égypte est souvent :",
+       "options": [
+        "juillet",
+        "avril",
+        "septembre",
+        "janvier"
+       ],
+       "correctIndex": 2,
+       "explanation": "سبتمبر بداية الدراسة.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0037",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Le nombre 70 en français de France :",
+       "options": [
+        "soixante",
+        "dix-sept",
+        "soixante-dix",
+        "septante seulement en France"
+       ],
+       "correctIndex": 2,
+       "explanation": "70 = soixante-dix.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0038",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Le nombre 80 :",
+       "options": [
+        "huitante en France standard",
+        "quatre-vingt-dix",
+        "soixante-vingt",
+        "quatre-vingts"
+       ],
+       "correctIndex": 3,
+       "explanation": "80 = quatre-vingts.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0039",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "Le nombre 100 :",
+       "options": [
+        "cinquante",
+        "cent",
+        "mille",
+        "dix"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 = cent.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0040",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+       "question": "« J'ai 16 ans » : le verbe utilisé est :",
+       "options": [
+        "faire",
+        "avoir",
+        "être",
+        "aller"
+       ],
+       "correctIndex": 1,
+       "explanation": "العمر بـ avoir.",
+       "difficulty": "صعب",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 2: L'âge, l'anniversaire et les mois",
+        "page": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0041",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "J'______ un frère et une sœur.",
+       "options": [
+        "ai",
+        "as",
+        "a",
+        "avons"
+       ],
+       "correctIndex": 0,
+       "explanation": "avoir مع je = ai.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0042",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Tu ______ quel âge ?",
+       "options": [
+        "avez",
+        "as",
+        "ai",
+        "a"
+       ],
+       "correctIndex": 1,
+       "explanation": "avoir مع tu = as.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0043",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Il ______ un sac rouge.",
+       "options": [
+        "ai",
+        "as",
+        "ont",
+        "a"
+       ],
+       "correctIndex": 3,
+       "explanation": "avoir مع il = a.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0044",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Je ne parle ______ français.",
+       "options": [
+        "pas",
+        "ne",
+        "plus seulement",
+        "jamais seulement"
+       ],
+       "correctIndex": 0,
+       "explanation": "النفي ne...pas.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0045",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Nous ______ au collège. (aller)",
+       "options": [
+        "allons",
+        "allez",
+        "vont",
+        "vais"
+       ],
+       "correctIndex": 0,
+       "explanation": "aller مع nous.",
+       "difficulty": "صعب",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0046",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Ils ______ la musique. (aimer)",
+       "options": [
+        "aiment",
+        "aime",
+        "aimes",
+        "aimons"
+       ],
+       "correctIndex": 0,
+       "explanation": "aimer مع ils.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0047",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Vous ______ égyptiens ? (être)",
+       "options": [
+        "es",
+        "êtes",
+        "sommes",
+        "sont"
+       ],
+       "correctIndex": 1,
+       "explanation": "être مع vous.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0048",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2: Le Club des artistes",
+       "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+       "question": "Le verbe « parler » est un verbe du :",
+       "options": [
+        "auxiliaire",
+        "premier groupe (-er)",
+        "deuxième groupe",
+        "troisième groupe"
+       ],
+       "correctIndex": 1,
+       "explanation": "أفعال -er مجموعة أولى.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 2: Le Club des artistes",
+        "lesson": "Leçon 3: Grammaire — avoir, négation et verbes en -er",
+        "page": 30
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 3: Le Club des lecteurs",
+   "lessons": [
+    {
+     "title": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+     "page": 38,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0049",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "La matière où on étudie les nombres :",
+       "options": [
+        "l'histoire",
+        "la géographie",
+        "le sport",
+        "les mathématiques"
+       ],
+       "correctIndex": 3,
+       "explanation": "رياضيات.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0050",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "Le lieu où on lit et emprunte des livres au lycée :",
+       "options": [
+        "la bibliothèque",
+        "la cantine",
+        "le gymnase",
+        "la cour"
+       ],
+       "correctIndex": 0,
+       "explanation": "مكتبة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0051",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "Le lieu où on mange au lycée :",
+       "options": [
+        "la bibliothèque",
+        "le laboratoire",
+        "la salle de classe",
+        "la cantine"
+       ],
+       "correctIndex": 3,
+       "explanation": "مطعم المدرسة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0052",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "« L'emploi du temps » indique :",
+       "options": [
+        "درجات الطالب",
+        "جدول الحصص",
+        "قائمة الطعام",
+        "خريطة المدرسة"
+       ],
+       "correctIndex": 1,
+       "explanation": "جدول المواعيد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0053",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "Le jour après lundi :",
+       "options": [
+        "vendredi",
+        "mardi",
+        "mercredi",
+        "dimanche"
+       ],
+       "correctIndex": 1,
+       "explanation": "الثلاثاء بعد الاثنين.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0054",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "Le week-end en Égypte est souvent :",
+       "options": [
+        "lundi et mardi",
+        "mercredi seulement",
+        "dimanche seulement",
+        "vendredi et samedi"
+       ],
+       "correctIndex": 3,
+       "explanation": "عطلة نهاية الأسبوع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0055",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "Pour demander l'heure :",
+       "options": [
+        "Quel âge as-tu ?",
+        "Quel jour est-ce ?",
+        "Où est la classe ?",
+        "Quelle heure est-il ?"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال عن الساعة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0056",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+       "question": "« Il est huit heures » signifie :",
+       "options": [
+        "ثمانية أيام",
+        "ثمانية طلاب",
+        "الساعة الثامنة",
+        "الساعة السابعة"
+       ],
+       "correctIndex": 2,
+       "explanation": "إخبار بالوقت.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 1: Le lycée, les matières et l'emploi du temps",
+        "page": 38
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 2: Grammaire — il y a, possessifs et questions",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0057",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "______ un livre sur la table.",
+       "options": [
+        "Il est",
+        "C'est sont",
+        "Il ont",
+        "Il y a"
+       ],
+       "correctIndex": 3,
+       "explanation": "il y a لوجود شيء.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0058",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "______ livres dans mon sac. (négation)",
+       "options": [
+        "C'est des",
+        "Il n'y a pas de",
+        "Il y a des",
+        "Il est des"
+       ],
+       "correctIndex": 1,
+       "explanation": "نفي il y a.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0059",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "C'est ______ cahier. (à moi)",
+       "options": [
+        "ma",
+        "mes",
+        "ton",
+        "mon"
+       ],
+       "correctIndex": 3,
+       "explanation": "ملكية مذكرة mon.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0060",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "C'est ______ trousse. (à moi)",
+       "options": [
+        "ma",
+        "mon",
+        "mes",
+        "son"
+       ],
+       "correctIndex": 0,
+       "explanation": "ملكية مؤنثة ma.",
+       "difficulty": "صعب",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0061",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "Ce sont ______ amis. (à moi)",
+       "options": [
+        "ma",
+        "leur",
+        "mes",
+        "mon"
+       ],
+       "correctIndex": 2,
+       "explanation": "ملكية جمع mes.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0062",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "______ est ton professeur ?",
+       "options": [
+        "Quand",
+        "Combien",
+        "Qui",
+        "Où"
+       ],
+       "correctIndex": 2,
+       "explanation": "Qui للسؤال عن شخص.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0063",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "______ habites-tu ?",
+       "options": [
+        "Comment seulement",
+        "Où",
+        "Qui",
+        "Quoi"
+       ],
+       "correctIndex": 1,
+       "explanation": "Où للمكان.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0064",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+       "question": "Combien ______ d'élèves dans la classe ?",
+       "options": [
+        "y a-t-il",
+        "est",
+        "sont",
+        "a"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال عن العدد.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 2: Grammaire — il y a, possessifs et questions",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 3: La lecture et les documents",
+     "page": 47,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0065",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "Un roman est :",
+       "options": [
+        "une bande dessinée seulement",
+        "un dictionnaire",
+        "un livre qui raconte une histoire",
+        "un journal quotidien"
+       ],
+       "correctIndex": 2,
+       "explanation": "رواية.",
+       "difficulty": "صعب",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0066",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "Une bande dessinée (BD) contient :",
+       "options": [
+        "que du texte long",
+        "des cartes",
+        "des tableaux de chiffres",
+        "des images et des bulles de dialogue"
+       ],
+       "correctIndex": 3,
+       "explanation": "قصص مصورة.",
+       "difficulty": "سهل",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0067",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "Le titre d'un livre se trouve :",
+       "options": [
+        "à la dernière page seulement",
+        "dans l'index",
+        "au dos seulement",
+        "sur la couverture"
+       ],
+       "correctIndex": 3,
+       "explanation": "الغلاف يحمل العنوان.",
+       "difficulty": "سهل",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0068",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "L'auteur d'un livre est :",
+       "options": [
+        "le lecteur",
+        "l'imprimeur seulement",
+        "le libraire",
+        "la personne qui l'a écrit"
+       ],
+       "correctIndex": 3,
+       "explanation": "المؤلف.",
+       "difficulty": "متوسط",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0069",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "Pour emprunter un livre, on va :",
+       "options": [
+        "à la cantine",
+        "au stade",
+        "au marché",
+        "à la bibliothèque"
+       ],
+       "correctIndex": 3,
+       "explanation": "استعارة من المكتبة.",
+       "difficulty": "متوسط",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0070",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3: Le Club des lecteurs",
+       "lesson": "Leçon 3: La lecture et les documents",
+       "question": "Lire régulièrement enrichit le vocabulaire.",
+       "options": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "القراءة تثري المفردات.",
+       "difficulty": "صعب",
+       "skill": "Lecture",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 3: Le Club des lecteurs",
+        "lesson": "Leçon 3: La lecture et les documents",
+        "page": 47
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 4: Le Club des athlètes",
+   "lessons": [
+    {
+     "title": "Leçon 1: Le corps, la famille et les sports",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0071",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "On voit avec :",
+       "options": [
+        "le nez",
+        "la bouche",
+        "les yeux",
+        "les oreilles"
+       ],
+       "correctIndex": 2,
+       "explanation": "العينان للرؤية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0072",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "On entend avec :",
+       "options": [
+        "les pieds",
+        "les oreilles",
+        "les yeux",
+        "les mains"
+       ],
+       "correctIndex": 1,
+       "explanation": "الأذنان للسمع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0073",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "Le père de mon père est mon :",
+       "options": [
+        "frère",
+        "cousin",
+        "grand-père",
+        "oncle"
+       ],
+       "correctIndex": 2,
+       "explanation": "الجد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0074",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "La sœur de ma mère est ma :",
+       "options": [
+        "grand-mère",
+        "cousine",
+        "nièce",
+        "tante"
+       ],
+       "correctIndex": 3,
+       "explanation": "الخالة/العمة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0075",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "Le sport où on nage :",
+       "options": [
+        "la natation",
+        "le football",
+        "le tennis",
+        "la course"
+       ],
+       "correctIndex": 0,
+       "explanation": "سباحة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0076",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "On joue au football avec :",
+       "options": [
+        "un vélo",
+        "des skis",
+        "un ballon",
+        "une raquette"
+       ],
+       "correctIndex": 2,
+       "explanation": "كرة قدم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0077",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "Un animal de compagnie courant :",
+       "options": [
+        "le requin",
+        "le chat",
+        "le lion",
+        "l'éléphant"
+       ],
+       "correctIndex": 1,
+       "explanation": "قط حيوان أليف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0078",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 1: Le corps, la famille et les sports",
+       "question": "Pour être en forme, il faut :",
+       "options": [
+        "faire du sport et bien manger",
+        "ne jamais bouger",
+        "manger que des sucreries",
+        "dormir peu"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحة ولياقة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 1: Le corps, la famille et les sports",
+        "page": 52
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+     "page": 57,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0079",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Je ______ au stade.",
+       "options": [
+        "vas",
+        "va",
+        "allons",
+        "vais"
+       ],
+       "correctIndex": 3,
+       "explanation": "aller مع je.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0080",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Tu ______ à l'école.",
+       "options": [
+        "allez",
+        "vas",
+        "vais",
+        "va"
+       ],
+       "correctIndex": 1,
+       "explanation": "aller مع tu.",
+       "difficulty": "صعب",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0081",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Il ______ au marché.",
+       "options": [
+        "vais",
+        "vas",
+        "vont",
+        "va"
+       ],
+       "correctIndex": 3,
+       "explanation": "aller مع il.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0082",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Nous allons ______ cinéma. (à + le)",
+       "options": [
+        "aux",
+        "du",
+        "au",
+        "à la"
+       ],
+       "correctIndex": 2,
+       "explanation": "à+le = au.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0083",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Elle va ______ bibliothèque. (à + la)",
+       "options": [
+        "au",
+        "aux",
+        "des",
+        "à la"
+       ],
+       "correctIndex": 3,
+       "explanation": "à+la تبقى.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0084",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Ils vont ______ magasins. (à + les)",
+       "options": [
+        "à la",
+        "des",
+        "aux",
+        "au"
+       ],
+       "correctIndex": 2,
+       "explanation": "à+les = aux.",
+       "difficulty": "متوسط",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0085",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "Moi, je suis égyptien. Et ______ ?",
+       "options": [
+        "toi",
+        "tu",
+        "je",
+        "il"
+       ],
+       "correctIndex": 0,
+       "explanation": "ضمير توكيد toi.",
+       "difficulty": "صعب",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0086",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+       "question": "C'est pour ______ . (à moi, tonique)",
+       "options": [
+        "me",
+        "mon",
+        "moi",
+        "je"
+       ],
+       "correctIndex": 2,
+       "explanation": "moi بعد حرف جر.",
+       "difficulty": "سهل",
+       "skill": "Grammaire",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 2: Grammaire — aller, articles contractés et toniques",
+        "page": 57
+       }
+      }
+     ]
+    },
+    {
+     "title": "Leçon 3: Décrire une personne et parler des loisirs",
+     "page": 62,
+     "questions": [
+      {
+       "id": "eg-s1-french-t1-q0087",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "« Elle est grande et blonde » décrit :",
+       "options": [
+        "la profession",
+        "l'âge seulement",
+        "l'apparence physique",
+        "le caractère seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "وصف جسدي.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0088",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "« Il est gentil et sociable » décrit :",
+       "options": [
+        "la taille",
+        "la couleur des cheveux",
+        "l'âge",
+        "le caractère"
+       ],
+       "correctIndex": 3,
+       "explanation": "وصف الشخصية.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0089",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "Pour dire ce qu'on aime :",
+       "options": [
+        "Je vais bien.",
+        "J'aime le sport.",
+        "Je déteste tout.",
+        "Je ne sais pas."
+       ],
+       "correctIndex": 1,
+       "explanation": "التعبير عن الإعجاب.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0090",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "Le contraire de « grand » :",
+       "options": [
+        "long",
+        "jeune",
+        "petit",
+        "gros"
+       ],
+       "correctIndex": 2,
+       "explanation": "عكس كبير صغير.",
+       "difficulty": "صعب",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0091",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "Le féminin de « blond » :",
+       "options": [
+        "blonda",
+        "blondie",
+        "blonde",
+        "blondes seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "مؤنث بإضافة e.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0092",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "Pendant mon temps libre, je ______ de la musique.",
+       "options": [
+        "lis seulement",
+        "écoute",
+        "mange",
+        "bois"
+       ],
+       "correctIndex": 1,
+       "explanation": "الاستماع للموسيقى.",
+       "difficulty": "سهل",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0093",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "« J'adore » exprime un goût plus fort que « j'aime ».",
+       "options": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "أعشق أقوى من أحب.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s1-french-t1-q0094",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4: Le Club des athlètes",
+       "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+       "question": "Pour inviter un ami :",
+       "options": [
+        "Merci beaucoup.",
+        "Tu veux jouer au tennis avec moi ?",
+        "Au revoir !",
+        "Bonne nuit !"
+       ],
+       "correctIndex": 1,
+       "explanation": "دعوة لنشاط.",
+       "difficulty": "متوسط",
+       "skill": "Communication",
+       "source": {
+        "book": "اللغة الفرنسية.pdf",
+        "unit": "Unité 4: Le Club des athlètes",
+        "lesson": "Leçon 3: Décrire une personne et parler des loisirs",
+        "page": 62
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

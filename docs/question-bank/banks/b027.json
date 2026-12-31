@@ -1,0 +1,6560 @@
+{
+ "metadata": {
+  "stage": "المرحلة الإعدادية",
+  "grade": "الصف الأول الإعدادي",
+  "track": "عربي",
+  "term": 1,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "English_Prep1_T1.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الاعدادية/اولي اعدادي/English_Prep1_T1.pdf",
+  "totalQuestions": 240
+ },
+ "units": [
+  {
+   "title": "Unit 1: Life in a Digital World",
+   "lessons": [
+    {
+     "title": "Life in a Digital World",
+     "page": 13,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0001",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"digital\" mean?",
+       "options": [
+        "جهاز لوحي",
+        "رقمي",
+        "كتاب إلكتروني",
+        "تطبيق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة digital تعني: رقمي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0002",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"e-book\" mean?",
+       "options": [
+        "تطبيق",
+        "جهاز لوحي",
+        "ينزّل / يحمّل",
+        "كتاب إلكتروني"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة e-book تعني: كتاب إلكتروني.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0003",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"app\" mean?",
+       "options": [
+        "هاتف ذكي",
+        "تطبيق",
+        "جهاز لوحي",
+        "ينزّل / يحمّل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة app تعني: تطبيق.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0004",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"tablet\" mean?",
+       "options": [
+        "موقع إلكتروني",
+        "جهاز لوحي",
+        "ينزّل / يحمّل",
+        "هاتف ذكي"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة tablet تعني: جهاز لوحي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0005",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"download\" mean?",
+       "options": [
+        "ينزّل / يحمّل",
+        "هاتف ذكي",
+        "موقع إلكتروني",
+        "متصل بالإنترنت"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة download تعني: ينزّل / يحمّل.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0006",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"smartphone\" mean?",
+       "options": [
+        "موقع إلكتروني",
+        "متصل بالإنترنت",
+        "بريد إلكتروني",
+        "هاتف ذكي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة smartphone تعني: هاتف ذكي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0007",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"website\" mean?",
+       "options": [
+        "يبحث",
+        "موقع إلكتروني",
+        "متصل بالإنترنت",
+        "بريد إلكتروني"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة website تعني: موقع إلكتروني.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0008",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"online\" mean?",
+       "options": [
+        "متصل بالإنترنت",
+        "بريد إلكتروني",
+        "يبحث",
+        "شاشة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة online تعني: متصل بالإنترنت.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0009",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"email\" mean?",
+       "options": [
+        "شاشة",
+        "وسائل التواصل الاجتماعي",
+        "بريد إلكتروني",
+        "يبحث"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة email تعني: بريد إلكتروني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0010",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"search\" mean?",
+       "options": [
+        "يبحث",
+        "شاشة",
+        "وسائل التواصل الاجتماعي",
+        "رقمي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة search تعني: يبحث.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0011",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"screen\" mean?",
+       "options": [
+        "رقمي",
+        "كتاب إلكتروني",
+        "شاشة",
+        "وسائل التواصل الاجتماعي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة screen تعني: شاشة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0012",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "What does the word \"social media\" mean?",
+       "options": [
+        "وسائل التواصل الاجتماعي",
+        "رقمي",
+        "كتاب إلكتروني",
+        "تطبيق"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة social media تعني: وسائل التواصل الاجتماعي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0013",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "We live in a ___ world full of screens and apps.",
+       "options": [
+        "app",
+        "tablet",
+        "digital",
+        "e-book"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي digital ومعناها: رقمي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0014",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "I read an ___ on my tablet before sleeping.",
+       "options": [
+        "download",
+        "e-book",
+        "app",
+        "tablet"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي e-book ومعناها: كتاب إلكتروني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0015",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "This ___ helps me learn English words every day.",
+       "options": [
+        "download",
+        "smartphone",
+        "app",
+        "tablet"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي app ومعناها: تطبيق.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0016",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "She watches lessons on her ___ at home.",
+       "options": [
+        "download",
+        "smartphone",
+        "website",
+        "tablet"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي tablet ومعناها: جهاز لوحي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0017",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Please ___ the file before the lesson starts.",
+       "options": [
+        "online",
+        "download",
+        "smartphone",
+        "website"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي download ومعناها: ينزّل / يحمّل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0018",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "My ___ can take photos and send messages.",
+       "options": [
+        "online",
+        "email",
+        "smartphone",
+        "website"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي smartphone ومعناها: هاتف ذكي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0019",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Our school ___ has news and timetables.",
+       "options": [
+        "website",
+        "online",
+        "email",
+        "search"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي website ومعناها: موقع إلكتروني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0020",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "We have an ___ class on Friday morning.",
+       "options": [
+        "online",
+        "email",
+        "search",
+        "screen"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي online ومعناها: متصل بالإنترنت.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0021",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Send me an ___ with your homework.",
+       "options": [
+        "screen",
+        "social media",
+        "email",
+        "search"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي email ومعناها: بريد إلكتروني.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0022",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Use the internet to ___ for information.",
+       "options": [
+        "screen",
+        "social media",
+        "digital",
+        "search"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي search ومعناها: يبحث.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0023",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Too much time in front of a ___ hurts your eyes.",
+       "options": [
+        "screen",
+        "social media",
+        "digital",
+        "e-book"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي screen ومعناها: شاشة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0024",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Many teens share photos on ___.",
+       "options": [
+        "e-book",
+        "app",
+        "social media",
+        "digital"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي social media ومعناها: وسائل التواصل الاجتماعي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0025",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "He ___ to school by bus every day.",
+       "options": [
+        "gone",
+        "goes",
+        "go",
+        "going"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع he نضيف s للفعل في المضارع البسيط.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0026",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "They ___ football on Fridays.",
+       "options": [
+        "playing",
+        "played yesterday",
+        "play",
+        "plays"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع they يأتي الفعل في صورته الأساسية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0027",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "She always ___ her homework early.",
+       "options": [
+        "do",
+        "doing",
+        "done",
+        "does"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع she نستخدم does.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0028",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "I ___ TV in the evening.",
+       "options": [
+        "watched tomorrow",
+        "watch",
+        "watches",
+        "watching now"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع I الفعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0029",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "My father ___ in a hospital.",
+       "options": [
+        "works",
+        "work",
+        "working",
+        "workes"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع المفرد الغائب نضيف s.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0030",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "We ___ English twice a week.",
+       "options": [
+        "studies",
+        "studying",
+        "studied yesterday",
+        "study"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع we الفعل أساسي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0031",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "___ you use a computer every day?",
+       "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال المضارع البسيط مع you يبدأ بـ Do.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0032",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "___ she like reading e-books?",
+       "options": [
+        "Are",
+        "Does",
+        "Do",
+        "Is"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع she نستخدم Does.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0033",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "He does not ___ video games at night.",
+       "options": [
+        "plays",
+        "playing",
+        "played",
+        "play"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد does not يأتي الفعل أساسيًا.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0034",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "The sun ___ in the east.",
+       "options": [
+        "rose yesterday",
+        "rises",
+        "rise",
+        "rising"
+       ],
+       "correctIndex": 1,
+       "explanation": "حقيقة عامة بالمضارع البسيط.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0035",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Ali usually ___ up at six.",
+       "options": [
+        "gets",
+        "get",
+        "getting",
+        "got yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "usually تدل على عادة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0036",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Birds ___ south in winter.",
+       "options": [
+        "fly",
+        "flies",
+        "flying",
+        "flew yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع الجمع الفعل أساسي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0037",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "She never ___ late for school.",
+       "options": [
+        "being",
+        "is",
+        "are",
+        "be"
+       ],
+       "correctIndex": 1,
+       "explanation": "never ظرف تكرار مع المضارع البسيط.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0038",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "How often ___ you check your email?",
+       "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال عن التكرار مع you.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0039",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "My sister ___ to music every night.",
+       "options": [
+        "listening",
+        "listened tomorrow",
+        "listens",
+        "listen"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع المفرد الغائب s.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0040",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Life in a Digital World",
+       "lesson": "Life in a Digital World",
+       "question": "Water ___ at 100 degrees.",
+       "options": [
+        "boil",
+        "boiling",
+        "boiled tomorrow",
+        "boils"
+       ],
+       "correctIndex": 3,
+       "explanation": "حقيقة علمية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 1: Life in a Digital World",
+        "lesson": "Life in a Digital World",
+        "page": 13
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Learning to Learn",
+   "lessons": [
+    {
+     "title": "Learning to Learn",
+     "page": 27,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0041",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"visual\" mean?",
+       "options": [
+        "بصري",
+        "سمعي",
+        "حركي",
+        "تجربة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة visual تعني: بصري.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0042",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"auditory\" mean?",
+       "options": [
+        "خريطة ذهنية",
+        "سمعي",
+        "حركي",
+        "تجربة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة auditory تعني: سمعي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0043",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"kinesthetic\" mean?",
+       "options": [
+        "تجربة",
+        "خريطة ذهنية",
+        "تحدٍّ",
+        "حركي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة kinesthetic تعني: حركي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0044",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"experiment\" mean?",
+       "options": [
+        "تحدٍّ",
+        "يتواصل",
+        "تجربة",
+        "خريطة ذهنية"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة experiment تعني: تجربة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0045",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"mind map\" mean?",
+       "options": [
+        "خريطة ذهنية",
+        "تحدٍّ",
+        "يتواصل",
+        "قيادة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mind map تعني: خريطة ذهنية.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0046",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"challenge\" mean?",
+       "options": [
+        "يتواصل",
+        "قيادة",
+        "خبرة / تجربة",
+        "تحدٍّ"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة challenge تعني: تحدٍّ.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0047",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"communicate\" mean?",
+       "options": [
+        "خبرة / تجربة",
+        "مهارة",
+        "يتواصل",
+        "قيادة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة communicate تعني: يتواصل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0048",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"leadership\" mean?",
+       "options": [
+        "طريقة / أسلوب",
+        "قيادة",
+        "خبرة / تجربة",
+        "مهارة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة leadership تعني: قيادة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0049",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"experience\" mean?",
+       "options": [
+        "خبرة / تجربة",
+        "مهارة",
+        "طريقة / أسلوب",
+        "هدف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة experience تعني: خبرة / تجربة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0050",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"skill\" mean?",
+       "options": [
+        "طريقة / أسلوب",
+        "هدف",
+        "بصري",
+        "مهارة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة skill تعني: مهارة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0051",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"method\" mean?",
+       "options": [
+        "هدف",
+        "بصري",
+        "سمعي",
+        "طريقة / أسلوب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة method تعني: طريقة / أسلوب.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0052",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "What does the word \"goal\" mean?",
+       "options": [
+        "حركي",
+        "هدف",
+        "بصري",
+        "سمعي"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة goal تعني: هدف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0053",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "A ___ learner remembers pictures and colours well.",
+       "options": [
+        "experiment",
+        "visual",
+        "auditory",
+        "kinesthetic"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي visual ومعناها: بصري.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0054",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "An ___ learner learns best by listening.",
+       "options": [
+        "mind map",
+        "auditory",
+        "kinesthetic",
+        "experiment"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي auditory ومعناها: سمعي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0055",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "A ___ learner likes to move and practise.",
+       "options": [
+        "challenge",
+        "kinesthetic",
+        "experiment",
+        "mind map"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي kinesthetic ومعناها: حركي.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0056",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "We did a science ___ in the lab.",
+       "options": [
+        "challenge",
+        "communicate",
+        "experiment",
+        "mind map"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي experiment ومعناها: تجربة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0057",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Draw a ___ to organise your ideas.",
+       "options": [
+        "mind map",
+        "challenge",
+        "communicate",
+        "leadership"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي mind map ومعناها: خريطة ذهنية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0058",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Learning a language is a ___ but it is fun.",
+       "options": [
+        "leadership",
+        "experience",
+        "challenge",
+        "communicate"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي challenge ومعناها: تحدٍّ.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0059",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "We ___ with friends by messages and calls.",
+       "options": [
+        "communicate",
+        "leadership",
+        "experience",
+        "skill"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي communicate ومعناها: يتواصل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0060",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Good ___ helps a team work together.",
+       "options": [
+        "experience",
+        "skill",
+        "method",
+        "leadership"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي leadership ومعناها: قيادة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0061",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Travel gives you new ___.",
+       "options": [
+        "method",
+        "goal",
+        "experience",
+        "skill"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي experience ومعناها: خبرة / تجربة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0062",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Reading is an important ___ for students.",
+       "options": [
+        "method",
+        "goal",
+        "visual",
+        "skill"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي skill ومعناها: مهارة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0063",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "This study ___ helps me remember words.",
+       "options": [
+        "method",
+        "goal",
+        "visual",
+        "auditory"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي method ومعناها: طريقة / أسلوب.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0064",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "My ___ is to speak English well.",
+       "options": [
+        "auditory",
+        "kinesthetic",
+        "goal",
+        "visual"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي goal ومعناها: هدف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0065",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Look! The baby ___ now.",
+       "options": [
+        "cried",
+        "is crying",
+        "cry",
+        "cries"
+       ],
+       "correctIndex": 1,
+       "explanation": "now تدل على المضارع المستمر.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0066",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "They ___ football at the moment.",
+       "options": [
+        "play",
+        "plays",
+        "played",
+        "are playing"
+       ],
+       "correctIndex": 3,
+       "explanation": "at the moment للمستمر.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0067",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "She ___ her homework right now.",
+       "options": [
+        "do",
+        "does",
+        "did",
+        "is doing"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع she نستخدم is + فعل ing.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0068",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "I ___ for my exam today.",
+       "options": [
+        "study every day",
+        "studies",
+        "studied yesterday",
+        "am studying"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث جارٍ الآن.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0069",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "___ you listening to me?",
+       "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال المستمر مع you.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0070",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "He is not ___ TV now; he is reading.",
+       "options": [
+        "watches",
+        "watched",
+        "watching",
+        "watch"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد is not فعل ing.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0071",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "We ___ a new lesson this week.",
+       "options": [
+        "learns",
+        "learned yesterday",
+        "learn every week",
+        "are learning"
+       ],
+       "correctIndex": 3,
+       "explanation": "فترة حالية مؤقتة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0072",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "She can ___ very fast.",
+       "options": [
+        "swam",
+        "swim",
+        "swims",
+        "swimming"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد can الفعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0073",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "I cannot ___ this heavy box.",
+       "options": [
+        "carried",
+        "carry",
+        "carries",
+        "carrying"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد cannot الفعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0074",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Can you ___ me, please?",
+       "options": [
+        "help",
+        "helps",
+        "helping",
+        "helped"
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب مهذب بـ can.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0075",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Birds can ___, but penguins cannot.",
+       "options": [
+        "fly",
+        "flies",
+        "flying",
+        "flew"
+       ],
+       "correctIndex": 0,
+       "explanation": "القدرة بـ can.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0076",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "He ___ speak three languages.",
+       "options": [
+        "can to",
+        "can",
+        "cans",
+        "is can"
+       ],
+       "correctIndex": 1,
+       "explanation": "can فعل ناقص لا يأخذ s.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0077",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "Listen! Someone ___ at the door.",
+       "options": [
+        "knocks",
+        "knocked yesterday",
+        "is knocking",
+        "knock"
+       ],
+       "correctIndex": 2,
+       "explanation": "Listen تدل على حدث الآن.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0078",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "The students ___ quiet now.",
+       "options": [
+        "being yesterday",
+        "are being",
+        "is being",
+        "be"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع الجمع are.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0079",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "My mother ___ dinner at the moment.",
+       "options": [
+        "is cooking",
+        "cook",
+        "cooks",
+        "cooked"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدث جارٍ.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0080",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Learning to Learn",
+       "lesson": "Learning to Learn",
+       "question": "___ he ride a bike? Yes, he can.",
+       "options": [
+        "Cans",
+        "Can",
+        "Does can",
+        "Is can"
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال القدرة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 2: Learning to Learn",
+        "lesson": "Learning to Learn",
+        "page": 27
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Role Models",
+   "lessons": [
+    {
+     "title": "Role Models",
+     "page": 41,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0081",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"hero\" mean?",
+       "options": [
+        "بطل",
+        "يُلهم",
+        "شجاع",
+        "طيّب / لطيف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة hero تعني: بطل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0082",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"inspire\" mean?",
+       "options": [
+        "شجاع",
+        "طيّب / لطيف",
+        "مصمّم / عازم",
+        "يُلهم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة inspire تعني: يُلهم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0083",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"brave\" mean?",
+       "options": [
+        "مهتم بالآخرين",
+        "شجاع",
+        "طيّب / لطيف",
+        "مصمّم / عازم"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة brave تعني: شجاع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0084",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"kind\" mean?",
+       "options": [
+        "مصمّم / عازم",
+        "مهتم بالآخرين",
+        "قدوة",
+        "طيّب / لطيف"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة kind تعني: طيّب / لطيف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0085",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"determined\" mean?",
+       "options": [
+        "مهتم بالآخرين",
+        "قدوة",
+        "مجتمع",
+        "مصمّم / عازم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة determined تعني: مصمّم / عازم.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0086",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"caring\" mean?",
+       "options": [
+        "قدوة",
+        "مجتمع",
+        "إنجاز",
+        "مهتم بالآخرين"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة caring تعني: مهتم بالآخرين.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0087",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"role model\" mean?",
+       "options": [
+        "قدوة",
+        "مجتمع",
+        "إنجاز",
+        "مقتنع"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة role model تعني: قدوة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0088",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"community\" mean?",
+       "options": [
+        "إنجاز",
+        "مقتنع",
+        "جائزة",
+        "مجتمع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة community تعني: مجتمع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0089",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"achievement\" mean?",
+       "options": [
+        "مقتنع",
+        "جائزة",
+        "صدق / أمانة",
+        "إنجاز"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة achievement تعني: إنجاز.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0090",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"convinced\" mean?",
+       "options": [
+        "بطل",
+        "مقتنع",
+        "جائزة",
+        "صدق / أمانة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة convinced تعني: مقتنع.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0091",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"award\" mean?",
+       "options": [
+        "يُلهم",
+        "جائزة",
+        "صدق / أمانة",
+        "بطل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة award تعني: جائزة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0092",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "What does the word \"honesty\" mean?",
+       "options": [
+        "صدق / أمانة",
+        "بطل",
+        "يُلهم",
+        "شجاع"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة honesty تعني: صدق / أمانة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0093",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "The firefighter is a real ___ in our town.",
+       "options": [
+        "kind",
+        "hero",
+        "inspire",
+        "brave"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي hero ومعناها: بطل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0094",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "Great teachers ___ their students to work hard.",
+       "options": [
+        "inspire",
+        "brave",
+        "kind",
+        "determined"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي inspire ومعناها: يُلهم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0095",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "The ___ soldier saved his friend.",
+       "options": [
+        "caring",
+        "brave",
+        "kind",
+        "determined"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي brave ومعناها: شجاع.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0096",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "Be ___ to people and animals.",
+       "options": [
+        "caring",
+        "role model",
+        "kind",
+        "determined"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي kind ومعناها: طيّب / لطيف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0097",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "She is ___ to succeed in her studies.",
+       "options": [
+        "role model",
+        "community",
+        "determined",
+        "caring"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي determined ومعناها: مصمّم / عازم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0098",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "A ___ nurse looks after patients gently.",
+       "options": [
+        "achievement",
+        "caring",
+        "role model",
+        "community"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي caring ومعناها: مهتم بالآخرين.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0099",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "My father is my ___ in life.",
+       "options": [
+        "community",
+        "achievement",
+        "convinced",
+        "role model"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي role model ومعناها: قدوة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0100",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "We should help our local ___.",
+       "options": [
+        "award",
+        "community",
+        "achievement",
+        "convinced"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي community ومعناها: مجتمع.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0101",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "Winning the prize was a great ___.",
+       "options": [
+        "honesty",
+        "achievement",
+        "convinced",
+        "award"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي achievement ومعناها: إنجاز.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0102",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "I am ___ that practice makes perfect.",
+       "options": [
+        "convinced",
+        "award",
+        "honesty",
+        "hero"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي convinced ومعناها: مقتنع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0103",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "She won an ___ for her science project.",
+       "options": [
+        "award",
+        "honesty",
+        "hero",
+        "inspire"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي award ومعناها: جائزة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0104",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "___ is the best policy.",
+       "options": [
+        "brave",
+        "honesty",
+        "hero",
+        "inspire"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي honesty ومعناها: صدق / أمانة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0105",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "We ___ to Alexandria last summer.",
+       "options": [
+        "going",
+        "went",
+        "go",
+        "goes"
+       ],
+       "correctIndex": 1,
+       "explanation": "last summer للماضي البسيط.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0106",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "She ___ a prize yesterday.",
+       "options": [
+        "wins",
+        "winning",
+        "won",
+        "win"
+       ],
+       "correctIndex": 2,
+       "explanation": "yesterday للماضي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0107",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "They ___ a film last night.",
+       "options": [
+        "watching",
+        "watched",
+        "watch",
+        "watches"
+       ],
+       "correctIndex": 1,
+       "explanation": "فعل منتظم في الماضي ed.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0108",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "He ___ his homework two hours ago.",
+       "options": [
+        "finishes",
+        "finishing",
+        "finished",
+        "finish"
+       ],
+       "correctIndex": 2,
+       "explanation": "ago تدل على الماضي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0109",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "I ___ a new friend at school yesterday.",
+       "options": [
+        "making",
+        "made",
+        "make",
+        "makes"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضي make هو made.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0110",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "___ you visit your uncle last Friday?",
+       "options": [
+        "Did",
+        "Do",
+        "Does",
+        "Are"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال الماضي بـ Did.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0111",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "She did not ___ to school yesterday.",
+       "options": [
+        "went",
+        "goes",
+        "going",
+        "go"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد did not الفعل أساسي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0112",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "The children ___ in the park yesterday.",
+       "options": [
+        "played",
+        "play",
+        "plays",
+        "playing"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضٍ بسيط.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0113",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "My grandfather ___ me many stories when I was young.",
+       "options": [
+        "told",
+        "tell",
+        "tells",
+        "telling"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي tell هو told.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0114",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "We ___ happy at the party last week.",
+       "options": [
+        "are",
+        "is",
+        "were",
+        "was"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع we في الماضي were.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0115",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "He ___ ill yesterday, so he stayed home.",
+       "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع he في الماضي was.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0116",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "She ___ a letter to her friend last month.",
+       "options": [
+        "wrote",
+        "write",
+        "writes",
+        "writing"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي write هو wrote.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0117",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "They ___ the match last Sunday.",
+       "options": [
+        "loses",
+        "losing",
+        "lost",
+        "lose"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضي lose هو lost.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0118",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "I ___ my keys yesterday and could not find them.",
+       "options": [
+        "lose",
+        "loses",
+        "losing",
+        "lost"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث ماضٍ.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0119",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "___ she win the race? Yes, she did.",
+       "options": [
+        "Is",
+        "Did",
+        "Does",
+        "Do"
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال ماضٍ.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0120",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Role Models",
+       "lesson": "Role Models",
+       "question": "The hero ___ many people in the fire.",
+       "options": [
+        "saved",
+        "save",
+        "saves",
+        "saving"
+       ],
+       "correctIndex": 0,
+       "explanation": "فعل منتظم ماضٍ.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 3: Role Models",
+        "lesson": "Role Models",
+        "page": 41
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Smart Choices",
+   "lessons": [
+    {
+     "title": "Smart Choices",
+     "page": 59,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0121",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"decision\" mean?",
+       "options": [
+        "عادل",
+        "فخور",
+        "يُحسّن",
+        "قرار"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة decision تعني: قرار.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0122",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"fair\" mean?",
+       "options": [
+        "وعد / يعد",
+        "عادل",
+        "فخور",
+        "يُحسّن"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة fair تعني: عادل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0123",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"proud\" mean?",
+       "options": [
+        "فخور",
+        "يُحسّن",
+        "وعد / يعد",
+        "اختيار"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة proud تعني: فخور.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0124",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"improve\" mean?",
+       "options": [
+        "اختيار",
+        "إيجابي",
+        "يُحسّن",
+        "وعد / يعد"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة improve تعني: يُحسّن.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0125",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"promise\" mean?",
+       "options": [
+        "إيجابي",
+        "سلبي",
+        "وعد / يعد",
+        "اختيار"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة promise تعني: وعد / يعد.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0126",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"choice\" mean?",
+       "options": [
+        "اختيار",
+        "إيجابي",
+        "سلبي",
+        "مسؤول"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة choice تعني: اختيار.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0127",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"positive\" mean?",
+       "options": [
+        "سلبي",
+        "مسؤول",
+        "مهمل / غير حذر",
+        "إيجابي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة positive تعني: إيجابي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0128",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"negative\" mean?",
+       "options": [
+        "سلبي",
+        "مسؤول",
+        "مهمل / غير حذر",
+        "حكيم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة negative تعني: سلبي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0129",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"responsible\" mean?",
+       "options": [
+        "مسؤول",
+        "مهمل / غير حذر",
+        "حكيم",
+        "نتيجة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة responsible تعني: مسؤول.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0130",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"careless\" mean?",
+       "options": [
+        "مهمل / غير حذر",
+        "حكيم",
+        "نتيجة",
+        "قرار"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة careless تعني: مهمل / غير حذر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0131",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"wise\" mean?",
+       "options": [
+        "نتيجة",
+        "قرار",
+        "عادل",
+        "حكيم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة wise تعني: حكيم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0132",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What does the word \"outcome\" mean?",
+       "options": [
+        "قرار",
+        "عادل",
+        "فخور",
+        "نتيجة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة outcome تعني: نتيجة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0133",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "Making a good ___ needs careful thinking.",
+       "options": [
+        "decision",
+        "fair",
+        "proud",
+        "improve"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي decision ومعناها: قرار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0134",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "A ___ judge treats everyone equally.",
+       "options": [
+        "proud",
+        "improve",
+        "promise",
+        "fair"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي fair ومعناها: عادل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0135",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "I am ___ of my school.",
+       "options": [
+        "improve",
+        "promise",
+        "choice",
+        "proud"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي proud ومعناها: فخور.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0136",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "Reading every day will ___ your English.",
+       "options": [
+        "improve",
+        "promise",
+        "choice",
+        "positive"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي improve ومعناها: يُحسّن.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0137",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "I ___ to help you tomorrow.",
+       "options": [
+        "negative",
+        "promise",
+        "choice",
+        "positive"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي promise ومعناها: وعد / يعد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0138",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "You made the right ___.",
+       "options": [
+        "positive",
+        "negative",
+        "responsible",
+        "choice"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي choice ومعناها: اختيار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0139",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "Think in a ___ way and do not give up.",
+       "options": [
+        "careless",
+        "positive",
+        "negative",
+        "responsible"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي positive ومعناها: إيجابي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0140",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "A ___ attitude makes problems bigger.",
+       "options": [
+        "responsible",
+        "careless",
+        "wise",
+        "negative"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي negative ومعناها: سلبي.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0141",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "A ___ student does his homework on time.",
+       "options": [
+        "responsible",
+        "careless",
+        "wise",
+        "outcome"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي responsible ومعناها: مسؤول.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0142",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "A ___ driver may cause accidents.",
+       "options": [
+        "careless",
+        "wise",
+        "outcome",
+        "decision"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي careless ومعناها: مهمل / غير حذر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0143",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "A ___ man thinks before he speaks.",
+       "options": [
+        "wise",
+        "outcome",
+        "decision",
+        "fair"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي wise ومعناها: حكيم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0144",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "The ___ of hard work is success.",
+       "options": [
+        "decision",
+        "fair",
+        "proud",
+        "outcome"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي outcome ومعناها: نتيجة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0145",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If it rains, we ___ at home.",
+       "options": [
+        "stay yesterday",
+        "stays",
+        "stayed",
+        "will stay"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحالة الأولى: if + مضارع، will + فعل.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0146",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If you study hard, you ___ the exam.",
+       "options": [
+        "pass yesterday",
+        "passes",
+        "passed",
+        "will pass"
+       ],
+       "correctIndex": 3,
+       "explanation": "نتيجة مستقبلية محتملة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0147",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "You should ___ more water every day.",
+       "options": [
+        "drinking",
+        "drank",
+        "drink",
+        "drinks"
+       ],
+       "correctIndex": 2,
+       "explanation": "نصيحة بـ should + فعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0148",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "You should not ___ in class.",
+       "options": [
+        "shouted",
+        "shout",
+        "shouts",
+        "shouting"
+       ],
+       "correctIndex": 1,
+       "explanation": "نصيحة بالنفي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0149",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If she ___ early, she will catch the bus.",
+       "options": [
+        "left",
+        "leaves",
+        "leave",
+        "will leave"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد if مضارع بسيط.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0150",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "He should ___ to bed early tonight.",
+       "options": [
+        "going",
+        "went",
+        "go",
+        "goes"
+       ],
+       "correctIndex": 2,
+       "explanation": "should + فعل أساسي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0151",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If they ___ late, the teacher will be angry.",
+       "options": [
+        "be tomorrow",
+        "are",
+        "will be",
+        "were yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد if مضارع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0152",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "What should I ___ if I feel ill?",
+       "options": [
+        "did",
+        "do",
+        "does",
+        "doing"
+       ],
+       "correctIndex": 1,
+       "explanation": "طلب نصيحة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0153",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If you ___ ice, it melts.",
+       "options": [
+        "heats tomorrow",
+        "heat",
+        "will heat",
+        "heated yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "حقيقة عامة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0154",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "She will help you if you ___ her.",
+       "options": [
+        "will ask",
+        "asked yesterday",
+        "asks tomorrow",
+        "ask"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد if مضارع بسيط.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0155",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "You ___ smoke; it is bad for your health.",
+       "options": [
+        "should not",
+        "should",
+        "will",
+        "can to"
+       ],
+       "correctIndex": 0,
+       "explanation": "نصيحة صحية بالنفي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0156",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If I ___ enough money, I will buy a bike.",
+       "options": [
+        "had yesterday",
+        "has",
+        "have",
+        "will have"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد if مع I مضارع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0157",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "Students should ___ their teachers.",
+       "options": [
+        "respecting",
+        "respected",
+        "respect",
+        "respects"
+       ],
+       "correctIndex": 2,
+       "explanation": "should + فعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0158",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If the weather ___ fine, we will play outside.",
+       "options": [
+        "was yesterday",
+        "be tomorrow",
+        "is",
+        "will be"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد if مضارع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0159",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "He should not ___ too much fast food.",
+       "options": [
+        "eats",
+        "eating",
+        "ate",
+        "eat"
+       ],
+       "correctIndex": 3,
+       "explanation": "نصيحة غذائية.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0160",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Smart Choices",
+       "lesson": "Smart Choices",
+       "question": "If you practise daily, your English ___ better.",
+       "options": [
+        "gets yesterday",
+        "got",
+        "will get",
+        "get yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "نتيجة مستقبلية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 4: Smart Choices",
+        "lesson": "Smart Choices",
+        "page": 59
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Future Dreams",
+   "lessons": [
+    {
+     "title": "Future Dreams",
+     "page": 73,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0161",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"ambition\" mean?",
+       "options": [
+        "طموح",
+        "يطوّر",
+        "فرصة",
+        "خطة / يخطط"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة ambition تعني: طموح.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0162",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"develop\" mean?",
+       "options": [
+        "مهنة",
+        "يطوّر",
+        "فرصة",
+        "خطة / يخطط"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة develop تعني: يطوّر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0163",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"opportunity\" mean?",
+       "options": [
+        "خطة / يخطط",
+        "مهنة",
+        "يستكشف",
+        "فرصة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة opportunity تعني: فرصة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0164",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"plan\" mean?",
+       "options": [
+        "يستكشف",
+        "حلم",
+        "خطة / يخطط",
+        "مهنة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة plan تعني: خطة / يخطط.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0165",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"profession\" mean?",
+       "options": [
+        "يستكشف",
+        "حلم",
+        "موهبة",
+        "مهنة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة profession تعني: مهنة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0166",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"explore\" mean?",
+       "options": [
+        "موهبة",
+        "يشارك",
+        "يستكشف",
+        "حلم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة explore تعني: يستكشف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0167",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"dream\" mean?",
+       "options": [
+        "حلم",
+        "موهبة",
+        "يشارك",
+        "تدريب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة dream تعني: حلم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0168",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"talent\" mean?",
+       "options": [
+        "نجاح",
+        "موهبة",
+        "يشارك",
+        "تدريب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة talent تعني: موهبة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0169",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"participate\" mean?",
+       "options": [
+        "نجاح",
+        "يحقق",
+        "يشارك",
+        "تدريب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة participate تعني: يشارك.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0170",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"training\" mean?",
+       "options": [
+        "يحقق",
+        "طموح",
+        "تدريب",
+        "نجاح"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة training تعني: تدريب.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0171",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"success\" mean?",
+       "options": [
+        "يحقق",
+        "طموح",
+        "يطوّر",
+        "نجاح"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة success تعني: نجاح.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0172",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What does the word \"achieve\" mean?",
+       "options": [
+        "يحقق",
+        "طموح",
+        "يطوّر",
+        "فرصة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة achieve تعني: يحقق.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0173",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Her ___ is to become a doctor.",
+       "options": [
+        "plan",
+        "ambition",
+        "develop",
+        "opportunity"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي ambition ومعناها: طموح.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0174",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "We should ___ our skills every day.",
+       "options": [
+        "profession",
+        "develop",
+        "opportunity",
+        "plan"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي develop ومعناها: يطوّر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0175",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Education gives you a great ___ in life.",
+       "options": [
+        "plan",
+        "profession",
+        "explore",
+        "opportunity"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي opportunity ومعناها: فرصة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0176",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Make a ___ before you start studying.",
+       "options": [
+        "profession",
+        "explore",
+        "dream",
+        "plan"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي plan ومعناها: خطة / يخطط.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0177",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Teaching is a noble ___.",
+       "options": [
+        "profession",
+        "explore",
+        "dream",
+        "talent"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي profession ومعناها: مهنة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0178",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Scientists ___ space to learn more.",
+       "options": [
+        "talent",
+        "participate",
+        "explore",
+        "dream"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي explore ومعناها: يستكشف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0179",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "My ___ is to travel around the world.",
+       "options": [
+        "training",
+        "dream",
+        "talent",
+        "participate"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي dream ومعناها: حلم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0180",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "She has a ___ for drawing.",
+       "options": [
+        "training",
+        "success",
+        "talent",
+        "participate"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي talent ومعناها: موهبة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0181",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "All students should ___ in school activities.",
+       "options": [
+        "achieve",
+        "participate",
+        "training",
+        "success"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي participate ومعناها: يشارك.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0182",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Athletes need daily ___.",
+       "options": [
+        "ambition",
+        "training",
+        "success",
+        "achieve"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي training ومعناها: تدريب.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0183",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Hard work leads to ___.",
+       "options": [
+        "achieve",
+        "ambition",
+        "develop",
+        "success"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي success ومعناها: نجاح.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0184",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "You can ___ your goals with effort.",
+       "options": [
+        "develop",
+        "opportunity",
+        "achieve",
+        "ambition"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي achieve ومعناها: يحقق.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0185",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "I am going to ___ a doctor in the future.",
+       "options": [
+        "becomes",
+        "became",
+        "becoming yesterday",
+        "become"
+       ],
+       "correctIndex": 3,
+       "explanation": "going to + فعل أساسي لخطة مستقبلية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0186",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "She is going to ___ hard this year.",
+       "options": [
+        "studied",
+        "studying yesterday",
+        "study",
+        "studies"
+       ],
+       "correctIndex": 2,
+       "explanation": "خطة مستقبلية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0187",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "They are going to ___ a new school here.",
+       "options": [
+        "build",
+        "builds",
+        "built yesterday",
+        "building yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "going to للخطط.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0188",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "Look at the clouds! It is going to ___.",
+       "options": [
+        "rain yesterday",
+        "rain",
+        "rains",
+        "rained"
+       ],
+       "correctIndex": 1,
+       "explanation": "توقع مبني على دليل حاضر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0189",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "We ___ visit our grandparents next week.",
+       "options": [
+        "goes to",
+        "are going to",
+        "is going to",
+        "going to yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع we نستخدم are.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0190",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "He ___ travel to London next month.",
+       "options": [
+        "am going to",
+        "go yesterday",
+        "is going to",
+        "are going to"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع he نستخدم is.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0191",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "___ you going to join the club?",
+       "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+       ],
+       "correctIndex": 2,
+       "explanation": "سؤال going to مع you.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0192",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "I am not going to ___ TV tonight.",
+       "options": [
+        "watching yesterday",
+        "watch",
+        "watches",
+        "watched"
+       ],
+       "correctIndex": 1,
+       "explanation": "نفي going to.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0193",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "She ___ be a teacher when she grows up.",
+       "options": [
+        "am going to",
+        "goes yesterday",
+        "is going to",
+        "are going to"
+       ],
+       "correctIndex": 2,
+       "explanation": "نية مستقبلية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0194",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "What are you going to ___ after school?",
+       "options": [
+        "do",
+        "does",
+        "doing yesterday",
+        "did"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال عن خطة.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0195",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "The team is going to ___ the match, I think.",
+       "options": [
+        "won yesterday",
+        "winning yesterday",
+        "win",
+        "wins"
+       ],
+       "correctIndex": 2,
+       "explanation": "توقع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0196",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "We are going to ___ a party on Friday.",
+       "options": [
+        "has",
+        "had yesterday",
+        "having yesterday",
+        "have"
+       ],
+       "correctIndex": 3,
+       "explanation": "خطة مرتبة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0197",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "He is going to ___ his bike tomorrow.",
+       "options": [
+        "repair",
+        "repairs",
+        "repaired",
+        "repairing yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "going to + أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0198",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "They ___ going to move to a new house.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع they نستخدم are.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0199",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "I ___ going to learn French next year.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع I نستخدم am.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0200",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Future Dreams",
+       "lesson": "Future Dreams",
+       "question": "She is going to ___ her friend this evening.",
+       "options": [
+        "met yesterday",
+        "meeting yesterday",
+        "meet",
+        "meets"
+       ],
+       "correctIndex": 2,
+       "explanation": "خطة قريبة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 5: Future Dreams",
+        "lesson": "Future Dreams",
+        "page": 73
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Global Citizens",
+   "lessons": [
+    {
+     "title": "Global Citizens",
+     "page": 87,
+     "questions": [
+      {
+       "id": "eg-prep1-english-t1-q0201",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"citizen\" mean?",
+       "options": [
+        "بيئة",
+        "متطوع / يتطوع",
+        "مواطن",
+        "قاعدة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة citizen تعني: مواطن.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0202",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"rule\" mean?",
+       "options": [
+        "بيئة",
+        "متطوع / يتطوع",
+        "يشجع",
+        "قاعدة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة rule تعني: قاعدة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0203",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"environment\" mean?",
+       "options": [
+        "متطوع / يتطوع",
+        "يشجع",
+        "ثقافة",
+        "بيئة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة environment تعني: بيئة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0204",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"volunteer\" mean?",
+       "options": [
+        "متطوع / يتطوع",
+        "يشجع",
+        "ثقافة",
+        "تنوع"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة volunteer تعني: متطوع / يتطوع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0205",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"encourage\" mean?",
+       "options": [
+        "تنوع",
+        "حقوق",
+        "يشجع",
+        "ثقافة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة encourage تعني: يشجع.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0206",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"culture\" mean?",
+       "options": [
+        "ثقافة",
+        "تنوع",
+        "حقوق",
+        "واجبات"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة culture تعني: ثقافة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0207",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"diversity\" mean?",
+       "options": [
+        "تنوع",
+        "حقوق",
+        "واجبات",
+        "تأثير"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة diversity تعني: تنوع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0208",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"rights\" mean?",
+       "options": [
+        "واجبات",
+        "تأثير",
+        "احترام / يحترم",
+        "حقوق"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة rights تعني: حقوق.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0209",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"duties\" mean?",
+       "options": [
+        "تأثير",
+        "احترام / يحترم",
+        "عالمي",
+        "واجبات"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة duties تعني: واجبات.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0210",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"impact\" mean?",
+       "options": [
+        "عالمي",
+        "مواطن",
+        "تأثير",
+        "احترام / يحترم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة impact تعني: تأثير.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0211",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"respect\" mean?",
+       "options": [
+        "مواطن",
+        "قاعدة",
+        "احترام / يحترم",
+        "عالمي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة respect تعني: احترام / يحترم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0212",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "What does the word \"global\" mean?",
+       "options": [
+        "عالمي",
+        "مواطن",
+        "قاعدة",
+        "بيئة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة global تعني: عالمي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0213",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Every ___ should respect the law.",
+       "options": [
+        "volunteer",
+        "citizen",
+        "rule",
+        "environment"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي citizen ومعناها: مواطن.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0214",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Follow the school ___s carefully.",
+       "options": [
+        "environment",
+        "volunteer",
+        "encourage",
+        "rule"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي rule ومعناها: قاعدة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0215",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We must protect the ___.",
+       "options": [
+        "encourage",
+        "culture",
+        "environment",
+        "volunteer"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي environment ومعناها: بيئة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0216",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "He works as a ___ in a hospital.",
+       "options": [
+        "volunteer",
+        "encourage",
+        "culture",
+        "diversity"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي volunteer ومعناها: متطوع / يتطوع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0217",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Teachers ___ students to read.",
+       "options": [
+        "diversity",
+        "rights",
+        "encourage",
+        "culture"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي encourage ومعناها: يشجع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0218",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Egypt has a rich ancient ___.",
+       "options": [
+        "diversity",
+        "rights",
+        "duties",
+        "culture"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي culture ومعناها: ثقافة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0219",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "___ makes our community stronger.",
+       "options": [
+        "impact",
+        "diversity",
+        "rights",
+        "duties"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي diversity ومعناها: تنوع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0220",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Children have ___ to education.",
+       "options": [
+        "respect",
+        "rights",
+        "duties",
+        "impact"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي rights ومعناها: حقوق.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0221",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Citizens have ___ as well as rights.",
+       "options": [
+        "respect",
+        "global",
+        "duties",
+        "impact"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي duties ومعناها: واجبات.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0222",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Small actions can have a big ___.",
+       "options": [
+        "respect",
+        "global",
+        "citizen",
+        "impact"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي impact ومعناها: تأثير.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0223",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We should ___ other cultures.",
+       "options": [
+        "rule",
+        "respect",
+        "global",
+        "citizen"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي respect ومعناها: احترام / يحترم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0224",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Climate change is a ___ problem.",
+       "options": [
+        "rule",
+        "environment",
+        "global",
+        "citizen"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي global ومعناها: عالمي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0225",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "You ___ wear a seat belt in a car.",
+       "options": [
+        "must to",
+        "musting",
+        "must",
+        "musts"
+       ],
+       "correctIndex": 2,
+       "explanation": "must للالتزام.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0226",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Students must not ___ in the exam.",
+       "options": [
+        "cheated",
+        "cheat",
+        "cheats",
+        "cheating"
+       ],
+       "correctIndex": 1,
+       "explanation": "must not للمنع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0227",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We must ___ the environment clean.",
+       "options": [
+        "keeps",
+        "keeping",
+        "kept",
+        "keep"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد must فعل أساسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0228",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "You must not ___ litter in the street.",
+       "options": [
+        "throwing",
+        "threw",
+        "throw",
+        "throws"
+       ],
+       "correctIndex": 2,
+       "explanation": "منع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0229",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "He ___ finish his homework before playing.",
+       "options": [
+        "must",
+        "musts",
+        "must to",
+        "musting"
+       ],
+       "correctIndex": 0,
+       "explanation": "التزام.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0230",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Visitors must not ___ the animals at the zoo.",
+       "options": [
+        "feeds",
+        "feeding",
+        "fed",
+        "feed"
+       ],
+       "correctIndex": 3,
+       "explanation": "منع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0231",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We ___ help people in need.",
+       "options": [
+        "must to",
+        "musting",
+        "must",
+        "musts"
+       ],
+       "correctIndex": 2,
+       "explanation": "واجب.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0232",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "You must ___ quiet in the library.",
+       "options": [
+        "are",
+        "is",
+        "being yesterday",
+        "be"
+       ],
+       "correctIndex": 3,
+       "explanation": "must + be.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0233",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Drivers must ___ at a red light.",
+       "options": [
+        "stopping",
+        "stopped",
+        "stop",
+        "stops"
+       ],
+       "correctIndex": 2,
+       "explanation": "قاعدة مرور.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0234",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "She ___ arrive on time for the meeting.",
+       "options": [
+        "must to",
+        "musting",
+        "must",
+        "musts"
+       ],
+       "correctIndex": 2,
+       "explanation": "التزام.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0235",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "Children must not ___ with fire.",
+       "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+       ],
+       "correctIndex": 0,
+       "explanation": "منع لخطر.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0236",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We must ___ water and not waste it.",
+       "options": [
+        "saving",
+        "saved",
+        "save",
+        "saves"
+       ],
+       "correctIndex": 2,
+       "explanation": "واجب بيئي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0237",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "You ___ listen to your teacher.",
+       "options": [
+        "must",
+        "musts",
+        "must to",
+        "musting"
+       ],
+       "correctIndex": 0,
+       "explanation": "التزام مدرسي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0238",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "People must not ___ trees in the park.",
+       "options": [
+        "cutted",
+        "cut",
+        "cuts",
+        "cutting yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "منع بيئي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0239",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "He must ___ his hands before eating.",
+       "options": [
+        "washing",
+        "washed",
+        "wash",
+        "washes"
+       ],
+       "correctIndex": 2,
+       "explanation": "عادة صحية ملزمة.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep1-english-t1-q0240",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الأول الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Global Citizens",
+       "lesson": "Global Citizens",
+       "question": "We must ___ different cultures.",
+       "options": [
+        "respects",
+        "respecting",
+        "respected",
+        "respect"
+       ],
+       "correctIndex": 3,
+       "explanation": "واجب المواطن العالمي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "English_Prep1_T1.pdf",
+        "unit": "Unit 6: Global Citizens",
+        "lesson": "Global Citizens",
+        "page": 87
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5745 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف السادس الابتدائي",
+  "track": "عربي+لغات",
+  "term": 2,
+  "subject": "English",
+  "sourceBook": "English-Primary6-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary6/English-Primary6-Term2.pdf",
+  "totalQuestions": 206
+ },
+ "units": [
+  {
+   "title": "Unit 1: Celebrating Creativity",
+   "lessons": [
+    {
+     "title": "Lesson 1: Celebrating Creativity — Vocabulary",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'creativity' mean?",
+       "options": [
+        "فن",
+        "إبداع",
+        "موهبة",
+        "أغنية"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة creativity معناها: إبداع.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'art' mean?",
+       "options": [
+        "فن",
+        "مهرجان",
+        "إبداع",
+        "يبتكر/ينشئ"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة art معناها: فن.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'music' mean?",
+       "options": [
+        "رسم",
+        "فن",
+        "موسيقى",
+        "موهبة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة music معناها: موسيقى.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'drawing' mean?",
+       "options": [
+        "فكرة",
+        "مهرجان",
+        "رسم",
+        "يتخيل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة drawing معناها: رسم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'painting' mean?",
+       "options": [
+        "رقص/يرقص",
+        "لوحة/رسم بالألوان",
+        "مهرجان",
+        "يبتكر/ينشئ"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة painting معناها: لوحة/رسم بالألوان.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'story' mean?",
+       "options": [
+        "موهبة",
+        "قصة",
+        "أغنية",
+        "موسيقى"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة story معناها: قصة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'poem' mean?",
+       "options": [
+        "فكرة",
+        "قصيدة",
+        "موسيقى",
+        "لوحة/رسم بالألوان"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة poem معناها: قصيدة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'dance' mean?",
+       "options": [
+        "فكرة",
+        "إبداع",
+        "رقص/يرقص",
+        "مهرجان"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة dance معناها: رقص/يرقص.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'song' mean?",
+       "options": [
+        "أغنية",
+        "إبداع",
+        "موهبة",
+        "يتخيل"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة song معناها: أغنية.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'idea' mean?",
+       "options": [
+        "فن",
+        "لوحة/رسم بالألوان",
+        "إبداع",
+        "فكرة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة idea معناها: فكرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'imagine' mean?",
+       "options": [
+        "يبتكر/ينشئ",
+        "إبداع",
+        "فكرة",
+        "يتخيل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة imagine معناها: يتخيل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'create' mean?",
+       "options": [
+        "يتخيل",
+        "قصة",
+        "يبتكر/ينشئ",
+        "موهبة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة create معناها: يبتكر/ينشئ.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'talent' mean?",
+       "options": [
+        "موهبة",
+        "فن",
+        "قصة",
+        "فكرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة talent معناها: موهبة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+       "question": "What does 'festival' mean?",
+       "options": [
+        "رسم",
+        "إبداع",
+        "مهرجان",
+        "موهبة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة festival معناها: مهرجان.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 1: Celebrating Creativity — Vocabulary",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Celebrating Creativity — Language in Use",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (إبداع): We celebrate ___.",
+       "options": [
+        "creativity",
+        "talent",
+        "song",
+        "art"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي creativity ومعناها إبداع.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (فن): I like ___.",
+       "options": [
+        "create",
+        "art",
+        "festival",
+        "creativity"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي art ومعناها فن.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (موسيقى): We listen to ___.",
+       "options": [
+        "music",
+        "talent",
+        "drawing",
+        "art"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي music ومعناها موسيقى.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (رسم): She likes ___.",
+       "options": [
+        "idea",
+        "festival",
+        "drawing",
+        "imagine"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي drawing ومعناها رسم.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (لوحة/رسم بالألوان): The ___ is beautiful.",
+       "options": [
+        "festival",
+        "create",
+        "dance",
+        "painting"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي painting ومعناها لوحة/رسم بالألوان.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (قصة): He writes a ___.",
+       "options": [
+        "story",
+        "song",
+        "music",
+        "talent"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي story ومعناها قصة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (قصيدة): She writes a ___.",
+       "options": [
+        "painting",
+        "idea",
+        "poem",
+        "music"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي poem ومعناها قصيدة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (رقص/يرقص): They ___ at the festival.",
+       "options": [
+        "dance",
+        "festival",
+        "idea",
+        "creativity"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي dance ومعناها رقص/يرقص.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (أغنية): We sing a ___.",
+       "options": [
+        "imagine",
+        "song",
+        "creativity",
+        "talent"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي song ومعناها أغنية.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (فكرة): I have a great ___.",
+       "options": [
+        "creativity",
+        "idea",
+        "art",
+        "painting"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي idea ومعناها فكرة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (يتخيل): ___ a new world.",
+       "options": [
+        "imagine",
+        "create",
+        "creativity",
+        "idea"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي imagine ومعناها يتخيل.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word: Artists ___ beautiful things.",
+       "options": [
+        "create",
+        "talent",
+        "imagine",
+        "story"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي create ومعناها يبتكر/ينشئ.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (موهبة): She has a ___.",
+       "options": [
+        "story",
+        "idea",
+        "talent",
+        "art"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي talent ومعناها موهبة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "Choose the correct word (مهرجان): We celebrate at the ___.",
+       "options": [
+        "talent",
+        "drawing",
+        "creativity",
+        "festival"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي festival ومعناها مهرجان.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "___ art ___ music are creative.",
+       "options": [
+        "Neither / nor",
+        "So / that",
+        "Both / and",
+        "Either / or"
+       ],
+       "correctIndex": 2,
+       "explanation": "both...and تعني: كلاهما.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+       "question": "___ the boy ___ the girl came. (none of them)",
+       "options": [
+        "Either / or",
+        "So / that",
+        "Neither / nor",
+        "Both / and"
+       ],
+       "correctIndex": 2,
+       "explanation": "neither...nor تعني: لا هذا ولا ذاك.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 2: Celebrating Creativity — Language in Use",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Celebrating Creativity — Reading and Writing",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "Which word means 'إبداع'?",
+       "options": [
+        "song",
+        "art",
+        "creativity",
+        "talent"
+       ],
+       "correctIndex": 2,
+       "explanation": "creativity تعني إبداع.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "Which word means 'رسم'?",
+       "options": [
+        "idea",
+        "festival",
+        "drawing",
+        "imagine"
+       ],
+       "correctIndex": 2,
+       "explanation": "drawing تعني رسم.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "Which word means 'قصيدة'?",
+       "options": [
+        "painting",
+        "idea",
+        "poem",
+        "music"
+       ],
+       "correctIndex": 2,
+       "explanation": "poem تعني قصيدة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "Which word means 'فكرة'?",
+       "options": [
+        "idea",
+        "art",
+        "painting",
+        "creativity"
+       ],
+       "correctIndex": 0,
+       "explanation": "idea تعني فكرة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "Which word means 'موهبة'?",
+       "options": [
+        "story",
+        "idea",
+        "talent",
+        "art"
+       ],
+       "correctIndex": 2,
+       "explanation": "talent تعني موهبة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+       "question": "You can choose ___ art ___ music.",
+       "options": [
+        "either / or",
+        "both / and",
+        "neither / nor",
+        "so / that"
+       ],
+       "correctIndex": 0,
+       "explanation": "either...or للاختيار بين اثنين.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 3: Celebrating Creativity — Reading and Writing",
+        "page": 14
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Celebrating Creativity — Phonics and Review",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 1: Celebrating Creativity",
+       "lesson": "Lesson 4: Celebrating Creativity — Phonics and Review",
+       "question": "Which is the correct spelling?",
+       "options": [
+        "paintinge",
+        "painting",
+        "paniting",
+        "paintnig"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح هو painting.",
+       "difficulty": "متوسط",
+       "skill": "الإملاء",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 1: Celebrating Creativity",
+        "lesson": "Lesson 4: Celebrating Creativity — Phonics and Review",
+        "page": 18
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Wonderful Inventions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Wonderful Inventions — Vocabulary",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'invention' mean?",
+       "options": [
+        "تكنولوجيا",
+        "آلة/ماكينة",
+        "مصباح كهربائي",
+        "اختراع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة invention معناها: اختراع.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'inventor' mean?",
+       "options": [
+        "المستقبل",
+        "مخترع",
+        "يبتكر",
+        "هاتف"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة inventor معناها: مخترع.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'machine' mean?",
+       "options": [
+        "عجلة",
+        "يكتشف",
+        "مفيد",
+        "آلة/ماكينة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة machine معناها: آلة/ماكينة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'telephone' mean?",
+       "options": [
+        "طائرة",
+        "هاتف",
+        "كمبيوتر",
+        "عجلة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة telephone معناها: هاتف.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'computer' mean?",
+       "options": [
+        "آلة/ماكينة",
+        "مصباح كهربائي",
+        "كمبيوتر",
+        "طائرة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة computer معناها: كمبيوتر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'light bulb' mean?",
+       "options": [
+        "مصباح كهربائي",
+        "يبتكر",
+        "فكرة",
+        "طائرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة light bulb معناها: مصباح كهربائي.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'wheel' mean?",
+       "options": [
+        "هاتف",
+        "اختراع",
+        "عجلة",
+        "يكتشف"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة wheel معناها: عجلة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'plane' mean?",
+       "options": [
+        "فكرة",
+        "طائرة",
+        "هاتف",
+        "اختراع"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة plane معناها: طائرة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'useful' mean?",
+       "options": [
+        "فكرة",
+        "تكنولوجيا",
+        "مفيد",
+        "كمبيوتر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة useful معناها: مفيد.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'future' mean?",
+       "options": [
+        "كمبيوتر",
+        "المستقبل",
+        "يكتشف",
+        "مفيد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة future معناها: المستقبل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'technology' mean?",
+       "options": [
+        "مصباح كهربائي",
+        "تكنولوجيا",
+        "فكرة",
+        "مفيد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة technology معناها: تكنولوجيا.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+       "question": "What does 'discover' mean?",
+       "options": [
+        "هاتف",
+        "آلة/ماكينة",
+        "يكتشف",
+        "فكرة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة discover معناها: يكتشف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 1: Wonderful Inventions — Vocabulary",
+        "page": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Wonderful Inventions — Language in Use",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (اختراع): The telephone is an ___.",
+       "options": [
+        "machine",
+        "light bulb",
+        "invention",
+        "technology"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي invention ومعناها اختراع.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word: The ___ created a new machine.",
+       "options": [
+        "create",
+        "telephone",
+        "future",
+        "inventor"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي inventor ومعناها مخترع.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (آلة/ماكينة): This ___ helps farmers.",
+       "options": [
+        "useful",
+        "machine",
+        "wheel",
+        "discover"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي machine ومعناها آلة/ماكينة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (هاتف): We talk on the ___.",
+       "options": [
+        "computer",
+        "wheel",
+        "plane",
+        "telephone"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي telephone ومعناها هاتف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (كمبيوتر): I use a ___.",
+       "options": [
+        "machine",
+        "light bulb",
+        "computer",
+        "plane"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي computer ومعناها كمبيوتر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (مصباح كهربائي): The ___ gives light.",
+       "options": [
+        "plane",
+        "light bulb",
+        "create",
+        "idea"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي light bulb ومعناها مصباح كهربائي.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (عجلة): Cars have ___s.",
+       "options": [
+        "invention",
+        "wheel",
+        "discover",
+        "telephone"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي wheel ومعناها عجلة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (طائرة): The ___ flies.",
+       "options": [
+        "invention",
+        "idea",
+        "plane",
+        "telephone"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي plane ومعناها طائرة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (فكرة): He had a great ___.",
+       "options": [
+        "idea",
+        "telephone",
+        "plane",
+        "computer"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي idea ومعناها فكرة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (يبتكر): Inventors ___ new things.",
+       "options": [
+        "create",
+        "machine",
+        "useful",
+        "invention"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي create ومعناها يبتكر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (مفيد): This invention is ___.",
+       "options": [
+        "technology",
+        "useful",
+        "computer",
+        "idea"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي useful ومعناها مفيد.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (المستقبل): Inventions change the ___.",
+       "options": [
+        "computer",
+        "future",
+        "discover",
+        "useful"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي future ومعناها المستقبل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (تكنولوجيا): ___ changes our lives.",
+       "options": [
+        "idea",
+        "useful",
+        "light bulb",
+        "technology"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي technology ومعناها تكنولوجيا.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "Choose the correct word (يكتشف): Scientists ___ new things.",
+       "options": [
+        "telephone",
+        "machine",
+        "discover",
+        "idea"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي discover ومعناها يكتشف.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "The machine ___ helps farmers is useful.",
+       "options": [
+        "which",
+        "who",
+        "whose",
+        "whom"
+       ],
+       "correctIndex": 0,
+       "explanation": "which لغير العاقل.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+       "question": "The boy ___ bag is red is my friend.",
+       "options": [
+        "which",
+        "that",
+        "whose",
+        "who"
+       ],
+       "correctIndex": 2,
+       "explanation": "whose للملكية.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 2: Wonderful Inventions — Language in Use",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Wonderful Inventions — Reading and Writing",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "Which word means 'اختراع'?",
+       "options": [
+        "light bulb",
+        "invention",
+        "technology",
+        "machine"
+       ],
+       "correctIndex": 1,
+       "explanation": "invention تعني اختراع.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "Which word means 'هاتف'?",
+       "options": [
+        "plane",
+        "telephone",
+        "computer",
+        "wheel"
+       ],
+       "correctIndex": 1,
+       "explanation": "telephone تعني هاتف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "Which word means 'عجلة'?",
+       "options": [
+        "discover",
+        "telephone",
+        "invention",
+        "wheel"
+       ],
+       "correctIndex": 3,
+       "explanation": "wheel تعني عجلة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "Which word means 'يبتكر'?",
+       "options": [
+        "useful",
+        "invention",
+        "create",
+        "machine"
+       ],
+       "correctIndex": 2,
+       "explanation": "create تعني يبتكر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "Which word means 'تكنولوجيا'?",
+       "options": [
+        "useful",
+        "light bulb",
+        "technology",
+        "idea"
+       ],
+       "correctIndex": 2,
+       "explanation": "technology تعني تكنولوجيا.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "The man ___ invented the telephone was Alexander Graham Bell.",
+       "options": [
+        "which",
+        "whose",
+        "where",
+        "who"
+       ],
+       "correctIndex": 3,
+       "explanation": "who للعاقل.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 2: Wonderful Inventions",
+       "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+       "question": "This is the book ___ I read yesterday.",
+       "options": [
+        "whose",
+        "where",
+        "that",
+        "who"
+       ],
+       "correctIndex": 2,
+       "explanation": "that لغير العاقل.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 2: Wonderful Inventions",
+        "lesson": "Lesson 3: Wonderful Inventions — Reading and Writing",
+        "page": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Wonderful Inventions — Phonics and Review",
+     "page": 34,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Hidden Gems of Egypt",
+   "lessons": [
+    {
+     "title": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+     "page": 39,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'gem' mean?",
+       "options": [
+        "مخفي",
+        "جوهرة",
+        "واحة",
+        "صحراء"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة gem معناها: جوهرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'oasis' mean?",
+       "options": [
+        "يستكشف",
+        "مشهور",
+        "جوهرة",
+        "واحة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة oasis معناها: واحة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'desert' mean?",
+       "options": [
+        "صحراء",
+        "أثر/نصب تذكاري",
+        "مخفي",
+        "يكتشف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة desert معناها: صحراء.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'temple' mean?",
+       "options": [
+        "معبد",
+        "مغامرة",
+        "جوهرة",
+        "مقبرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة temple معناها: معبد.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'tomb' mean?",
+       "options": [
+        "مقبرة",
+        "يكتشف",
+        "كنز",
+        "مخفي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة tomb معناها: مقبرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'treasure' mean?",
+       "options": [
+        "كنز",
+        "أثر/نصب تذكاري",
+        "معبد",
+        "جميل"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة treasure معناها: كنز.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'ancient' mean?",
+       "options": [
+        "كنز",
+        "مغامرة",
+        "صحراء",
+        "قديم/أثري"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة ancient معناها: قديم/أثري.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'monument' mean?",
+       "options": [
+        "صحراء",
+        "مشهور",
+        "يستكشف",
+        "أثر/نصب تذكاري"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة monument معناها: أثر/نصب تذكاري.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'hidden' mean?",
+       "options": [
+        "جوهرة",
+        "كنز",
+        "جميل",
+        "مخفي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة hidden معناها: مخفي.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'explore' mean?",
+       "options": [
+        "يستكشف",
+        "مقبرة",
+        "جميل",
+        "كنز"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة explore معناها: يستكشف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'adventure' mean?",
+       "options": [
+        "مغامرة",
+        "مخفي",
+        "معبد",
+        "مشهور"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة adventure معناها: مغامرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'beautiful' mean?",
+       "options": [
+        "كنز",
+        "جميل",
+        "واحة",
+        "مغامرة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة beautiful معناها: جميل.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+       "question": "What does 'famous' mean?",
+       "options": [
+        "قديم/أثري",
+        "مشهور",
+        "يستكشف",
+        "صحراء"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة famous معناها: مشهور.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 1: Hidden Gems of Egypt — Vocabulary",
+        "page": 39
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (جوهرة): Siwa is a hidden ___.",
+       "options": [
+        "gem",
+        "oasis",
+        "desert",
+        "hidden"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي gem ومعناها جوهرة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (واحة): Siwa is an ___.",
+       "options": [
+        "famous",
+        "gem",
+        "oasis",
+        "explore"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي oasis ومعناها واحة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (صحراء): The ___ is vast.",
+       "options": [
+        "desert",
+        "monument",
+        "hidden",
+        "discover"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي desert ومعناها صحراء.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (معبد): We visit an ancient ___.",
+       "options": [
+        "adventure",
+        "gem",
+        "tomb",
+        "temple"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي temple ومعناها معبد.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (مقبرة): Kings were buried in a ___.",
+       "options": [
+        "hidden",
+        "tomb",
+        "discover",
+        "treasure"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي tomb ومعناها مقبرة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (كنز): We found ___.",
+       "options": [
+        "monument",
+        "temple",
+        "beautiful",
+        "treasure"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي treasure ومعناها كنز.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (قديم/أثري): Egypt has ___ monuments.",
+       "options": [
+        "ancient",
+        "treasure",
+        "adventure",
+        "desert"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي ancient ومعناها قديم/أثري.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (أثر/نصب تذكاري): The Sphinx is a ___.",
+       "options": [
+        "desert",
+        "famous",
+        "explore",
+        "monument"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي monument ومعناها أثر/نصب تذكاري.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (مخفي): The treasure is ___.",
+       "options": [
+        "gem",
+        "treasure",
+        "beautiful",
+        "hidden"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي hidden ومعناها مخفي.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (يكتشف): Explorers ___ new places.",
+       "options": [
+        "oasis",
+        "treasure",
+        "gem",
+        "discover"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي discover ومعناها يكتشف.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (يستكشف): We ___ Egypt.",
+       "options": [
+        "beautiful",
+        "treasure",
+        "explore",
+        "tomb"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي explore ومعناها يستكشف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (مغامرة): It was a great ___.",
+       "options": [
+        "adventure",
+        "hidden",
+        "temple",
+        "famous"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي adventure ومعناها مغامرة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (جميل): Siwa is ___.",
+       "options": [
+        "beautiful",
+        "oasis",
+        "adventure",
+        "treasure"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي beautiful ومعناها جميل.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Choose the correct word (مشهور): Luxor is ___.",
+       "options": [
+        "desert",
+        "ancient",
+        "famous",
+        "explore"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي famous ومعناها مشهور.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "I ___ visited Luxor before.",
+       "options": [
+        "has",
+        "am",
+        "is",
+        "have"
+       ],
+       "correctIndex": 3,
+       "explanation": "المضارع التام: have + التصريف الثالث.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+       "question": "Have you ever ___ a camel?",
+       "options": [
+        "ride",
+        "rides",
+        "riding",
+        "ridden"
+       ],
+       "correctIndex": 3,
+       "explanation": "المضارع التام مع التصريف الثالث ridden.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 2: Hidden Gems of Egypt — Language in Use",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+     "page": 47,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "Which word means 'جوهرة'?",
+       "options": [
+        "desert",
+        "hidden",
+        "gem",
+        "oasis"
+       ],
+       "correctIndex": 2,
+       "explanation": "gem تعني جوهرة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "Which word means 'معبد'?",
+       "options": [
+        "temple",
+        "adventure",
+        "gem",
+        "tomb"
+       ],
+       "correctIndex": 0,
+       "explanation": "temple تعني معبد.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "Which word means 'قديم/أثري'?",
+       "options": [
+        "desert",
+        "ancient",
+        "treasure",
+        "adventure"
+       ],
+       "correctIndex": 1,
+       "explanation": "ancient تعني قديم/أثري.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "Which word means 'يكتشف'?",
+       "options": [
+        "oasis",
+        "treasure",
+        "gem",
+        "discover"
+       ],
+       "correctIndex": 3,
+       "explanation": "discover تعني يكتشف.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "Which word means 'جميل'?",
+       "options": [
+        "treasure",
+        "beautiful",
+        "oasis",
+        "adventure"
+       ],
+       "correctIndex": 1,
+       "explanation": "beautiful تعني جميل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "She ___ seen the Pyramids.",
+       "options": [
+        "am",
+        "are",
+        "has",
+        "have"
+       ],
+       "correctIndex": 2,
+       "explanation": "المضارع التام مع she: has.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 3: Hidden Gems of Egypt",
+       "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+       "question": "They have ___ to Siwa.",
+       "options": [
+        "be",
+        "being",
+        "was",
+        "been"
+       ],
+       "correctIndex": 3,
+       "explanation": "have been: ذهبوا وعادوا.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 3: Hidden Gems of Egypt",
+        "lesson": "Lesson 3: Hidden Gems of Egypt — Reading and Writing",
+        "page": 47
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Hidden Gems of Egypt — Phonics and Review",
+     "page": 51,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Egypt on the Move",
+   "lessons": [
+    {
+     "title": "Lesson 1: Egypt on the Move — Vocabulary",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'transport' mean?",
+       "options": [
+        "وسائل نقل/مواصلات",
+        "سيارة",
+        "محطة",
+        "طريق"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة transport معناها: وسائل نقل/مواصلات.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'train' mean?",
+       "options": [
+        "قطار",
+        "مترو",
+        "دراجة",
+        "مطار"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة train معناها: قطار.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'metro' mean?",
+       "options": [
+        "رحلة",
+        "مترو",
+        "سفينة",
+        "محطة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة metro معناها: مترو.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'bus' mean?",
+       "options": [
+        "مترو",
+        "مطار",
+        "قطار",
+        "حافلة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bus معناها: حافلة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'car' mean?",
+       "options": [
+        "كوبري",
+        "سيارة",
+        "طريق",
+        "حافلة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة car معناها: سيارة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'ship' mean?",
+       "options": [
+        "مترو",
+        "قطار",
+        "سفينة",
+        "رحلة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة ship معناها: سفينة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'bicycle' mean?",
+       "options": [
+        "قطار",
+        "رحلة",
+        "طريق",
+        "دراجة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bicycle معناها: دراجة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'road' mean?",
+       "options": [
+        "طريق",
+        "وسائل نقل/مواصلات",
+        "مطار",
+        "يسافر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة road معناها: طريق.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'bridge' mean?",
+       "options": [
+        "مطار",
+        "دراجة",
+        "سفينة",
+        "كوبري"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bridge معناها: كوبري.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'station' mean?",
+       "options": [
+        "رحلة",
+        "محطة",
+        "مترو",
+        "مطار"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة station معناها: محطة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'airport' mean?",
+       "options": [
+        "سيارة",
+        "طريق",
+        "كوبري",
+        "مطار"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة airport معناها: مطار.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'travel' mean?",
+       "options": [
+        "دراجة",
+        "يسافر",
+        "سفينة",
+        "قطار"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة travel معناها: يسافر.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+       "question": "What does 'journey' mean?",
+       "options": [
+        "سيارة",
+        "يسافر",
+        "رحلة",
+        "مترو"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة journey معناها: رحلة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 1: Egypt on the Move — Vocabulary",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Egypt on the Move — Language in Use",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (وسائل نقل/مواصلات): ___ helps people move.",
+       "options": [
+        "road",
+        "transport",
+        "car",
+        "station"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي transport ومعناها وسائل نقل/مواصلات.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (قطار): We travel by ___.",
+       "options": [
+        "airport",
+        "train",
+        "metro",
+        "bicycle"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي train ومعناها قطار.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (مترو): The ___ is fast.",
+       "options": [
+        "journey",
+        "metro",
+        "ship",
+        "station"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي metro ومعناها مترو.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (حافلة): We go by ___.",
+       "options": [
+        "bus",
+        "metro",
+        "airport",
+        "train"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي bus ومعناها حافلة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (سيارة): He drives a ___.",
+       "options": [
+        "bus",
+        "bridge",
+        "car",
+        "road"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي car ومعناها سيارة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (طائرة): We fly by ___.",
+       "options": [
+        "ship",
+        "car",
+        "bridge",
+        "plane"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي plane ومعناها طائرة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (سفينة): The ___ sails on the sea.",
+       "options": [
+        "metro",
+        "train",
+        "ship",
+        "journey"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي ship ومعناها سفينة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (دراجة): I ride a ___.",
+       "options": [
+        "train",
+        "journey",
+        "road",
+        "bicycle"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي bicycle ومعناها دراجة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (طريق): Cars go on the ___.",
+       "options": [
+        "road",
+        "transport",
+        "airport",
+        "travel"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي road ومعناها طريق.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (كوبري): We cross the ___.",
+       "options": [
+        "airport",
+        "bicycle",
+        "ship",
+        "bridge"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي bridge ومعناها كوبري.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (محطة): The train is at the ___.",
+       "options": [
+        "airport",
+        "journey",
+        "station",
+        "metro"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي station ومعناها محطة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (مطار): Planes land at the ___.",
+       "options": [
+        "airport",
+        "car",
+        "road",
+        "bridge"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي airport ومعناها مطار.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (يسافر): We ___ to Alexandria.",
+       "options": [
+        "ship",
+        "train",
+        "bicycle",
+        "travel"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي travel ومعناها يسافر.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "Choose the correct word (رحلة): It was a long ___.",
+       "options": [
+        "travel",
+        "journey",
+        "metro",
+        "car"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي journey ومعناها رحلة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+       "question": "People ___ travel by camel in the past.",
+       "options": [
+        "used to",
+        "use to",
+        "uses to",
+        "using to"
+       ],
+       "correctIndex": 0,
+       "explanation": "used to لعادة في الماضي.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 2: Egypt on the Move — Language in Use",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Egypt on the Move — Reading and Writing",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "Which word means 'وسائل نقل/مواصلات'?",
+       "options": [
+        "car",
+        "station",
+        "road",
+        "transport"
+       ],
+       "correctIndex": 3,
+       "explanation": "transport تعني وسائل نقل/مواصلات.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "Which word means 'حافلة'?",
+       "options": [
+        "airport",
+        "train",
+        "bus",
+        "metro"
+       ],
+       "correctIndex": 2,
+       "explanation": "bus تعني حافلة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "Which word means 'سفينة'?",
+       "options": [
+        "ship",
+        "journey",
+        "metro",
+        "train"
+       ],
+       "correctIndex": 0,
+       "explanation": "ship تعني سفينة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "Which word means 'كوبري'?",
+       "options": [
+        "bridge",
+        "airport",
+        "bicycle",
+        "ship"
+       ],
+       "correctIndex": 0,
+       "explanation": "bridge تعني كوبري.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "Which word means 'يسافر'?",
+       "options": [
+        "train",
+        "bicycle",
+        "travel",
+        "ship"
+       ],
+       "correctIndex": 2,
+       "explanation": "travel تعني يسافر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "He ___ travel by plane when he was young.",
+       "options": [
+        "didn't used to",
+        "doesn't use to",
+        "isn't use to",
+        "didn't use to"
+       ],
+       "correctIndex": 3,
+       "explanation": "نفي used to: didn't use to.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 4: Egypt on the Move",
+       "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+       "question": "___ you use to ride a bicycle?",
+       "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Did"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال used to يبدأ بـ Did.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 4: Egypt on the Move",
+        "lesson": "Lesson 3: Egypt on the Move — Reading and Writing",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Egypt on the Move — Phonics and Review",
+     "page": 68,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+   "lessons": [
+    {
+     "title": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'safe' mean?",
+       "options": [
+        "آمن",
+        "كهربائي",
+        "مرور",
+        "نظيف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة safe معناها: آمن.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'smart' mean?",
+       "options": [
+        "سائق",
+        "ذكي",
+        "طاقة",
+        "مرور"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة smart معناها: ذكي.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'electric' mean?",
+       "options": [
+        "سائق",
+        "خوذة",
+        "راكب",
+        "كهربائي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة electric معناها: كهربائي.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'energy' mean?",
+       "options": [
+        "سائق",
+        "طاقة",
+        "خوذة",
+        "مريح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة energy معناها: طاقة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'clean' mean?",
+       "options": [
+        "كهربائي",
+        "نظيف",
+        "خوذة",
+        "مريح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة clean معناها: نظيف.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'fast' mean?",
+       "options": [
+        "حزام الأمان",
+        "خوذة",
+        "مريح",
+        "سريع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة fast معناها: سريع.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'comfortable' mean?",
+       "options": [
+        "مريح",
+        "راكب",
+        "المستقبل",
+        "طاقة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة comfortable معناها: مريح.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'helmet' mean?",
+       "options": [
+        "إشارة",
+        "مرور",
+        "خوذة",
+        "راكب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة helmet معناها: خوذة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'seat belt' mean?",
+       "options": [
+        "ذكي",
+        "سريع",
+        "حزام الأمان",
+        "آمن"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة seat belt معناها: حزام الأمان.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'traffic' mean?",
+       "options": [
+        "إشارة",
+        "المستقبل",
+        "حزام الأمان",
+        "مرور"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة traffic معناها: مرور.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'signal' mean?",
+       "options": [
+        "سائق",
+        "إشارة",
+        "ذكي",
+        "مريح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة signal معناها: إشارة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'driver' mean?",
+       "options": [
+        "سائق",
+        "مريح",
+        "ذكي",
+        "طاقة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة driver معناها: سائق.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+       "question": "What does 'passenger' mean?",
+       "options": [
+        "نظيف",
+        "راكب",
+        "ذكي",
+        "سائق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة passenger معناها: راكب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 1: Safe and Smart Transportation from Egypt's Future — Vocabulary",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+     "page": 76,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (آمن): Travel ___.",
+       "options": [
+        "clean",
+        "safe",
+        "electric",
+        "traffic"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي safe ومعناها آمن.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (ذكي): ___ cars are coming.",
+       "options": [
+        "energy",
+        "traffic",
+        "driver",
+        "smart"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي smart ومعناها ذكي.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word: Transport will change in the ___.",
+       "options": [
+        "traffic",
+        "clean",
+        "future",
+        "passenger"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي future ومعناها المستقبل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (كهربائي): ___ cars are clean.",
+       "options": [
+        "helmet",
+        "passenger",
+        "electric",
+        "driver"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي electric ومعناها كهربائي.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (طاقة): Electric cars use ___.",
+       "options": [
+        "comfortable",
+        "driver",
+        "energy",
+        "helmet"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي energy ومعناها طاقة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (نظيف): Electric transport is ___.",
+       "options": [
+        "comfortable",
+        "electric",
+        "clean",
+        "helmet"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي clean ومعناها نظيف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (سريع): The metro is ___.",
+       "options": [
+        "seat belt",
+        "helmet",
+        "comfortable",
+        "fast"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي fast ومعناها سريع.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (مريح): Trains are ___.",
+       "options": [
+        "comfortable",
+        "passenger",
+        "future",
+        "energy"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي comfortable ومعناها مريح.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (خوذة): Wear a ___ on your bike.",
+       "options": [
+        "traffic",
+        "helmet",
+        "passenger",
+        "signal"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي helmet ومعناها خوذة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (حزام الأمان): Wear your ___.",
+       "options": [
+        "seat belt",
+        "safe",
+        "smart",
+        "fast"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي seat belt ومعناها حزام الأمان.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (مرور): There is heavy ___.",
+       "options": [
+        "traffic",
+        "signal",
+        "future",
+        "seat belt"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي traffic ومعناها مرور.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (إشارة): Stop at the ___.",
+       "options": [
+        "smart",
+        "comfortable",
+        "driver",
+        "signal"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي signal ومعناها إشارة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (سائق): The ___ drives carefully.",
+       "options": [
+        "smart",
+        "energy",
+        "driver",
+        "comfortable"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي driver ومعناها سائق.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "Choose the correct word (راكب): The ___ sits in the bus.",
+       "options": [
+        "smart",
+        "driver",
+        "clean",
+        "passenger"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي passenger ومعناها راكب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "If we use electric cars, the air ___ cleaner.",
+       "options": [
+        "is be",
+        "was",
+        "be",
+        "will be"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشرط الأول: If + مضارع، will + فعل.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+       "question": "If it rains tomorrow, we ___ at home.",
+       "options": [
+        "stay yesterday",
+        "stays",
+        "staying",
+        "will stay"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشرط الأول: will stay.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 2: Safe and Smart Transportation from Egypt's Future — Language in Use",
+        "page": 76
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+     "page": 80,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "Which word means 'آمن'?",
+       "options": [
+        "clean",
+        "safe",
+        "electric",
+        "traffic"
+       ],
+       "correctIndex": 1,
+       "explanation": "safe تعني آمن.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "Which word means 'كهربائي'?",
+       "options": [
+        "electric",
+        "driver",
+        "helmet",
+        "passenger"
+       ],
+       "correctIndex": 0,
+       "explanation": "electric تعني كهربائي.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "Which word means 'سريع'?",
+       "options": [
+        "comfortable",
+        "fast",
+        "seat belt",
+        "helmet"
+       ],
+       "correctIndex": 1,
+       "explanation": "fast تعني سريع.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "Which word means 'حزام الأمان'?",
+       "options": [
+        "smart",
+        "fast",
+        "seat belt",
+        "safe"
+       ],
+       "correctIndex": 2,
+       "explanation": "seat belt تعني حزام الأمان.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "Which word means 'سائق'?",
+       "options": [
+        "smart",
+        "energy",
+        "driver",
+        "comfortable"
+       ],
+       "correctIndex": 2,
+       "explanation": "driver تعني سائق.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+       "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+       "question": "If you wear a seat belt, you ___ safer.",
+       "options": [
+        "will be",
+        "is be",
+        "was",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشرط الأول.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 5: Safe and Smart Transportation from Egypt's Future",
+        "lesson": "Lesson 3: Safe and Smart Transportation from Egypt's Future — Reading and Writing",
+        "page": 80
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Safe and Smart Transportation from Egypt's Future — Phonics and Review",
+     "page": 84,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Story Time — The Library That Time Forgot",
+   "lessons": [
+    {
+     "title": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+     "page": 89,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'library' mean?",
+       "options": [
+        "نسي",
+        "مكتبة",
+        "يكتشف",
+        "صديق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة library معناها: مكتبة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'book' mean?",
+       "options": [
+        "كتاب",
+        "مغامرة",
+        "سر",
+        "يكتشف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة book معناها: كتاب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'forgot' mean?",
+       "options": [
+        "نسي",
+        "باب",
+        "سحر",
+        "مغامرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة forgot معناها: نسي.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'old' mean?",
+       "options": [
+        "باب",
+        "قديم",
+        "سر",
+        "يكتشف"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة old معناها: قديم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'secret' mean?",
+       "options": [
+        "مغامرة",
+        "باب",
+        "سر",
+        "صديق"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة secret معناها: سر.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'door' mean?",
+       "options": [
+        "مفتاح",
+        "كتاب",
+        "باب",
+        "نسي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة door معناها: باب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'key' mean?",
+       "options": [
+        "سحر",
+        "سر",
+        "باب",
+        "مفتاح"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة key معناها: مفتاح.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'magic' mean?",
+       "options": [
+        "يكتشف",
+        "سحر",
+        "صديق",
+        "مفتاح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة magic معناها: سحر.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+       "question": "What does 'friend' mean?",
+       "options": [
+        "قصة",
+        "صديق",
+        "سر",
+        "مكتبة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة friend معناها: صديق.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 1: Story Time — The Library That Time Forgot — Vocabulary",
+        "page": 89
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+     "page": 93,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (مكتبة): Books are in the ___.",
+       "options": [
+        "library",
+        "discover",
+        "friend",
+        "forgot"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي library ومعناها مكتبة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (كتاب): I read a ___.",
+       "options": [
+        "book",
+        "adventure",
+        "secret",
+        "discover"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي book ومعناها كتاب.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (قصة): Tell me a ___.",
+       "options": [
+        "story",
+        "key",
+        "book",
+        "library"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي story ومعناها قصة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (نسي): Time ___ the library.",
+       "options": [
+        "adventure",
+        "forgot",
+        "door",
+        "magic"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي forgot ومعناها نسي.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (قديم): The library is ___.",
+       "options": [
+        "door",
+        "old",
+        "secret",
+        "discover"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي old ومعناها قديم.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (سر): It is a ___.",
+       "options": [
+        "friend",
+        "adventure",
+        "door",
+        "secret"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي secret ومعناها سر.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (باب): Open the ___.",
+       "options": [
+        "door",
+        "forgot",
+        "key",
+        "book"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي door ومعناها باب.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (مفتاح): I have a ___.",
+       "options": [
+        "magic",
+        "secret",
+        "door",
+        "key"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي key ومعناها مفتاح.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (سحر): It is ___!",
+       "options": [
+        "magic",
+        "friend",
+        "key",
+        "discover"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي magic ومعناها سحر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (صديق): My ___ reads with me.",
+       "options": [
+        "library",
+        "story",
+        "friend",
+        "secret"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي friend ومعناها صديق.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "Choose the correct word (يكتشف): We ___ a secret room.",
+       "options": [
+        "adventure",
+        "key",
+        "forgot",
+        "discover"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي discover ومعناها يكتشف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+       "question": "He ___ a book yesterday.",
+       "options": [
+        "read",
+        "reads",
+        "reading",
+        "read now"
+       ],
+       "correctIndex": 0,
+       "explanation": "الماضي البسيط من read.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 2: Story Time — The Library That Time Forgot — Language in Use",
+        "page": 93
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+     "page": 97,
+     "questions": [
+      {
+       "id": "eg-p6-english-shared-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "Which word means 'مكتبة'?",
+       "options": [
+        "friend",
+        "forgot",
+        "library",
+        "discover"
+       ],
+       "correctIndex": 2,
+       "explanation": "library تعني مكتبة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0201",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "Which word means 'نسي'?",
+       "options": [
+        "door",
+        "magic",
+        "adventure",
+        "forgot"
+       ],
+       "correctIndex": 3,
+       "explanation": "forgot تعني نسي.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0202",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "Which word means 'باب'?",
+       "options": [
+        "book",
+        "door",
+        "forgot",
+        "key"
+       ],
+       "correctIndex": 1,
+       "explanation": "door تعني باب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0203",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "Which word means 'مغامرة'?",
+       "options": [
+        "story",
+        "door",
+        "secret",
+        "adventure"
+       ],
+       "correctIndex": 3,
+       "explanation": "adventure تعني مغامرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0204",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "While I ___ reading, he came in.",
+       "options": [
+        "am",
+        "was",
+        "were",
+        "is"
+       ],
+       "correctIndex": 1,
+       "explanation": "الماضي المستمر مع I: was + verb-ing.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0205",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "They ___ playing when it rained.",
+       "options": [
+        "was",
+        "is",
+        "am",
+        "were"
+       ],
+       "correctIndex": 3,
+       "explanation": "الماضي المستمر مع they: were.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p6-english-shared-t2-q0206",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "عربي+لغات",
+       "term": 2,
+       "subject": "English",
+       "unit": "Unit 6: Story Time — The Library That Time Forgot",
+       "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+       "question": "While she was reading, the phone ___.",
+       "options": [
+        "ring now",
+        "rang",
+        "rings",
+        "ringing"
+       ],
+       "correctIndex": 1,
+       "explanation": "الماضي البسيط لحدث قصير قطع المستمر.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-Primary6-Term2.pdf",
+        "unit": "Unit 6: Story Time — The Library That Time Forgot",
+        "lesson": "Lesson 3: Story Time — The Library That Time Forgot — Reading and Writing",
+        "page": 97
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Story Time — The Library That Time Forgot — Phonics and Review",
+     "page": 101,
+     "questions": []
+    }
+   ]
+  }
+ ]
+}

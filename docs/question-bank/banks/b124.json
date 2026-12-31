@@ -1,0 +1,5370 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الرابع الابتدائي",
+  "track": "لغات",
+  "term": 1,
+  "subject": "Science",
+  "sourceBook": "Science-العلوم-بالإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-الرابع/Science-العلوم-بالإنجليزية.pdf",
+  "totalQuestions": 192
+ },
+ "units": [
+  {
+   "title": "Chapter 1: Nature in Our Surroundings",
+   "lessons": [
+    {
+     "title": "Lesson 1: Nature in Our Surroundings — Part 1",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "What does \"living organism\" mean?",
+       "options": [
+        "a thing that does not grow or reproduce by itself",
+        "the natural place where a living organism lives",
+        "looking carefully and recording what you notice",
+        "a thing that grows, needs food and water, and can reproduce"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكائن الحي ينمو ويحتاج الغذاء والماء والهواء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which of these is an example of living organism?",
+       "options": [
+        "watching ants and writing notes",
+        "a tree in the garden",
+        "a stone on the ground",
+        "a pond for frogs"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكائن الحي ينمو ويحتاج الغذاء والماء والهواء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which statement about living organism is correct?",
+       "options": [
+        "It helps us collect information about nature.",
+        "It needs food, water and air to live.",
+        "It does not need food to grow.",
+        "It provides food, water and shelter."
+       ],
+       "correctIndex": 1,
+       "explanation": "الكائن الحي ينمو ويحتاج الغذاء والماء والهواء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which term matches this meaning: a thing that grows, needs food and water, and can reproduce?",
+       "options": [
+        "living organism",
+        "non-living thing",
+        "habitat",
+        "observation"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكائن الحي ينمو ويحتاج الغذاء والماء والهواء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "What does \"non-living thing\" mean?",
+       "options": [
+        "the natural place where a living organism lives",
+        "looking carefully and recording what you notice",
+        "a small animal with six legs and three body parts",
+        "a thing that does not grow or reproduce by itself"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشيء غير الحي لا ينمو ولا يتكاثر.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which of these is an example of non-living thing?",
+       "options": [
+        "a stone on the ground",
+        "a pond for frogs",
+        "watching ants and writing notes",
+        "an ant"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشيء غير الحي لا ينمو ولا يتكاثر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which statement about non-living thing is correct?",
+       "options": [
+        "It does not need food to grow.",
+        "It provides food, water and shelter.",
+        "It helps us collect information about nature.",
+        "It has six legs."
+       ],
+       "correctIndex": 0,
+       "explanation": "الشيء غير الحي لا ينمو ولا يتكاثر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "What does \"habitat\" mean?",
+       "options": [
+        "looking carefully and recording what you notice",
+        "a small animal with six legs and three body parts",
+        "a living organism that makes its own food using sunlight",
+        "the natural place where a living organism lives"
+       ],
+       "correctIndex": 3,
+       "explanation": "الموطن يوفر الغذاء والماء والمأوى.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which of these is an example of habitat?",
+       "options": [
+        "an ant",
+        "a sunflower",
+        "a pond for frogs",
+        "watching ants and writing notes"
+       ],
+       "correctIndex": 2,
+       "explanation": "الموطن يوفر الغذاء والماء والمأوى.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which statement about habitat is correct?",
+       "options": [
+        "It helps us collect information about nature.",
+        "It has six legs.",
+        "It needs sunlight, water and air to grow.",
+        "It provides food, water and shelter."
+       ],
+       "correctIndex": 3,
+       "explanation": "الموطن يوفر الغذاء والماء والمأوى.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "Which term matches this meaning: the natural place where a living organism lives?",
+       "options": [
+        "habitat",
+        "observation",
+        "insect",
+        "plant"
+       ],
+       "correctIndex": 0,
+       "explanation": "الموطن يوفر الغذاء والماء والمأوى.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+       "question": "What does \"observation\" mean?",
+       "options": [
+        "a small animal with six legs and three body parts",
+        "a living organism that makes its own food using sunlight",
+        "a living organism that moves and eats other organisms or plants",
+        "looking carefully and recording what you notice"
+       ],
+       "correctIndex": 3,
+       "explanation": "الملاحظة جمع معلومات بالنظر الدقيق والتسجيل.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 1: Nature in Our Surroundings — Part 1",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Nature in Our Surroundings — Part 2",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which of these is an example of observation?",
+       "options": [
+        "a sunflower",
+        "a rabbit",
+        "watching ants and writing notes",
+        "an ant"
+       ],
+       "correctIndex": 2,
+       "explanation": "الملاحظة جمع معلومات بالنظر الدقيق والتسجيل.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which statement about observation is correct?",
+       "options": [
+        "It needs sunlight, water and air to grow.",
+        "It needs food from plants or other animals.",
+        "It helps us collect information about nature.",
+        "It has six legs."
+       ],
+       "correctIndex": 2,
+       "explanation": "الملاحظة جمع معلومات بالنظر الدقيق والتسجيل.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "What does \"insect\" mean?",
+       "options": [
+        "a living organism that makes its own food using sunlight",
+        "a living organism that moves and eats other organisms or plants",
+        "a thing that grows, needs food and water, and can reproduce",
+        "a small animal with six legs and three body parts"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحشرة لها ست أرجل وثلاثة أجزاء جسم.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which of these is an example of insect?",
+       "options": [
+        "an ant",
+        "a sunflower",
+        "a rabbit",
+        "a tree in the garden"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحشرة لها ست أرجل وثلاثة أجزاء جسم.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which statement about insect is correct?",
+       "options": [
+        "It needs sunlight, water and air to grow.",
+        "It needs food from plants or other animals.",
+        "It needs food, water and air to live.",
+        "It has six legs."
+       ],
+       "correctIndex": 3,
+       "explanation": "الحشرة لها ست أرجل وثلاثة أجزاء جسم.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which term matches this meaning: a small animal with six legs and three body parts?",
+       "options": [
+        "animal",
+        "living organism",
+        "insect",
+        "plant"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحشرة لها ست أرجل وثلاثة أجزاء جسم.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "What does \"plant\" mean?",
+       "options": [
+        "a living organism that makes its own food using sunlight",
+        "a living organism that moves and eats other organisms or plants",
+        "a thing that grows, needs food and water, and can reproduce",
+        "a thing that does not grow or reproduce by itself"
+       ],
+       "correctIndex": 0,
+       "explanation": "النبات يصنع غذاءه بضوء الشمس.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which of these is an example of plant?",
+       "options": [
+        "a stone on the ground",
+        "a sunflower",
+        "a rabbit",
+        "a tree in the garden"
+       ],
+       "correctIndex": 1,
+       "explanation": "النبات يصنع غذاءه بضوء الشمس.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which statement about plant is correct?",
+       "options": [
+        "It needs food, water and air to live.",
+        "It does not need food to grow.",
+        "It needs sunlight, water and air to grow.",
+        "It needs food from plants or other animals."
+       ],
+       "correctIndex": 2,
+       "explanation": "النبات يصنع غذاءه بضوء الشمس.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "What does \"animal\" mean?",
+       "options": [
+        "the natural place where a living organism lives",
+        "a living organism that moves and eats other organisms or plants",
+        "a thing that grows, needs food and water, and can reproduce",
+        "a thing that does not grow or reproduce by itself"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحيوان يتحرك ويتغذى على النبات أو غيره.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which of these is an example of animal?",
+       "options": [
+        "a stone on the ground",
+        "a pond for frogs",
+        "a rabbit",
+        "a tree in the garden"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحيوان يتحرك ويتغذى على النبات أو غيره.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+       "question": "Which statement about animal is correct?",
+       "options": [
+        "It needs food from plants or other animals.",
+        "It needs food, water and air to live.",
+        "It does not need food to grow.",
+        "It provides food, water and shelter."
+       ],
+       "correctIndex": 0,
+       "explanation": "الحيوان يتحرك ويتغذى على النبات أو غيره.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 2: Nature in Our Surroundings — Part 2",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Nature in Our Surroundings — Part 3",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 1: Nature in Our Surroundings",
+       "lesson": "Lesson 3: Nature in Our Surroundings — Part 3",
+       "question": "Which term matches this meaning: a living organism that moves and eats other organisms or plants?",
+       "options": [
+        "living organism",
+        "non-living thing",
+        "habitat",
+        "animal"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحيوان يتحرك ويتغذى على النبات أو غيره.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Nature in Our Surroundings",
+        "lesson": "Lesson 3: Nature in Our Surroundings — Part 3",
+        "page": 10
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2: How Insects Grow",
+   "lessons": [
+    {
+     "title": "Lesson 1: How Insects Grow — Part 1",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "What does \"egg\" mean?",
+       "options": [
+        "the final stage of an insect that can reproduce",
+        "the first stage in the life cycle of many insects",
+        "the young stage of an insect that hatches from an egg",
+        "the resting stage where a larva changes into an adult insect"
+       ],
+       "correctIndex": 1,
+       "explanation": "البيضة أول مراحل دورة حياة الحشرة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which of these is an example of egg?",
+       "options": [
+        "a chrysalis on a branch",
+        "a butterfly",
+        "a tiny egg on a leaf",
+        "a caterpillar"
+       ],
+       "correctIndex": 2,
+       "explanation": "البيضة أول مراحل دورة حياة الحشرة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which statement about egg is correct?",
+       "options": [
+        "It eats a lot and grows quickly.",
+        "Big changes happen inside it.",
+        "It can lay eggs.",
+        "A larva hatches from it."
+       ],
+       "correctIndex": 3,
+       "explanation": "البيضة أول مراحل دورة حياة الحشرة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which term matches this meaning: the first stage in the life cycle of many insects?",
+       "options": [
+        "larva",
+        "pupa",
+        "adult insect",
+        "egg"
+       ],
+       "correctIndex": 3,
+       "explanation": "البيضة أول مراحل دورة حياة الحشرة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "What does \"larva\" mean?",
+       "options": [
+        "the resting stage where a larva changes into an adult insect",
+        "the final stage of an insect that can reproduce",
+        "the change in form during an insect life cycle",
+        "the young stage of an insect that hatches from an egg"
+       ],
+       "correctIndex": 3,
+       "explanation": "اليرقة تفقس من البيضة وتأكل كثيرًا.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which of these is an example of larva?",
+       "options": [
+        "a caterpillar",
+        "a chrysalis on a branch",
+        "a butterfly",
+        "caterpillar changing into a butterfly"
+       ],
+       "correctIndex": 0,
+       "explanation": "اليرقة تفقس من البيضة وتأكل كثيرًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which statement about larva is correct?",
+       "options": [
+        "It eats a lot and grows quickly.",
+        "Big changes happen inside it.",
+        "It can lay eggs.",
+        "It includes egg, larva, pupa and adult stages in butterflies."
+       ],
+       "correctIndex": 0,
+       "explanation": "اليرقة تفقس من البيضة وتأكل كثيرًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "What does \"pupa\" mean?",
+       "options": [
+        "shedding the outer skin as an insect grows",
+        "the resting stage where a larva changes into an adult insect",
+        "the final stage of an insect that can reproduce",
+        "the change in form during an insect life cycle"
+       ],
+       "correctIndex": 1,
+       "explanation": "العذراء مرحلة سكون وتغير.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which of these is an example of pupa?",
+       "options": [
+        "a chrysalis on a branch",
+        "a butterfly",
+        "caterpillar changing into a butterfly",
+        "a grasshopper leaving its old skin"
+       ],
+       "correctIndex": 0,
+       "explanation": "العذراء مرحلة سكون وتغير.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which statement about pupa is correct?",
+       "options": [
+        "Big changes happen inside it.",
+        "It can lay eggs.",
+        "It includes egg, larva, pupa and adult stages in butterflies.",
+        "It allows the insect to grow bigger."
+       ],
+       "correctIndex": 0,
+       "explanation": "العذراء مرحلة سكون وتغير.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "Which term matches this meaning: the resting stage where a larva changes into an adult insect?",
+       "options": [
+        "pupa",
+        "adult insect",
+        "metamorphosis",
+        "molt"
+       ],
+       "correctIndex": 0,
+       "explanation": "العذراء مرحلة سكون وتغير.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 1: How Insects Grow — Part 1",
+       "question": "What does \"adult insect\" mean?",
+       "options": [
+        "the final stage of an insect that can reproduce",
+        "the change in form during an insect life cycle",
+        "shedding the outer skin as an insect grows",
+        "the stages a living organism goes through as it grows and reproduces"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحشرة البالغة تستطيع وضع البيض.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 1: How Insects Grow — Part 1",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: How Insects Grow — Part 2",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which of these is an example of adult insect?",
+       "options": [
+        "caterpillar changing into a butterfly",
+        "a grasshopper leaving its old skin",
+        "egg to butterfly stages",
+        "a butterfly"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحشرة البالغة تستطيع وضع البيض.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which statement about adult insect is correct?",
+       "options": [
+        "It repeats from one generation to the next.",
+        "It can lay eggs.",
+        "It includes egg, larva, pupa and adult stages in butterflies.",
+        "It allows the insect to grow bigger."
+       ],
+       "correctIndex": 1,
+       "explanation": "الحشرة البالغة تستطيع وضع البيض.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "What does \"metamorphosis\" mean?",
+       "options": [
+        "shedding the outer skin as an insect grows",
+        "the stages a living organism goes through as it grows and reproduces",
+        "the first stage in the life cycle of many insects",
+        "the change in form during an insect life cycle"
+       ],
+       "correctIndex": 3,
+       "explanation": "التحول تغير الشكل أثناء دورة الحياة.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which of these is an example of metamorphosis?",
+       "options": [
+        "a tiny egg on a leaf",
+        "caterpillar changing into a butterfly",
+        "a grasshopper leaving its old skin",
+        "egg to butterfly stages"
+       ],
+       "correctIndex": 1,
+       "explanation": "التحول تغير الشكل أثناء دورة الحياة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which statement about metamorphosis is correct?",
+       "options": [
+        "A larva hatches from it.",
+        "It includes egg, larva, pupa and adult stages in butterflies.",
+        "It allows the insect to grow bigger.",
+        "It repeats from one generation to the next."
+       ],
+       "correctIndex": 1,
+       "explanation": "التحول تغير الشكل أثناء دورة الحياة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which term matches this meaning: the change in form during an insect life cycle?",
+       "options": [
+        "metamorphosis",
+        "molt",
+        "life cycle",
+        "egg"
+       ],
+       "correctIndex": 0,
+       "explanation": "التحول تغير الشكل أثناء دورة الحياة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "What does \"molt\" mean?",
+       "options": [
+        "the young stage of an insect that hatches from an egg",
+        "shedding the outer skin as an insect grows",
+        "the stages a living organism goes through as it grows and reproduces",
+        "the first stage in the life cycle of many insects"
+       ],
+       "correctIndex": 1,
+       "explanation": "الانسلاخ يسمح للحشرة بالنمو.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which of these is an example of molt?",
+       "options": [
+        "egg to butterfly stages",
+        "a tiny egg on a leaf",
+        "a caterpillar",
+        "a grasshopper leaving its old skin"
+       ],
+       "correctIndex": 3,
+       "explanation": "الانسلاخ يسمح للحشرة بالنمو.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which statement about molt is correct?",
+       "options": [
+        "A larva hatches from it.",
+        "It eats a lot and grows quickly.",
+        "It allows the insect to grow bigger.",
+        "It repeats from one generation to the next."
+       ],
+       "correctIndex": 2,
+       "explanation": "الانسلاخ يسمح للحشرة بالنمو.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "What does \"life cycle\" mean?",
+       "options": [
+        "the resting stage where a larva changes into an adult insect",
+        "the stages a living organism goes through as it grows and reproduces",
+        "the first stage in the life cycle of many insects",
+        "the young stage of an insect that hatches from an egg"
+       ],
+       "correctIndex": 1,
+       "explanation": "دورة الحياة مراحل النمو والتكاثر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which of these is an example of life cycle?",
+       "options": [
+        "egg to butterfly stages",
+        "a tiny egg on a leaf",
+        "a caterpillar",
+        "a chrysalis on a branch"
+       ],
+       "correctIndex": 0,
+       "explanation": "دورة الحياة مراحل النمو والتكاثر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 2: How Insects Grow — Part 2",
+       "question": "Which statement about life cycle is correct?",
+       "options": [
+        "A larva hatches from it.",
+        "It eats a lot and grows quickly.",
+        "Big changes happen inside it.",
+        "It repeats from one generation to the next."
+       ],
+       "correctIndex": 3,
+       "explanation": "دورة الحياة مراحل النمو والتكاثر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 2: How Insects Grow — Part 2",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: How Insects Grow — Part 3",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 2: How Insects Grow",
+       "lesson": "Lesson 3: How Insects Grow — Part 3",
+       "question": "Which term matches this meaning: the stages a living organism goes through as it grows and reproduces?",
+       "options": [
+        "larva",
+        "pupa",
+        "life cycle",
+        "egg"
+       ],
+       "correctIndex": 2,
+       "explanation": "دورة الحياة مراحل النمو والتكاثر.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 2: How Insects Grow",
+        "lesson": "Lesson 3: How Insects Grow — Part 3",
+        "page": 30
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3: How Plants Grow",
+   "lessons": [
+    {
+     "title": "Lesson 1: How Plants Grow — Part 1",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "What does \"seed\" mean?",
+       "options": [
+        "the plant part that supports leaves and carries water",
+        "the part of a plant that can grow into a new plant",
+        "the start of growth of a seed into a young plant",
+        "the plant part that grows underground and absorbs water"
+       ],
+       "correctIndex": 1,
+       "explanation": "البذرة تحتوي نباتًا صغيرًا وغذاء مخزنًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which of these is an example of seed?",
+       "options": [
+        "a root coming out of a seed",
+        "roots under the soil",
+        "the green stem of a bean plant",
+        "a bean seed"
+       ],
+       "correctIndex": 3,
+       "explanation": "البذرة تحتوي نباتًا صغيرًا وغذاء مخزنًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which statement about seed is correct?",
+       "options": [
+        "It contains a young plant and stored food.",
+        "It needs water and a suitable temperature.",
+        "It absorbs water and mineral salts.",
+        "It carries water from roots to leaves."
+       ],
+       "correctIndex": 0,
+       "explanation": "البذرة تحتوي نباتًا صغيرًا وغذاء مخزنًا.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which term matches this meaning: the part of a plant that can grow into a new plant?",
+       "options": [
+        "root",
+        "stem",
+        "seed",
+        "germination"
+       ],
+       "correctIndex": 2,
+       "explanation": "البذرة تحتوي نباتًا صغيرًا وغذاء مخزنًا.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "What does \"germination\" mean?",
+       "options": [
+        "the plant part that supports leaves and carries water",
+        "the flat green plant part that makes food",
+        "the start of growth of a seed into a young plant",
+        "the plant part that grows underground and absorbs water"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإنبات بدء نمو البذرة.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which of these is an example of germination?",
+       "options": [
+        "a green leaf",
+        "a root coming out of a seed",
+        "roots under the soil",
+        "the green stem of a bean plant"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإنبات بدء نمو البذرة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which statement about germination is correct?",
+       "options": [
+        "It carries water from roots to leaves.",
+        "It uses sunlight to make food.",
+        "It needs water and a suitable temperature.",
+        "It absorbs water and mineral salts."
+       ],
+       "correctIndex": 2,
+       "explanation": "الإنبات بدء نمو البذرة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "What does \"root\" mean?",
+       "options": [
+        "the plant part that makes seeds",
+        "the plant part that grows underground and absorbs water",
+        "the plant part that supports leaves and carries water",
+        "the flat green plant part that makes food"
+       ],
+       "correctIndex": 1,
+       "explanation": "الجذر يمتص الماء والأملاح المعدنية.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which of these is an example of root?",
+       "options": [
+        "a green leaf",
+        "a red flower",
+        "roots under the soil",
+        "the green stem of a bean plant"
+       ],
+       "correctIndex": 2,
+       "explanation": "الجذر يمتص الماء والأملاح المعدنية.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which statement about root is correct?",
+       "options": [
+        "It absorbs water and mineral salts.",
+        "It carries water from roots to leaves.",
+        "It uses sunlight to make food.",
+        "It helps the plant reproduce."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجذر يمتص الماء والأملاح المعدنية.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "Which term matches this meaning: the plant part that grows underground and absorbs water?",
+       "options": [
+        "root",
+        "stem",
+        "leaf",
+        "flower"
+       ],
+       "correctIndex": 0,
+       "explanation": "الجذر يمتص الماء والأملاح المعدنية.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 1: How Plants Grow — Part 1",
+       "question": "What does \"stem\" mean?",
+       "options": [
+        "the part that forms from a flower and contains seeds",
+        "the plant part that supports leaves and carries water",
+        "the flat green plant part that makes food",
+        "the plant part that makes seeds"
+       ],
+       "correctIndex": 1,
+       "explanation": "الساق يدعم الأوراق وينقل الماء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 1: How Plants Grow — Part 1",
+        "page": 36
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: How Plants Grow — Part 2",
+     "page": 38,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which of these is an example of stem?",
+       "options": [
+        "a green leaf",
+        "a red flower",
+        "an apple with seeds",
+        "the green stem of a bean plant"
+       ],
+       "correctIndex": 3,
+       "explanation": "الساق يدعم الأوراق وينقل الماء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which statement about stem is correct?",
+       "options": [
+        "It uses sunlight to make food.",
+        "It helps the plant reproduce.",
+        "It protects the seeds.",
+        "It carries water from roots to leaves."
+       ],
+       "correctIndex": 3,
+       "explanation": "الساق يدعم الأوراق وينقل الماء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "What does \"leaf\" mean?",
+       "options": [
+        "the part of a plant that can grow into a new plant",
+        "the flat green plant part that makes food",
+        "the plant part that makes seeds",
+        "the part that forms from a flower and contains seeds"
+       ],
+       "correctIndex": 1,
+       "explanation": "الورقة تصنع الغذاء بضوء الشمس.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which of these is an example of leaf?",
+       "options": [
+        "a bean seed",
+        "a green leaf",
+        "a red flower",
+        "an apple with seeds"
+       ],
+       "correctIndex": 1,
+       "explanation": "الورقة تصنع الغذاء بضوء الشمس.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which statement about leaf is correct?",
+       "options": [
+        "It uses sunlight to make food.",
+        "It helps the plant reproduce.",
+        "It protects the seeds.",
+        "It contains a young plant and stored food."
+       ],
+       "correctIndex": 0,
+       "explanation": "الورقة تصنع الغذاء بضوء الشمس.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which term matches this meaning: the flat green plant part that makes food?",
+       "options": [
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+       ],
+       "correctIndex": 0,
+       "explanation": "الورقة تصنع الغذاء بضوء الشمس.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "What does \"flower\" mean?",
+       "options": [
+        "the part that forms from a flower and contains seeds",
+        "the part of a plant that can grow into a new plant",
+        "the start of growth of a seed into a young plant",
+        "the plant part that makes seeds"
+       ],
+       "correctIndex": 3,
+       "explanation": "الزهرة تساعد النبات على التكاثر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which of these is an example of flower?",
+       "options": [
+        "a root coming out of a seed",
+        "a red flower",
+        "an apple with seeds",
+        "a bean seed"
+       ],
+       "correctIndex": 1,
+       "explanation": "الزهرة تساعد النبات على التكاثر.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which statement about flower is correct?",
+       "options": [
+        "It helps the plant reproduce.",
+        "It protects the seeds.",
+        "It contains a young plant and stored food.",
+        "It needs water and a suitable temperature."
+       ],
+       "correctIndex": 0,
+       "explanation": "الزهرة تساعد النبات على التكاثر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "What does \"fruit\" mean?",
+       "options": [
+        "the part of a plant that can grow into a new plant",
+        "the start of growth of a seed into a young plant",
+        "the plant part that grows underground and absorbs water",
+        "the part that forms from a flower and contains seeds"
+       ],
+       "correctIndex": 3,
+       "explanation": "الثمرة تحمي البذور.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which of these is an example of fruit?",
+       "options": [
+        "an apple with seeds",
+        "a bean seed",
+        "a root coming out of a seed",
+        "roots under the soil"
+       ],
+       "correctIndex": 0,
+       "explanation": "الثمرة تحمي البذور.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 2: How Plants Grow — Part 2",
+       "question": "Which statement about fruit is correct?",
+       "options": [
+        "It needs water and a suitable temperature.",
+        "It absorbs water and mineral salts.",
+        "It protects the seeds.",
+        "It contains a young plant and stored food."
+       ],
+       "correctIndex": 2,
+       "explanation": "الثمرة تحمي البذور.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 2: How Plants Grow — Part 2",
+        "page": 38
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: How Plants Grow — Part 3",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 3: How Plants Grow",
+       "lesson": "Lesson 3: How Plants Grow — Part 3",
+       "question": "Which term matches this meaning: the part that forms from a flower and contains seeds?",
+       "options": [
+        "seed",
+        "germination",
+        "root",
+        "fruit"
+       ],
+       "correctIndex": 3,
+       "explanation": "الثمرة تحمي البذور.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 3: How Plants Grow",
+        "lesson": "Lesson 3: How Plants Grow — Part 3",
+        "page": 40
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4: Properties of Light",
+   "lessons": [
+    {
+     "title": "Lesson 1: Properties of Light — Part 1",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "What does \"light\" mean?",
+       "options": [
+        "bouncing of light off a surface",
+        "a smooth shiny surface that reflects light clearly",
+        "a form of energy that allows us to see",
+        "a dark area formed when light is blocked"
+       ],
+       "correctIndex": 2,
+       "explanation": "الضوء طاقة تمكننا من الرؤية ويسير في خطوط مستقيمة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which of these is an example of light?",
+       "options": [
+        "a bathroom mirror",
+        "sunlight entering a room",
+        "the shadow of a tree",
+        "seeing your face in a mirror"
+       ],
+       "correctIndex": 1,
+       "explanation": "الضوء طاقة تمكننا من الرؤية ويسير في خطوط مستقيمة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which statement about light is correct?",
+       "options": [
+        "It travels in straight lines.",
+        "It forms on the side opposite the light source.",
+        "Smooth shiny surfaces reflect light well.",
+        "It forms a clear image."
+       ],
+       "correctIndex": 0,
+       "explanation": "الضوء طاقة تمكننا من الرؤية ويسير في خطوط مستقيمة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which term matches this meaning: a form of energy that allows us to see?",
+       "options": [
+        "light",
+        "shadow",
+        "reflection",
+        "mirror"
+       ],
+       "correctIndex": 0,
+       "explanation": "الضوء طاقة تمكننا من الرؤية ويسير في خطوط مستقيمة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "What does \"shadow\" mean?",
+       "options": [
+        "bouncing of light off a surface",
+        "a smooth shiny surface that reflects light clearly",
+        "a material that lets light pass through clearly",
+        "a dark area formed when light is blocked"
+       ],
+       "correctIndex": 3,
+       "explanation": "الظل يتكون عند حجب الضوء.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which of these is an example of shadow?",
+       "options": [
+        "clear glass",
+        "the shadow of a tree",
+        "seeing your face in a mirror",
+        "a bathroom mirror"
+       ],
+       "correctIndex": 1,
+       "explanation": "الظل يتكون عند حجب الضوء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which statement about shadow is correct?",
+       "options": [
+        "It forms a clear image.",
+        "We can see objects clearly through it.",
+        "It forms on the side opposite the light source.",
+        "Smooth shiny surfaces reflect light well."
+       ],
+       "correctIndex": 2,
+       "explanation": "الظل يتكون عند حجب الضوء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "What does \"reflection\" mean?",
+       "options": [
+        "bouncing of light off a surface",
+        "a smooth shiny surface that reflects light clearly",
+        "a material that lets light pass through clearly",
+        "a material that does not let light pass through"
+       ],
+       "correctIndex": 0,
+       "explanation": "الانعكاس ارتداد الضوء عن سطح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which of these is an example of reflection?",
+       "options": [
+        "seeing your face in a mirror",
+        "a bathroom mirror",
+        "clear glass",
+        "a wooden board"
+       ],
+       "correctIndex": 0,
+       "explanation": "الانعكاس ارتداد الضوء عن سطح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which statement about reflection is correct?",
+       "options": [
+        "We can see objects clearly through it.",
+        "It forms a dark shadow.",
+        "Smooth shiny surfaces reflect light well.",
+        "It forms a clear image."
+       ],
+       "correctIndex": 2,
+       "explanation": "الانعكاس ارتداد الضوء عن سطح.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "Which term matches this meaning: bouncing of light off a surface?",
+       "options": [
+        "transparent material",
+        "opaque material",
+        "reflection",
+        "mirror"
+       ],
+       "correctIndex": 2,
+       "explanation": "الانعكاس ارتداد الضوء عن سطح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 1: Properties of Light — Part 1",
+       "question": "What does \"mirror\" mean?",
+       "options": [
+        "a material that lets light pass through clearly",
+        "a material that does not let light pass through",
+        "an object that gives out light",
+        "a smooth shiny surface that reflects light clearly"
+       ],
+       "correctIndex": 3,
+       "explanation": "المرآة سطح أملس لامع يعكس الضوء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 1: Properties of Light — Part 1",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Properties of Light — Part 2",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which of these is an example of mirror?",
+       "options": [
+        "a bathroom mirror",
+        "clear glass",
+        "a wooden board",
+        "the sun"
+       ],
+       "correctIndex": 0,
+       "explanation": "المرآة سطح أملس لامع يعكس الضوء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which statement about mirror is correct?",
+       "options": [
+        "It produces its own light.",
+        "It forms a clear image.",
+        "We can see objects clearly through it.",
+        "It forms a dark shadow."
+       ],
+       "correctIndex": 1,
+       "explanation": "المرآة سطح أملس لامع يعكس الضوء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "What does \"transparent material\" mean?",
+       "options": [
+        "a material that lets light pass through clearly",
+        "a material that does not let light pass through",
+        "an object that gives out light",
+        "a form of energy that allows us to see"
+       ],
+       "correctIndex": 0,
+       "explanation": "المادة الشفافة تسمح بمرور الضوء بوضوح.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which of these is an example of transparent material?",
+       "options": [
+        "the sun",
+        "sunlight entering a room",
+        "clear glass",
+        "a wooden board"
+       ],
+       "correctIndex": 2,
+       "explanation": "المادة الشفافة تسمح بمرور الضوء بوضوح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which statement about transparent material is correct?",
+       "options": [
+        "It forms a dark shadow.",
+        "It produces its own light.",
+        "It travels in straight lines.",
+        "We can see objects clearly through it."
+       ],
+       "correctIndex": 3,
+       "explanation": "المادة الشفافة تسمح بمرور الضوء بوضوح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which term matches this meaning: a material that lets light pass through clearly?",
+       "options": [
+        "light source",
+        "light",
+        "transparent material",
+        "opaque material"
+       ],
+       "correctIndex": 2,
+       "explanation": "المادة الشفافة تسمح بمرور الضوء بوضوح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "What does \"opaque material\" mean?",
+       "options": [
+        "an object that gives out light",
+        "a form of energy that allows us to see",
+        "a dark area formed when light is blocked",
+        "a material that does not let light pass through"
+       ],
+       "correctIndex": 3,
+       "explanation": "المادة المعتمة لا تسمح بمرور الضوء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which of these is an example of opaque material?",
+       "options": [
+        "sunlight entering a room",
+        "the shadow of a tree",
+        "a wooden board",
+        "the sun"
+       ],
+       "correctIndex": 2,
+       "explanation": "المادة المعتمة لا تسمح بمرور الضوء.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which statement about opaque material is correct?",
+       "options": [
+        "It produces its own light.",
+        "It travels in straight lines.",
+        "It forms on the side opposite the light source.",
+        "It forms a dark shadow."
+       ],
+       "correctIndex": 3,
+       "explanation": "المادة المعتمة لا تسمح بمرور الضوء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "What does \"light source\" mean?",
+       "options": [
+        "a form of energy that allows us to see",
+        "a dark area formed when light is blocked",
+        "bouncing of light off a surface",
+        "an object that gives out light"
+       ],
+       "correctIndex": 3,
+       "explanation": "مصدر الضوء ينتج ضوءه بنفسه.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which of these is an example of light source?",
+       "options": [
+        "seeing your face in a mirror",
+        "the sun",
+        "sunlight entering a room",
+        "the shadow of a tree"
+       ],
+       "correctIndex": 1,
+       "explanation": "مصدر الضوء ينتج ضوءه بنفسه.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 2: Properties of Light — Part 2",
+       "question": "Which statement about light source is correct?",
+       "options": [
+        "Smooth shiny surfaces reflect light well.",
+        "It produces its own light.",
+        "It travels in straight lines.",
+        "It forms on the side opposite the light source."
+       ],
+       "correctIndex": 1,
+       "explanation": "مصدر الضوء ينتج ضوءه بنفسه.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 2: Properties of Light — Part 2",
+        "page": 52
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Properties of Light — Part 3",
+     "page": 54,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 4: Properties of Light",
+       "lesson": "Lesson 3: Properties of Light — Part 3",
+       "question": "Which term matches this meaning: an object that gives out light?",
+       "options": [
+        "light source",
+        "light",
+        "shadow",
+        "reflection"
+       ],
+       "correctIndex": 0,
+       "explanation": "مصدر الضوء ينتج ضوءه بنفسه.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Properties of Light",
+        "lesson": "Lesson 3: Properties of Light — Part 3",
+        "page": 54
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5: Properties of Sound",
+   "lessons": [
+    {
+     "title": "Lesson 1: Properties of Sound — Part 1",
+     "page": 68,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "What does \"sound\" mean?",
+       "options": [
+        "how high or low a sound is",
+        "how loud or soft a sound is",
+        "vibrations that travel through air and are heard by ears",
+        "quick back-and-forth movement"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصوت اهتزازات تصل إلى الأذن.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which of these is an example of sound?",
+       "options": [
+        "the sound of a drum",
+        "a vibrating guitar string",
+        "a high whistle sound",
+        "a loud drum beat"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصوت اهتزازات تصل إلى الأذن.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which statement about sound is correct?",
+       "options": [
+        "Stronger vibrations make a louder sound.",
+        "It is produced by vibrations.",
+        "It can produce sound.",
+        "Faster vibrations make a higher pitch."
+       ],
+       "correctIndex": 1,
+       "explanation": "الصوت اهتزازات تصل إلى الأذن.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which term matches this meaning: vibrations that travel through air and are heard by ears?",
+       "options": [
+        "pitch",
+        "volume of sound",
+        "sound",
+        "vibration"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصوت اهتزازات تصل إلى الأذن.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "What does \"vibration\" mean?",
+       "options": [
+        "a sound heard again after reflecting off a surface",
+        "quick back-and-forth movement",
+        "how high or low a sound is",
+        "how loud or soft a sound is"
+       ],
+       "correctIndex": 1,
+       "explanation": "الاهتزاز حركة سريعة ذهابًا وإيابًا.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which of these is an example of vibration?",
+       "options": [
+        "your voice bouncing back in a cave",
+        "a vibrating guitar string",
+        "a high whistle sound",
+        "a loud drum beat"
+       ],
+       "correctIndex": 1,
+       "explanation": "الاهتزاز حركة سريعة ذهابًا وإيابًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which statement about vibration is correct?",
+       "options": [
+        "It is reflected sound.",
+        "It can produce sound.",
+        "Faster vibrations make a higher pitch.",
+        "Stronger vibrations make a louder sound."
+       ],
+       "correctIndex": 1,
+       "explanation": "الاهتزاز حركة سريعة ذهابًا وإيابًا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "What does \"pitch\" mean?",
+       "options": [
+        "the sense organ used for hearing",
+        "how high or low a sound is",
+        "how loud or soft a sound is",
+        "a sound heard again after reflecting off a surface"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدة الصوت تعتمد على سرعة الاهتزاز.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which of these is an example of pitch?",
+       "options": [
+        "a high whistle sound",
+        "a loud drum beat",
+        "your voice bouncing back in a cave",
+        "the outer ear"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدة الصوت تعتمد على سرعة الاهتزاز.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which statement about pitch is correct?",
+       "options": [
+        "Faster vibrations make a higher pitch.",
+        "Stronger vibrations make a louder sound.",
+        "It is reflected sound.",
+        "It detects sound vibrations."
+       ],
+       "correctIndex": 0,
+       "explanation": "حدة الصوت تعتمد على سرعة الاهتزاز.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "Which term matches this meaning: how high or low a sound is?",
+       "options": [
+        "ear",
+        "pitch",
+        "volume of sound",
+        "echo"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدة الصوت تعتمد على سرعة الاهتزاز.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 1: Properties of Sound — Part 1",
+       "question": "What does \"volume of sound\" mean?",
+       "options": [
+        "an instrument that makes sound with vibrating strings",
+        "how loud or soft a sound is",
+        "a sound heard again after reflecting off a surface",
+        "the sense organ used for hearing"
+       ],
+       "correctIndex": 1,
+       "explanation": "شدة الصوت تعتمد على قوة الاهتزاز.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 1: Properties of Sound — Part 1",
+        "page": 68
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Properties of Sound — Part 2",
+     "page": 70,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which of these is an example of volume of sound?",
+       "options": [
+        "the outer ear",
+        "a guitar",
+        "a loud drum beat",
+        "your voice bouncing back in a cave"
+       ],
+       "correctIndex": 2,
+       "explanation": "شدة الصوت تعتمد على قوة الاهتزاز.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which statement about volume of sound is correct?",
+       "options": [
+        "Its strings vibrate to make sound.",
+        "Stronger vibrations make a louder sound.",
+        "It is reflected sound.",
+        "It detects sound vibrations."
+       ],
+       "correctIndex": 1,
+       "explanation": "شدة الصوت تعتمد على قوة الاهتزاز.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "What does \"echo\" mean?",
+       "options": [
+        "the sense organ used for hearing",
+        "an instrument that makes sound with vibrating strings",
+        "vibrations that travel through air and are heard by ears",
+        "a sound heard again after reflecting off a surface"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصدى صوت منعكس.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which of these is an example of echo?",
+       "options": [
+        "the sound of a drum",
+        "your voice bouncing back in a cave",
+        "the outer ear",
+        "a guitar"
+       ],
+       "correctIndex": 1,
+       "explanation": "الصدى صوت منعكس.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which statement about echo is correct?",
+       "options": [
+        "Its strings vibrate to make sound.",
+        "It is produced by vibrations.",
+        "It is reflected sound.",
+        "It detects sound vibrations."
+       ],
+       "correctIndex": 2,
+       "explanation": "الصدى صوت منعكس.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which term matches this meaning: a sound heard again after reflecting off a surface?",
+       "options": [
+        "echo",
+        "ear",
+        "string instrument",
+        "sound"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصدى صوت منعكس.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "What does \"ear\" mean?",
+       "options": [
+        "an instrument that makes sound with vibrating strings",
+        "vibrations that travel through air and are heard by ears",
+        "quick back-and-forth movement",
+        "the sense organ used for hearing"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأذن عضو حاسة السمع.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which of these is an example of ear?",
+       "options": [
+        "the outer ear",
+        "a guitar",
+        "the sound of a drum",
+        "a vibrating guitar string"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأذن عضو حاسة السمع.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which statement about ear is correct?",
+       "options": [
+        "It can produce sound.",
+        "It detects sound vibrations.",
+        "Its strings vibrate to make sound.",
+        "It is produced by vibrations."
+       ],
+       "correctIndex": 1,
+       "explanation": "الأذن عضو حاسة السمع.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "What does \"string instrument\" mean?",
+       "options": [
+        "vibrations that travel through air and are heard by ears",
+        "quick back-and-forth movement",
+        "how high or low a sound is",
+        "an instrument that makes sound with vibrating strings"
+       ],
+       "correctIndex": 3,
+       "explanation": "الآلة الوترية تصدر الصوت باهتزاز الأوتار.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which of these is an example of string instrument?",
+       "options": [
+        "the sound of a drum",
+        "a vibrating guitar string",
+        "a high whistle sound",
+        "a guitar"
+       ],
+       "correctIndex": 3,
+       "explanation": "الآلة الوترية تصدر الصوت باهتزاز الأوتار.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 2: Properties of Sound — Part 2",
+       "question": "Which statement about string instrument is correct?",
+       "options": [
+        "It is produced by vibrations.",
+        "It can produce sound.",
+        "Faster vibrations make a higher pitch.",
+        "Its strings vibrate to make sound."
+       ],
+       "correctIndex": 3,
+       "explanation": "الآلة الوترية تصدر الصوت باهتزاز الأوتار.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 2: Properties of Sound — Part 2",
+        "page": 70
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Properties of Sound — Part 3",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 5: Properties of Sound",
+       "lesson": "Lesson 3: Properties of Sound — Part 3",
+       "question": "Which term matches this meaning: an instrument that makes sound with vibrating strings?",
+       "options": [
+        "pitch",
+        "string instrument",
+        "sound",
+        "vibration"
+       ],
+       "correctIndex": 1,
+       "explanation": "الآلة الوترية تصدر الصوت باهتزاز الأوتار.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Properties of Sound",
+        "lesson": "Lesson 3: Properties of Sound — Part 3",
+        "page": 72
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6: The Force of Wind",
+   "lessons": [
+    {
+     "title": "Lesson 1: The Force of Wind — Part 1",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "What does \"wind\" mean?",
+       "options": [
+        "a machine with blades turned by wind",
+        "moving air",
+        "a push or a pull",
+        "a cloth that catches wind to move a boat"
+       ],
+       "correctIndex": 1,
+       "explanation": "الرياح هواء متحرك.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which of these is an example of wind?",
+       "options": [
+        "the sail of a felucca",
+        "a windmill in a field",
+        "air moving tree branches",
+        "pushing a toy car"
+       ],
+       "correctIndex": 2,
+       "explanation": "الرياح هواء متحرك.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which statement about wind is correct?",
+       "options": [
+        "It uses wind energy to do work.",
+        "It can move light objects.",
+        "It can move objects or change their direction.",
+        "Wind pushing it moves the boat."
+       ],
+       "correctIndex": 1,
+       "explanation": "الرياح هواء متحرك.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which term matches this meaning: moving air?",
+       "options": [
+        "windmill",
+        "wind",
+        "force",
+        "sail"
+       ],
+       "correctIndex": 1,
+       "explanation": "الرياح هواء متحرك.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "What does \"force\" mean?",
+       "options": [
+        "a machine with blades turned by wind",
+        "a light object flown in the air by wind",
+        "a push or a pull",
+        "a cloth that catches wind to move a boat"
+       ],
+       "correctIndex": 2,
+       "explanation": "القوة دفع أو شد.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which of these is an example of force?",
+       "options": [
+        "pushing a toy car",
+        "the sail of a felucca",
+        "a windmill in a field",
+        "a paper kite"
+       ],
+       "correctIndex": 0,
+       "explanation": "القوة دفع أو شد.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which statement about force is correct?",
+       "options": [
+        "Wind lifts and moves it.",
+        "It can move objects or change their direction.",
+        "Wind pushing it moves the boat.",
+        "It uses wind energy to do work."
+       ],
+       "correctIndex": 1,
+       "explanation": "القوة دفع أو شد.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "What does \"sail\" mean?",
+       "options": [
+        "a machine with blades turned by wind",
+        "a light object flown in the air by wind",
+        "the mixture of gases around us",
+        "a cloth that catches wind to move a boat"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشراع يلتقط الرياح لتحريك القارب.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which of these is an example of sail?",
+       "options": [
+        "a windmill in a field",
+        "a paper kite",
+        "air filling a balloon",
+        "the sail of a felucca"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشراع يلتقط الرياح لتحريك القارب.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which statement about sail is correct?",
+       "options": [
+        "It can push objects when it moves.",
+        "Wind pushing it moves the boat.",
+        "It uses wind energy to do work.",
+        "Wind lifts and moves it."
+       ],
+       "correctIndex": 1,
+       "explanation": "الشراع يلتقط الرياح لتحريك القارب.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "Which term matches this meaning: a cloth that catches wind to move a boat?",
+       "options": [
+        "sail",
+        "windmill",
+        "kite",
+        "air"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشراع يلتقط الرياح لتحريك القارب.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 1: The Force of Wind — Part 1",
+       "question": "What does \"windmill\" mean?",
+       "options": [
+        "the mixture of gases around us",
+        "moving air",
+        "a machine with blades turned by wind",
+        "a light object flown in the air by wind"
+       ],
+       "correctIndex": 2,
+       "explanation": "طاحونة الهواء تستخدم طاقة الرياح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 1: The Force of Wind — Part 1",
+        "page": 78
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: The Force of Wind — Part 2",
+     "page": 80,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which of these is an example of windmill?",
+       "options": [
+        "a windmill in a field",
+        "a paper kite",
+        "air filling a balloon",
+        "air moving tree branches"
+       ],
+       "correctIndex": 0,
+       "explanation": "طاحونة الهواء تستخدم طاقة الرياح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which statement about windmill is correct?",
+       "options": [
+        "Wind lifts and moves it.",
+        "It can push objects when it moves.",
+        "It can move light objects.",
+        "It uses wind energy to do work."
+       ],
+       "correctIndex": 3,
+       "explanation": "طاحونة الهواء تستخدم طاقة الرياح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "What does \"kite\" mean?",
+       "options": [
+        "moving air",
+        "a push or a pull",
+        "a light object flown in the air by wind",
+        "the mixture of gases around us"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطائرة الورقية ترفعها الرياح.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which of these is an example of kite?",
+       "options": [
+        "air filling a balloon",
+        "air moving tree branches",
+        "pushing a toy car",
+        "a paper kite"
+       ],
+       "correctIndex": 3,
+       "explanation": "الطائرة الورقية ترفعها الرياح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which statement about kite is correct?",
+       "options": [
+        "It can move light objects.",
+        "It can move objects or change their direction.",
+        "Wind lifts and moves it.",
+        "It can push objects when it moves."
+       ],
+       "correctIndex": 2,
+       "explanation": "الطائرة الورقية ترفعها الرياح.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which term matches this meaning: a light object flown in the air by wind?",
+       "options": [
+        "wind",
+        "force",
+        "kite",
+        "air"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطائرة الورقية ترفعها الرياح.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "What does \"air\" mean?",
+       "options": [
+        "a push or a pull",
+        "a cloth that catches wind to move a boat",
+        "the mixture of gases around us",
+        "moving air"
+       ],
+       "correctIndex": 2,
+       "explanation": "الهواء خليط غازات حولنا.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which of these is an example of air?",
+       "options": [
+        "pushing a toy car",
+        "the sail of a felucca",
+        "air filling a balloon",
+        "air moving tree branches"
+       ],
+       "correctIndex": 2,
+       "explanation": "الهواء خليط غازات حولنا.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 6: The Force of Wind",
+       "lesson": "Lesson 2: The Force of Wind — Part 2",
+       "question": "Which statement about air is correct?",
+       "options": [
+        "It can move light objects.",
+        "It can move objects or change their direction.",
+        "Wind pushing it moves the boat.",
+        "It can push objects when it moves."
+       ],
+       "correctIndex": 3,
+       "explanation": "الهواء خليط غازات حولنا.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 6: The Force of Wind",
+        "lesson": "Lesson 2: The Force of Wind — Part 2",
+        "page": 80
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7: The Force of Rubber",
+   "lessons": [
+    {
+     "title": "Lesson 1: The Force of Rubber — Part 1",
+     "page": 84,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "What does \"elastic material\" mean?",
+       "options": [
+        "a material that returns to its shape after stretching",
+        "a stretchy loop made of rubber",
+        "to make something longer by pulling",
+        "a coiled object that stretches and returns to shape"
+       ],
+       "correctIndex": 0,
+       "explanation": "المادة المرنة تعود لشكلها بعد الشد.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which of these is an example of elastic material?",
+       "options": [
+        "a metal spring in a pen",
+        "a rubber band",
+        "a band around pencils",
+        "pulling a rubber band"
+       ],
+       "correctIndex": 1,
+       "explanation": "المادة المرنة تعود لشكلها بعد الشد.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which statement about elastic material is correct?",
+       "options": [
+        "It changes the shape of an elastic material.",
+        "It can push or pull objects.",
+        "It stretches and returns to its original shape.",
+        "Stretching it stores energy."
+       ],
+       "correctIndex": 2,
+       "explanation": "المادة المرنة تعود لشكلها بعد الشد.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which term matches this meaning: a material that returns to its shape after stretching?",
+       "options": [
+        "rubber band",
+        "stretch",
+        "spring",
+        "elastic material"
+       ],
+       "correctIndex": 3,
+       "explanation": "المادة المرنة تعود لشكلها بعد الشد.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "What does \"rubber band\" mean?",
+       "options": [
+        "to make something longer by pulling",
+        "a coiled object that stretches and returns to shape",
+        "energy kept in a stretched or compressed object",
+        "a stretchy loop made of rubber"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشريط المطاطي يخزن طاقة عند شده.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which of these is an example of rubber band?",
+       "options": [
+        "pulling a rubber band",
+        "a metal spring in a pen",
+        "energy in a stretched rubber band",
+        "a band around pencils"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشريط المطاطي يخزن طاقة عند شده.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which statement about rubber band is correct?",
+       "options": [
+        "It can push or pull objects.",
+        "It can make objects move when released.",
+        "Stretching it stores energy.",
+        "It changes the shape of an elastic material."
+       ],
+       "correctIndex": 2,
+       "explanation": "الشريط المطاطي يخزن طاقة عند شده.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "What does \"stretch\" mean?",
+       "options": [
+        "energy kept in a stretched or compressed object",
+        "a device that uses elastic force to throw objects",
+        "to make something longer by pulling",
+        "a coiled object that stretches and returns to shape"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشد إطالة المادة بالسحب.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which of these is an example of stretch?",
+       "options": [
+        "a toy catapult",
+        "pulling a rubber band",
+        "a metal spring in a pen",
+        "energy in a stretched rubber band"
+       ],
+       "correctIndex": 1,
+       "explanation": "الشد إطالة المادة بالسحب.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which statement about stretch is correct?",
+       "options": [
+        "It releases stored energy to launch an object.",
+        "It changes the shape of an elastic material.",
+        "It can push or pull objects.",
+        "It can make objects move when released."
+       ],
+       "correctIndex": 1,
+       "explanation": "الشد إطالة المادة بالسحب.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "Which term matches this meaning: to make something longer by pulling?",
+       "options": [
+        "stretch",
+        "spring",
+        "stored energy",
+        "catapult"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشد إطالة المادة بالسحب.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 1: The Force of Rubber — Part 1",
+       "question": "What does \"spring\" mean?",
+       "options": [
+        "a material that returns to its shape after stretching",
+        "a coiled object that stretches and returns to shape",
+        "energy kept in a stretched or compressed object",
+        "a device that uses elastic force to throw objects"
+       ],
+       "correctIndex": 1,
+       "explanation": "الزنبرك يشد ويعود لشكله.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 1: The Force of Rubber — Part 1",
+        "page": 84
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: The Force of Rubber — Part 2",
+     "page": 86,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which of these is an example of spring?",
+       "options": [
+        "energy in a stretched rubber band",
+        "a toy catapult",
+        "a rubber band",
+        "a metal spring in a pen"
+       ],
+       "correctIndex": 3,
+       "explanation": "الزنبرك يشد ويعود لشكله.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which statement about spring is correct?",
+       "options": [
+        "It can make objects move when released.",
+        "It releases stored energy to launch an object.",
+        "It stretches and returns to its original shape.",
+        "It can push or pull objects."
+       ],
+       "correctIndex": 3,
+       "explanation": "الزنبرك يشد ويعود لشكله.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "What does \"stored energy\" mean?",
+       "options": [
+        "a material that returns to its shape after stretching",
+        "a stretchy loop made of rubber",
+        "energy kept in a stretched or compressed object",
+        "a device that uses elastic force to throw objects"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطاقة المخزنة تحرك الأجسام عند إطلاقها.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which of these is an example of stored energy?",
+       "options": [
+        "a rubber band",
+        "a band around pencils",
+        "energy in a stretched rubber band",
+        "a toy catapult"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطاقة المخزنة تحرك الأجسام عند إطلاقها.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which statement about stored energy is correct?",
+       "options": [
+        "It releases stored energy to launch an object.",
+        "It stretches and returns to its original shape.",
+        "Stretching it stores energy.",
+        "It can make objects move when released."
+       ],
+       "correctIndex": 3,
+       "explanation": "الطاقة المخزنة تحرك الأجسام عند إطلاقها.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which term matches this meaning: energy kept in a stretched or compressed object?",
+       "options": [
+        "elastic material",
+        "rubber band",
+        "stored energy",
+        "catapult"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطاقة المخزنة تحرك الأجسام عند إطلاقها.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "What does \"catapult\" mean?",
+       "options": [
+        "to make something longer by pulling",
+        "a device that uses elastic force to throw objects",
+        "a material that returns to its shape after stretching",
+        "a stretchy loop made of rubber"
+       ],
+       "correctIndex": 1,
+       "explanation": "المنجنيق يستخدم القوة المرنة للإطلاق.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which of these is an example of catapult?",
+       "options": [
+        "a rubber band",
+        "a band around pencils",
+        "pulling a rubber band",
+        "a toy catapult"
+       ],
+       "correctIndex": 3,
+       "explanation": "المنجنيق يستخدم القوة المرنة للإطلاق.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 7: The Force of Rubber",
+       "lesson": "Lesson 2: The Force of Rubber — Part 2",
+       "question": "Which statement about catapult is correct?",
+       "options": [
+        "It releases stored energy to launch an object.",
+        "It stretches and returns to its original shape.",
+        "Stretching it stores energy.",
+        "It changes the shape of an elastic material."
+       ],
+       "correctIndex": 0,
+       "explanation": "المنجنيق يستخدم القوة المرنة للإطلاق.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 7: The Force of Rubber",
+        "lesson": "Lesson 2: The Force of Rubber — Part 2",
+        "page": 86
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8: Soil, Water, and Life in Egypt",
+   "lessons": [
+    {
+     "title": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+     "page": 92,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "What does \"soil\" mean?",
+       "options": [
+        "soil with very fine particles that holds water",
+        "soil with large particles that drains water quickly",
+        "the long river that provides water for Egypt",
+        "the top layer of earth where plants grow"
+       ],
+       "correctIndex": 3,
+       "explanation": "التربة تحتوي ماء وهواء وعناصر غذائية.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which of these is an example of soil?",
+       "options": [
+        "garden soil",
+        "sticky wet clay",
+        "desert sand",
+        "the Nile at Aswan"
+       ],
+       "correctIndex": 0,
+       "explanation": "التربة تحتوي ماء وهواء وعناصر غذائية.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which statement about soil is correct?",
+       "options": [
+        "It contains water, air and nutrients for plants.",
+        "It holds water for a long time.",
+        "Water passes through it quickly.",
+        "Its water supports farming in Egypt."
+       ],
+       "correctIndex": 0,
+       "explanation": "التربة تحتوي ماء وهواء وعناصر غذائية.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which term matches this meaning: the top layer of earth where plants grow?",
+       "options": [
+        "Nile River",
+        "soil",
+        "clay soil",
+        "sandy soil"
+       ],
+       "correctIndex": 1,
+       "explanation": "التربة تحتوي ماء وهواء وعناصر غذائية.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "What does \"clay soil\" mean?",
+       "options": [
+        "soil with very fine particles that holds water",
+        "soil with large particles that drains water quickly",
+        "the long river that provides water for Egypt",
+        "supplying water to crops"
+       ],
+       "correctIndex": 0,
+       "explanation": "التربة الطينية تحتفظ بالماء.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which of these is an example of clay soil?",
+       "options": [
+        "watering fields through canals",
+        "sticky wet clay",
+        "desert sand",
+        "the Nile at Aswan"
+       ],
+       "correctIndex": 1,
+       "explanation": "التربة الطينية تحتفظ بالماء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which statement about clay soil is correct?",
+       "options": [
+        "Water passes through it quickly.",
+        "Its water supports farming in Egypt.",
+        "It helps crops grow in dry land.",
+        "It holds water for a long time."
+       ],
+       "correctIndex": 3,
+       "explanation": "التربة الطينية تحتفظ بالماء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "What does \"sandy soil\" mean?",
+       "options": [
+        "supplying water to crops",
+        "land rich in nutrients where plants grow well",
+        "soil with large particles that drains water quickly",
+        "the long river that provides water for Egypt"
+       ],
+       "correctIndex": 2,
+       "explanation": "التربة الرملية تصرف الماء بسرعة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which of these is an example of sandy soil?",
+       "options": [
+        "desert sand",
+        "the Nile at Aswan",
+        "watering fields through canals",
+        "Nile valley farmland"
+       ],
+       "correctIndex": 0,
+       "explanation": "التربة الرملية تصرف الماء بسرعة.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which statement about sandy soil is correct?",
+       "options": [
+        "Water passes through it quickly.",
+        "Its water supports farming in Egypt.",
+        "It helps crops grow in dry land.",
+        "It is good for farming."
+       ],
+       "correctIndex": 0,
+       "explanation": "التربة الرملية تصرف الماء بسرعة.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "Which term matches this meaning: soil with large particles that drains water quickly?",
+       "options": [
+        "irrigation",
+        "fertile land",
+        "sandy soil",
+        "Nile River"
+       ],
+       "correctIndex": 2,
+       "explanation": "التربة الرملية تصرف الماء بسرعة.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+       "question": "What does \"Nile River\" mean?",
+       "options": [
+        "supplying water to crops",
+        "land rich in nutrients where plants grow well",
+        "a dry area with very little rain",
+        "the long river that provides water for Egypt"
+       ],
+       "correctIndex": 3,
+       "explanation": "النيل يوفر الماء للزراعة في مصر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 1: Soil, Water, and Life in Egypt — Part 1",
+        "page": 92
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+     "page": 94,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which of these is an example of Nile River?",
+       "options": [
+        "Nile valley farmland",
+        "the Sahara Desert",
+        "the Nile at Aswan",
+        "watering fields through canals"
+       ],
+       "correctIndex": 2,
+       "explanation": "النيل يوفر الماء للزراعة في مصر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which statement about Nile River is correct?",
+       "options": [
+        "It helps crops grow in dry land.",
+        "It is good for farming.",
+        "Few plants grow there without water.",
+        "Its water supports farming in Egypt."
+       ],
+       "correctIndex": 3,
+       "explanation": "النيل يوفر الماء للزراعة في مصر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "What does \"irrigation\" mean?",
+       "options": [
+        "a dry area with very little rain",
+        "the top layer of earth where plants grow",
+        "supplying water to crops",
+        "land rich in nutrients where plants grow well"
+       ],
+       "correctIndex": 2,
+       "explanation": "الري إمداد المحاصيل بالماء.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which of these is an example of irrigation?",
+       "options": [
+        "the Sahara Desert",
+        "garden soil",
+        "watering fields through canals",
+        "Nile valley farmland"
+       ],
+       "correctIndex": 2,
+       "explanation": "الري إمداد المحاصيل بالماء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which statement about irrigation is correct?",
+       "options": [
+        "Few plants grow there without water.",
+        "It contains water, air and nutrients for plants.",
+        "It helps crops grow in dry land.",
+        "It is good for farming."
+       ],
+       "correctIndex": 2,
+       "explanation": "الري إمداد المحاصيل بالماء.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which term matches this meaning: supplying water to crops?",
+       "options": [
+        "soil",
+        "irrigation",
+        "fertile land",
+        "desert"
+       ],
+       "correctIndex": 1,
+       "explanation": "الري إمداد المحاصيل بالماء.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "What does \"fertile land\" mean?",
+       "options": [
+        "land rich in nutrients where plants grow well",
+        "a dry area with very little rain",
+        "the top layer of earth where plants grow",
+        "soil with very fine particles that holds water"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأرض الخصبة غنية بالعناصر الغذائية.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which of these is an example of fertile land?",
+       "options": [
+        "Nile valley farmland",
+        "the Sahara Desert",
+        "garden soil",
+        "sticky wet clay"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأرض الخصبة غنية بالعناصر الغذائية.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which statement about fertile land is correct?",
+       "options": [
+        "It holds water for a long time.",
+        "It is good for farming.",
+        "Few plants grow there without water.",
+        "It contains water, air and nutrients for plants."
+       ],
+       "correctIndex": 1,
+       "explanation": "الأرض الخصبة غنية بالعناصر الغذائية.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "What does \"desert\" mean?",
+       "options": [
+        "soil with very fine particles that holds water",
+        "soil with large particles that drains water quickly",
+        "a dry area with very little rain",
+        "the top layer of earth where plants grow"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصحراء منطقة جافة قليلة المطر.",
+       "difficulty": "سهل",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which of these is an example of desert?",
+       "options": [
+        "sticky wet clay",
+        "desert sand",
+        "the Sahara Desert",
+        "garden soil"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصحراء منطقة جافة قليلة المطر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p4-science-lang-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+       "question": "Which statement about desert is correct?",
+       "options": [
+        "It holds water for a long time.",
+        "Water passes through it quickly.",
+        "Few plants grow there without water.",
+        "It contains water, air and nutrients for plants."
+       ],
+       "correctIndex": 2,
+       "explanation": "الصحراء منطقة جافة قليلة المطر.",
+       "difficulty": "متوسط",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 2: Soil, Water, and Life in Egypt — Part 2",
+        "page": 94
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Soil, Water, and Life in Egypt — Part 3",
+     "page": 96,
+     "questions": [
+      {
+       "id": "eg-p4-science-lang-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الرابع الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Science",
+       "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+       "lesson": "Lesson 3: Soil, Water, and Life in Egypt — Part 3",
+       "question": "Which term matches this meaning: a dry area with very little rain?",
+       "options": [
+        "desert",
+        "soil",
+        "clay soil",
+        "sandy soil"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصحراء منطقة جافة قليلة المطر.",
+       "difficulty": "صعب",
+       "skill": "العلوم",
+       "source": {
+        "book": "Science-العلوم-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Soil, Water, and Life in Egypt",
+        "lesson": "Lesson 3: Soil, Water, and Life in Egypt — Part 3",
+        "page": 96
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

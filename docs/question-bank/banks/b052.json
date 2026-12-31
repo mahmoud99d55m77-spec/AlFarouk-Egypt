@@ -1,0 +1,6177 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الثالث الابتدائي",
+  "track": "عربي+لغات",
+  "term": 1,
+  "subject": "English",
+  "sourceBook": "English-اللغة-الإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-الثالث/English-اللغة-الإنجليزية.pdf",
+  "totalQuestions": 222
+ },
+ "units": [
+  {
+   "title": "Unit 1: Let's Learn Together!",
+   "lessons": [
+    {
+     "title": "Lesson 1: Let's Learn Together! — Vocabulary",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'good morning' mean?",
+       "options": [
+        "صباح الخير",
+        "سعيد بلقائك",
+        "كيف حالك",
+        "إلى اللقاء"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة good morning معناها: صباح الخير.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'how are you' mean?",
+       "options": [
+        "سنوات من العمر",
+        "كيف حالك",
+        "أراك لاحقًا",
+        "أنا بخير"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة how are you معناها: كيف حالك.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'see you later' mean?",
+       "options": [
+        "اسم",
+        "سنوات من العمر",
+        "أراك لاحقًا",
+        "أنا بخير"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة see you later معناها: أراك لاحقًا.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'nice to meet you' mean?",
+       "options": [
+        "أنا بخير",
+        "صباح الخير",
+        "سعيد بلقائك",
+        "اسم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة nice to meet you معناها: سعيد بلقائك.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'goodbye' mean?",
+       "options": [
+        "صديق",
+        "إلى اللقاء",
+        "أراك لاحقًا",
+        "مرحبًا"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة goodbye معناها: إلى اللقاء.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'hello' mean?",
+       "options": [
+        "مرحبًا",
+        "مدرسة",
+        "فصل دراسي",
+        "صباح الخير"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة hello معناها: مرحبًا.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'I'm fine' mean?",
+       "options": [
+        "أنا بخير",
+        "صباح الخير",
+        "مدرسة",
+        "سعيد بلقائك"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة I'm fine معناها: أنا بخير.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'thank you' mean?",
+       "options": [
+        "إلى اللقاء",
+        "سنوات من العمر",
+        "شكرًا لك",
+        "كيف حالك"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة thank you معناها: شكرًا لك.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'school' mean?",
+       "options": [
+        "مدرسة",
+        "سعيد بلقائك",
+        "اسم",
+        "أنا بخير"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة school معناها: مدرسة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'classroom' mean?",
+       "options": [
+        "مدرسة",
+        "اسم",
+        "فصل دراسي",
+        "شكرًا لك"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة classroom معناها: فصل دراسي.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'friend' mean?",
+       "options": [
+        "فصل دراسي",
+        "صباح الخير",
+        "صديق",
+        "مرحبًا"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة friend معناها: صديق.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'name' mean?",
+       "options": [
+        "كيف حالك",
+        "أنا بخير",
+        "مدرسة",
+        "اسم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة name معناها: اسم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+       "question": "What does 'years old' mean?",
+       "options": [
+        "كيف حالك",
+        "مرحبًا",
+        "صباح الخير",
+        "سنوات من العمر"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة years old معناها: سنوات من العمر.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 1: Let's Learn Together! — Vocabulary",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Let's Learn Together! — Language in Use",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (صباح الخير): ___! How are you?",
+       "options": [
+        "good morning",
+        "nice to meet you",
+        "how are you",
+        "goodbye"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي good morning ومعناها صباح الخير.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (كيف حالك): Hello! ___?",
+       "options": [
+        "how are you",
+        "see you later",
+        "I'm fine",
+        "years old"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي how are you ومعناها كيف حالك.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (أراك لاحقًا): Goodbye! ___!",
+       "options": [
+        "years old",
+        "see you later",
+        "I'm fine",
+        "name"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي see you later ومعناها أراك لاحقًا.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (سعيد بلقائك): Hello, I'm Sara. ___!",
+       "options": [
+        "name",
+        "I'm fine",
+        "good morning",
+        "nice to meet you"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي nice to meet you ومعناها سعيد بلقائك.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (إلى اللقاء): ___! See you later.",
+       "options": [
+        "hello",
+        "friend",
+        "goodbye",
+        "see you later"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي goodbye ومعناها إلى اللقاء.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (مرحبًا): ___! My name is Lina.",
+       "options": [
+        "good morning",
+        "hello",
+        "school",
+        "classroom"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي hello ومعناها مرحبًا.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word: How are you? — ___, thank you.",
+       "options": [
+        "I'm fine",
+        "good morning",
+        "school",
+        "nice to meet you"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي I'm fine ومعناها أنا بخير.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (شكرًا لك): I'm fine, ___.",
+       "options": [
+        "how are you",
+        "goodbye",
+        "years old",
+        "thank you"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي thank you ومعناها شكرًا لك.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (مدرسة): I go to ___.",
+       "options": [
+        "school",
+        "nice to meet you",
+        "name",
+        "I'm fine"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي school ومعناها مدرسة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (فصل دراسي): We learn in the ___.",
+       "options": [
+        "name",
+        "classroom",
+        "thank you",
+        "school"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي classroom ومعناها فصل دراسي.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (صديق): Sara is my ___.",
+       "options": [
+        "hello",
+        "classroom",
+        "good morning",
+        "friend"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي friend ومعناها صديق.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (اسم): My ___ is Lina.",
+       "options": [
+        "I'm fine",
+        "school",
+        "name",
+        "how are you"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي name ومعناها اسم.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "Choose the correct word (سنوات من العمر): I am eight ___.",
+       "options": [
+        "years old",
+        "how are you",
+        "hello",
+        "good morning"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي years old ومعناها سنوات من العمر.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+       "question": "They ___ at school.",
+       "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع they نستخدم are.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 2: Let's Learn Together! — Language in Use",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Let's Learn Together! — Reading and Writing",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word means 'صباح الخير'?",
+       "options": [
+        "how are you",
+        "goodbye",
+        "good morning",
+        "nice to meet you"
+       ],
+       "correctIndex": 2,
+       "explanation": "good morning تعني صباح الخير.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word means 'سعيد بلقائك'?",
+       "options": [
+        "name",
+        "I'm fine",
+        "good morning",
+        "nice to meet you"
+       ],
+       "correctIndex": 3,
+       "explanation": "nice to meet you تعني سعيد بلقائك.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word means 'أنا بخير'?",
+       "options": [
+        "good morning",
+        "school",
+        "nice to meet you",
+        "I'm fine"
+       ],
+       "correctIndex": 3,
+       "explanation": "I'm fine تعني أنا بخير.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word means 'فصل دراسي'?",
+       "options": [
+        "school",
+        "name",
+        "classroom",
+        "thank you"
+       ],
+       "correctIndex": 2,
+       "explanation": "classroom تعني فصل دراسي.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word means 'سنوات من العمر'?",
+       "options": [
+        "how are you",
+        "hello",
+        "good morning",
+        "years old"
+       ],
+       "correctIndex": 3,
+       "explanation": "years old تعني سنوات من العمر.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "I ___ in Primary 3.",
+       "options": [
+        "be",
+        "am",
+        "is",
+        "are"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع I نستخدم am.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "She ___ my friend.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع she نستخدم is.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "I ___ up at six o'clock.",
+       "options": [
+        "getting",
+        "got yesterday",
+        "get",
+        "gets"
+       ],
+       "correctIndex": 2,
+       "explanation": "الروتين اليومي بالمضارع البسيط.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "She ___ to school by bus.",
+       "options": [
+        "going",
+        "went yesterday",
+        "goes",
+        "go"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع she نضيف es.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+       "question": "Which word has the 'wh' sound?",
+       "options": [
+        "phone",
+        "box",
+        "exam",
+        "what"
+       ],
+       "correctIndex": 3,
+       "explanation": "what تبدأ بـ wh.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 3: Let's Learn Together! — Reading and Writing",
+        "page": 14
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Let's Learn Together! — Phonics and Review",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Learn Together!",
+       "lesson": "Lesson 4: Let's Learn Together! — Phonics and Review",
+       "question": "Which is the correct spelling?",
+       "options": [
+        "goodbye",
+        "goobdye",
+        "goodbey",
+        "goodby"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح هو goodbye.",
+       "difficulty": "متوسط",
+       "skill": "الإملاء",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Learn Together!",
+        "lesson": "Lesson 4: Let's Learn Together! — Phonics and Review",
+        "page": 18
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: My Family and I",
+   "lessons": [
+    {
+     "title": "Lesson 1: My Family and I — Vocabulary",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'father' mean?",
+       "options": [
+        "جدة",
+        "خباز",
+        "أب",
+        "أخت"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة father معناها: أب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'mother' mean?",
+       "options": [
+        "أم",
+        "أخ",
+        "طيب",
+        "معلم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mother معناها: أم.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'brother' mean?",
+       "options": [
+        "أب",
+        "كبير في السن",
+        "عمة/خالة",
+        "أخ"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة brother معناها: أخ.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'sister' mean?",
+       "options": [
+        "طبيب",
+        "خباز",
+        "أخت",
+        "ابن عم/خال"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة sister معناها: أخت.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'grandmother' mean?",
+       "options": [
+        "طيب",
+        "طبيب",
+        "جدة",
+        "ابن عم/خال"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة grandmother معناها: جدة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'grandfather' mean?",
+       "options": [
+        "أخ",
+        "جد",
+        "طبيب",
+        "عائلة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة grandfather معناها: جد.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'aunt' mean?",
+       "options": [
+        "فلاح",
+        "طبيب",
+        "ابن عم/خال",
+        "عمة/خالة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة aunt معناها: عمة/خالة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'uncle' mean?",
+       "options": [
+        "جدة",
+        "عم/خال",
+        "أخت",
+        "كبير في السن"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة uncle معناها: عم/خال.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'cousin' mean?",
+       "options": [
+        "خباز",
+        "عائلة",
+        "ابن عم/خال",
+        "جدة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة cousin معناها: ابن عم/خال.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'teacher' mean?",
+       "options": [
+        "معلم",
+        "طيب",
+        "عائلة",
+        "خباز"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة teacher معناها: معلم.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'doctor' mean?",
+       "options": [
+        "أب",
+        "عائلة",
+        "طبيب",
+        "أم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة doctor معناها: طبيب.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'baker' mean?",
+       "options": [
+        "خباز",
+        "عمة/خالة",
+        "طيار",
+        "معلم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة baker معناها: خباز.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'farmer' mean?",
+       "options": [
+        "جد",
+        "ابن عم/خال",
+        "أخ",
+        "فلاح"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة farmer معناها: فلاح.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'pilot' mean?",
+       "options": [
+        "جدة",
+        "طيار",
+        "فلاح",
+        "منزل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة pilot معناها: طيار.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'family' mean?",
+       "options": [
+        "طبيب",
+        "عائلة",
+        "أم",
+        "أب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة family معناها: عائلة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'home' mean?",
+       "options": [
+        "منزل",
+        "عم/خال",
+        "أب",
+        "خباز"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة home معناها: منزل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'kind' mean?",
+       "options": [
+        "طيب",
+        "أخ",
+        "طيار",
+        "طبيب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة kind معناها: طيب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 1: My Family and I — Vocabulary",
+       "question": "What does 'old' mean?",
+       "options": [
+        "عمة/خالة",
+        "معلم",
+        "كبير في السن",
+        "طبيب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة old معناها: كبير في السن.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 1: My Family and I — Vocabulary",
+        "page": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: My Family and I — Language in Use",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (أب): This is my ___.",
+       "options": [
+        "baker",
+        "father",
+        "sister",
+        "grandmother"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي father ومعناها أب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (جدة): My ___ is kind.",
+       "options": [
+        "grandmother",
+        "cousin",
+        "kind",
+        "doctor"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي grandmother ومعناها جدة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (جد): My ___ is old.",
+       "options": [
+        "doctor",
+        "family",
+        "brother",
+        "grandfather"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي grandfather ومعناها جد.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (عمة/خالة): My ___ is a teacher.",
+       "options": [
+        "farmer",
+        "doctor",
+        "cousin",
+        "aunt"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي aunt ومعناها عمة/خالة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (عم/خال): My ___ is a doctor.",
+       "options": [
+        "old",
+        "grandmother",
+        "uncle",
+        "sister"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي uncle ومعناها عم/خال.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (ابن عم/خال): My ___ plays with me.",
+       "options": [
+        "cousin",
+        "grandmother",
+        "baker",
+        "family"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي cousin ومعناها ابن عم/خال.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (معلم): My mother is a ___.",
+       "options": [
+        "kind",
+        "family",
+        "baker",
+        "teacher"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي teacher ومعناها معلم.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (طبيب): My father is a ___.",
+       "options": [
+        "doctor",
+        "mother",
+        "father",
+        "family"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي doctor ومعناها طبيب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (خباز): The ___ makes bread.",
+       "options": [
+        "teacher",
+        "baker",
+        "aunt",
+        "pilot"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي baker ومعناها خباز.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (فلاح): The ___ works on a farm.",
+       "options": [
+        "farmer",
+        "grandfather",
+        "cousin",
+        "brother"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي farmer ومعناها فلاح.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (طيار): The ___ flies a plane.",
+       "options": [
+        "pilot",
+        "farmer",
+        "home",
+        "grandmother"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي pilot ومعناها طيار.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (عائلة): I love my ___.",
+       "options": [
+        "family",
+        "mother",
+        "father",
+        "doctor"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي family ومعناها عائلة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (منزل): I live at ___.",
+       "options": [
+        "home",
+        "uncle",
+        "father",
+        "baker"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي home ومعناها منزل.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (طيب): My grandmother is ___.",
+       "options": [
+        "brother",
+        "pilot",
+        "doctor",
+        "kind"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي kind ومعناها طيب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Choose the correct word (كبير في السن): My grandfather is ___.",
+       "options": [
+        "aunt",
+        "teacher",
+        "old",
+        "doctor"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي old ومعناها كبير في السن.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "This is ___ brother. (he)",
+       "options": [
+        "your",
+        "his",
+        "her",
+        "my"
+       ],
+       "correctIndex": 1,
+       "explanation": "his تعني: خاصته.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 2: My Family and I — Language in Use",
+       "question": "Which word has the 'ph' sound?",
+       "options": [
+        "exam",
+        "phone",
+        "what",
+        "box"
+       ],
+       "correctIndex": 1,
+       "explanation": "phone فيها ph تنطق f.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 2: My Family and I — Language in Use",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: My Family and I — Reading and Writing",
+     "page": 32,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'أب'?",
+       "options": [
+        "sister",
+        "grandmother",
+        "baker",
+        "father"
+       ],
+       "correctIndex": 3,
+       "explanation": "father تعني أب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'أخت'?",
+       "options": [
+        "baker",
+        "sister",
+        "cousin",
+        "doctor"
+       ],
+       "correctIndex": 1,
+       "explanation": "sister تعني أخت.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'عمة/خالة'?",
+       "options": [
+        "cousin",
+        "aunt",
+        "farmer",
+        "doctor"
+       ],
+       "correctIndex": 1,
+       "explanation": "aunt تعني عمة/خالة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'معلم'?",
+       "options": [
+        "teacher",
+        "kind",
+        "family",
+        "baker"
+       ],
+       "correctIndex": 0,
+       "explanation": "teacher تعني معلم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'فلاح'?",
+       "options": [
+        "farmer",
+        "grandfather",
+        "cousin",
+        "brother"
+       ],
+       "correctIndex": 0,
+       "explanation": "farmer تعني فلاح.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word means 'منزل'?",
+       "options": [
+        "father",
+        "baker",
+        "home",
+        "uncle"
+       ],
+       "correctIndex": 2,
+       "explanation": "home تعني منزل.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "This is ___ father. (I)",
+       "options": [
+        "my",
+        "his",
+        "her",
+        "your"
+       ],
+       "correctIndex": 0,
+       "explanation": "my تعني: خاصتي.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "This is ___ mother. (she)",
+       "options": [
+        "your",
+        "her",
+        "his",
+        "my"
+       ],
+       "correctIndex": 1,
+       "explanation": "her تعني: خاصتها.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: My Family and I",
+       "lesson": "Lesson 3: My Family and I — Reading and Writing",
+       "question": "Which word has the letter 'x' sound /gz/?",
+       "options": [
+        "phone",
+        "what",
+        "exam",
+        "box"
+       ],
+       "correctIndex": 2,
+       "explanation": "في exam ينطق x مثل gz.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: My Family and I",
+        "lesson": "Lesson 3: My Family and I — Reading and Writing",
+        "page": 32
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: My Family and I — Phonics and Review",
+     "page": 36,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: New Adventures",
+   "lessons": [
+    {
+     "title": "Lesson 1: New Adventures — Vocabulary",
+     "page": 42,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'house' mean?",
+       "options": [
+        "بجوار",
+        "أمام",
+        "مكان",
+        "بيت/منزل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة house معناها: بيت/منزل.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'museum' mean?",
+       "options": [
+        "بجوار",
+        "متحف",
+        "مكتبة",
+        "مكان"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة museum معناها: متحف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'supermarket' mean?",
+       "options": [
+        "سوبر ماركت",
+        "مكان",
+        "مغامرة",
+        "تحت"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة supermarket معناها: سوبر ماركت.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'park' mean?",
+       "options": [
+        "بجوار",
+        "حديقة",
+        "مكتبة",
+        "محطة القطار"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة park معناها: حديقة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'library' mean?",
+       "options": [
+        "متحف",
+        "تحت",
+        "مكتبة",
+        "بيت/منزل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة library معناها: مكتبة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'train station' mean?",
+       "options": [
+        "محطة القطار",
+        "يزور",
+        "خلف",
+        "بجوار"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة train station معناها: محطة القطار.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'next to' mean?",
+       "options": [
+        "أمام",
+        "خلف",
+        "بجوار",
+        "تحت"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة next to معناها: بجوار.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'between' mean?",
+       "options": [
+        "على",
+        "بين",
+        "يزور",
+        "متحف"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة between معناها: بين.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'behind' mean?",
+       "options": [
+        "متحف",
+        "على",
+        "تحت",
+        "خلف"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة behind معناها: خلف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'in front of' mean?",
+       "options": [
+        "خلف",
+        "يزور",
+        "أمام",
+        "مغامرة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة in front of معناها: أمام.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'under' mean?",
+       "options": [
+        "خلف",
+        "مغامرة",
+        "تحت",
+        "بيت/منزل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة under معناها: تحت.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'on' mean?",
+       "options": [
+        "خلف",
+        "مكتبة",
+        "على",
+        "يزور"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة on معناها: على.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'adventure' mean?",
+       "options": [
+        "سوبر ماركت",
+        "قريب من",
+        "تحت",
+        "مغامرة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة adventure معناها: مغامرة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'visit' mean?",
+       "options": [
+        "مكان",
+        "بجوار",
+        "أمام",
+        "يزور"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة visit معناها: يزور.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'place' mean?",
+       "options": [
+        "مغامرة",
+        "خلف",
+        "مكتبة",
+        "مكان"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة place معناها: مكان.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 1: New Adventures — Vocabulary",
+       "question": "What does 'near' mean?",
+       "options": [
+        "قريب من",
+        "سوبر ماركت",
+        "على",
+        "خلف"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة near معناها: قريب من.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 1: New Adventures — Vocabulary",
+        "page": 42
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: New Adventures — Language in Use",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (بيت/منزل): I live in a ___.",
+       "options": [
+        "place",
+        "house",
+        "next to",
+        "in front of"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي house ومعناها بيت/منزل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (متحف): We visit the ___.",
+       "options": [
+        "place",
+        "next to",
+        "museum",
+        "library"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي museum ومعناها متحف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (سوبر ماركت): We buy food at the ___.",
+       "options": [
+        "under",
+        "supermarket",
+        "place",
+        "adventure"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي supermarket ومعناها سوبر ماركت.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (حديقة): Children play in the ___.",
+       "options": [
+        "train station",
+        "next to",
+        "park",
+        "library"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي park ومعناها حديقة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (مكتبة): I read books in the ___.",
+       "options": [
+        "under",
+        "library",
+        "house",
+        "museum"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي library ومعناها مكتبة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (محطة القطار): The train is at the ___.",
+       "options": [
+        "visit",
+        "behind",
+        "next to",
+        "train station"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي train station ومعناها محطة القطار.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (بجوار): The library is ___ the park.",
+       "options": [
+        "in front of",
+        "behind",
+        "next to",
+        "under"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي next to ومعناها بجوار.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (بين): The shop is ___ the house and the park.",
+       "options": [
+        "visit",
+        "museum",
+        "on",
+        "between"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي between ومعناها بين.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (خلف): The cat is ___ the door.",
+       "options": [
+        "behind",
+        "museum",
+        "on",
+        "under"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي behind ومعناها خلف.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (أمام): The car is ___ the house.",
+       "options": [
+        "behind",
+        "visit",
+        "in front of",
+        "adventure"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي in front of ومعناها أمام.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (تحت): The ball is ___ the table.",
+       "options": [
+        "under",
+        "house",
+        "behind",
+        "adventure"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي under ومعناها تحت.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (على): The book is ___ the desk.",
+       "options": [
+        "library",
+        "on",
+        "visit",
+        "behind"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي on ومعناها على.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (مغامرة): It is a new ___.",
+       "options": [
+        "under",
+        "adventure",
+        "supermarket",
+        "near"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي adventure ومعناها مغامرة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (يزور): We ___ the museum.",
+       "options": [
+        "place",
+        "next to",
+        "in front of",
+        "visit"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي visit ومعناها يزور.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (مكان): The park is a nice ___.",
+       "options": [
+        "adventure",
+        "behind",
+        "library",
+        "place"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي place ومعناها مكان.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "Choose the correct word (قريب من): The library is ___ my house.",
+       "options": [
+        "near",
+        "supermarket",
+        "on",
+        "behind"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي near ومعناها قريب من.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "We ___ to the museum yesterday.",
+       "options": [
+        "goes",
+        "going",
+        "went",
+        "go"
+       ],
+       "correctIndex": 2,
+       "explanation": "الماضي من go هو went.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 2: New Adventures — Language in Use",
+       "question": "They ___ football last week.",
+       "options": [
+        "playing",
+        "played",
+        "play",
+        "plays"
+       ],
+       "correctIndex": 1,
+       "explanation": "الماضي بإضافة ed.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 2: New Adventures — Language in Use",
+        "page": 46
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: New Adventures — Reading and Writing",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'بيت/منزل'?",
+       "options": [
+        "house",
+        "next to",
+        "in front of",
+        "place"
+       ],
+       "correctIndex": 0,
+       "explanation": "house تعني بيت/منزل.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'حديقة'?",
+       "options": [
+        "library",
+        "train station",
+        "next to",
+        "park"
+       ],
+       "correctIndex": 3,
+       "explanation": "park تعني حديقة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'بجوار'?",
+       "options": [
+        "in front of",
+        "behind",
+        "next to",
+        "under"
+       ],
+       "correctIndex": 2,
+       "explanation": "next to تعني بجوار.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'أمام'?",
+       "options": [
+        "visit",
+        "in front of",
+        "adventure",
+        "behind"
+       ],
+       "correctIndex": 1,
+       "explanation": "in front of تعني أمام.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'مغامرة'?",
+       "options": [
+        "adventure",
+        "supermarket",
+        "near",
+        "under"
+       ],
+       "correctIndex": 0,
+       "explanation": "adventure تعني مغامرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word means 'قريب من'?",
+       "options": [
+        "on",
+        "behind",
+        "near",
+        "supermarket"
+       ],
+       "correctIndex": 2,
+       "explanation": "near تعني قريب من.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "The library is ___ the park. (beside)",
+       "options": [
+        "under",
+        "behind",
+        "in",
+        "next to"
+       ],
+       "correctIndex": 3,
+       "explanation": "next to تعني: بجوار.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "The ball is ___ the table. (below it)",
+       "options": [
+        "next to",
+        "between",
+        "under",
+        "on"
+       ],
+       "correctIndex": 2,
+       "explanation": "under تعني: تحت.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Start a sentence with a ___ letter.",
+       "options": [
+        "red",
+        "big",
+        "capital",
+        "small"
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: New Adventures",
+       "lesson": "Lesson 3: New Adventures — Reading and Writing",
+       "question": "Which word ends with double 'zz'?",
+       "options": [
+        "miss",
+        "neck",
+        "buzz",
+        "bell"
+       ],
+       "correctIndex": 2,
+       "explanation": "buzz تنتهي بـ zz.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: New Adventures",
+        "lesson": "Lesson 3: New Adventures — Reading and Writing",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: New Adventures — Phonics and Review",
+     "page": 54,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Let's Tell Stories!",
+   "lessons": [
+    {
+     "title": "Lesson 1: Let's Tell Stories! — Vocabulary",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'happy' mean?",
+       "options": [
+        "خجول",
+        "قصة",
+        "سعيد",
+        "يشعر بالملل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة happy معناها: سعيد.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'scared' mean?",
+       "options": [
+        "غاضب",
+        "قصة",
+        "سعيد",
+        "خائف"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة scared معناها: خائف.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'shy' mean?",
+       "options": [
+        "يشعر بالملل",
+        "خجول",
+        "سعيد",
+        "متعب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة shy معناها: خجول.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'excited' mean?",
+       "options": [
+        "سعيد",
+        "متعب",
+        "ملك",
+        "متحمس"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة excited معناها: متحمس.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'angry' mean?",
+       "options": [
+        "خائف",
+        "غاضب",
+        "ملك",
+        "يشعر بالملل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة angry معناها: غاضب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'tired' mean?",
+       "options": [
+        "سعيد",
+        "غابة",
+        "يشعر بالملل",
+        "متعب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة tired معناها: متعب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'bored' mean?",
+       "options": [
+        "يشعر بالملل",
+        "ملك",
+        "سعيد",
+        "غابة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة bored معناها: يشعر بالملل.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'story' mean?",
+       "options": [
+        "متحمس",
+        "قصة",
+        "غاضب",
+        "يشعر بالملل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة story معناها: قصة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'king' mean?",
+       "options": [
+        "ملكة",
+        "ملك",
+        "قصة",
+        "غاضب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة king معناها: ملك.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'queen' mean?",
+       "options": [
+        "متعب",
+        "ملك",
+        "ملكة",
+        "سحر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة queen معناها: ملكة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'forest' mean?",
+       "options": [
+        "سعيد",
+        "قصة",
+        "يشعر بالملل",
+        "غابة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة forest معناها: غابة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+       "question": "What does 'magic' mean?",
+       "options": [
+        "سحر",
+        "ملكة",
+        "ملك",
+        "خجول"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة magic معناها: سحر.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 1: Let's Tell Stories! — Vocabulary",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Let's Tell Stories! — Language in Use",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (سعيد): I am ___.",
+       "options": [
+        "story",
+        "happy",
+        "bored",
+        "shy"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي happy ومعناها سعيد.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (خائف): The boy is ___.",
+       "options": [
+        "happy",
+        "scared",
+        "angry",
+        "story"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي scared ومعناها خائف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (خجول): She is ___.",
+       "options": [
+        "happy",
+        "tired",
+        "bored",
+        "shy"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي shy ومعناها خجول.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (متحمس): We are ___!",
+       "options": [
+        "excited",
+        "happy",
+        "tired",
+        "king"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي excited ومعناها متحمس.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (غاضب): He is ___.",
+       "options": [
+        "bored",
+        "scared",
+        "angry",
+        "king"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي angry ومعناها غاضب.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word: The lesson is long. I am ___.",
+       "options": [
+        "happy",
+        "forest",
+        "bored",
+        "king"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي bored ومعناها يشعر بالملل.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (قصة): Tell me a ___.",
+       "options": [
+        "excited",
+        "story",
+        "angry",
+        "bored"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي story ومعناها قصة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (ملك): The ___ is kind.",
+       "options": [
+        "story",
+        "angry",
+        "queen",
+        "king"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي king ومعناها ملك.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (غابة): The animals live in the ___.",
+       "options": [
+        "bored",
+        "forest",
+        "happy",
+        "story"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي forest ومعناها غابة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Choose the correct word (سحر): It is ___!",
+       "options": [
+        "king",
+        "shy",
+        "magic",
+        "queen"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي magic ومعناها سحر.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "They ___ a big fish.",
+       "options": [
+        "saw",
+        "see",
+        "sees",
+        "seeing"
+       ],
+       "correctIndex": 0,
+       "explanation": "الماضي من see هو saw.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Which word has a hard 'c' sound?",
+       "options": [
+        "ice",
+        "cat",
+        "city",
+        "face"
+       ],
+       "correctIndex": 1,
+       "explanation": "في cat ينطق c مثل k.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+       "question": "Which word has a soft 'c' sound?",
+       "options": [
+        "city",
+        "cat",
+        "cook",
+        "car"
+       ],
+       "correctIndex": 0,
+       "explanation": "في city ينطق c مثل s.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 2: Let's Tell Stories! — Language in Use",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+     "page": 68,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "Which word means 'سعيد'?",
+       "options": [
+        "happy",
+        "bored",
+        "shy",
+        "story"
+       ],
+       "correctIndex": 0,
+       "explanation": "happy تعني سعيد.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "Which word means 'متحمس'?",
+       "options": [
+        "king",
+        "excited",
+        "happy",
+        "tired"
+       ],
+       "correctIndex": 1,
+       "explanation": "excited تعني متحمس.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "Which word means 'يشعر بالملل'?",
+       "options": [
+        "happy",
+        "forest",
+        "bored",
+        "king"
+       ],
+       "correctIndex": 2,
+       "explanation": "bored تعني يشعر بالملل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "Which word means 'ملكة'?",
+       "options": [
+        "queen",
+        "magic",
+        "tired",
+        "king"
+       ],
+       "correctIndex": 0,
+       "explanation": "queen تعني ملكة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "He ___ to the park yesterday.",
+       "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+       ],
+       "correctIndex": 3,
+       "explanation": "الماضي من go هو went.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "She ___ happy yesterday.",
+       "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي is مع المفرد was.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Let's Tell Stories!",
+       "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+       "question": "We ___ excited.",
+       "options": [
+        "is",
+        "am",
+        "were",
+        "was"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضي are هو were.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Let's Tell Stories!",
+        "lesson": "Lesson 3: Let's Tell Stories! — Reading and Writing",
+        "page": 68
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Let's Tell Stories! — Phonics and Review",
+     "page": 72,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Together Is Better",
+   "lessons": [
+    {
+     "title": "Lesson 1: Together Is Better — Vocabulary",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'chores' mean?",
+       "options": [
+        "يتبرع",
+        "يساعد",
+        "معًا",
+        "أعمال منزلية"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة chores معناها: أعمال منزلية.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'tidy up' mean?",
+       "options": [
+        "يشجع",
+        "يساعد",
+        "فريق",
+        "يرتب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة tidy up معناها: يرتب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'share' mean?",
+       "options": [
+        "يساعد",
+        "معًا",
+        "يفوز",
+        "يتشارك"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة share معناها: يتشارك.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'care' mean?",
+       "options": [
+        "يتشارك",
+        "يتفق",
+        "يساعد",
+        "يهتم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة care معناها: يهتم.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'win' mean?",
+       "options": [
+        "يفوز",
+        "يزرع/نبات",
+        "يرتب",
+        "يهتم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة win معناها: يفوز.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'cheer' mean?",
+       "options": [
+        "يشجع",
+        "يتفق",
+        "يساعد",
+        "يرتب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة cheer معناها: يشجع.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'plant' mean?",
+       "options": [
+        "يتشارك",
+        "يفوز",
+        "يرتب",
+        "يزرع/نبات"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة plant معناها: يزرع/نبات.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'donate' mean?",
+       "options": [
+        "أعمال منزلية",
+        "فريق",
+        "يتبرع",
+        "يتشارك"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة donate معناها: يتبرع.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'together' mean?",
+       "options": [
+        "يتبرع",
+        "معًا",
+        "يفوز",
+        "يزرع/نبات"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة together معناها: معًا.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'help' mean?",
+       "options": [
+        "أعمال منزلية",
+        "يتفق",
+        "معًا",
+        "يساعد"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة help معناها: يساعد.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'team' mean?",
+       "options": [
+        "يتفق",
+        "فريق",
+        "يزرع/نبات",
+        "أعمال منزلية"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة team معناها: فريق.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 1: Together Is Better — Vocabulary",
+       "question": "What does 'agree' mean?",
+       "options": [
+        "يهتم",
+        "يتفق",
+        "معًا",
+        "يتبرع"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة agree معناها: يتفق.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 1: Together Is Better — Vocabulary",
+        "page": 78
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Together Is Better — Language in Use",
+     "page": 82,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (أعمال منزلية): I help with the ___.",
+       "options": [
+        "chores",
+        "donate",
+        "help",
+        "together"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي chores ومعناها أعمال منزلية.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يرتب): Let's ___ the room.",
+       "options": [
+        "team",
+        "tidy up",
+        "cheer",
+        "help"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي tidy up ومعناها يرتب.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يتشارك): We ___ our toys.",
+       "options": [
+        "help",
+        "together",
+        "win",
+        "share"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي share ومعناها يتشارك.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يهتم): We ___ for each other.",
+       "options": [
+        "share",
+        "agree",
+        "help",
+        "care"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي care ومعناها يهتم.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يفوز): Our team can ___.",
+       "options": [
+        "care",
+        "win",
+        "plant",
+        "tidy up"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي win ومعناها يفوز.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يشجع): We ___ for our team.",
+       "options": [
+        "cheer",
+        "agree",
+        "help",
+        "tidy up"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي cheer ومعناها يشجع.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يزرع/نبات): We ___ a tree.",
+       "options": [
+        "share",
+        "win",
+        "tidy up",
+        "plant"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي plant ومعناها يزرع/نبات.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يتبرع): We ___ books to the library.",
+       "options": [
+        "share",
+        "chores",
+        "team",
+        "donate"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي donate ومعناها يتبرع.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (معًا): We work ___.",
+       "options": [
+        "win",
+        "plant",
+        "donate",
+        "together"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي together ومعناها معًا.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يساعد): I ___ my mother.",
+       "options": [
+        "help",
+        "chores",
+        "agree",
+        "together"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي help ومعناها يساعد.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (فريق): We are a ___.",
+       "options": [
+        "agree",
+        "team",
+        "plant",
+        "chores"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي team ومعناها فريق.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "Choose the correct word (يتفق): We ___ on the plan.",
+       "options": [
+        "together",
+        "donate",
+        "care",
+        "agree"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي agree ومعناها يتفق.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 2: Together Is Better — Language in Use",
+       "question": "We ___ our toys with friends.",
+       "options": [
+        "shared yesterday",
+        "share",
+        "shares",
+        "sharing"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع We نستخدم الفعل الأساسي.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 2: Together Is Better — Language in Use",
+        "page": 82
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Together Is Better — Reading and Writing",
+     "page": 86,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word means 'أعمال منزلية'?",
+       "options": [
+        "help",
+        "together",
+        "chores",
+        "donate"
+       ],
+       "correctIndex": 2,
+       "explanation": "chores تعني أعمال منزلية.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word means 'يهتم'?",
+       "options": [
+        "care",
+        "share",
+        "agree",
+        "help"
+       ],
+       "correctIndex": 0,
+       "explanation": "care تعني يهتم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word means 'يزرع/نبات'?",
+       "options": [
+        "win",
+        "tidy up",
+        "plant",
+        "share"
+       ],
+       "correctIndex": 2,
+       "explanation": "plant تعني يزرع/نبات.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word means 'يساعد'?",
+       "options": [
+        "chores",
+        "agree",
+        "together",
+        "help"
+       ],
+       "correctIndex": 3,
+       "explanation": "help تعني يساعد.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Let's ___ up the room.",
+       "options": [
+        "tidy",
+        "tidies",
+        "tidied yesterday",
+        "tidying"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد Let's نستخدم الفعل الأساسي.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word has a hard 'g' sound?",
+       "options": [
+        "Egypt",
+        "page",
+        "gym",
+        "go"
+       ],
+       "correctIndex": 3,
+       "explanation": "في go ينطق g قويًا.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: Together Is Better",
+       "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+       "question": "Which word has a soft 'g' sound?",
+       "options": [
+        "go",
+        "gum",
+        "dog",
+        "Egypt"
+       ],
+       "correctIndex": 3,
+       "explanation": "في Egypt ينطق g مثل j.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: Together Is Better",
+        "lesson": "Lesson 3: Together Is Better — Reading and Writing",
+        "page": 86
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Together Is Better — Phonics and Review",
+     "page": 90,
+     "questions": []
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Dare to Dream",
+   "lessons": [
+    {
+     "title": "Lesson 1: Dare to Dream — Vocabulary",
+     "page": 96,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'goal' mean?",
+       "options": [
+        "يتدرب/تدريب",
+        "المستقبل",
+        "هدف",
+        "خطوة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة goal معناها: هدف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'try' mean?",
+       "options": [
+        "يحاول",
+        "حلم",
+        "يحتفل",
+        "يتدرب/تدريب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة try معناها: يحاول.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'step' mean?",
+       "options": [
+        "نجاح",
+        "مغني",
+        "خطوة",
+        "يتدرب/تدريب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة step معناها: خطوة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'plan' mean?",
+       "options": [
+        "يحاول",
+        "حلم",
+        "خطة/يخطط",
+        "هدف"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة plan معناها: خطة/يخطط.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'practice' mean?",
+       "options": [
+        "حلم",
+        "يتدرب/تدريب",
+        "هدف",
+        "يحتفل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة practice معناها: يتدرب/تدريب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'celebrate' mean?",
+       "options": [
+        "خطوة",
+        "حلم",
+        "يحتفل",
+        "يحقق"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة celebrate معناها: يحتفل.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'success' mean?",
+       "options": [
+        "هدف",
+        "المستقبل",
+        "نجاح",
+        "يحتفل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة success معناها: نجاح.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'achieve' mean?",
+       "options": [
+        "يحاول",
+        "مغني",
+        "المستقبل",
+        "يحقق"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة achieve معناها: يحقق.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'dream' mean?",
+       "options": [
+        "مغني",
+        "خطوة",
+        "حلم",
+        "يحقق"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة dream معناها: حلم.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'future' mean?",
+       "options": [
+        "المستقبل",
+        "يحقق",
+        "حلم",
+        "يحتفل"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة future معناها: المستقبل.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0201",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+       "question": "What does 'singer' mean?",
+       "options": [
+        "يحتفل",
+        "مغني",
+        "خطة/يخطط",
+        "نجاح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة singer معناها: مغني.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 1: Dare to Dream — Vocabulary",
+        "page": 96
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Dare to Dream — Language in Use",
+     "page": 100,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0202",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (هدف): My ___ is to be a doctor.",
+       "options": [
+        "practice",
+        "future",
+        "goal",
+        "step"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي goal ومعناها هدف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0203",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (يحاول): I ___ my best.",
+       "options": [
+        "dream",
+        "celebrate",
+        "practice",
+        "try"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي try ومعناها يحاول.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0204",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (خطوة): Take one ___ at a time.",
+       "options": [
+        "singer",
+        "step",
+        "practice",
+        "success"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي step ومعناها خطوة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0205",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (خطة/يخطط): I make a ___.",
+       "options": [
+        "plan",
+        "goal",
+        "try",
+        "dream"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي plan ومعناها خطة/يخطط.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0206",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (يتدرب/تدريب): I ___ every day.",
+       "options": [
+        "goal",
+        "celebrate",
+        "dream",
+        "practice"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي practice ومعناها يتدرب/تدريب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0207",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (يحتفل): We ___ our success.",
+       "options": [
+        "achieve",
+        "step",
+        "dream",
+        "celebrate"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي celebrate ومعناها يحتفل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0208",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (نجاح): Hard work brings ___.",
+       "options": [
+        "future",
+        "success",
+        "celebrate",
+        "goal"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي success ومعناها نجاح.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0209",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (يحقق): I can ___ my goal.",
+       "options": [
+        "achieve",
+        "try",
+        "singer",
+        "future"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي achieve ومعناها يحقق.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0210",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (حلم): My ___ is to fly.",
+       "options": [
+        "step",
+        "dream",
+        "achieve",
+        "singer"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي dream ومعناها حلم.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0211",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word: In the ___, I will be a doctor.",
+       "options": [
+        "dream",
+        "celebrate",
+        "future",
+        "achieve"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي future ومعناها المستقبل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0212",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (طبيب): I want to be a ___.",
+       "options": [
+        "future",
+        "doctor",
+        "plan",
+        "success"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي doctor ومعناها طبيب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0213",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Choose the correct word (مغني): She is a ___.",
+       "options": [
+        "singer",
+        "plan",
+        "success",
+        "celebrate"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي singer ومعناها مغني.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0214",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "I ___ playing football now.",
+       "options": [
+        "be",
+        "am",
+        "is",
+        "are"
+       ],
+       "correctIndex": 1,
+       "explanation": "المضارع المستمر مع I: am + verb-ing.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0215",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "They ___ practicing now.",
+       "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+       ],
+       "correctIndex": 1,
+       "explanation": "المضارع المستمر مع they: are + verb-ing.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0216",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Which word begins with the blend 'spr'?",
+       "options": [
+        "spring",
+        "splash",
+        "screen",
+        "strong"
+       ],
+       "correctIndex": 0,
+       "explanation": "spring تبدأ بـ spr.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0217",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 2: Dare to Dream — Language in Use",
+       "question": "Which word begins with the blend 'scr'?",
+       "options": [
+        "screen",
+        "spring",
+        "splash",
+        "street"
+       ],
+       "correctIndex": 0,
+       "explanation": "screen تبدأ بـ scr.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 2: Dare to Dream — Language in Use",
+        "page": 100
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Dare to Dream — Reading and Writing",
+     "page": 104,
+     "questions": [
+      {
+       "id": "eg-p3-english-shared-t1-q0218",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+       "question": "Which word means 'هدف'?",
+       "options": [
+        "practice",
+        "future",
+        "goal",
+        "step"
+       ],
+       "correctIndex": 2,
+       "explanation": "goal تعني هدف.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0219",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+       "question": "Which word means 'خطة/يخطط'?",
+       "options": [
+        "dream",
+        "plan",
+        "goal",
+        "try"
+       ],
+       "correctIndex": 1,
+       "explanation": "plan تعني خطة/يخطط.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0220",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+       "question": "Which word means 'نجاح'?",
+       "options": [
+        "future",
+        "success",
+        "celebrate",
+        "goal"
+       ],
+       "correctIndex": 1,
+       "explanation": "success تعني نجاح.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0221",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+       "question": "Which word means 'المستقبل'?",
+       "options": [
+        "celebrate",
+        "future",
+        "achieve",
+        "dream"
+       ],
+       "correctIndex": 1,
+       "explanation": "future تعني المستقبل.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p3-english-shared-t1-q0222",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Dare to Dream",
+       "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+       "question": "She ___ reading a book now.",
+       "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+       ],
+       "correctIndex": 3,
+       "explanation": "المضارع المستمر مع she: is + verb-ing.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Dare to Dream",
+        "lesson": "Lesson 3: Dare to Dream — Reading and Writing",
+        "page": 104
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Dare to Dream — Phonics and Review",
+     "page": 108,
+     "questions": []
+    }
+   ]
+  }
+ ]
+}

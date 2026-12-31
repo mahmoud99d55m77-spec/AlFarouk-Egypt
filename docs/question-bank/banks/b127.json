@@ -1,0 +1,5654 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف السادس الابتدائي",
+  "track": "لغات",
+  "term": 2,
+  "subject": "Math",
+  "sourceBook": "Math-Primary6-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary6/Math-Primary6-Term2.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Unit 8: Operations on Fractions and Decimals",
+   "lessons": [
+    {
+     "title": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+     "page": 2,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Divide: 7 ÷ 1/2 = ?",
+       "options": [
+        "28",
+        "13 1/2",
+        "14 1/2",
+        "14"
+       ],
+       "correctIndex": 3,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Multiply: 1/3 × 2/5 = ?",
+       "options": [
+        "1/5",
+        "2/15",
+        "4/15",
+        "1/15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Subtract: 5/6 − 2/3 = ?",
+       "options": [
+        "1/12",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Add: 2/3 + 4/5 = ?",
+       "options": [
+        "1 2/5",
+        "1 7/15",
+        "2 14/15",
+        "1 8/15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Subtract: 2/6 − 1/4 = ?",
+       "options": [
+        "1/24",
+        "0",
+        "1/6",
+        "1/12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+       "question": "Add: 2/4 + 2/6 = ?",
+       "options": [
+        "1 2/3",
+        "1",
+        "2/3",
+        "5/6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 1: Modeling Division with Fractions and Whole Numbers",
+        "page": 2
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+     "page": 5,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Multiply: 1/4 × 2/8 = ?",
+       "options": [
+        "1/16",
+        "1/32",
+        "1/8",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Multiply: 3/5 × 7/10 = ?",
+       "options": [
+        "21/50",
+        "21/25",
+        "2/5",
+        "11/25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "سهل",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Multiply: 1/5 × 1/10 = ?",
+       "options": [
+        "0",
+        "1/50",
+        "1/100",
+        "1/25"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Multiply: 1/3 × 3/4 = ?",
+       "options": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب البسط في البسط والمقام في المقام ثم نبسط.",
+       "difficulty": "متوسط",
+       "skill": "ضرب الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Add: 3/4 + 3/8 = ?",
+       "options": [
+        "1 1/4",
+        "1",
+        "2 1/4",
+        "1 1/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "صعب",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+       "question": "Divide: 6 ÷ 1/6 = ?",
+       "options": [
+        "35 1/2",
+        "36 1/2",
+        "36",
+        "72"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "سهل",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 2: Modeling Fraction Division with Tape Diagrams",
+        "page": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Add: 2/3 + 2/4 = ?",
+       "options": [
+        "1",
+        "2 1/3",
+        "1 1/6",
+        "1 1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Add: 1/2 + 2/5 = ?",
+       "options": [
+        "4/5",
+        "9/10",
+        "1",
+        "1 4/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Divide: 8 ÷ 1/5 = ?",
+       "options": [
+        "40 1/2",
+        "40",
+        "39 1/2",
+        "80"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة على كسر تعني الضرب في مقلوبه.",
+       "difficulty": "متوسط",
+       "skill": "قسمة الكسور",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Subtract: 1/2 − 1/3 = ?",
+       "options": [
+        "1/3",
+        "1/12",
+        "0",
+        "1/6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Subtract: 5/6 − 1/3 = ?",
+       "options": [
+        "0",
+        "1/2",
+        "1",
+        "1/4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نطرح البسطين.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+       "question": "Add: 1/3 + 4/5 = ?",
+       "options": [
+        "1 1/15",
+        "1 2/15",
+        "1 1/5",
+        "2 4/15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نوحد المقامات ثم نجمع البسطين.",
+       "difficulty": "متوسط",
+       "skill": "جمع الكسور مختلفة المقامات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 3: Connecting Fraction Multiplication to Fraction Division",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+     "page": 11,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Multiply: 0.6 × 0.5 = ?",
+       "options": [
+        "0.3",
+        "3",
+        "0.03",
+        "1.1"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب ثم نضع العلامة بحيث يكون رقمان عشريان.",
+       "difficulty": "سهل",
+       "skill": "ضرب الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Write 2/4 as a decimal.",
+       "options": [
+        "0.4",
+        "0.75",
+        "0.5",
+        "0.6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 2 على 4.",
+       "difficulty": "سهل",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Subtract: 36.67 − 2.3 = ?",
+       "options": [
+        "35.37",
+        "38.97",
+        "34.27",
+        "34.37"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحاذي العلامة العشرية ثم نطرح.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Write 1/4 as a decimal.",
+       "options": [
+        "0.25",
+        "0.35",
+        "0.2",
+        "0.5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 1 على 4.",
+       "difficulty": "متوسط",
+       "skill": "تحويل الكسر إلى عدد عشري",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Add: 34.6 + 11.9 = ?",
+       "options": [
+        "22.7",
+        "46.5",
+        "47.5",
+        "46.4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحاذي العلامة العشرية ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد العشرية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 8: Operations on Fractions and Decimals",
+       "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+       "question": "Multiply: 8.8 × 100 = ?",
+       "options": [
+        "8800",
+        "88",
+        "108.8",
+        "880"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند الضرب في 100 تتحرك العلامة العشرية يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "الضرب في قوى العشرة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 8: Operations on Fractions and Decimals",
+        "lesson": "Lesson 4: Analyzing Multiplying and Dividing Fractions and Decimals",
+        "page": 11
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 9: Ratio and Its Applications",
+   "lessons": [
+    {
+     "title": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+     "page": 16,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "20 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "10%",
+        "15%",
+        "20%",
+        "90%"
+       ],
+       "correctIndex": 0,
+       "explanation": "النسبة = 20/200×100 = 10%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "30 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "30%",
+        "85%",
+        "15%",
+        "20%"
+       ],
+       "correctIndex": 2,
+       "explanation": "النسبة = 30/200×100 = 15%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "A car travels 240 km in 4 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "240 km per hour",
+        "4 km per hour",
+        "60 km per hour",
+        "70 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 240÷4=60.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "What is 75% of 200?",
+       "options": [
+        "160",
+        "50",
+        "75",
+        "150"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب 75/100 × 200 = 150.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "What is 75% of 250?",
+       "options": [
+        "187",
+        "197",
+        "63",
+        "75"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 75/100 × 250 = 187.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+       "question": "A car travels 100 km in 4 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "100 km per hour",
+        "4 km per hour",
+        "25 km per hour",
+        "35 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 100÷4=25.",
+       "difficulty": "صعب",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 1: Exploring Ratio and Rate with Real-World Situations",
+        "page": 16
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Representing Ratio",
+     "page": 19,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "A car travels 60 km in 3 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "20 km per hour",
+        "30 km per hour",
+        "60 km per hour",
+        "3 km per hour"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم المسافة على الزمن: 60÷3=20.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "25 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "17%",
+        "25%",
+        "88%",
+        "12%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 25/200×100 = 12%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "What is 10% of 200?",
+       "options": [
+        "20",
+        "30",
+        "180",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 10/100 × 200 = 20.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "What is 50% of 250?",
+       "options": [
+        "135",
+        "130",
+        "50",
+        "125"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب 50/100 × 250 = 125.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "A car travels 100 km in 5 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "20 km per hour",
+        "30 km per hour",
+        "100 km per hour",
+        "5 km per hour"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم المسافة على الزمن: 100÷5=20.",
+       "difficulty": "صعب",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 2: Representing Ratio",
+       "question": "The ratio 7 : 8 is equivalent to □ : 32. What is □?",
+       "options": [
+        "32",
+        "28",
+        "11",
+        "29"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 2: Representing Ratio",
+        "page": 19
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Exploring Equivalent Ratios",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "What is 10% of 50?",
+       "options": [
+        "45",
+        "10",
+        "5",
+        "15"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب 10/100 × 50 = 5.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "The ratio 6 : 7 is equivalent to □ : 14. What is □?",
+       "options": [
+        "8",
+        "13",
+        "14",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "The ratio 9 : 5 is equivalent to □ : 30. What is □?",
+       "options": [
+        "54",
+        "15",
+        "55",
+        "30"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "A car travels 100 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "2 km per hour",
+        "50 km per hour",
+        "60 km per hour",
+        "100 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 100÷2=50.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "5 out of 50 students wear glasses. What percent is that?",
+       "options": [
+        "15%",
+        "5%",
+        "90%",
+        "10%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 5/50×100 = 10%.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 3: Exploring Equivalent Ratios",
+       "question": "The ratio 7 : 5 is equivalent to □ : 25. What is □?",
+       "options": [
+        "12",
+        "36",
+        "25",
+        "35"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 3: Exploring Equivalent Ratios",
+        "page": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Representing Ratios with Tape Diagrams",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "The ratio 5 : 4 is equivalent to □ : 8. What is □?",
+       "options": [
+        "8",
+        "10",
+        "7",
+        "11"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "15 out of 50 students wear glasses. What percent is that?",
+       "options": [
+        "35%",
+        "15%",
+        "70%",
+        "30%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 15/50×100 = 30%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "A car travels 80 km in 4 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "20 km per hour",
+        "30 km per hour",
+        "80 km per hour",
+        "4 km per hour"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم المسافة على الزمن: 80÷4=20.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "What is 10% of 400?",
+       "options": [
+        "40",
+        "50",
+        "360",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 10/100 × 400 = 40.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "The ratio 8 : 4 is equivalent to □ : 24. What is □?",
+       "options": [
+        "48",
+        "14",
+        "49",
+        "24"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+       "question": "What is 25% of 400?",
+       "options": [
+        "100",
+        "110",
+        "300",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 25/100 × 400 = 100.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 4: Representing Ratios with Tape Diagrams",
+        "page": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "The ratio 6 : 8 is equivalent to □ : 40. What is □?",
+       "options": [
+        "31",
+        "40",
+        "30",
+        "11"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "A car travels 180 km in 4 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "4 km per hour",
+        "45 km per hour",
+        "55 km per hour",
+        "180 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 180÷4=45.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "What is 50% of 50?",
+       "options": [
+        "50",
+        "25",
+        "35",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب 50/100 × 50 = 25.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "What is 50% of 200?",
+       "options": [
+        "50",
+        "100",
+        "110",
+        "105"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب 50/100 × 200 = 100.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "The ratio 6 : 9 is equivalent to □ : 18. What is □?",
+       "options": [
+        "13",
+        "18",
+        "12",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+       "question": "The ratio 7 : 6 is equivalent to □ : 30. What is □?",
+       "options": [
+        "36",
+        "30",
+        "35",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 5: Analyzing Equivalent Ratios with a Number Line",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Comparing and Analyzing Ratios",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "A car travels 150 km in 3 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "150 km per hour",
+        "3 km per hour",
+        "50 km per hour",
+        "60 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 150÷3=50.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "The ratio 7 : 6 is equivalent to □ : 36. What is □?",
+       "options": [
+        "36",
+        "42",
+        "13",
+        "43"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "The ratio 9 : 5 is equivalent to □ : 15. What is □?",
+       "options": [
+        "27",
+        "12",
+        "28",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "The ratio 9 : 5 is equivalent to □ : 20. What is □?",
+       "options": [
+        "37",
+        "20",
+        "36",
+        "13"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "The ratio 9 : 7 is equivalent to □ : 14. What is □?",
+       "options": [
+        "14",
+        "18",
+        "11",
+        "19"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 9: Ratio and Its Applications",
+       "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+       "question": "The ratio 2 : 8 is equivalent to □ : 48. What is □?",
+       "options": [
+        "13",
+        "48",
+        "12",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 9: Ratio and Its Applications",
+        "lesson": "Lesson 6: Comparing and Analyzing Ratios",
+        "page": 28
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 10: Unit Rate and Percent",
+   "lessons": [
+    {
+     "title": "Lesson 1: Exploring Unit Rate",
+     "page": 32,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "A car travels 180 km in 6 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "30 km per hour",
+        "40 km per hour",
+        "180 km per hour",
+        "6 km per hour"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم المسافة على الزمن: 180÷6=30.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "The ratio 4 : 6 is equivalent to □ : 24. What is □?",
+       "options": [
+        "24",
+        "16",
+        "8",
+        "17"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "The ratio 9 : 8 is equivalent to □ : 32. What is □?",
+       "options": [
+        "36",
+        "13",
+        "37",
+        "32"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "A car travels 120 km in 5 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "120 km per hour",
+        "5 km per hour",
+        "24 km per hour",
+        "34 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 120÷5=24.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "What is 25% of 200?",
+       "options": [
+        "150",
+        "25",
+        "50",
+        "60"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب 25/100 × 200 = 50.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 1: Exploring Unit Rate",
+       "question": "A car travels 240 km in 3 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "3 km per hour",
+        "80 km per hour",
+        "90 km per hour",
+        "240 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 240÷3=80.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 1: Exploring Unit Rate",
+        "page": 32
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Determining Unit Rate",
+     "page": 34,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "What is 10% of 150?",
+       "options": [
+        "135",
+        "10",
+        "15",
+        "25"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب 10/100 × 150 = 15.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "The ratio 7 : 2 is equivalent to □ : 6. What is □?",
+       "options": [
+        "22",
+        "6",
+        "21",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "A car travels 80 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "50 km per hour",
+        "80 km per hour",
+        "2 km per hour",
+        "40 km per hour"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم المسافة على الزمن: 80÷2=40.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "What is 25% of 250?",
+       "options": [
+        "62",
+        "72",
+        "188",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 25/100 × 250 = 62.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "What is 25% of 50?",
+       "options": [
+        "12",
+        "22",
+        "38",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 25/100 × 50 = 12.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 2: Determining Unit Rate",
+       "question": "20 out of 50 students wear glasses. What percent is that?",
+       "options": [
+        "45%",
+        "20%",
+        "60%",
+        "40%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 20/50×100 = 40%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 2: Determining Unit Rate",
+        "page": 34
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Using the Unit Rate",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "A car travels 120 km in 4 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "4 km per hour",
+        "30 km per hour",
+        "40 km per hour",
+        "120 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 120÷4=30.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "10 out of 50 students wear glasses. What percent is that?",
+       "options": [
+        "80%",
+        "20%",
+        "25%",
+        "10%"
+       ],
+       "correctIndex": 1,
+       "explanation": "النسبة = 10/50×100 = 20%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "The ratio 9 : 7 is equivalent to □ : 35. What is □?",
+       "options": [
+        "45",
+        "14",
+        "46",
+        "35"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "What is 50% of 400?",
+       "options": [
+        "205",
+        "50",
+        "200",
+        "210"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب 50/100 × 400 = 200.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "The ratio 9 : 8 is equivalent to □ : 40. What is □?",
+       "options": [
+        "45",
+        "14",
+        "46",
+        "40"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 3: Using the Unit Rate",
+       "question": "The ratio 9 : 2 is equivalent to □ : 10. What is □?",
+       "options": [
+        "45",
+        "14",
+        "46",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 3: Using the Unit Rate",
+        "page": 36
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Exploring Conversion Factor",
+     "page": 38,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "How many centimetres are in 16 metres?",
+       "options": [
+        "116",
+        "1600",
+        "160",
+        "16000"
+       ],
+       "correctIndex": 1,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "How many centimetres are in 12 metres?",
+       "options": [
+        "12000",
+        "112",
+        "1200",
+        "120"
+       ],
+       "correctIndex": 2,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "How many millilitres are in 7 litres?",
+       "options": [
+        "1,007",
+        "7,000",
+        "700",
+        "70"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "A ribbon is 55 cm long. 24 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "79 cm",
+        "32 cm",
+        "24 cm",
+        "31 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 55-24=31 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "How many metres are in 14 kilometres?",
+       "options": [
+        "140",
+        "1,014",
+        "14,000",
+        "1,400"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "صعب",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 4: Exploring Conversion Factor",
+       "question": "How many millilitres are in 9 litres?",
+       "options": [
+        "1,009",
+        "9,000",
+        "900",
+        "90"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 4: Exploring Conversion Factor",
+        "page": 38
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Using Conversion Factor",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "How many centimetres are in 5 metres?",
+       "options": [
+        "500",
+        "50",
+        "5000",
+        "105"
+       ],
+       "correctIndex": 0,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "How many grams are in 2 kilograms?",
+       "options": [
+        "20",
+        "1,002",
+        "2,000",
+        "200"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "سهل",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "How many metres are in 11 kilometres?",
+       "options": [
+        "11,000",
+        "1,100",
+        "110",
+        "1,011"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "A ribbon is 86 cm long. 83 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "169 cm",
+        "4 cm",
+        "83 cm",
+        "3 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 86-83=3 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "A ribbon is 81 cm long. 16 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "97 cm",
+        "66 cm",
+        "16 cm",
+        "65 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 81-16=65 سم.",
+       "difficulty": "صعب",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 5: Using Conversion Factor",
+       "question": "A ribbon is 26 cm long. 19 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "7 cm",
+        "45 cm",
+        "8 cm",
+        "19 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 26-19=7 سم.",
+       "difficulty": "صعب",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 5: Using Conversion Factor",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Applications on the Conversion Factor",
+     "page": 42,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "A ribbon is 35 cm long. 30 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "30 cm",
+        "5 cm",
+        "65 cm",
+        "6 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 35-30=5 سم.",
+       "difficulty": "سهل",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "How many metres are in 10 kilometres?",
+       "options": [
+        "1,000",
+        "100",
+        "1,010",
+        "10,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "How many centimetres are in 19 metres?",
+       "options": [
+        "19000",
+        "119",
+        "1900",
+        "190"
+       ],
+       "correctIndex": 2,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "A ribbon is 62 cm long. 21 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "41 cm",
+        "83 cm",
+        "42 cm",
+        "21 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 62-21=41 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "A ribbon is 87 cm long. 6 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "81 cm",
+        "93 cm",
+        "82 cm",
+        "6 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 87-6=81 سم.",
+       "difficulty": "صعب",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 6: Applications on the Conversion Factor",
+       "question": "How many grams are in 11 kilograms?",
+       "options": [
+        "1,011",
+        "11,000",
+        "1,100",
+        "110"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "سهل",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 6: Applications on the Conversion Factor",
+        "page": 42
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Exploring Percent",
+     "page": 45,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "The ratio 8 : 5 is equivalent to □ : 25. What is □?",
+       "options": [
+        "41",
+        "25",
+        "40",
+        "13"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "The ratio 9 : 4 is equivalent to □ : 16. What is □?",
+       "options": [
+        "36",
+        "13",
+        "37",
+        "16"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "The ratio 5 : 8 is equivalent to □ : 16. What is □?",
+       "options": [
+        "11",
+        "16",
+        "10",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "A car travels 150 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "150 km per hour",
+        "2 km per hour",
+        "75 km per hour",
+        "85 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 150÷2=75.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "The ratio 5 : 3 is equivalent to □ : 15. What is □?",
+       "options": [
+        "10",
+        "26",
+        "15",
+        "25"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 7: Exploring Percent",
+       "question": "What is 20% of 150?",
+       "options": [
+        "20",
+        "30",
+        "40",
+        "120"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب 20/100 × 150 = 30.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 7: Exploring Percent",
+        "page": 45
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 8: Finding the Part, the Whole and the Percent",
+     "page": 48,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "A car travels 180 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "100 km per hour",
+        "180 km per hour",
+        "2 km per hour",
+        "90 km per hour"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم المسافة على الزمن: 180÷2=90.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "30 out of 50 students wear glasses. What percent is that?",
+       "options": [
+        "65%",
+        "30%",
+        "40%",
+        "60%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 30/50×100 = 60%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "The ratio 7 : 9 is equivalent to □ : 54. What is □?",
+       "options": [
+        "13",
+        "43",
+        "54",
+        "42"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "A car travels 240 km in 6 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "6 km per hour",
+        "40 km per hour",
+        "50 km per hour",
+        "240 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 240÷6=40.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "The ratio 5 : 7 is equivalent to □ : 14. What is □?",
+       "options": [
+        "14",
+        "10",
+        "7",
+        "11"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+       "question": "The ratio 6 : 7 is equivalent to □ : 35. What is □?",
+       "options": [
+        "35",
+        "30",
+        "11",
+        "31"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 8: Finding the Part, the Whole and the Percent",
+        "page": 48
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 9: Using Models to Find the Whole",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "5 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "98%",
+        "2%",
+        "7%",
+        "5%"
+       ],
+       "correctIndex": 1,
+       "explanation": "النسبة = 5/200×100 = 2%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "15 out of 200 students wear glasses. What percent is that?",
+       "options": [
+        "12%",
+        "15%",
+        "93%",
+        "7%"
+       ],
+       "correctIndex": 3,
+       "explanation": "النسبة = 15/200×100 = 7%.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "The ratio 5 : 6 is equivalent to □ : 30. What is □?",
+       "options": [
+        "25",
+        "10",
+        "26",
+        "30"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "The ratio 2 : 4 is equivalent to □ : 20. What is □?",
+       "options": [
+        "10",
+        "7",
+        "11",
+        "20"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "What is 75% of 150?",
+       "options": [
+        "112",
+        "122",
+        "38",
+        "75"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 75/100 × 150 = 112.",
+       "difficulty": "صعب",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 9: Using Models to Find the Whole",
+       "question": "The ratio 4 : 7 is equivalent to □ : 42. What is □?",
+       "options": [
+        "10",
+        "25",
+        "42",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 9: Using Models to Find the Whole",
+        "page": 52
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 10: Using Models to Find Percentage",
+     "page": 55,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "A car travels 80 km in 5 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "5 km per hour",
+        "16 km per hour",
+        "26 km per hour",
+        "80 km per hour"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم المسافة على الزمن: 80÷5=16.",
+       "difficulty": "سهل",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "What is 20% of 200?",
+       "options": [
+        "50",
+        "160",
+        "20",
+        "40"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب 20/100 × 200 = 40.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "A car travels 120 km in 2 hours at a constant speed. What is its unit rate?",
+       "options": [
+        "120 km per hour",
+        "2 km per hour",
+        "60 km per hour",
+        "70 km per hour"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم المسافة على الزمن: 120÷2=60.",
+       "difficulty": "متوسط",
+       "skill": "معدل الوحدة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "What is 20% of 250?",
+       "options": [
+        "20",
+        "50",
+        "60",
+        "200"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب 20/100 × 250 = 50.",
+       "difficulty": "متوسط",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "The ratio 6 : 9 is equivalent to □ : 27. What is □?",
+       "options": [
+        "19",
+        "27",
+        "18",
+        "9"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 10: Using Models to Find Percentage",
+       "question": "The ratio 4 : 8 is equivalent to □ : 32. What is □?",
+       "options": [
+        "32",
+        "16",
+        "8",
+        "17"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 10: Using Models to Find Percentage",
+        "page": 55
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 11: Applications on Percentage",
+     "page": 59,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "The ratio 2 : 4 is equivalent to □ : 12. What is □?",
+       "options": [
+        "6",
+        "5",
+        "7",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "What is 50% of 150?",
+       "options": [
+        "75",
+        "85",
+        "80",
+        "50"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب 50/100 × 150 = 75.",
+       "difficulty": "سهل",
+       "skill": "النسبة المئوية",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "The ratio 7 : 5 is equivalent to □ : 30. What is □?",
+       "options": [
+        "13",
+        "43",
+        "30",
+        "42"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "The ratio 2 : 5 is equivalent to □ : 25. What is □?",
+       "options": [
+        "7",
+        "11",
+        "25",
+        "10"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "The ratio 6 : 5 is equivalent to □ : 30. What is □?",
+       "options": [
+        "36",
+        "12",
+        "37",
+        "30"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "صعب",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 10: Unit Rate and Percent",
+       "lesson": "Lesson 11: Applications on Percentage",
+       "question": "The ratio 5 : 9 is equivalent to □ : 36. What is □?",
+       "options": [
+        "21",
+        "36",
+        "20",
+        "9"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب طرفي النسبة في العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "النسب المتكافئة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 10: Unit Rate and Percent",
+        "lesson": "Lesson 11: Applications on Percentage",
+        "page": 59
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 11: Coordinate Plane",
+   "lessons": [
+    {
+     "title": "Lesson 1: Exploring the Coordinate Plane",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "In the ordered pair (1, negative 2), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "2",
+        "negative 1",
+        "1"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "In the ordered pair (3, 8), what is the x-coordinate?",
+       "options": [
+        "9",
+        "3",
+        "8",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "A point is 4 units right and 2 units up from the origin. What are its coordinates?",
+       "options": [
+        "(5, 2)",
+        "(4, 2)",
+        "(2, 4)",
+        "(4, 3)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "In the ordered pair (negative 1, 8), what is the x-coordinate?",
+       "options": [
+        "0",
+        "9",
+        "negative 1",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "What is the distance between the points (7, 5) and (11, 5)?",
+       "options": [
+        "7",
+        "5",
+        "8",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "صعب",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 1: Exploring the Coordinate Plane",
+       "question": "A point is 2 units right and 8 units up from the origin. What are its coordinates?",
+       "options": [
+        "(2, 9)",
+        "(3, 8)",
+        "(2, 8)",
+        "(8, 2)"
+       ],
+       "correctIndex": 2,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 1: Exploring the Coordinate Plane",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Analyzing the Coordinate Plane",
+     "page": 66,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "What is the distance between the points (5, 9) and (9, 9)?",
+       "options": [
+        "8",
+        "4",
+        "5",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "In the ordered pair (negative 3, 3), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "4",
+        "negative 3",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "In the ordered pair (5, 1), what is the x-coordinate?",
+       "options": [
+        "2",
+        "5",
+        "1",
+        "6"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "What is the distance between the points (3, 5) and (7, 5)?",
+       "options": [
+        "3",
+        "5",
+        "8",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "In the ordered pair (2, negative 4), what is the x-coordinate?",
+       "options": [
+        "3",
+        "negative 3",
+        "2",
+        "negative 4"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+       "question": "In the ordered pair (4, negative 3), what is the x-coordinate?",
+       "options": [
+        "5",
+        "negative 2",
+        "4",
+        "negative 3"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 2: Analyzing the Coordinate Plane",
+        "page": 66
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Analyzing Points on the Coordinate Plane",
+     "page": 69,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "In the ordered pair (negative 2, 4), what is the x-coordinate?",
+       "options": [
+        "5",
+        "negative 2",
+        "4",
+        "negative 1"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "A point is 5 units right and 4 units up from the origin. What are its coordinates?",
+       "options": [
+        "(6, 4)",
+        "(5, 4)",
+        "(4, 5)",
+        "(5, 5)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "A point is 6 units right and 4 units up from the origin. What are its coordinates?",
+       "options": [
+        "(4, 6)",
+        "(6, 5)",
+        "(7, 4)",
+        "(6, 4)"
+       ],
+       "correctIndex": 3,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "A point is 1 units right and 7 units up from the origin. What are its coordinates?",
+       "options": [
+        "(7, 1)",
+        "(1, 8)",
+        "(2, 7)",
+        "(1, 7)"
+       ],
+       "correctIndex": 3,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "What is the distance between the points (7, 6) and (11, 6)?",
+       "options": [
+        "6",
+        "8",
+        "4",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "صعب",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+       "question": "In the ordered pair (2, negative 2), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "3",
+        "negative 1",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 3: Analyzing Points on the Coordinate Plane",
+        "page": 69
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Exploring the Distance between Points on a Line",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "In the ordered pair (7, 0), what is the x-coordinate?",
+       "options": [
+        "8",
+        "1",
+        "7",
+        "0"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "In the ordered pair (3, 6), what is the x-coordinate?",
+       "options": [
+        "6",
+        "4",
+        "7",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "What is the distance between the points (1, 2) and (5, 2)?",
+       "options": [
+        "8",
+        "4",
+        "1",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "What is the distance between the points (6, 3) and (10, 3)?",
+       "options": [
+        "4",
+        "6",
+        "3",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "A point is 3 units right and 2 units up from the origin. What are its coordinates?",
+       "options": [
+        "(2, 3)",
+        "(3, 3)",
+        "(4, 2)",
+        "(3, 2)"
+       ],
+       "correctIndex": 3,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+       "question": "In the ordered pair (negative 3, 4), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "5",
+        "negative 3",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 4: Exploring the Distance between Points on a Line",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+     "page": 74,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+       "question": "What is the distance between the points (5, 7) and (9, 7)?",
+       "options": [
+        "8",
+        "4",
+        "5",
+        "7"
+       ],
+       "correctIndex": 1,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+       "question": "A point is 1 units right and 3 units up from the origin. What are its coordinates?",
+       "options": [
+        "(2, 3)",
+        "(1, 3)",
+        "(3, 1)",
+        "(1, 4)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+       "question": "A point is 5 units right and 8 units up from the origin. What are its coordinates?",
+       "options": [
+        "(5, 9)",
+        "(6, 8)",
+        "(5, 8)",
+        "(8, 5)"
+       ],
+       "correctIndex": 2,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+       "question": "A point is 6 units right and 7 units up from the origin. What are its coordinates?",
+       "options": [
+        "(6, 8)",
+        "(7, 7)",
+        "(6, 7)",
+        "(7, 6)"
+       ],
+       "correctIndex": 2,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+       "question": "A point is 3 units right and 7 units up from the origin. What are its coordinates?",
+       "options": [
+        "(3, 8)",
+        "(4, 7)",
+        "(3, 7)",
+        "(7, 3)"
+       ],
+       "correctIndex": 2,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 5: Exploring Distance between Points on a Coordinate Plane",
+        "page": 74
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+     "page": 77,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+       "question": "In the ordered pair (7, negative 3), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "7",
+        "negative 3",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+       "question": "In the ordered pair (negative 3, 0), what is the x-coordinate?",
+       "options": [
+        "negative 3",
+        "0",
+        "negative 2",
+        "1"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+       "question": "A point is 8 units right and 5 units up from the origin. What are its coordinates?",
+       "options": [
+        "(8, 5)",
+        "(5, 8)",
+        "(8, 6)",
+        "(9, 5)"
+       ],
+       "correctIndex": 0,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+       "question": "A point is 8 units right and 3 units up from the origin. What are its coordinates?",
+       "options": [
+        "(8, 3)",
+        "(3, 8)",
+        "(8, 4)",
+        "(9, 3)"
+       ],
+       "correctIndex": 0,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+        "page": 77
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 11: Coordinate Plane",
+       "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+       "question": "A point is 7 units right and 1 units up from the origin. What are its coordinates?",
+       "options": [
+        "(8, 1)",
+        "(7, 1)",
+        "(1, 7)",
+        "(7, 2)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نكتب (السيني، الصادي).",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 11: Coordinate Plane",
+        "lesson": "Lesson 6: Create Geometric Shapes in the Coordinate Plane",
+        "page": 77
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 12: Area of Some Polygons",
+   "lessons": [
+    {
+     "title": "Lesson 1: Area of Parallelogram",
+     "page": 82,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 1: Area of Parallelogram",
+       "question": "A rectangle is 5 cm long and 2 cm wide. What is its perimeter?",
+       "options": [
+        "16 cm",
+        "14 cm",
+        "10 cm",
+        "7 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "المحيط = 2×(5+2)=14 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 1: Area of Parallelogram",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 1: Area of Parallelogram",
+       "question": "A rectangle is 15 cm long and 10 cm wide. What is its perimeter?",
+       "options": [
+        "150 cm",
+        "25 cm",
+        "52 cm",
+        "50 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "المحيط = 2×(15+10)=50 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 1: Area of Parallelogram",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 1: Area of Parallelogram",
+       "question": "A rectangle is 7 m long and 9 m wide. What is its area?",
+       "options": [
+        "32 square metres",
+        "16 square metres",
+        "64 square metres",
+        "63 square metres"
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحة = الطول×العرض = 7×9=63.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 1: Area of Parallelogram",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 1: Area of Parallelogram",
+       "question": "A square has side length 7 cm. What is its area?",
+       "options": [
+        "49 square centimetres",
+        "28 square centimetres",
+        "14 square centimetres",
+        "56 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة المربع = 7×7=49.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 1: Area of Parallelogram",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 1: Area of Parallelogram",
+       "question": "A rectangle is 11 cm long and 5 cm wide. What is its perimeter?",
+       "options": [
+        "16 cm",
+        "34 cm",
+        "32 cm",
+        "55 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "المحيط = 2×(11+5)=32 سم.",
+       "difficulty": "صعب",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 1: Area of Parallelogram",
+        "page": 82
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Area of the Right-Angled Triangle",
+     "page": 85,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+       "question": "A rectangle is 14 m long and 7 m wide. What is its area?",
+       "options": [
+        "99 square metres",
+        "98 square metres",
+        "42 square metres",
+        "21 square metres"
+       ],
+       "correctIndex": 1,
+       "explanation": "المساحة = الطول×العرض = 14×7=98.",
+       "difficulty": "سهل",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+       "question": "A rectangle is 11 cm long and 2 cm wide. What is its perimeter?",
+       "options": [
+        "26 cm",
+        "22 cm",
+        "13 cm",
+        "28 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "المحيط = 2×(11+2)=26 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+       "question": "A square has side length 9 cm. What is its area?",
+       "options": [
+        "36 square centimetres",
+        "18 square centimetres",
+        "90 square centimetres",
+        "81 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة المربع = 9×9=81.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+       "question": "A rectangle is 10 cm long and 10 cm wide. What is its perimeter?",
+       "options": [
+        "40 cm",
+        "100 cm",
+        "20 cm",
+        "42 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "المحيط = 2×(10+10)=40 سم.",
+       "difficulty": "متوسط",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+       "question": "A rectangle is 5 m long and 11 m wide. What is its area?",
+       "options": [
+        "16 square metres",
+        "56 square metres",
+        "55 square metres",
+        "32 square metres"
+       ],
+       "correctIndex": 2,
+       "explanation": "المساحة = الطول×العرض = 5×11=55.",
+       "difficulty": "صعب",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 2: Area of the Right-Angled Triangle",
+        "page": 85
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Area of Acute and Obtuse Triangles",
+     "page": 88,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+       "question": "A rectangle is 9 cm long and 3 cm wide. What is its perimeter?",
+       "options": [
+        "24 cm",
+        "27 cm",
+        "12 cm",
+        "26 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "المحيط = 2×(9+3)=24 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+       "question": "A rectangle is 17 cm long and 13 cm wide. What is its perimeter?",
+       "options": [
+        "221 cm",
+        "30 cm",
+        "62 cm",
+        "60 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "المحيط = 2×(17+13)=60 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+       "question": "A square has side length 11 cm. What is its area?",
+       "options": [
+        "22 square centimetres",
+        "132 square centimetres",
+        "121 square centimetres",
+        "44 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة المربع = 11×11=121.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+       "question": "A rectangle is 12 m long and 4 m wide. What is its area?",
+       "options": [
+        "32 square metres",
+        "16 square metres",
+        "49 square metres",
+        "48 square metres"
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحة = الطول×العرض = 12×4=48.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+       "question": "A rectangle is 18 cm long and 8 cm wide. What is its perimeter?",
+       "options": [
+        "144 cm",
+        "26 cm",
+        "54 cm",
+        "52 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "المحيط = 2×(18+8)=52 سم.",
+       "difficulty": "صعب",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 3: Area of Acute and Obtuse Triangles",
+        "page": 88
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Exploring Area of Trapezium",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 4: Exploring Area of Trapezium",
+       "question": "A rectangle is 16 cm long and 16 cm wide. What is its perimeter?",
+       "options": [
+        "64 cm",
+        "256 cm",
+        "32 cm",
+        "66 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "المحيط = 2×(16+16)=64 سم.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 4: Exploring Area of Trapezium",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 4: Exploring Area of Trapezium",
+       "question": "A square has side length 6 cm. What is its perimeter?",
+       "options": [
+        "36 cm",
+        "12 cm",
+        "28 cm",
+        "24 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "محيط المربع = 4×6=24.",
+       "difficulty": "سهل",
+       "skill": "المحيط",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 4: Exploring Area of Trapezium",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 4: Exploring Area of Trapezium",
+       "question": "A rectangle is 3 m long and 2 m wide. What is its area?",
+       "options": [
+        "7 square metres",
+        "6 square metres",
+        "10 square metres",
+        "5 square metres"
+       ],
+       "correctIndex": 1,
+       "explanation": "المساحة = الطول×العرض = 3×2=6.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 4: Exploring Area of Trapezium",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 4: Exploring Area of Trapezium",
+       "question": "A rectangle is 12 m long and 10 m wide. What is its area?",
+       "options": [
+        "120 square metres",
+        "44 square metres",
+        "22 square metres",
+        "121 square metres"
+       ],
+       "correctIndex": 0,
+       "explanation": "المساحة = الطول×العرض = 12×10=120.",
+       "difficulty": "متوسط",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 4: Exploring Area of Trapezium",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 12: Area of Some Polygons",
+       "lesson": "Lesson 4: Exploring Area of Trapezium",
+       "question": "A rectangle is 14 m long and 3 m wide. What is its area?",
+       "options": [
+        "34 square metres",
+        "17 square metres",
+        "43 square metres",
+        "42 square metres"
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحة = الطول×العرض = 14×3=42.",
+       "difficulty": "صعب",
+       "skill": "المساحة",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 12: Area of Some Polygons",
+        "lesson": "Lesson 4: Exploring Area of Trapezium",
+        "page": 90
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 13: Surface Area and Volume",
+   "lessons": [
+    {
+     "title": "Lesson 1: Surface Area of Cuboid",
+     "page": 94,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 1: Surface Area of Cuboid",
+       "question": "What is the surface area of a cuboid 5 cm by 6 cm by 2 cm?",
+       "options": [
+        "60 square centimetres",
+        "52 square centimetres",
+        "26 square centimetres",
+        "104 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 1: Surface Area of Cuboid",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 1: Surface Area of Cuboid",
+       "question": "What is the surface area of a cuboid 3 cm by 7 cm by 2 cm?",
+       "options": [
+        "41 square centimetres",
+        "24 square centimetres",
+        "82 square centimetres",
+        "42 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 1: Surface Area of Cuboid",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 1: Surface Area of Cuboid",
+       "question": "A cube has side length 8 cm. What is its surface area?",
+       "options": [
+        "384 square centimetres",
+        "512 square centimetres",
+        "256 square centimetres",
+        "48 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 1: Surface Area of Cuboid",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 1: Surface Area of Cuboid",
+       "question": "What is the surface area of a cuboid 3 cm by 2 cm by 2 cm?",
+       "options": [
+        "16 square centimetres",
+        "14 square centimetres",
+        "32 square centimetres",
+        "12 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 1: Surface Area of Cuboid",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 1: Surface Area of Cuboid",
+       "question": "What is the surface area of a cuboid 7 cm by 6 cm by 2 cm?",
+       "options": [
+        "30 square centimetres",
+        "136 square centimetres",
+        "84 square centimetres",
+        "68 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 1: Surface Area of Cuboid",
+        "page": 94
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+     "page": 98,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+       "question": "What is the surface area of a cuboid 5 cm by 2 cm by 5 cm?",
+       "options": [
+        "50 square centimetres",
+        "45 square centimetres",
+        "24 square centimetres",
+        "90 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+       "question": "What is the surface area of a cuboid 3 cm by 3 cm by 2 cm?",
+       "options": [
+        "42 square centimetres",
+        "18 square centimetres",
+        "21 square centimetres",
+        "16 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+       "question": "A cuboid is 9 cm long, 5 cm wide and 5 cm high. What is its volume?",
+       "options": [
+        "45 cubic centimetres",
+        "230 cubic centimetres",
+        "19 cubic centimetres",
+        "225 cubic centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 9×5×5.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+       "question": "What is the surface area of a cuboid 4 cm by 7 cm by 3 cm?",
+       "options": [
+        "122 square centimetres",
+        "84 square centimetres",
+        "61 square centimetres",
+        "28 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+       "question": "A cuboid is 10 cm long, 6 cm wide and 3 cm high. What is its volume?",
+       "options": [
+        "216 cubic centimetres",
+        "19 cubic centimetres",
+        "180 cubic centimetres",
+        "60 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 10×6×3.",
+       "difficulty": "صعب",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 2: Exploring Surface Area of Prism and Pyramid",
+        "page": 98
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Applications on Volume",
+     "page": 101,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 3: Applications on Volume",
+       "question": "A cuboid is 10 cm long, 5 cm wide and 2 cm high. What is its volume?",
+       "options": [
+        "50 cubic centimetres",
+        "160 cubic centimetres",
+        "17 cubic centimetres",
+        "100 cubic centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 10×5×2.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 3: Applications on Volume",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 3: Applications on Volume",
+       "question": "A cuboid is 9 cm long, 3 cm wide and 4 cm high. What is its volume?",
+       "options": [
+        "150 cubic centimetres",
+        "16 cubic centimetres",
+        "108 cubic centimetres",
+        "27 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 9×3×4.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 3: Applications on Volume",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 3: Applications on Volume",
+       "question": "What is the surface area of a cuboid 7 cm by 4 cm by 4 cm?",
+       "options": [
+        "30 square centimetres",
+        "144 square centimetres",
+        "112 square centimetres",
+        "72 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 3: Applications on Volume",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 3: Applications on Volume",
+       "question": "A cube has side length 5 cm. What is its surface area?",
+       "options": [
+        "30 square centimetres",
+        "150 square centimetres",
+        "125 square centimetres",
+        "100 square centimetres"
+       ],
+       "correctIndex": 1,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 3: Applications on Volume",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 3: Applications on Volume",
+       "question": "A cuboid is 6 cm long, 7 cm wide and 2 cm high. What is its volume?",
+       "options": [
+        "136 cubic centimetres",
+        "15 cubic centimetres",
+        "84 cubic centimetres",
+        "42 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 6×7×2.",
+       "difficulty": "صعب",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 3: Applications on Volume",
+        "page": 101
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Volume of Cuboid with Known Ratios",
+     "page": 103,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+       "question": "A cuboid is 3 cm long, 4 cm wide and 4 cm high. What is its volume?",
+       "options": [
+        "80 cubic centimetres",
+        "11 cubic centimetres",
+        "48 cubic centimetres",
+        "12 cubic centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 3×4×4.",
+       "difficulty": "سهل",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+        "page": 103
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+       "question": "A cube has side length 9 cm. What is its surface area?",
+       "options": [
+        "486 square centimetres",
+        "729 square centimetres",
+        "324 square centimetres",
+        "54 square centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمكعب 6 أوجه مربعة متساوية.",
+       "difficulty": "سهل",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+        "page": 103
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+       "question": "A cuboid is 8 cm long, 7 cm wide and 4 cm high. What is its volume?",
+       "options": [
+        "224 cubic centimetres",
+        "56 cubic centimetres",
+        "232 cubic centimetres",
+        "19 cubic centimetres"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحجم = الطول×العرض×الارتفاع = 8×7×4.",
+       "difficulty": "متوسط",
+       "skill": "حجم متوازي المستطيلات",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+        "page": 103
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+       "question": "What is the surface area of a cuboid 4 cm by 4 cm by 4 cm?",
+       "options": [
+        "64 square centimetres",
+        "48 square centimetres",
+        "24 square centimetres",
+        "96 square centimetres"
+       ],
+       "correctIndex": 3,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "متوسط",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+        "page": 103
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Unit 13: Surface Area and Volume",
+       "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+       "question": "What is the surface area of a cuboid 9 cm by 4 cm by 5 cm?",
+       "options": [
+        "101 square centimetres",
+        "36 square centimetres",
+        "202 square centimetres",
+        "180 square centimetres"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساحة السطح = 2(ط×ع + ط×ارتفاع + ع×ارتفاع).",
+       "difficulty": "صعب",
+       "skill": "مساحة السطح",
+       "source": {
+        "book": "Math-Primary6-Term2.pdf",
+        "unit": "Unit 13: Surface Area and Volume",
+        "lesson": "Lesson 4: Volume of Cuboid with Known Ratios",
+        "page": 103
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

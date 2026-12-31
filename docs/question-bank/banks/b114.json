@@ -1,0 +1,5650 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الثالث الابتدائي",
+  "track": "لغات",
+  "term": 1,
+  "subject": "Math",
+  "sourceBook": "Math-الرياضيات-بالإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-الثالث/Math-الرياضيات-بالإنجليزية.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Chapter 1: Rules of Multiplication",
+   "lessons": [
+    {
+     "title": "1-1 Properties of Multiplication (Part 1)",
+     "page": 4,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "Multiply: 2 × 4 is how much more than 2 × 3?",
+       "options": [
+        "4",
+        "8",
+        "1",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 2.",
+       "difficulty": "سهل",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "Multiply: □ × 5 = 45. What is the missing number?",
+       "options": [
+        "10",
+        "8",
+        "5",
+        "9"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 9×5=45.",
+       "difficulty": "سهل",
+       "skill": "العامل المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "Multiply: 8 × 7 = ?",
+       "options": [
+        "64",
+        "48",
+        "15",
+        "56"
+       ],
+       "correctIndex": 3,
+       "explanation": "8 مجموعات في كل منها 7 تساوي 56.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "There are 7 boxes with 4 cards in each box. How many cards are there in all?",
+       "options": [
+        "28",
+        "11",
+        "32",
+        "24"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 7×4=28.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "There are 4 boxes with 6 cards in each box. How many cards are there in all?",
+       "options": [
+        "10",
+        "30",
+        "18",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 4×6=24.",
+       "difficulty": "صعب",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "Multiply: 8 × 6 is how much more than 8 × 5?",
+       "options": [
+        "48",
+        "1",
+        "8",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 8.",
+       "difficulty": "سهل",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-1 Properties of Multiplication (Part 1)",
+       "question": "Multiply: 9 × 3 = ?",
+       "options": [
+        "18",
+        "12",
+        "27",
+        "36"
+       ],
+       "correctIndex": 2,
+       "explanation": "9 مجموعات في كل منها 3 تساوي 27.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-1 Properties of Multiplication (Part 1)",
+        "page": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-2 Properties of Multiplication (Part 2)",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "There are 5 boxes with 4 cards in each box. How many cards are there in all?",
+       "options": [
+        "20",
+        "9",
+        "24",
+        "16"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 5×4=20.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "There are 3 boxes with 4 coins in each box. How many coins are there in all?",
+       "options": [
+        "12",
+        "7",
+        "16",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 3×4=12.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "Multiply: 6 × 9 is how much more than 6 × 8?",
+       "options": [
+        "1",
+        "6",
+        "9",
+        "54"
+       ],
+       "correctIndex": 1,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 6.",
+       "difficulty": "متوسط",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "Which is equal to 3 × 6?",
+       "options": [
+        "3 times 7",
+        "4 times 6",
+        "6 times 3",
+        "3 plus 6"
+       ],
+       "correctIndex": 2,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "صعب",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "There are 9 boxes with 7 stickers in each box. How many stickers are there in all?",
+       "options": [
+        "63",
+        "16",
+        "70",
+        "56"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 9×7=63.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "There are 8 boxes with 3 cards in each box. How many cards are there in all?",
+       "options": [
+        "27",
+        "21",
+        "24",
+        "11"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 8×3=24.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-2 Properties of Multiplication (Part 2)",
+       "question": "Which is equal to 8 × 4?",
+       "options": [
+        "8 plus 4",
+        "8 times 5",
+        "9 times 4",
+        "4 times 8"
+       ],
+       "correctIndex": 3,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-2 Properties of Multiplication (Part 2)",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-3 Multiplying by 0 and 1",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "Which is equal to 8 × 5?",
+       "options": [
+        "9 times 5",
+        "5 times 8",
+        "8 plus 5",
+        "8 times 6"
+       ],
+       "correctIndex": 1,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "There are 4 boxes with 8 apples in each box. How many apples are there in all?",
+       "options": [
+        "40",
+        "24",
+        "32",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 4×8=32.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "There are 3 boxes with 6 cards in each box. How many cards are there in all?",
+       "options": [
+        "9",
+        "24",
+        "12",
+        "18"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 3×6=18.",
+       "difficulty": "صعب",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "Which is equal to 5 × 9?",
+       "options": [
+        "9 times 5",
+        "5 plus 9",
+        "5 times 10",
+        "6 times 9"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "Which is equal to 4 × 8?",
+       "options": [
+        "8 times 4",
+        "4 plus 8",
+        "4 times 9",
+        "5 times 8"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "Multiply: 5 × 7 = ?",
+       "options": [
+        "30",
+        "12",
+        "35",
+        "40"
+       ],
+       "correctIndex": 2,
+       "explanation": "5 مجموعات في كل منها 7 تساوي 35.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-3 Multiplying by 0 and 1",
+       "question": "Multiply: 4 × 8 = ?",
+       "options": [
+        "12",
+        "32",
+        "36",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "4 مجموعات في كل منها 8 تساوي 32.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-3 Multiplying by 0 and 1",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-4 Find the Missing Numbers",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "Which is equal to 4 × 3?",
+       "options": [
+        "3 times 4",
+        "4 plus 3",
+        "4 times 4",
+        "5 times 3"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "There are 5 boxes with 3 stickers in each box. How many stickers are there in all?",
+       "options": [
+        "18",
+        "12",
+        "15",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 5×3=15.",
+       "difficulty": "صعب",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "Which is equal to 8 × 3?",
+       "options": [
+        "8 plus 3",
+        "8 times 4",
+        "9 times 3",
+        "3 times 8"
+       ],
+       "correctIndex": 3,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "There are 3 boxes with 9 cupcakes in each box. How many cupcakes are there in all?",
+       "options": [
+        "36",
+        "18",
+        "27",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 3×9=27.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "Multiply: 8 × 3 = ?",
+       "options": [
+        "11",
+        "24",
+        "32",
+        "16"
+       ],
+       "correctIndex": 1,
+       "explanation": "8 مجموعات في كل منها 3 تساوي 24.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "Multiply: 2 × 7 is how much more than 2 × 6?",
+       "options": [
+        "7",
+        "14",
+        "1",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 2.",
+       "difficulty": "متوسط",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-4 Find the Missing Numbers",
+       "question": "Multiply: □ × 2 = 12. What is the missing number?",
+       "options": [
+        "5",
+        "2",
+        "6",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 6×2=12.",
+       "difficulty": "صعب",
+       "skill": "العامل المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-4 Find the Missing Numbers",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-5 Multiplication Stories",
+     "page": 12,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "Multiply: 7 × 2 = ?",
+       "options": [
+        "21",
+        "7",
+        "9",
+        "14"
+       ],
+       "correctIndex": 3,
+       "explanation": "7 مجموعات في كل منها 2 تساوي 14.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "Which is equal to 6 × 12?",
+       "options": [
+        "12 times 6",
+        "6 plus 12",
+        "6 times 13",
+        "7 times 12"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "Multiply: 5 × 9 = ?",
+       "options": [
+        "50",
+        "40",
+        "14",
+        "45"
+       ],
+       "correctIndex": 3,
+       "explanation": "5 مجموعات في كل منها 9 تساوي 45.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "Multiply: 7 × 6 = ?",
+       "options": [
+        "13",
+        "42",
+        "49",
+        "35"
+       ],
+       "correctIndex": 1,
+       "explanation": "7 مجموعات في كل منها 6 تساوي 42.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "There are 3 boxes with 10 pencils in each box. How many pencils are there in all?",
+       "options": [
+        "30",
+        "13",
+        "40",
+        "20"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 3×10=30.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "Multiply: 9 × 5 = ?",
+       "options": [
+        "14",
+        "45",
+        "54",
+        "36"
+       ],
+       "correctIndex": 1,
+       "explanation": "9 مجموعات في كل منها 5 تساوي 45.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Rules of Multiplication",
+       "lesson": "1-5 Multiplication Stories",
+       "question": "There are 2 boxes with 10 marbles in each box. How many marbles are there in all?",
+       "options": [
+        "10",
+        "20",
+        "12",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 2×10=20.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Rules of Multiplication",
+        "lesson": "1-5 Multiplication Stories",
+        "page": 12
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2: Time and Duration",
+   "lessons": [
+    {
+     "title": "2-1 Finding Time Before and After (Part 1)",
+     "page": 16,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "How many days are in 7 weeks?",
+       "options": [
+        "35",
+        "14",
+        "49",
+        "50"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "The hour hand points at 6 and the minute hand points at 12. What time is it?",
+       "options": [
+        "12:00",
+        "6:00",
+        "6:30",
+        "7:00"
+       ],
+       "correctIndex": 1,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 6.",
+       "difficulty": "سهل",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "The hour hand points at 3 and the minute hand points at 12. What time is it?",
+       "options": [
+        "12:00",
+        "3:00",
+        "3:30",
+        "4:00"
+       ],
+       "correctIndex": 1,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 3.",
+       "difficulty": "متوسط",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "A lesson starts at 10:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "10:30",
+        "13:00",
+        "12:00",
+        "12:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 10:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "What time is half an hour after 3:00?",
+       "options": [
+        "4:00",
+        "3:15",
+        "3:45",
+        "3:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "صعب",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "What time is half an hour after 4:00?",
+       "options": [
+        "5:00",
+        "4:15",
+        "4:45",
+        "4:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-1 Finding Time Before and After (Part 1)",
+       "question": "A lesson starts at 1:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "4:00",
+        "4:30",
+        "1:30",
+        "5:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 3 ساعة إلى 1:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-1 Finding Time Before and After (Part 1)",
+        "page": 16
+       }
+      }
+     ]
+    },
+    {
+     "title": "2-2 Finding Time Before and After (Part 2)",
+     "page": 19,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "How many days are in 8 weeks?",
+       "options": [
+        "40",
+        "15",
+        "56",
+        "57"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "How many minutes are in 3 hour(s)?",
+       "options": [
+        "60",
+        "180",
+        "210",
+        "150"
+       ],
+       "correctIndex": 1,
+       "explanation": "الساعة الواحدة 60 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "What time is half an hour after 10:00?",
+       "options": [
+        "10:30",
+        "11:00",
+        "10:15",
+        "10:45"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "A lesson starts at 9:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "9:30",
+        "11:00",
+        "10:00",
+        "10:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 1 ساعة إلى 9:00.",
+       "difficulty": "صعب",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "A lesson starts at 7:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "8:00",
+        "8:30",
+        "7:30",
+        "9:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 1 ساعة إلى 7:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "What time is half an hour after 6:00?",
+       "options": [
+        "6:15",
+        "6:45",
+        "6:30",
+        "7:00"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-2 Finding Time Before and After (Part 2)",
+       "question": "The hour hand points at 9 and the minute hand points at 12. What time is it?",
+       "options": [
+        "9:30",
+        "10:00",
+        "12:00",
+        "9:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 9.",
+       "difficulty": "متوسط",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-2 Finding Time Before and After (Part 2)",
+        "page": 19
+       }
+      }
+     ]
+    },
+    {
+     "title": "2-3 Shorter Time Units",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "A lesson starts at 5:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "9:00",
+        "8:00",
+        "8:30",
+        "5:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 3 ساعة إلى 5:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "The hour hand points at 2 and the minute hand points at 12. What time is it?",
+       "options": [
+        "2:00",
+        "2:30",
+        "3:00",
+        "12:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 2.",
+       "difficulty": "متوسط",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "How many days are in 4 weeks?",
+       "options": [
+        "28",
+        "29",
+        "20",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "صعب",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "How many days are in 2 weeks?",
+       "options": [
+        "14",
+        "15",
+        "10",
+        "9"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "What time is half an hour after 1:00?",
+       "options": [
+        "2:00",
+        "1:15",
+        "1:45",
+        "1:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "How many days are in 3 weeks?",
+       "options": [
+        "15",
+        "10",
+        "21",
+        "22"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Time and Duration",
+       "lesson": "2-3 Shorter Time Units",
+       "question": "How many days are in 5 weeks?",
+       "options": [
+        "35",
+        "36",
+        "25",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Time and Duration",
+        "lesson": "2-3 Shorter Time Units",
+        "page": 22
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3: Division",
+   "lessons": [
+    {
+     "title": "3-1 Division",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Divide: □ ÷ 3 = 7. What is the missing number?",
+       "options": [
+        "7",
+        "21",
+        "24",
+        "18"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقسوم = 3×7=21.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Which multiplication fact helps you find 18 ÷ 6?",
+       "options": [
+        "3 times 3 = 9",
+        "6 times 3 = 18",
+        "6 times 4 = 24",
+        "18 times 6 = 108"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "صعب",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Which multiplication fact helps you find 15 ÷ 5?",
+       "options": [
+        "5 times 3 = 15",
+        "5 times 4 = 20",
+        "15 times 5 = 75",
+        "3 times 3 = 9"
+       ],
+       "correctIndex": 0,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "سهل",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Divide: □ ÷ 2 = 6. What is the missing number?",
+       "options": [
+        "6",
+        "12",
+        "14",
+        "10"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقسوم = 2×6=12.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Divide: 27 ÷ 3 = ?",
+       "options": [
+        "8",
+        "3",
+        "9",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 3×9=27.",
+       "difficulty": "متوسط",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Divide: 24 ÷ 8 = ?",
+       "options": [
+        "2",
+        "8",
+        "3",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 8×3=24.",
+       "difficulty": "متوسط",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-1 Division",
+       "question": "Divide: □ ÷ 5 = 6. What is the missing number?",
+       "options": [
+        "6",
+        "30",
+        "35",
+        "25"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقسوم = 5×6=30.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-1 Division",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "3-2 Sharing and Division",
+     "page": 31,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: □ ÷ 5 = 8. What is the missing number?",
+       "options": [
+        "40",
+        "45",
+        "35",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "المقسوم = 5×8=40.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: 88 ÷ 8 = ?",
+       "options": [
+        "8",
+        "11",
+        "12",
+        "10"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 8×11=88.",
+       "difficulty": "سهل",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: □ ÷ 5 = 7. What is the missing number?",
+       "options": [
+        "7",
+        "35",
+        "40",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقسوم = 5×7=35.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: □ ÷ 9 = 5. What is the missing number?",
+       "options": [
+        "45",
+        "54",
+        "36",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "المقسوم = 9×5=45.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: □ ÷ 6 = 10. What is the missing number?",
+       "options": [
+        "54",
+        "10",
+        "60",
+        "66"
+       ],
+       "correctIndex": 2,
+       "explanation": "المقسوم = 6×10=60.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "Divide: □ ÷ 2 = 3. What is the missing number?",
+       "options": [
+        "6",
+        "8",
+        "4",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "المقسوم = 2×3=6.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-2 Sharing and Division",
+       "question": "18 cupcakes are shared equally among 3 children. How many does each child get?",
+       "options": [
+        "6",
+        "7",
+        "15",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 18÷3=6.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-2 Sharing and Division",
+        "page": 31
+       }
+      }
+     ]
+    },
+    {
+     "title": "3-3 Scenarios for Division",
+     "page": 34,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "66 stickers are shared equally among 6 children. How many does each child get?",
+       "options": [
+        "10",
+        "11",
+        "12",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم 66÷6=11.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "24 oranges are shared equally among 4 children. How many does each child get?",
+       "options": [
+        "6",
+        "7",
+        "20",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 24÷4=6.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "56 stickers are shared equally among 8 children. How many does each child get?",
+       "options": [
+        "8",
+        "48",
+        "6",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 56÷8=7.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "Which multiplication fact helps you find 12 ÷ 2?",
+       "options": [
+        "2 times 7 = 14",
+        "12 times 2 = 24",
+        "6 times 6 = 36",
+        "2 times 6 = 12"
+       ],
+       "correctIndex": 3,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "متوسط",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "70 books are shared equally among 7 children. How many does each child get?",
+       "options": [
+        "10",
+        "11",
+        "63",
+        "9"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم 70÷7=10.",
+       "difficulty": "صعب",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "Divide: 44 ÷ 4 = ?",
+       "options": [
+        "10",
+        "4",
+        "11",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 4×11=44.",
+       "difficulty": "سهل",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-3 Scenarios for Division",
+       "question": "Divide: 80 ÷ 8 = ?",
+       "options": [
+        "11",
+        "9",
+        "8",
+        "10"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 8×10=80.",
+       "difficulty": "سهل",
+       "skill": "القسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-3 Scenarios for Division",
+        "page": 34
+       }
+      }
+     ]
+    },
+    {
+     "title": "3-4 Division to Compare",
+     "page": 37,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "Which multiplication fact helps you find 28 ÷ 7?",
+       "options": [
+        "28 times 7 = 196",
+        "4 times 4 = 16",
+        "7 times 4 = 28",
+        "7 times 5 = 35"
+       ],
+       "correctIndex": 2,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "سهل",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "Which multiplication fact helps you find 42 ÷ 7?",
+       "options": [
+        "6 times 6 = 36",
+        "7 times 6 = 42",
+        "7 times 7 = 49",
+        "42 times 7 = 294"
+       ],
+       "correctIndex": 1,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "متوسط",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "Which multiplication fact helps you find 10 ÷ 2?",
+       "options": [
+        "2 times 5 = 10",
+        "2 times 6 = 12",
+        "10 times 2 = 20",
+        "5 times 5 = 25"
+       ],
+       "correctIndex": 0,
+       "explanation": "القسمة عملية عكسية للضرب.",
+       "difficulty": "متوسط",
+       "skill": "العلاقة بين الضرب والقسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "Divide: □ ÷ 6 = 12. What is the missing number?",
+       "options": [
+        "72",
+        "78",
+        "66",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "المقسوم = 6×12=72.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "15 coins are shared equally among 5 children. How many does each child get?",
+       "options": [
+        "10",
+        "2",
+        "3",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم 15÷5=3.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "18 coins are shared equally among 9 children. How many does each child get?",
+       "options": [
+        "3",
+        "9",
+        "1",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم 18÷9=2.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Division",
+       "lesson": "3-4 Division to Compare",
+       "question": "Divide: □ ÷ 9 = 11. What is the missing number?",
+       "options": [
+        "11",
+        "99",
+        "108",
+        "90"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقسوم = 9×11=99.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Division",
+        "lesson": "3-4 Division to Compare",
+        "page": 37
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4: Addition and Subtraction",
+   "lessons": [
+    {
+     "title": "4-1 Adding Three-Digit Numbers",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Mona had 487 pounds and spent 390 pounds. How much money is left?",
+       "options": [
+        "87",
+        "97",
+        "877",
+        "107"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 487-390=97.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Sara had 209 pounds and spent 127 pounds. How much money is left?",
+       "options": [
+        "336",
+        "92",
+        "72",
+        "82"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 209-127=82.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Ali had 574 pounds and spent 312 pounds. How much money is left?",
+       "options": [
+        "252",
+        "262",
+        "886",
+        "272"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 574-312=262.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Sara had 676 pounds and spent 278 pounds. How much money is left?",
+       "options": [
+        "408",
+        "388",
+        "398",
+        "954"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 676-278=398.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Add: 880 + 178 = ?",
+       "options": [
+        "1,048",
+        "1,158",
+        "1,058",
+        "1,068"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 880+178=1,058.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "Add: 824 + 108 = ?",
+       "options": [
+        "942",
+        "922",
+        "1,032",
+        "932"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 824+108=932.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-1 Adding Three-Digit Numbers",
+       "question": "A school library has 968 books. It buys 222 new books. How many books are there now?",
+       "options": [
+        "1,290",
+        "1,180",
+        "1,190",
+        "746"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 968+222=1,190.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-1 Adding Three-Digit Numbers",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "4-2 Subtracting Three-Digit Numbers",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "A school library has 423 books. It buys 470 new books. How many books are there now?",
+       "options": [
+        "903",
+        "993",
+        "883",
+        "893"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 423+470=893.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "Add: 305 + 469 = ?",
+       "options": [
+        "784",
+        "764",
+        "874",
+        "774"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 305+469=774.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "A school library has 791 books. It buys 257 new books. How many books are there now?",
+       "options": [
+        "1,038",
+        "1,048",
+        "534",
+        "1,148"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 791+257=1,048.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "Subtract: 564 − 174 = ?",
+       "options": [
+        "738",
+        "390",
+        "400",
+        "380"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 564-174=390.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "Subtract: 835 − 211 = ?",
+       "options": [
+        "614",
+        "1,046",
+        "624",
+        "634"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 835-211=624.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "Hana had 747 pounds and spent 329 pounds. How much money is left?",
+       "options": [
+        "428",
+        "408",
+        "418",
+        "1,076"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 747-329=418.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-2 Subtracting Three-Digit Numbers",
+       "question": "A school library has 415 books. It buys 376 new books. How many books are there now?",
+       "options": [
+        "39",
+        "891",
+        "781",
+        "791"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 415+376=791.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-2 Subtracting Three-Digit Numbers",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "4-3 Addition and Subtraction Stories",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "Add: 246 + 232 = ?",
+       "options": [
+        "478",
+        "488",
+        "468",
+        "578"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 246+232=478.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "A school library has 357 books. It buys 131 new books. How many books are there now?",
+       "options": [
+        "478",
+        "488",
+        "226",
+        "588"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 357+131=488.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "A school library has 369 books. It buys 239 new books. How many books are there now?",
+       "options": [
+        "608",
+        "130",
+        "708",
+        "598"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 369+239=608.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "A school library has 379 books. It buys 90 new books. How many books are there now?",
+       "options": [
+        "469",
+        "289",
+        "569",
+        "459"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 379+90=469.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "Ahmed had 453 pounds and spent 113 pounds. How much money is left?",
+       "options": [
+        "330",
+        "340",
+        "566",
+        "350"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 453-113=340.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Addition and Subtraction",
+       "lesson": "4-3 Addition and Subtraction Stories",
+       "question": "Subtract: 247 − 105 = ?",
+       "options": [
+        "142",
+        "152",
+        "132",
+        "352"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 247-105=142.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Addition and Subtraction",
+        "lesson": "4-3 Addition and Subtraction Stories",
+        "page": 46
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5: Length",
+   "lessons": [
+    {
+     "title": "5-1 Units of Length",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "How many metres are in 5 kilometres?",
+       "options": [
+        "1,005",
+        "5,000",
+        "500",
+        "50"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "A ribbon is 78 cm long. 16 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "62 cm",
+        "94 cm",
+        "63 cm",
+        "16 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 78-16=62 سم.",
+       "difficulty": "سهل",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "How many grams are in 8 kilograms?",
+       "options": [
+        "800",
+        "80",
+        "1,008",
+        "8,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "How many metres are in 10 kilometres?",
+       "options": [
+        "100",
+        "1,010",
+        "10,000",
+        "1,000"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "How many metres are in 8 kilometres?",
+       "options": [
+        "80",
+        "1,008",
+        "8,000",
+        "800"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "صعب",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-1 Units of Length",
+       "question": "How many grams are in 11 kilograms?",
+       "options": [
+        "110",
+        "1,011",
+        "11,000",
+        "1,100"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "سهل",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-1 Units of Length",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "5-2 Comparing and Converting Lengths",
+     "page": 54,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 1 m or 189 cm?",
+       "options": [
+        "89 cm",
+        "189 cm",
+        "1 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 متر = 100 سم، وهو أقل من 189 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 5 m or 528 cm?",
+       "options": [
+        "5 m",
+        "They are equal",
+        "28 cm",
+        "528 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "5 متر = 500 سم، وهو أقل من 528 سم.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 5 m or 555 cm?",
+       "options": [
+        "55 cm",
+        "555 cm",
+        "5 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 متر = 500 سم، وهو أقل من 555 سم.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 5 m or 523 cm?",
+       "options": [
+        "23 cm",
+        "523 cm",
+        "5 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 متر = 500 سم، وهو أقل من 523 سم.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 34 cm or 32 cm?",
+       "options": [
+        "34 cm",
+        "32 cm",
+        "They are equal",
+        "66 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Length",
+       "lesson": "5-2 Comparing and Converting Lengths",
+       "question": "Which is longer: 2 m or 254 cm?",
+       "options": [
+        "254 cm",
+        "2 m",
+        "They are equal",
+        "54 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "2 متر = 200 سم، وهو أقل من 254 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Length",
+        "lesson": "5-2 Comparing and Converting Lengths",
+        "page": 54
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6: Organizing Data",
+   "lessons": [
+    {
+     "title": "6-1 Tables and Charts",
+     "page": 58,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows — apples: 15, grapes: 3, mangoes: 3. How many items are there in total?",
+       "options": [
+        "15",
+        "21",
+        "22",
+        "20"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 15+3+3=21.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows — apples: 3, bananas: 2, oranges: 7. How many more apples than bananas are there?",
+       "options": [
+        "1",
+        "5",
+        "2",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows favourite fruits — bananas: 15, oranges: 5, mangoes: 10. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "mangoes",
+        "pears",
+        "bananas"
+       ],
+       "correctIndex": 3,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows favourite fruits — bananas: 2, mangoes: 14, apples: 7. Which fruit is most popular?",
+       "options": [
+        "mangoes",
+        "bananas",
+        "apples",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows favourite fruits — oranges: 12, apples: 6, mangoes: 8. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "oranges",
+        "apples",
+        "mangoes"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-1 Tables and Charts",
+       "question": "A chart shows — mangoes: 4, oranges: 4, apples: 2. How many items are there in total?",
+       "options": [
+        "4",
+        "10",
+        "11",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 4+4+2=10.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-1 Tables and Charts",
+        "page": 58
+       }
+      }
+     ]
+    },
+    {
+     "title": "6-2 Bar Graphs",
+     "page": 62,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows — mangoes: 5, grapes: 3, oranges: 15. How many items are there in total?",
+       "options": [
+        "23",
+        "24",
+        "22",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 5+3+15=23.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows — bananas: 2, oranges: 6, mangoes: 5. How many fewer bananas than oranges are there?",
+       "options": [
+        "8",
+        "5",
+        "6",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows — mangoes: 13, apples: 4, grapes: 3. How many more mangoes than apples are there?",
+       "options": [
+        "13",
+        "9",
+        "17",
+        "10"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows favourite fruits — apples: 5, mangoes: 4, grapes: 2. Which fruit is most popular?",
+       "options": [
+        "apples",
+        "mangoes",
+        "grapes",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows — oranges: 12, bananas: 8, apples: 2. How many items are there in total?",
+       "options": [
+        "21",
+        "12",
+        "22",
+        "23"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 12+8+2=22.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-2 Bar Graphs",
+       "question": "A chart shows favourite fruits — grapes: 13, apples: 6, mangoes: 4. Which fruit is most popular?",
+       "options": [
+        "apples",
+        "mangoes",
+        "pears",
+        "grapes"
+       ],
+       "correctIndex": 3,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-2 Bar Graphs",
+        "page": 62
+       }
+      }
+     ]
+    },
+    {
+     "title": "6-3 Drawing Bar Graphs",
+     "page": 66,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows — oranges: 6, mangoes: 3, grapes: 6. How many more oranges than mangoes are there?",
+       "options": [
+        "9",
+        "4",
+        "6",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows — mangoes: 14, apples: 7, bananas: 7. How many items are there in total?",
+       "options": [
+        "27",
+        "14",
+        "28",
+        "29"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 14+7+7=28.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows favourite fruits — apples: 10, grapes: 9, oranges: 8. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "pears",
+        "apples",
+        "grapes"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows — grapes: 5, bananas: 6, apples: 15. How many items are there in total?",
+       "options": [
+        "25",
+        "15",
+        "26",
+        "27"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 5+6+15=26.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows favourite fruits — oranges: 4, mangoes: 14, grapes: 2. Which fruit is most popular?",
+       "options": [
+        "mangoes",
+        "oranges",
+        "grapes",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Organizing Data",
+       "lesson": "6-3 Drawing Bar Graphs",
+       "question": "A chart shows — apples: 5, grapes: 13, mangoes: 9. How many items are there in total?",
+       "options": [
+        "28",
+        "26",
+        "13",
+        "27"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 5+13+9=27.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Organizing Data",
+        "lesson": "6-3 Drawing Bar Graphs",
+        "page": 66
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7: Mental Math",
+   "lessons": [
+    {
+     "title": "7-1 Mental Math for Addition",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Multiply: 11 × 10 = ?",
+       "options": [
+        "1100",
+        "21",
+        "120",
+        "110"
+       ],
+       "correctIndex": 3,
+       "explanation": "الضرب في 10 يضيف صفرًا.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Using a mental strategy, 84 + 29 = ?",
+       "options": [
+        "112",
+        "123",
+        "113",
+        "114"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 ثم نطرح 1.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Multiply: 25 × 2 = ?",
+       "options": [
+        "48",
+        "50",
+        "52",
+        "27"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Multiply: 66 × 2 = ?",
+       "options": [
+        "134",
+        "68",
+        "130",
+        "132"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Multiply: 41 × 2 = ?",
+       "options": [
+        "43",
+        "80",
+        "82",
+        "84"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-1 Mental Math for Addition",
+       "question": "Using a mental strategy, 96 + 9 = ?",
+       "options": [
+        "104",
+        "115",
+        "105",
+        "106"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 10 ثم نطرح 1.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-1 Mental Math for Addition",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "7-2 Mental Math for Subtraction",
+     "page": 75,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Using a mental strategy, 27 + 19 = ?",
+       "options": [
+        "46",
+        "47",
+        "45",
+        "56"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 20 ثم نطرح 1.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Multiply: 58 × 2 = ?",
+       "options": [
+        "118",
+        "60",
+        "114",
+        "116"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Using a mental strategy, 19 + 99 = ?",
+       "options": [
+        "118",
+        "119",
+        "117",
+        "128"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 100 ثم نطرح 1.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Multiply: 33 × 2 = ?",
+       "options": [
+        "64",
+        "66",
+        "68",
+        "35"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Multiply: 81 × 2 = ?",
+       "options": [
+        "160",
+        "162",
+        "164",
+        "83"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Mental Math",
+       "lesson": "7-2 Mental Math for Subtraction",
+       "question": "Multiply: 34 × 2 = ?",
+       "options": [
+        "70",
+        "36",
+        "66",
+        "68"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Mental Math",
+        "lesson": "7-2 Mental Math for Subtraction",
+        "page": 75
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8: Division with Remainders",
+   "lessons": [
+    {
+     "title": "8-1 Division with Remainders",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "10 students sit in groups of 3. How many full groups are there?",
+       "options": [
+        "7",
+        "3",
+        "4",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 3 ويتبقى 1.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "What is the remainder when 74 is divided by 8?",
+       "options": [
+        "2",
+        "9",
+        "6",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "74=8×9+2، فالباقي 2.",
+       "difficulty": "متوسط",
+       "skill": "القسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "Divide: 30 ÷ 4 = □ remainder 2. What is □?",
+       "options": [
+        "8",
+        "6",
+        "2",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "4×7=28 ويتبقى 2.",
+       "difficulty": "صعب",
+       "skill": "القسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "55 students sit in groups of 6. How many full groups are there?",
+       "options": [
+        "49",
+        "9",
+        "10",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 9 ويتبقى 1.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "107 students sit in groups of 7. How many full groups are there?",
+       "options": [
+        "2",
+        "100",
+        "15",
+        "16"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 15 ويتبقى 2.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-1 Division with Remainders",
+       "question": "106 students sit in groups of 8. How many full groups are there?",
+       "options": [
+        "2",
+        "98",
+        "13",
+        "14"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 13 ويتبقى 2.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-1 Division with Remainders",
+        "page": 78
+       }
+      }
+     ]
+    },
+    {
+     "title": "8-2 Remainder Stories",
+     "page": 82,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "Divide: 45 ÷ 7 = □ remainder 3. What is □?",
+       "options": [
+        "7",
+        "5",
+        "3",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "7×6=42 ويتبقى 3.",
+       "difficulty": "متوسط",
+       "skill": "القسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "49 students sit in groups of 5. How many full groups are there?",
+       "options": [
+        "44",
+        "9",
+        "10",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 9 ويتبقى 4.",
+       "difficulty": "صعب",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "105 students sit in groups of 8. How many full groups are there?",
+       "options": [
+        "97",
+        "13",
+        "14",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 13 ويتبقى 1.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "38 students sit in groups of 6. How many full groups are there?",
+       "options": [
+        "2",
+        "32",
+        "6",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 6 ويتبقى 2.",
+       "difficulty": "سهل",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "26 students sit in groups of 7. How many full groups are there?",
+       "options": [
+        "4",
+        "5",
+        "19",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 3 ويتبقى 5.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Division with Remainders",
+       "lesson": "8-2 Remainder Stories",
+       "question": "29 students sit in groups of 5. How many full groups are there?",
+       "options": [
+        "4",
+        "24",
+        "5",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدد المجموعات الكاملة هو ناتج القسمة 5 ويتبقى 4.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قسمة بباقٍ",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Division with Remainders",
+        "lesson": "8-2 Remainder Stories",
+        "page": 82
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9: Numbers Bigger than 10,000",
+   "lessons": [
+    {
+     "title": "9-1 How to Write Big Numbers",
+     "page": 88,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "How many hundreds are in 33,289 altogether?",
+       "options": [
+        "332",
+        "2",
+        "33",
+        "33,289"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم على 100 فيكون العدد 332.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "How many thousands are in 70,237 altogether?",
+       "options": [
+        "7",
+        "70,237",
+        "70",
+        "0"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم على 1,000 فيكون العدد 70.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "In the number 18,021, what is the value of the digit 2 in the tens place?",
+       "options": [
+        "20",
+        "2",
+        "200",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "قيمة الرقم 2 في منزلة tens هي 20.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "In the number 11,977, what is the value of the digit 1 in the ten thousands place?",
+       "options": [
+        "10,000",
+        "1",
+        "100,000",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "قيمة الرقم 1 في منزلة ten thousands هي 10,000.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "How many thousands are in 26,761 altogether?",
+       "options": [
+        "2",
+        "26,761",
+        "26",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم على 1,000 فيكون العدد 26.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-1 How to Write Big Numbers",
+       "question": "Which is the expanded form of 63,336?",
+       "options": [
+        "60,000 plus 3,000 plus 300 plus 30 plus 7",
+        "6 plus 3 plus 3 plus 3 plus 6",
+        "63,346",
+        "60,000 plus 3,000 plus 300 plus 30 plus 6"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "صعب",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-1 How to Write Big Numbers",
+        "page": 88
+       }
+      }
+     ]
+    },
+    {
+     "title": "9-2 The Structure of Big Numbers",
+     "page": 92,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "How many ten thousands are in 398,653 altogether?",
+       "options": [
+        "398,653",
+        "39",
+        "9",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم على 10,000 فيكون العدد 39.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "Which number is greater: 658,867 or 657,867?",
+       "options": [
+        "657,867",
+        "They are equal",
+        "1,316,734",
+        "658,867"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "Which number is greater: 796,644 or 796,634?",
+       "options": [
+        "796,634",
+        "They are equal",
+        "1,593,278",
+        "796,644"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "In the number 772,388, what is the value of the digit 8 in the tens place?",
+       "options": [
+        "70",
+        "80",
+        "8",
+        "800"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 8 في منزلة tens هي 80.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "Which number is greater: 277,616 or 276,616?",
+       "options": [
+        "They are equal",
+        "554,232",
+        "277,616",
+        "276,616"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-2 The Structure of Big Numbers",
+       "question": "Which number is greater: 461,500 or 461,490?",
+       "options": [
+        "They are equal",
+        "922,990",
+        "461,500",
+        "461,490"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-2 The Structure of Big Numbers",
+        "page": 92
+       }
+      }
+     ]
+    },
+    {
+     "title": "9-3 Comparing Big Numbers",
+     "page": 96,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which sign makes the sentence true? 92798 □ 78061",
+       "options": [
+        "less than (<)",
+        "equal to (=)",
+        "plus (+)",
+        "greater than (>)"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد 92798 أكبر من 78061.",
+       "difficulty": "سهل",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which number is between 87459 and 96018?",
+       "options": [
+        "96020",
+        "87460",
+        "87458",
+        "96019"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which list shows the numbers 42398, 31698, 63171 from smallest to greatest?",
+       "options": [
+        "63171, 42398, 31698",
+        "42398, 31698, 63171",
+        "31698, 63171, 42398",
+        "31698, 42398, 63171"
+       ],
+       "correctIndex": 3,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which list shows the numbers 64432, 12876, 79096 from smallest to greatest?",
+       "options": [
+        "12876, 79096, 64432",
+        "12876, 64432, 79096",
+        "79096, 64432, 12876",
+        "64432, 12876, 79096"
+       ],
+       "correctIndex": 1,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "صعب",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which sign makes the sentence true? 73769 □ 58264",
+       "options": [
+        "less than (<)",
+        "equal to (=)",
+        "plus (+)",
+        "greater than (>)"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد 73769 أكبر من 58264.",
+       "difficulty": "سهل",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Numbers Bigger than 10,000",
+       "lesson": "9-3 Comparing Big Numbers",
+       "question": "Which sign makes the sentence true? 19341 □ 75170",
+       "options": [
+        "plus (+)",
+        "less than (<)",
+        "greater than (>)",
+        "equal to (=)"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد 75170 أكبر من 19341.",
+       "difficulty": "سهل",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Numbers Bigger than 10,000",
+        "lesson": "9-3 Comparing Big Numbers",
+        "page": 96
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10: Vertical Multiplication (Part 1)",
+   "lessons": [
+    {
+     "title": "10-1 Multiplying by Tens and Hundreds",
+     "page": 102,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "Using the distributive property, 72 × 46 = (70 × 46) + (□ × 46). What is □?",
+       "options": [
+        "46",
+        "2",
+        "70",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نفكك 72 إلى 70+2.",
+       "difficulty": "متوسط",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "A hall has 85 rows with 4 chairs in each row. How many chairs are there?",
+       "options": [
+        "89",
+        "425",
+        "336",
+        "340"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 85×4=340.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "Multiply: 18 × 3 = ?",
+       "options": [
+        "36",
+        "64",
+        "54",
+        "72"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 18×3=54 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "A hall has 98 rows with 16 chairs in each row. How many chairs are there?",
+       "options": [
+        "1,568",
+        "114",
+        "1,666",
+        "1,552"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 98×16=1,568.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "Using the distributive property, 32 × 5 = (30 × 5) + (□ × 5). What is □?",
+       "options": [
+        "30",
+        "3",
+        "5",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نفكك 32 إلى 30+2.",
+       "difficulty": "سهل",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-1 Multiplying by Tens and Hundreds",
+       "question": "A hall has 74 rows with 3 chairs in each row. How many chairs are there?",
+       "options": [
+        "222",
+        "77",
+        "296",
+        "219"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 74×3=222.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-1 Multiplying by Tens and Hundreds",
+        "page": 102
+       }
+      }
+     ]
+    },
+    {
+     "title": "10-2 Vertical Multiplication",
+     "page": 105,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "Multiply: 66 × 27 = ?",
+       "options": [
+        "1,782",
+        "1,848",
+        "1,716",
+        "1,792"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 66×27=1,782 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "Multiply: 89 × 3 = ?",
+       "options": [
+        "178",
+        "277",
+        "267",
+        "356"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 89×3=267 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "Using the distributive property, 49 × 7 = (40 × 7) + (□ × 7). What is □?",
+       "options": [
+        "9",
+        "40",
+        "10",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "نفكك 49 إلى 40+9.",
+       "difficulty": "سهل",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "Multiply: 40 × 31 = ?",
+       "options": [
+        "1,280",
+        "1,200",
+        "1,250",
+        "1,240"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 40×31=1,240 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "A hall has 85 rows with 6 chairs in each row. How many chairs are there?",
+       "options": [
+        "510",
+        "91",
+        "595",
+        "504"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 85×6=510.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-2 Vertical Multiplication",
+       "question": "Multiply: 40 × 8 = ?",
+       "options": [
+        "360",
+        "280",
+        "330",
+        "320"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 40×8=320 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-2 Vertical Multiplication",
+        "page": 105
+       }
+      }
+     ]
+    },
+    {
+     "title": "10-3 Rules of Multiplication",
+     "page": 108,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "Multiply: 20 × 45 = ?",
+       "options": [
+        "880",
+        "910",
+        "900",
+        "920"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 20×45=900 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "Using the distributive property, 40 × 11 = (40 × 11) + (□ × 11). What is □?",
+       "options": [
+        "40",
+        "1",
+        "11",
+        "0"
+       ],
+       "correctIndex": 3,
+       "explanation": "نفكك 40 إلى 40+0.",
+       "difficulty": "سهل",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "Using the distributive property, 12 × 29 = (10 × 29) + (□ × 29). What is □?",
+       "options": [
+        "29",
+        "2",
+        "10",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نفكك 12 إلى 10+2.",
+       "difficulty": "سهل",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "A hall has 37 rows with 5 chairs in each row. How many chairs are there?",
+       "options": [
+        "185",
+        "42",
+        "222",
+        "180"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 37×5=185.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "Multiply: 41 × 9 = ?",
+       "options": [
+        "328",
+        "379",
+        "369",
+        "410"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 41×9=369 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-3 Rules of Multiplication",
+       "question": "Using the distributive property, 28 × 32 = (20 × 32) + (□ × 32). What is □?",
+       "options": [
+        "8",
+        "20",
+        "9",
+        "32"
+       ],
+       "correctIndex": 0,
+       "explanation": "نفكك 28 إلى 20+8.",
+       "difficulty": "صعب",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-3 Rules of Multiplication",
+        "page": 108
+       }
+      }
+     ]
+    },
+    {
+     "title": "10-4 Using Multiplication",
+     "page": 111,
+     "questions": [
+      {
+       "id": "eg-p3-math-lang-t1-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "A hall has 28 rows with 20 chairs in each row. How many chairs are there?",
+       "options": [
+        "540",
+        "560",
+        "48",
+        "588"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب عدد الصفوف في عدد الكراسي: 28×20=560.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "Multiply: 78 × 29 = ?",
+       "options": [
+        "2,340",
+        "2,184",
+        "2,272",
+        "2,262"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 78×29=2,262 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "Multiply: 19 × 17 = ?",
+       "options": [
+        "342",
+        "304",
+        "333",
+        "323"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 19×17=323 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "Multiply: 38 × 23 = ?",
+       "options": [
+        "884",
+        "874",
+        "912",
+        "836"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 38×23=874 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "Multiply: 58 × 5 = ?",
+       "options": [
+        "232",
+        "300",
+        "290",
+        "348"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب 58×5=290 باستخدام القيمة المكانية أو النموذج المساحي.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      },
+      {
+       "id": "eg-p3-math-lang-t1-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثالث الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+       "lesson": "10-4 Using Multiplication",
+       "question": "Using the distributive property, 45 × 35 = (40 × 35) + (□ × 35). What is □?",
+       "options": [
+        "6",
+        "35",
+        "5",
+        "40"
+       ],
+       "correctIndex": 2,
+       "explanation": "نفكك 45 إلى 40+5.",
+       "difficulty": "سهل",
+       "skill": "خاصية التوزيع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 10: Vertical Multiplication (Part 1)",
+        "lesson": "10-4 Using Multiplication",
+        "page": 111
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

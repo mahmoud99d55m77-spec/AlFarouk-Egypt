@@ -1,0 +1,5831 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الثاني الابتدائي",
+  "track": "عربي+لغات",
+  "term": 1,
+  "subject": "English",
+  "sourceBook": "English-اللغة-الإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-الثاني/English-اللغة-الإنجليزية.pdf",
+  "totalQuestions": 209
+ },
+ "units": [
+  {
+   "title": "Unit 1: Let's Get Started!",
+   "lessons": [
+    {
+     "title": "Lesson 1: Let's Get Started! — Vocabulary",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'hello' mean?",
+       "options": [
+        "سبورة",
+        "نافذة",
+        "حقيبة",
+        "مرحبًا"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة hello معناها: مرحبًا.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'goodbye' mean?",
+       "options": [
+        "كتاب",
+        "حقيبة",
+        "ممحاة",
+        "إلى اللقاء"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة goodbye معناها: إلى اللقاء.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'teacher' mean?",
+       "options": [
+        "حقيبة",
+        "معلمة",
+        "طالب",
+        "نافذة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة teacher معناها: معلمة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'chair' mean?",
+       "options": [
+        "مقلمة",
+        "مسطرة",
+        "كرسي",
+        "إلى اللقاء"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة chair معناها: كرسي.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'desk' mean?",
+       "options": [
+        "ممحاة",
+        "مرحبًا",
+        "سبورة",
+        "مكتب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة desk معناها: مكتب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'eraser' mean?",
+       "options": [
+        "سبورة",
+        "ممحاة",
+        "حقيبة",
+        "طالب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة eraser معناها: ممحاة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'book' mean?",
+       "options": [
+        "كتاب",
+        "طالب",
+        "نافذة",
+        "ممحاة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة book معناها: كتاب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'ruler' mean?",
+       "options": [
+        "كتاب",
+        "معلمة",
+        "مسطرة",
+        "كرسي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة ruler معناها: مسطرة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'bag' mean?",
+       "options": [
+        "معلمة",
+        "ممحاة",
+        "نافذة",
+        "حقيبة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bag معناها: حقيبة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'window' mean?",
+       "options": [
+        "مكتب",
+        "نافذة",
+        "ممحاة",
+        "باب"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة window معناها: نافذة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'door' mean?",
+       "options": [
+        "مرحبًا",
+        "نافذة",
+        "باب",
+        "طالب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة door معناها: باب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'board' mean?",
+       "options": [
+        "سبورة",
+        "إلى اللقاء",
+        "حقيبة",
+        "مقلمة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة board معناها: سبورة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'pencil case' mean?",
+       "options": [
+        "سبورة",
+        "مقلمة",
+        "طالب",
+        "مرحبًا"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة pencil case معناها: مقلمة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+       "question": "What does 'student' mean?",
+       "options": [
+        "ممحاة",
+        "مرحبًا",
+        "طالب",
+        "كتاب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة student معناها: طالب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 1: Let's Get Started! — Vocabulary",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Let's Get Started! — Language in Use",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (مرحبًا): ___! I'm Ali.",
+       "options": [
+        "board",
+        "window",
+        "bag",
+        "hello"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي hello ومعناها مرحبًا.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word: At the end of the day, I say ___.",
+       "options": [
+        "bag",
+        "eraser",
+        "goodbye",
+        "book"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي goodbye ومعناها إلى اللقاء.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (معلمة): My ___ is kind.",
+       "options": [
+        "bag",
+        "teacher",
+        "student",
+        "window"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي teacher ومعناها معلمة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (كرسي): I sit on a ___.",
+       "options": [
+        "ruler",
+        "chair",
+        "goodbye",
+        "pencil case"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي chair ومعناها كرسي.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (مكتب): This is a ___.",
+       "options": [
+        "desk",
+        "eraser",
+        "hello",
+        "board"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي desk ومعناها مكتب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (ممحاة): I clean with an ___.",
+       "options": [
+        "bag",
+        "student",
+        "board",
+        "eraser"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي eraser ومعناها ممحاة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (كتاب): This is my ___.",
+       "options": [
+        "book",
+        "student",
+        "window",
+        "eraser"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي book ومعناها كتاب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (مسطرة): I draw a line with a ___.",
+       "options": [
+        "chair",
+        "book",
+        "teacher",
+        "ruler"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي ruler ومعناها مسطرة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (حقيبة): My book is in my ___.",
+       "options": [
+        "eraser",
+        "window",
+        "bag",
+        "teacher"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي bag ومعناها حقيبة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (نافذة): Open the ___.",
+       "options": [
+        "eraser",
+        "door",
+        "desk",
+        "window"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي window ومعناها نافذة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (باب): Close the ___.",
+       "options": [
+        "hello",
+        "window",
+        "door",
+        "student"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي door ومعناها باب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (سبورة): Look at the ___.",
+       "options": [
+        "pencil case",
+        "board",
+        "goodbye",
+        "bag"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي board ومعناها سبورة.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (مقلمة): My pencils are in my ___.",
+       "options": [
+        "board",
+        "pencil case",
+        "student",
+        "hello"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي pencil case ومعناها مقلمة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "Choose the correct word (طالب): I am a ___.",
+       "options": [
+        "student",
+        "book",
+        "eraser",
+        "hello"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي student ومعناها طالب.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "This ___ a chair.",
+       "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+       ],
+       "correctIndex": 2,
+       "explanation": "المفرد يأخذ is.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+       "question": "___ your book.",
+       "options": [
+        "Shake",
+        "Open",
+        "Stand",
+        "Sit"
+       ],
+       "correctIndex": 1,
+       "explanation": "Open your book: افتح كتابك.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 2: Let's Get Started! — Language in Use",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Let's Get Started! — Reading and Writing",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word means 'مرحبًا'?",
+       "options": [
+        "hello",
+        "board",
+        "window",
+        "bag"
+       ],
+       "correctIndex": 0,
+       "explanation": "hello تعني مرحبًا.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word means 'كرسي'?",
+       "options": [
+        "chair",
+        "goodbye",
+        "pencil case",
+        "ruler"
+       ],
+       "correctIndex": 0,
+       "explanation": "chair تعني كرسي.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word means 'كتاب'?",
+       "options": [
+        "student",
+        "window",
+        "eraser",
+        "book"
+       ],
+       "correctIndex": 3,
+       "explanation": "book تعني كتاب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word means 'نافذة'?",
+       "options": [
+        "door",
+        "desk",
+        "window",
+        "eraser"
+       ],
+       "correctIndex": 2,
+       "explanation": "window تعني نافذة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word means 'مقلمة'?",
+       "options": [
+        "student",
+        "hello",
+        "board",
+        "pencil case"
+       ],
+       "correctIndex": 3,
+       "explanation": "pencil case تعني مقلمة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Hello, I'm Ali. What's your name? — ___",
+       "options": [
+        "Goodbye.",
+        "I sit down.",
+        "This is a chair.",
+        "My name is Ahmed."
+       ],
+       "correctIndex": 3,
+       "explanation": "نجيب بذكر الاسم.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "That ___ a desk.",
+       "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+       ],
+       "correctIndex": 2,
+       "explanation": "المفرد يأخذ is.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "___ up, please.",
+       "options": [
+        "Open",
+        "Close",
+        "Stand",
+        "Sit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Stand up: قف.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word has the short 'a' sound?",
+       "options": [
+        "cake",
+        "kite",
+        "five",
+        "cat"
+       ],
+       "correctIndex": 3,
+       "explanation": "في cat صوت a قصير.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+       "question": "Which word has the short 'e' sound?",
+       "options": [
+        "cake",
+        "zip",
+        "big",
+        "pen"
+       ],
+       "correctIndex": 3,
+       "explanation": "في pen صوت e قصير.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 3: Let's Get Started! — Reading and Writing",
+        "page": 14
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Let's Get Started! — Phonics and Review",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'hello' begin with?",
+       "options": [
+        "V",
+        "Q",
+        "C",
+        "H"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة hello تبدأ بحرف H.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which is the correct spelling?",
+       "options": [
+        "goodybe",
+        "goodby",
+        "goodbye",
+        "goobdye"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإملاء الصحيح هو goodbye.",
+       "difficulty": "سهل",
+       "skill": "الإملاء",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'teacher' begin with?",
+       "options": [
+        "R",
+        "J",
+        "P",
+        "T"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة teacher تبدأ بحرف T.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'desk' begin with?",
+       "options": [
+        "X",
+        "S",
+        "C",
+        "D"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة desk تبدأ بحرف D.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'book' begin with?",
+       "options": [
+        "P",
+        "C",
+        "J",
+        "B"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة book تبدأ بحرف B.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'bag' begin with?",
+       "options": [
+        "W",
+        "B",
+        "M",
+        "V"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة bag تبدأ بحرف B.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 1: Let's Get Started!",
+       "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+       "question": "Which letter does the word 'door' begin with?",
+       "options": [
+        "F",
+        "D",
+        "V",
+        "W"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة door تبدأ بحرف D.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 1: Let's Get Started!",
+        "lesson": "Lesson 4: Let's Get Started! — Phonics and Review",
+        "page": 18
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Colors, Shapes, and Numbers",
+   "lessons": [
+    {
+     "title": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+     "page": 21,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'red' mean?",
+       "options": [
+        "مثلث",
+        "اثنا عشر",
+        "أحمر",
+        "أخضر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة red معناها: أحمر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'blue' mean?",
+       "options": [
+        "مربع",
+        "أزرق",
+        "دائرة",
+        "لون"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة blue معناها: أزرق.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'green' mean?",
+       "options": [
+        "أصفر",
+        "أزرق",
+        "أخضر",
+        "أحد عشر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة green معناها: أخضر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'yellow' mean?",
+       "options": [
+        "مربع",
+        "أصفر",
+        "اثنا عشر",
+        "أحد عشر"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة yellow معناها: أصفر.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'circle' mean?",
+       "options": [
+        "دائرة",
+        "لون",
+        "خمسة عشر",
+        "أزرق"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة circle معناها: دائرة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'square' mean?",
+       "options": [
+        "مربع",
+        "أخضر",
+        "أحمر",
+        "خمسة عشر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة square معناها: مربع.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'triangle' mean?",
+       "options": [
+        "عشرون",
+        "أحد عشر",
+        "لون",
+        "مثلث"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة triangle معناها: مثلث.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'eleven' mean?",
+       "options": [
+        "مربع",
+        "أحد عشر",
+        "اثنا عشر",
+        "أحمر"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة eleven معناها: أحد عشر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'twelve' mean?",
+       "options": [
+        "اثنا عشر",
+        "مثلث",
+        "عشرون",
+        "لون"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة twelve معناها: اثنا عشر.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'fifteen' mean?",
+       "options": [
+        "خمسة عشر",
+        "عشرون",
+        "أزرق",
+        "أصفر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة fifteen معناها: خمسة عشر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'twenty' mean?",
+       "options": [
+        "دائرة",
+        "أزرق",
+        "خمسة عشر",
+        "عشرون"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة twenty معناها: عشرون.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+       "question": "What does 'color' mean?",
+       "options": [
+        "لون",
+        "أصفر",
+        "أحمر",
+        "اثنا عشر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة color معناها: لون.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 1: Colors, Shapes, and Numbers — Vocabulary",
+        "page": 21
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+     "page": 25,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (أحمر): This is a ___ circle.",
+       "options": [
+        "green",
+        "triangle",
+        "twelve",
+        "red"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي red ومعناها أحمر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (أزرق): The sky is ___.",
+       "options": [
+        "circle",
+        "color",
+        "square",
+        "blue"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي blue ومعناها أزرق.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (أخضر): The grass is ___.",
+       "options": [
+        "green",
+        "eleven",
+        "yellow",
+        "blue"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي green ومعناها أخضر.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (أصفر): The sun is ___.",
+       "options": [
+        "twelve",
+        "eleven",
+        "square",
+        "yellow"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي yellow ومعناها أصفر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (دائرة): This is a red ___.",
+       "options": [
+        "color",
+        "fifteen",
+        "blue",
+        "circle"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي circle ومعناها دائرة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (مثلث): A ___ has three sides.",
+       "options": [
+        "triangle",
+        "twenty",
+        "eleven",
+        "color"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي triangle ومعناها مثلث.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (أحد عشر): I have ___ pencils.",
+       "options": [
+        "square",
+        "eleven",
+        "twelve",
+        "red"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي eleven ومعناها أحد عشر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word: There are ___ months in a year.",
+       "options": [
+        "triangle",
+        "twenty",
+        "color",
+        "twelve"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي twelve ومعناها اثنا عشر.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (خمسة عشر): I count to ___.",
+       "options": [
+        "fifteen",
+        "twenty",
+        "blue",
+        "yellow"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي fifteen ومعناها خمسة عشر.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (عشرون): I have ___ fingers and toes.",
+       "options": [
+        "fifteen",
+        "twenty",
+        "circle",
+        "blue"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي twenty ومعناها عشرون.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "Choose the correct word (لون): What ___ is it?",
+       "options": [
+        "red",
+        "twelve",
+        "color",
+        "yellow"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي color ومعناها لون.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+       "question": "How many pencils do you have? — I have ___ pencils.",
+       "options": [
+        "twelve",
+        "red",
+        "square",
+        "happy"
+       ],
+       "correctIndex": 0,
+       "explanation": "نذكر العدد.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 2: Colors, Shapes, and Numbers — Language in Use",
+        "page": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+     "page": 29,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word means 'أحمر'?",
+       "options": [
+        "green",
+        "triangle",
+        "twelve",
+        "red"
+       ],
+       "correctIndex": 3,
+       "explanation": "red تعني أحمر.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word means 'أصفر'?",
+       "options": [
+        "eleven",
+        "square",
+        "yellow",
+        "twelve"
+       ],
+       "correctIndex": 2,
+       "explanation": "yellow تعني أصفر.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word means 'مثلث'?",
+       "options": [
+        "triangle",
+        "twenty",
+        "eleven",
+        "color"
+       ],
+       "correctIndex": 0,
+       "explanation": "triangle تعني مثلث.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word means 'خمسة عشر'?",
+       "options": [
+        "fifteen",
+        "twenty",
+        "blue",
+        "yellow"
+       ],
+       "correctIndex": 0,
+       "explanation": "fifteen تعني خمسة عشر.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "What color is it? — It is ___.",
+       "options": [
+        "eleven",
+        "big",
+        "red",
+        "circle"
+       ],
+       "correctIndex": 2,
+       "explanation": "نذكر اللون.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "This is ___ red circle.",
+       "options": [
+        "a",
+        "an",
+        "are",
+        "is"
+       ],
+       "correctIndex": 0,
+       "explanation": "قبل red نستخدم a.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word has the short 'o' sound?",
+       "options": [
+        "sun",
+        "dog",
+        "cake",
+        "kite"
+       ],
+       "correctIndex": 1,
+       "explanation": "في dog صوت o قصير.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+       "question": "Which word has the short 'u' sound?",
+       "options": [
+        "sun",
+        "dog",
+        "box",
+        "fox"
+       ],
+       "correctIndex": 0,
+       "explanation": "في sun صوت u قصير.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 3: Colors, Shapes, and Numbers — Reading and Writing",
+        "page": 29
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+     "page": 33,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'red' begin with?",
+       "options": [
+        "J",
+        "O",
+        "R",
+        "S"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة red تبدأ بحرف R.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'green' begin with?",
+       "options": [
+        "G",
+        "C",
+        "H",
+        "O"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة green تبدأ بحرف G.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'circle' begin with?",
+       "options": [
+        "C",
+        "S",
+        "I",
+        "W"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة circle تبدأ بحرف C.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'triangle' begin with?",
+       "options": [
+        "T",
+        "A",
+        "I",
+        "G"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة triangle تبدأ بحرف T.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'twelve' begin with?",
+       "options": [
+        "T",
+        "X",
+        "A",
+        "Q"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة twelve تبدأ بحرف T.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 2: Colors, Shapes, and Numbers",
+       "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+       "question": "Which letter does the word 'twenty' begin with?",
+       "options": [
+        "F",
+        "C",
+        "T",
+        "X"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة twenty تبدأ بحرف T.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 2: Colors, Shapes, and Numbers",
+        "lesson": "Lesson 4: Colors, Shapes, and Numbers — Phonics and Review",
+        "page": 33
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Classroom Actions & Routines",
+   "lessons": [
+    {
+     "title": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'write' mean?",
+       "options": [
+        "ينظف",
+        "يكتب",
+        "يجلس",
+        "يفتح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة write معناها: يكتب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'draw' mean?",
+       "options": [
+        "يفتح",
+        "يكتب",
+        "يغلق",
+        "يرسم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة draw معناها: يرسم.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'read' mean?",
+       "options": [
+        "يلوّن",
+        "يقرأ",
+        "يرسم",
+        "يرفع"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة read معناها: يقرأ.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'clean' mean?",
+       "options": [
+        "يفتح",
+        "يقرأ",
+        "ينظف",
+        "يلعب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة clean معناها: ينظف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'play' mean?",
+       "options": [
+        "يغني",
+        "يكتب",
+        "يلوّن",
+        "يلعب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة play معناها: يلعب.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'sit' mean?",
+       "options": [
+        "يقف",
+        "يرفع",
+        "يلوّن",
+        "يجلس"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة sit معناها: يجلس.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'stand' mean?",
+       "options": [
+        "يلعب",
+        "يقف",
+        "يفتح",
+        "يرسم"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة stand معناها: يقف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'raise' mean?",
+       "options": [
+        "يقف",
+        "يفتح",
+        "يكتب",
+        "يرفع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة raise معناها: يرفع.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'open' mean?",
+       "options": [
+        "يكتب",
+        "يرسم",
+        "يلعب",
+        "يفتح"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة open معناها: يفتح.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'close' mean?",
+       "options": [
+        "يلوّن",
+        "يجلس",
+        "يقف",
+        "يغلق"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة close معناها: يغلق.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+       "question": "What does 'sing' mean?",
+       "options": [
+        "يغلق",
+        "يلعب",
+        "يجلس",
+        "يغني"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة sing معناها: يغني.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 1: Classroom Actions & Routines — Vocabulary",
+        "page": 36
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Classroom Actions & Routines — Language in Use",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يكتب): I ___ in my notebook.",
+       "options": [
+        "open",
+        "clean",
+        "write",
+        "sit"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي write ومعناها يكتب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يرسم): I ___ a picture.",
+       "options": [
+        "close",
+        "draw",
+        "open",
+        "write"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي draw ومعناها يرسم.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يقرأ): I ___ a book.",
+       "options": [
+        "color",
+        "read",
+        "draw",
+        "raise"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي read ومعناها يقرأ.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يلوّن): I ___ the picture.",
+       "options": [
+        "color",
+        "read",
+        "draw",
+        "close"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي color ومعناها يلوّن.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (ينظف): I ___ the classroom.",
+       "options": [
+        "open",
+        "read",
+        "clean",
+        "play"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي clean ومعناها ينظف.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يلعب): I ___ with my friends.",
+       "options": [
+        "sing",
+        "write",
+        "color",
+        "play"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي play ومعناها يلعب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يجلس): I ___ on a chair.",
+       "options": [
+        "color",
+        "sit",
+        "stand",
+        "raise"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي sit ومعناها يجلس.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يقف): I ___ up.",
+       "options": [
+        "play",
+        "stand",
+        "open",
+        "draw"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي stand ومعناها يقف.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يرفع): I ___ my hand.",
+       "options": [
+        "write",
+        "raise",
+        "stand",
+        "open"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي raise ومعناها يرفع.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يفتح): ___ your book.",
+       "options": [
+        "draw",
+        "play",
+        "open",
+        "write"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي open ومعناها يفتح.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يغلق): ___ the door.",
+       "options": [
+        "stand",
+        "close",
+        "color",
+        "sit"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي close ومعناها يغلق.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+       "question": "Choose the correct word (يغني): We ___ a song.",
+       "options": [
+        "play",
+        "sit",
+        "sing",
+        "close"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي sing ومعناها يغني.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 2: Classroom Actions & Routines — Language in Use",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+     "page": 44,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "Which word means 'يكتب'?",
+       "options": [
+        "clean",
+        "write",
+        "sit",
+        "open"
+       ],
+       "correctIndex": 1,
+       "explanation": "write تعني يكتب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "Which word means 'يلوّن'?",
+       "options": [
+        "read",
+        "draw",
+        "close",
+        "color"
+       ],
+       "correctIndex": 3,
+       "explanation": "color تعني يلوّن.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "Which word means 'يجلس'?",
+       "options": [
+        "raise",
+        "color",
+        "sit",
+        "stand"
+       ],
+       "correctIndex": 2,
+       "explanation": "sit تعني يجلس.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "Which word means 'يفتح'?",
+       "options": [
+        "write",
+        "draw",
+        "play",
+        "open"
+       ],
+       "correctIndex": 3,
+       "explanation": "open تعني يفتح.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "What do you do? — I ___ a book.",
+       "options": [
+        "read",
+        "red",
+        "chair",
+        "happy"
+       ],
+       "correctIndex": 0,
+       "explanation": "نذكر الفعل.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "I ___ a book every day.",
+       "options": [
+        "reading",
+        "red",
+        "read",
+        "reads"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع I نستخدم الفعل الأساسي.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "___ your book, please.",
+       "options": [
+        "Opened",
+        "Opening",
+        "Open",
+        "Opens"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأمر يبدأ بالفعل الأساسي.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+       "question": "Which word begins with the sound 's'?",
+       "options": [
+        "draw",
+        "play",
+        "sit",
+        "clap"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة sit تبدأ بصوت s.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 3: Classroom Actions & Routines — Reading and Writing",
+        "page": 44
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+     "page": 48,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'write' begin with?",
+       "options": [
+        "N",
+        "W",
+        "F",
+        "R"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة write تبدأ بحرف W.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'read' begin with?",
+       "options": [
+        "U",
+        "E",
+        "V",
+        "R"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة read تبدأ بحرف R.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'clean' begin with?",
+       "options": [
+        "S",
+        "J",
+        "C",
+        "D"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة clean تبدأ بحرف C.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'sit' begin with?",
+       "options": [
+        "F",
+        "K",
+        "S",
+        "R"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة sit تبدأ بحرف S.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'raise' begin with?",
+       "options": [
+        "V",
+        "Z",
+        "R",
+        "Y"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة raise تبدأ بحرف R.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 3: Classroom Actions & Routines",
+       "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+       "question": "Which letter does the word 'close' begin with?",
+       "options": [
+        "F",
+        "Z",
+        "C",
+        "I"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة close تبدأ بحرف C.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 3: Classroom Actions & Routines",
+        "lesson": "Lesson 4: Classroom Actions & Routines — Phonics and Review",
+        "page": 48
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Everyday Life",
+   "lessons": [
+    {
+     "title": "Lesson 1: Everyday Life — Vocabulary",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'mother' mean?",
+       "options": [
+        "أم",
+        "أخت",
+        "جدة",
+        "أخ"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mother معناها: أم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'father' mean?",
+       "options": [
+        "جد",
+        "أب",
+        "أخ",
+        "أم"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة father معناها: أب.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'sister' mean?",
+       "options": [
+        "أخت",
+        "أم",
+        "أب",
+        "جدة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة sister معناها: أخت.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'brother' mean?",
+       "options": [
+        "جدة",
+        "أخ",
+        "أب",
+        "جد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة brother معناها: أخ.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'grandmother' mean?",
+       "options": [
+        "جد",
+        "أم",
+        "جدة",
+        "أب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة grandmother معناها: جدة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 1: Everyday Life — Vocabulary",
+       "question": "What does 'grandfather' mean?",
+       "options": [
+        "أم",
+        "أب",
+        "جدة",
+        "جد"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة grandfather معناها: جد.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 1: Everyday Life — Vocabulary",
+        "page": 52
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Everyday Life — Language in Use",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 2: Everyday Life — Language in Use",
+       "question": "Choose the correct word (أخ): This is your ___.",
+       "options": [
+        "brother",
+        "father",
+        "grandfather",
+        "grandmother"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي brother ومعناها أخ.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 2: Everyday Life — Language in Use",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 2: Everyday Life — Language in Use",
+       "question": "Choose the correct word (جد): My ___ is old.",
+       "options": [
+        "mother",
+        "father",
+        "grandmother",
+        "grandfather"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي grandfather ومعناها جد.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 2: Everyday Life — Language in Use",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 2: Everyday Life — Language in Use",
+       "question": "Who's this? — This is my ___.",
+       "options": [
+        "happy",
+        "sister",
+        "red",
+        "school"
+       ],
+       "correctIndex": 1,
+       "explanation": "نسأل عن شخص.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 2: Everyday Life — Language in Use",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 2: Everyday Life — Language in Use",
+       "question": "This is ___ brother. (you)",
+       "options": [
+        "your",
+        "my",
+        "his",
+        "her"
+       ],
+       "correctIndex": 0,
+       "explanation": "your تعني: خاصتك.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 2: Everyday Life — Language in Use",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 2: Everyday Life — Language in Use",
+       "question": "Which word has the long 'o' sound?",
+       "options": [
+        "dog",
+        "box",
+        "fox",
+        "nose"
+       ],
+       "correctIndex": 3,
+       "explanation": "في nose صوت o طويل.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 2: Everyday Life — Language in Use",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Everyday Life — Reading and Writing",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+       "question": "Which word means 'أم'?",
+       "options": [
+        "grandmother",
+        "brother",
+        "mother",
+        "sister"
+       ],
+       "correctIndex": 2,
+       "explanation": "mother تعني أم.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+       "question": "Which word means 'أخ'?",
+       "options": [
+        "father",
+        "grandfather",
+        "grandmother",
+        "brother"
+       ],
+       "correctIndex": 3,
+       "explanation": "brother تعني أخ.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+       "question": "This is ___ mother.",
+       "options": [
+        "my",
+        "I",
+        "me",
+        "mine"
+       ],
+       "correctIndex": 0,
+       "explanation": "قبل الاسم نستخدم my.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+       "question": "Which word has the long 'u' sound?",
+       "options": [
+        "cube",
+        "sun",
+        "cup",
+        "bus"
+       ],
+       "correctIndex": 0,
+       "explanation": "في cube صوت u طويل.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 3: Everyday Life — Reading and Writing",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Everyday Life — Phonics and Review",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+       "question": "Which letter does the word 'mother' begin with?",
+       "options": [
+        "M",
+        "H",
+        "K",
+        "Z"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mother تبدأ بحرف M.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+       "question": "Which letter does the word 'sister' begin with?",
+       "options": [
+        "Y",
+        "C",
+        "S",
+        "F"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة sister تبدأ بحرف S.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 4: Everyday Life",
+       "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+       "question": "Which letter does the word 'grandmother' begin with?",
+       "options": [
+        "U",
+        "G",
+        "W",
+        "Y"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة grandmother تبدأ بحرف G.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 4: Everyday Life",
+        "lesson": "Lesson 4: Everyday Life — Phonics and Review",
+        "page": 64
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: My Home",
+   "lessons": [
+    {
+     "title": "Lesson 1: My Home — Vocabulary",
+     "page": 67,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'table' mean?",
+       "options": [
+        "كرسي",
+        "طاولة",
+        "نافذة",
+        "سرير"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة table معناها: طاولة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'bed' mean?",
+       "options": [
+        "طبق",
+        "سرير",
+        "كرسي",
+        "ينظف"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة bed معناها: سرير.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'lamp' mean?",
+       "options": [
+        "يجلس",
+        "يأكل",
+        "مصباح",
+        "باب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة lamp معناها: مصباح.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'cup' mean?",
+       "options": [
+        "كوب",
+        "يقرأ",
+        "سرير",
+        "طاولة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة cup معناها: كوب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'plate' mean?",
+       "options": [
+        "باب",
+        "طبق",
+        "كرسي",
+        "مصباح"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة plate معناها: طبق.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'cook' mean?",
+       "options": [
+        "يشاهد",
+        "سرير",
+        "يساعد",
+        "يطبخ"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة cook معناها: يطبخ.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'help' mean?",
+       "options": [
+        "باب",
+        "يساعد",
+        "طاولة",
+        "ينام"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة help معناها: يساعد.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'watch' mean?",
+       "options": [
+        "ينام",
+        "يشاهد",
+        "يقرأ",
+        "طبق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة watch معناها: يشاهد.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'eat' mean?",
+       "options": [
+        "طاولة",
+        "ينظف",
+        "يجلس",
+        "يأكل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة eat معناها: يأكل.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'sleep' mean?",
+       "options": [
+        "ينام",
+        "باب",
+        "سرير",
+        "نافذة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة sleep معناها: ينام.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 1: My Home — Vocabulary",
+       "question": "What does 'brush' mean?",
+       "options": [
+        "طبق",
+        "كوب",
+        "كرسي",
+        "يغسل بالفرشاة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة brush معناها: يغسل بالفرشاة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 1: My Home — Vocabulary",
+        "page": 67
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: My Home — Language in Use",
+     "page": 71,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (طاولة): The lamp is on the ___.",
+       "options": [
+        "table",
+        "window",
+        "bed",
+        "chair"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي table ومعناها طاولة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (سرير): There is a ___ in my room.",
+       "options": [
+        "bed",
+        "chair",
+        "clean",
+        "plate"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي bed ومعناها سرير.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (نافذة): The ___ is open.",
+       "options": [
+        "sit",
+        "door",
+        "watch",
+        "window"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي window ومعناها نافذة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (مصباح): The ___ is on the table.",
+       "options": [
+        "sit",
+        "eat",
+        "lamp",
+        "door"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي lamp ومعناها مصباح.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (كوب): I drink from a ___.",
+       "options": [
+        "bed",
+        "table",
+        "cup",
+        "read"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي cup ومعناها كوب.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (طبق): The food is on the ___.",
+       "options": [
+        "plate",
+        "chair",
+        "lamp",
+        "door"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي plate ومعناها طبق.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يطبخ): I help my mother ___.",
+       "options": [
+        "watch",
+        "bed",
+        "help",
+        "cook"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي cook ومعناها يطبخ.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يساعد): I ___ my mother.",
+       "options": [
+        "door",
+        "help",
+        "table",
+        "sleep"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي help ومعناها يساعد.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يشاهد): I ___ TV.",
+       "options": [
+        "plate",
+        "sleep",
+        "watch",
+        "read"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي watch ومعناها يشاهد.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يأكل): I ___ breakfast.",
+       "options": [
+        "clean",
+        "sit",
+        "eat",
+        "table"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي eat ومعناها يأكل.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يلعب): I ___ at home.",
+       "options": [
+        "play",
+        "help",
+        "brush",
+        "eat"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي play ومعناها يلعب.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (ينام): I ___ in my bed.",
+       "options": [
+        "window",
+        "sleep",
+        "door",
+        "bed"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي sleep ومعناها ينام.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يغسل بالفرشاة): I ___ my teeth.",
+       "options": [
+        "chair",
+        "brush",
+        "plate",
+        "cup"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي brush ومعناها يغسل بالفرشاة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يقرأ): I ___ a story.",
+       "options": [
+        "read",
+        "clean",
+        "cup",
+        "eat"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي read ومعناها يقرأ.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Choose the correct word (يجلس): I ___ on the chair.",
+       "options": [
+        "help",
+        "door",
+        "sit",
+        "read"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي sit ومعناها يجلس.",
+       "difficulty": "صعب",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "The lamp is ___ the table.",
+       "options": [
+        "under",
+        "big",
+        "on",
+        "in"
+       ],
+       "correctIndex": 2,
+       "explanation": "on تعني: على.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "There ___ a bed in my room.",
+       "options": [
+        "be",
+        "is",
+        "are",
+        "am"
+       ],
+       "correctIndex": 1,
+       "explanation": "المفرد يأخذ is.",
+       "difficulty": "سهل",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "I help my mother ___.",
+       "options": [
+        "cleans",
+        "cleaning",
+        "cleaned",
+        "clean"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد help نستخدم الفعل الأساسي.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 2: My Home — Language in Use",
+       "question": "Which word has the 'th' sound?",
+       "options": [
+        "mother",
+        "ship",
+        "chair",
+        "fish"
+       ],
+       "correctIndex": 0,
+       "explanation": "في mother صوت th.",
+       "difficulty": "صعب",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 2: My Home — Language in Use",
+        "page": 71
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: My Home — Reading and Writing",
+     "page": 75,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'طاولة'?",
+       "options": [
+        "table",
+        "window",
+        "bed",
+        "chair"
+       ],
+       "correctIndex": 0,
+       "explanation": "table تعني طاولة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'باب'?",
+       "options": [
+        "brush",
+        "help",
+        "door",
+        "eat"
+       ],
+       "correctIndex": 2,
+       "explanation": "door تعني باب.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'كوب'?",
+       "options": [
+        "table",
+        "cup",
+        "read",
+        "bed"
+       ],
+       "correctIndex": 1,
+       "explanation": "cup تعني كوب.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'ينظف'?",
+       "options": [
+        "sit",
+        "clean",
+        "window",
+        "cup"
+       ],
+       "correctIndex": 1,
+       "explanation": "clean تعني ينظف.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'يأكل'?",
+       "options": [
+        "eat",
+        "table",
+        "clean",
+        "sit"
+       ],
+       "correctIndex": 0,
+       "explanation": "eat تعني يأكل.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word means 'يغسل بالفرشاة'?",
+       "options": [
+        "plate",
+        "cup",
+        "chair",
+        "brush"
+       ],
+       "correctIndex": 3,
+       "explanation": "brush تعني يغسل بالفرشاة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 3: My Home — Reading and Writing",
+       "question": "Which word has the 'sh' sound?",
+       "options": [
+        "thin",
+        "mother",
+        "ship",
+        "chair"
+       ],
+       "correctIndex": 2,
+       "explanation": "في ship صوت sh.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 3: My Home — Reading and Writing",
+        "page": 75
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: My Home — Phonics and Review",
+     "page": 79,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'table' begin with?",
+       "options": [
+        "G",
+        "T",
+        "P",
+        "Q"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة table تبدأ بحرف T.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'bed' begin with?",
+       "options": [
+        "B",
+        "L",
+        "W",
+        "Q"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة bed تبدأ بحرف B.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'window' begin with?",
+       "options": [
+        "W",
+        "Y",
+        "M",
+        "C"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة window تبدأ بحرف W.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'cup' begin with?",
+       "options": [
+        "D",
+        "M",
+        "H",
+        "C"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة cup تبدأ بحرف C.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'cook' begin with?",
+       "options": [
+        "P",
+        "C",
+        "W",
+        "D"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة cook تبدأ بحرف C.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'help' begin with?",
+       "options": [
+        "C",
+        "H",
+        "F",
+        "T"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة help تبدأ بحرف H.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'eat' begin with?",
+       "options": [
+        "E",
+        "Y",
+        "W",
+        "B"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة eat تبدأ بحرف E.",
+       "difficulty": "سهل",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 5: My Home",
+       "lesson": "Lesson 4: My Home — Phonics and Review",
+       "question": "Which letter does the word 'sleep' begin with?",
+       "options": [
+        "S",
+        "N",
+        "K",
+        "A"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة sleep تبدأ بحرف S.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 5: My Home",
+        "lesson": "Lesson 4: My Home — Phonics and Review",
+        "page": 79
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Rooms at Home",
+   "lessons": [
+    {
+     "title": "Lesson 1: Rooms at Home — Vocabulary",
+     "page": 82,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'kitchen' mean?",
+       "options": [
+        "شرفة",
+        "ردهة",
+        "حديقة",
+        "المطبخ"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة kitchen معناها: المطبخ.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'living room' mean?",
+       "options": [
+        "ردهة",
+        "غرفة النوم",
+        "غرفة المعيشة",
+        "الحمام"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة living room معناها: غرفة المعيشة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'bedroom' mean?",
+       "options": [
+        "غرفة المعيشة",
+        "الحمام",
+        "المطبخ",
+        "غرفة النوم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bedroom معناها: غرفة النوم.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'bathroom' mean?",
+       "options": [
+        "ردهة",
+        "المطبخ",
+        "الحمام",
+        "غرفة الطعام"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة bathroom معناها: الحمام.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'dining room' mean?",
+       "options": [
+        "الحمام",
+        "غرفة الطعام",
+        "غرفة المعيشة",
+        "ردهة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة dining room معناها: غرفة الطعام.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'garden' mean?",
+       "options": [
+        "غرفة المعيشة",
+        "ردهة",
+        "شرفة",
+        "حديقة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة garden معناها: حديقة.",
+       "difficulty": "صعب",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'hall' mean?",
+       "options": [
+        "غرفة الطعام",
+        "المطبخ",
+        "ردهة",
+        "الحمام"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة hall معناها: ردهة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+       "question": "What does 'balcony' mean?",
+       "options": [
+        "شرفة",
+        "المطبخ",
+        "غرفة النوم",
+        "ردهة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة balcony معناها: شرفة.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 1: Rooms at Home — Vocabulary",
+        "page": 82
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Rooms at Home — Language in Use",
+     "page": 86,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (المطبخ): Mother cooks in the ___.",
+       "options": [
+        "hall",
+        "garden",
+        "kitchen",
+        "balcony"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي kitchen ومعناها المطبخ.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (غرفة المعيشة): We watch TV in the ___.",
+       "options": [
+        "living room",
+        "bathroom",
+        "hall",
+        "bedroom"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي living room ومعناها غرفة المعيشة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (غرفة النوم): There is a bed in my ___.",
+       "options": [
+        "living room",
+        "bathroom",
+        "kitchen",
+        "bedroom"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي bedroom ومعناها غرفة النوم.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (الحمام): I wash in the ___.",
+       "options": [
+        "bathroom",
+        "dining room",
+        "hall",
+        "kitchen"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي bathroom ومعناها الحمام.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (غرفة الطعام): We eat in the ___.",
+       "options": [
+        "bathroom",
+        "dining room",
+        "living room",
+        "hall"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي dining room ومعناها غرفة الطعام.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (حديقة): Flowers are in the ___.",
+       "options": [
+        "garden",
+        "living room",
+        "hall",
+        "balcony"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي garden ومعناها حديقة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (ردهة): The ___ is big.",
+       "options": [
+        "kitchen",
+        "hall",
+        "bathroom",
+        "dining room"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي hall ومعناها ردهة.",
+       "difficulty": "متوسط",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0201",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Choose the correct word (شرفة): I sit on the ___.",
+       "options": [
+        "balcony",
+        "kitchen",
+        "bedroom",
+        "hall"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي balcony ومعناها شرفة.",
+       "difficulty": "سهل",
+       "skill": "استخدام الكلمات في جملة",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0202",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 2: Rooms at Home — Language in Use",
+       "question": "Which word has the 'ch' sound?",
+       "options": [
+        "thin",
+        "fish",
+        "chair",
+        "ship"
+       ],
+       "correctIndex": 2,
+       "explanation": "في chair صوت ch.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 2: Rooms at Home — Language in Use",
+        "page": 86
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Rooms at Home — Reading and Writing",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0203",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+       "question": "Which word means 'المطبخ'?",
+       "options": [
+        "hall",
+        "garden",
+        "kitchen",
+        "balcony"
+       ],
+       "correctIndex": 2,
+       "explanation": "kitchen تعني المطبخ.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0204",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+       "question": "Which word means 'الحمام'?",
+       "options": [
+        "hall",
+        "kitchen",
+        "bathroom",
+        "dining room"
+       ],
+       "correctIndex": 2,
+       "explanation": "bathroom تعني الحمام.",
+       "difficulty": "سهل",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0205",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+       "question": "Which word means 'ردهة'?",
+       "options": [
+        "kitchen",
+        "hall",
+        "bathroom",
+        "dining room"
+       ],
+       "correctIndex": 1,
+       "explanation": "hall تعني ردهة.",
+       "difficulty": "متوسط",
+       "skill": "معاني الكلمات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0206",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+       "question": "There is a kitchen ___ my house.",
+       "options": [
+        "under",
+        "big",
+        "in",
+        "on"
+       ],
+       "correctIndex": 2,
+       "explanation": "in تعني: في.",
+       "difficulty": "متوسط",
+       "skill": "القواعد",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 3: Rooms at Home — Reading and Writing",
+        "page": 90
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Rooms at Home — Phonics and Review",
+     "page": 94,
+     "questions": [
+      {
+       "id": "eg-p2-english-shared-t1-q0207",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+       "question": "Which letter does the word 'kitchen' begin with?",
+       "options": [
+        "G",
+        "K",
+        "V",
+        "O"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة kitchen تبدأ بحرف K.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0208",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+       "question": "Which letter does the word 'bedroom' begin with?",
+       "options": [
+        "B",
+        "J",
+        "L",
+        "H"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة bedroom تبدأ بحرف B.",
+       "difficulty": "متوسط",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p2-english-shared-t1-q0209",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "عربي+لغات",
+       "term": 1,
+       "subject": "English",
+       "unit": "Unit 6: Rooms at Home",
+       "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+       "question": "Which letter does the word 'hall' begin with?",
+       "options": [
+        "Z",
+        "H",
+        "R",
+        "P"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة hall تبدأ بحرف H.",
+       "difficulty": "صعب",
+       "skill": "الصوتيات",
+       "source": {
+        "book": "English-اللغة-الإنجليزية.pdf",
+        "unit": "Unit 6: Rooms at Home",
+        "lesson": "Lesson 4: Rooms at Home — Phonics and Review",
+        "page": 94
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

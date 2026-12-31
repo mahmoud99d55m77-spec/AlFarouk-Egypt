@@ -1,0 +1,4768 @@
+{
+ "metadata": {
+  "stage": "المرحلة الثانوية",
+  "grade": "الصف الأول الثانوي",
+  "track": "مشترك",
+  "term": 1,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "انجليزي.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الثانوية/اول ثانوي/انجليزي.pdf",
+  "totalQuestions": 170
+ },
+ "units": [
+  {
+   "title": "Unit 1: Egypt's Heritage",
+   "lessons": [
+    {
+     "title": "Lesson 1: Taking Pride in Our Beloved Egypt",
+     "page": 11,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0001",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "Egypt's heritage includes its ancient monuments and ______ traditions.",
+       "options": [
+        "temporary",
+        "ordinary",
+        "cultural",
+        "polluted"
+       ],
+       "correctIndex": 2,
+       "explanation": "التراث يشمل التقاليد الثقافية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0002",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "The pyramids are a symbol of Egypt's ______ civilisation.",
+       "options": [
+        "foreign",
+        "ancient",
+        "modern",
+        "future"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحضارة المصرية القديمة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0003",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "Tourists visit Luxor to see temples built thousands of years _______.",
+       "options": [
+        "yet",
+        "ago",
+        "since",
+        "for"
+       ],
+       "correctIndex": 1,
+       "explanation": "ago مع الماضي البسيط.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0004",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "We should ______ our heritage for future generations.",
+       "options": [
+        "destroy",
+        "ignore",
+        "waste",
+        "preserve"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحفاظ على التراث واجب.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0005",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "The word 'pride' is closest in meaning to:",
+       "options": [
+        "anger",
+        "a feeling of honour and satisfaction",
+        "shame",
+        "fear"
+       ],
+       "correctIndex": 1,
+       "explanation": "pride تعني الفخر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0006",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "A 'monument' is:",
+       "options": [
+        "a market",
+        "a structure built to remember a person or event",
+        "a small stone",
+        "a river"
+       ],
+       "correctIndex": 1,
+       "explanation": "النصب التذكاري.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0007",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "Egypt is famous ______ its long history.",
+       "options": [
+        "with",
+        "at",
+        "for",
+        "of"
+       ],
+       "correctIndex": 2,
+       "explanation": "famous for مشهور بـ.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0008",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+       "question": "The museum ______ many rare artefacts.",
+       "options": [
+        "hides",
+        "breaks",
+        "sells only",
+        "displays"
+       ],
+       "correctIndex": 3,
+       "explanation": "يعرض القطع الأثرية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
+        "page": 11
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Moments That Shaped Us",
+     "page": 15,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0009",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "While we ______ the museum, we saw a golden mask.",
+       "options": [
+        "were visiting",
+        "visit",
+        "visits",
+        "are visit"
+       ],
+       "correctIndex": 0,
+       "explanation": "الماضي المستمر لحدث كان جاريًا.",
+       "difficulty": "متوسط",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0010",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "The workers ______ the temple in ancient times.",
+       "options": [
+        "build now",
+        "built",
+        "builds",
+        "building"
+       ],
+       "correctIndex": 1,
+       "explanation": "الماضي البسيط لحدث منتهٍ.",
+       "difficulty": "صعب",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0011",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "When the guide arrived, the students ______ photos.",
+       "options": [
+        "were taking",
+        "take",
+        "takes",
+        "take yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدث مستمر قطعه حدث آخر.",
+       "difficulty": "سهل",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0012",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "She ______ her homework and then watched TV.",
+       "options": [
+        "finish",
+        "finished",
+        "finishes",
+        "finishing"
+       ],
+       "correctIndex": 1,
+       "explanation": "أفعال متتابعة في الماضي.",
+       "difficulty": "سهل",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0013",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "At 8 pm last night, I ______ a story about Pharaohs.",
+       "options": [
+        "read every day",
+        "reads",
+        "am read",
+        "was reading"
+       ],
+       "correctIndex": 3,
+       "explanation": "ماضي مستمر في وقت محدد.",
+       "difficulty": "متوسط",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0014",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "They ______ to Aswan two years ago.",
+       "options": [
+        "travelling now",
+        "travels",
+        "travelled",
+        "travel"
+       ],
+       "correctIndex": 2,
+       "explanation": "ago تدل على الماضي البسيط.",
+       "difficulty": "متوسط",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0015",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "While the sun ______, we started our tour.",
+       "options": [
+        "rises every day",
+        "rose yesterday at noon",
+        "was rising",
+        "rise"
+       ],
+       "correctIndex": 2,
+       "explanation": "while + ماضي مستمر.",
+       "difficulty": "صعب",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0016",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 2: Moments That Shaped Us",
+       "question": "He ______ his leg while he was playing football.",
+       "options": [
+        "broke",
+        "breaks",
+        "breaking",
+        "break"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدث قاطع في الماضي البسيط.",
+       "difficulty": "سهل",
+       "skill": "Past simple and past continuous",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 2: Moments That Shaped Us",
+        "page": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Now Starts Long Ago",
+     "page": 19,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0017",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "Choose the correct sentence about an interrupted past action:",
+       "options": [
+        "I was studying when my friend called.",
+        "I study when my friend called yesterday.",
+        "I am study when he calls.",
+        "I studying when he call."
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي مستمر + ماضي بسيط.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0018",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "The ancient Egyptians ______ writing on papyrus.",
+       "options": [
+        "developing now",
+        "develop tomorrow",
+        "developed",
+        "develops"
+       ],
+       "correctIndex": 2,
+       "explanation": "حدث تاريخي منتهٍ.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0019",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "While archaeologists ______ , they found a tomb.",
+       "options": [
+        "are dig",
+        "were digging",
+        "dig every day",
+        "digs"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث مستمر في الماضي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0020",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "My grandfather ______ me stories about old Cairo.",
+       "options": [
+        "use to tells",
+        "uses to told",
+        "used tell",
+        "used to tell"
+       ],
+       "correctIndex": 3,
+       "explanation": "used to لعادة ماضية.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0021",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "She didn't ______ the exhibition yesterday.",
+       "options": [
+        "visits",
+        "visiting",
+        "visit",
+        "visited"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد didn't يأتي المصدر.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0022",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "Did you ______ the sound and light show?",
+       "options": [
+        "enjoyed",
+        "enjoys",
+        "enjoying",
+        "enjoy"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد Did يأتي المصدر.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0023",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "The Nile ______ life to Egypt for thousands of years.",
+       "options": [
+        "has given",
+        "give yesterday",
+        "gives tomorrow",
+        "giving now only"
+       ],
+       "correctIndex": 0,
+       "explanation": "مضارع تام مع for.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0024",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 3: Now Starts Long Ago",
+       "question": "Past continuous is formed with was/were + verb-ing.",
+       "options": [
+        "خطأ",
+        "صح"
+       ],
+       "correctIndex": 1,
+       "explanation": "تكوين الماضي المستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 3: Now Starts Long Ago",
+        "page": 19
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Where Pride Begins",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0025",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "An opinion paragraph should begin with:",
+       "options": [
+        "a clear topic sentence stating your opinion",
+        "a conclusion",
+        "a list of names",
+        "a question only"
+       ],
+       "correctIndex": 0,
+       "explanation": "جملة الموضوع تعلن الرأي.",
+       "difficulty": "صعب",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0026",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "Which linking word shows addition?",
+       "options": [
+        "Moreover",
+        "However",
+        "Although",
+        "Unless"
+       ],
+       "correctIndex": 0,
+       "explanation": "Moreover للإضافة.",
+       "difficulty": "سهل",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0027",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "Which word shows contrast?",
+       "options": [
+        "Also",
+        "Firstly",
+        "In addition",
+        "However"
+       ],
+       "correctIndex": 3,
+       "explanation": "However للتناقض.",
+       "difficulty": "سهل",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0028",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "I believe that learning history is important ______ it teaches us lessons.",
+       "options": [
+        "but",
+        "although",
+        "unless",
+        "because"
+       ],
+       "correctIndex": 3,
+       "explanation": "because للسبب.",
+       "difficulty": "متوسط",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0029",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "A good conclusion should:",
+       "options": [
+        "repeat every detail",
+        "ask many questions",
+        "restate the main opinion in different words",
+        "introduce a new topic"
+       ],
+       "correctIndex": 2,
+       "explanation": "الخاتمة تلخص الرأي.",
+       "difficulty": "متوسط",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0030",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt's Heritage",
+       "lesson": "Lesson 4: Where Pride Begins",
+       "question": "Which sentence is formal for an essay about heritage tourism?",
+       "options": [
+        "In my opinion, heritage tourism benefits Egypt.",
+        "Yeah, it's cool.",
+        "Gonna visit Egypt.",
+        "Lots of stuff there."
+       ],
+       "correctIndex": 0,
+       "explanation": "أسلوب رسمي مناسب للكتابة.",
+       "difficulty": "صعب",
+       "skill": "Writing and speaking",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt's Heritage",
+        "lesson": "Lesson 4: Where Pride Begins",
+        "page": 22
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Hands Help, Hearts Care",
+   "lessons": [
+    {
+     "title": "Lesson 1: Kindness in Action",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0031",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "A kind person always tries to ______ others in need.",
+       "options": [
+        "avoid",
+        "help",
+        "ignore",
+        "hurt"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللطف مساعدة الآخرين.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0032",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "Volunteers ______ food to poor families every week.",
+       "options": [
+        "waste",
+        "refuse",
+        "distribute",
+        "hide"
+       ],
+       "correctIndex": 2,
+       "explanation": "يوزع المتطوعون الطعام.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0033",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "The word 'generous' means:",
+       "options": [
+        "lazy",
+        "willing to give and share",
+        "selfish",
+        "angry"
+       ],
+       "correctIndex": 1,
+       "explanation": "generous تعني كريم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0034",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "We should show ______ to elderly people.",
+       "options": [
+        "rudeness",
+        "neglect",
+        "anger",
+        "respect"
+       ],
+       "correctIndex": 3,
+       "explanation": "احترام كبار السن.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0035",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "A small act of kindness can make a big _______.",
+       "options": [
+        "problem",
+        "noise",
+        "mistake",
+        "difference"
+       ],
+       "correctIndex": 3,
+       "explanation": "make a difference يحدث فرقًا.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0036",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "She donated money to ______ a new hospital.",
+       "options": [
+        "damage",
+        "sell",
+        "build",
+        "close"
+       ],
+       "correctIndex": 2,
+       "explanation": "التبرع لبناء مستشفى.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0037",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "Empathy means:",
+       "options": [
+        "ignoring feelings",
+        "being selfish",
+        "judging quickly",
+        "understanding and sharing others' feelings"
+       ],
+       "correctIndex": 3,
+       "explanation": "التعاطف فهم مشاعر الآخرين.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0038",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 1: Kindness in Action",
+       "question": "He is ______ for helping his neighbours.",
+       "options": [
+        "famous of",
+        "proud with",
+        "good in",
+        "known"
+       ],
+       "correctIndex": 3,
+       "explanation": "known for معروف بـ.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 1: Kindness in Action",
+        "page": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Helping Hands",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0039",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "You ______ wear a seat belt in the car. It is the law.",
+       "options": [
+        "must",
+        "might",
+        "would",
+        "could yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "must للإلزام.",
+       "difficulty": "متوسط",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0040",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "I ______ finish my homework before I go out.",
+       "options": [
+        "had yesterday only",
+        "have to",
+        "has to",
+        "having to"
+       ],
+       "correctIndex": 1,
+       "explanation": "have to لضرورة خارجية.",
+       "difficulty": "صعب",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0041",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "She ______ visit her sick friend; she promised.",
+       "options": [
+        "having",
+        "has to",
+        "have to",
+        "must to"
+       ],
+       "correctIndex": 1,
+       "explanation": "has to مع المفرد.",
+       "difficulty": "سهل",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0042",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "You ______ shout in the hospital. It is forbidden.",
+       "options": [
+        "needn't",
+        "mightn't",
+        "mustn't",
+        "don't have to"
+       ],
+       "correctIndex": 2,
+       "explanation": "mustn't للمنع.",
+       "difficulty": "سهل",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0043",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "We ______ bring food; the charity provides it.",
+       "options": [
+        "can't",
+        "shouldn't ever",
+        "don't have to",
+        "mustn't"
+       ],
+       "correctIndex": 2,
+       "explanation": "don't have to لعدم الضرورة.",
+       "difficulty": "متوسط",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0044",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "Students ______ respect their teachers.",
+       "options": [
+        "musts",
+        "must to",
+        "musting",
+        "must"
+       ],
+       "correctIndex": 3,
+       "explanation": "must يتبعها مصدر.",
+       "difficulty": "متوسط",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0045",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "He ______ wear a uniform at his school.",
+       "options": [
+        "have to",
+        "must to",
+        "having to",
+        "has to"
+       ],
+       "correctIndex": 3,
+       "explanation": "قاعدة مدرسية ملزمة.",
+       "difficulty": "صعب",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0046",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 2: Helping Hands",
+       "question": "'Mustn't' means it is not allowed, while 'don't have to' means it is not necessary.",
+       "options": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "فرق مهم بين المنع وعدم الضرورة.",
+       "difficulty": "سهل",
+       "skill": "Modal verbs: must / have to",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 2: Helping Hands",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Hearts That Care",
+     "page": 31,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0047",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "Choose the correct sentence with must:",
+       "options": [
+        "You must being kind.",
+        "You must be kind to animals.",
+        "You must to be kind.",
+        "You musts be kind."
+       ],
+       "correctIndex": 1,
+       "explanation": "must + مصدر.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0048",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "Drivers ______ stop at a red light.",
+       "options": [
+        "might",
+        "must",
+        "mustn't",
+        "don't have to"
+       ],
+       "correctIndex": 1,
+       "explanation": "قانون ملزم.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0049",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "I ______ get up early tomorrow; it is a holiday.",
+       "options": [
+        "has to",
+        "don't have to",
+        "must",
+        "mustn't"
+       ],
+       "correctIndex": 1,
+       "explanation": "لا ضرورة للاستيقاظ مبكرًا.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0050",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "She ______ take her medicine every day.",
+       "options": [
+        "must to",
+        "having",
+        "has to",
+        "have to"
+       ],
+       "correctIndex": 2,
+       "explanation": "ضرورة صحية.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0051",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "We ______ pollute rivers.",
+       "options": [
+        "don't have to",
+        "needn't",
+        "might",
+        "mustn't"
+       ],
+       "correctIndex": 3,
+       "explanation": "منع التلوث.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0052",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 3: Hearts That Care",
+       "question": "He ______ help his mother; she is ill.",
+       "options": [
+        "don't have to",
+        "can't",
+        "must",
+        "mustn't"
+       ],
+       "correctIndex": 2,
+       "explanation": "واجب أخلاقي.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 3: Hearts That Care",
+        "page": 31
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Writing a Descriptive Essay",
+     "page": 34,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0053",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "A descriptive essay mainly:",
+       "options": [
+        "tells a joke",
+        "lists prices",
+        "gives orders",
+        "paints a picture with words using the senses"
+       ],
+       "correctIndex": 3,
+       "explanation": "الوصف بالحواس.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0054",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "Which adjective is positive?",
+       "options": [
+        "cruel",
+        "selfish",
+        "rude",
+        "compassionate"
+       ],
+       "correctIndex": 3,
+       "explanation": "compassionate رحيم.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0055",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "Use ______ to make description vivid.",
+       "options": [
+        "slang",
+        "sensory details",
+        "numbers only",
+        "short forms"
+       ],
+       "correctIndex": 1,
+       "explanation": "تفاصيل حسية.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0056",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "The old man had a warm smile and ______ eyes.",
+       "options": [
+        "cold",
+        "empty",
+        "kind",
+        "angry"
+       ],
+       "correctIndex": 2,
+       "explanation": "وصف إيجابي متناسق.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0057",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "A descriptive essay should be organised in:",
+       "options": [
+        "one long line",
+        "random sentences",
+        "a table only",
+        "paragraphs with a clear order"
+       ],
+       "correctIndex": 3,
+       "explanation": "تنظيم فقرات.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0058",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Hands Help, Hearts Care",
+       "lesson": "Lesson 4: Writing a Descriptive Essay",
+       "question": "Which sentence uses a simile?",
+       "options": [
+        "Her heart is as warm as the sun.",
+        "She is kind.",
+        "She helps people.",
+        "She smiles."
+       ],
+       "correctIndex": 0,
+       "explanation": "تشبيه بـ as...as.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Hands Help, Hearts Care",
+        "lesson": "Lesson 4: Writing a Descriptive Essay",
+        "page": 34
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Truth Vs. Lies",
+   "lessons": [
+    {
+     "title": "Lesson 1: Media and Fake News",
+     "page": 36,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0059",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "Fake news is:",
+       "options": [
+        "false information spread as if it were true",
+        "true reports",
+        "weather forecasts",
+        "sports results"
+       ],
+       "correctIndex": 0,
+       "explanation": "أخبار كاذبة مضللة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0060",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "We should ______ information before sharing it.",
+       "options": [
+        "verify",
+        "spread",
+        "believe blindly",
+        "ignore source"
+       ],
+       "correctIndex": 0,
+       "explanation": "التحقق قبل النشر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0061",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "A reliable source is one that:",
+       "options": [
+        "hides its name",
+        "exaggerates",
+        "is trusted and accurate",
+        "spreads rumours"
+       ],
+       "correctIndex": 2,
+       "explanation": "مصدر موثوق.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0062",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "Social media can spread rumours very _______.",
+       "options": [
+        "quickly",
+        "slowly always",
+        "never",
+        "quietly only"
+       ],
+       "correctIndex": 0,
+       "explanation": "سرعة انتشار الشائعات.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0063",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "The word 'deceive' means:",
+       "options": [
+        "to make someone believe something false",
+        "to tell truth",
+        "to help",
+        "to teach"
+       ],
+       "correctIndex": 0,
+       "explanation": "deceive يخدع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0064",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "Clickbait headlines are designed to:",
+       "options": [
+        "attract clicks, often misleadingly",
+        "inform accurately",
+        "hide news",
+        "teach grammar"
+       ],
+       "correctIndex": 0,
+       "explanation": "عناوين خادعة لجذب النقر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0065",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "Media literacy helps us:",
+       "options": [
+        "believe everything",
+        "share faster",
+        "ignore sources",
+        "evaluate media messages critically"
+       ],
+       "correctIndex": 3,
+       "explanation": "ثقافة إعلامية نقدية.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0066",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 1: Media and Fake News",
+       "question": "He spread a ______ about the exam date.",
+       "options": [
+        "proof",
+        "truth",
+        "rumour",
+        "fact"
+       ],
+       "correctIndex": 2,
+       "explanation": "rumour شائعة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary and reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 1: Media and Fake News",
+        "page": 36
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Conditional Sentences",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0067",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "If you study hard, you ______ succeed.",
+       "options": [
+        "succeeds yesterday",
+        "succeeded",
+        "will",
+        "would yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحالة الأولى: if + مضارع، will + مصدر.",
+       "difficulty": "سهل",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0068",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "If it rains tomorrow, we ______ at home.",
+       "options": [
+        "stayed",
+        "would stayed",
+        "will stay",
+        "stay yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "شرط مستقبلي محتمل.",
+       "difficulty": "متوسط",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0069",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "If I ______ rich, I would help the poor.",
+       "options": [
+        "will be",
+        "be yesterday",
+        "were",
+        "am"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحالة الثانية: if + ماضي، would + مصدر.",
+       "difficulty": "متوسط",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0070",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "If she had studied, she ______ passed.",
+       "options": [
+        "will",
+        "would",
+        "has",
+        "would have"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحالة الثالثة للندم على الماضي.",
+       "difficulty": "صعب",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0071",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "Water boils if you ______ it to 100°C.",
+       "options": [
+        "will heat",
+        "heated yesterday",
+        "heating",
+        "heat"
+       ],
+       "correctIndex": 3,
+       "explanation": "حقيقة علمية: حالة صفرية.",
+       "difficulty": "سهل",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0072",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "Unless you hurry, you ______ late.",
+       "options": [
+        "be",
+        "will be",
+        "would be yesterday",
+        "are yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "unless تعني if not.",
+       "difficulty": "سهل",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0073",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "If he ______ earlier, he wouldn't have missed the bus.",
+       "options": [
+        "will leave",
+        "leave",
+        "had left",
+        "leaves"
+       ],
+       "correctIndex": 2,
+       "explanation": "حالة ثالثة.",
+       "difficulty": "متوسط",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0074",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 2: Conditional Sentences",
+       "question": "Zero conditional is used for general truths.",
+       "options": [
+        "خطأ",
+        "صح"
+       ],
+       "correctIndex": 1,
+       "explanation": "حقائق عامة.",
+       "difficulty": "متوسط",
+       "skill": "Conditionals",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 2: Conditional Sentences",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Digital Deception",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0075",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "Choose the correct first conditional sentence:",
+       "options": [
+        "If you checked tomorrow, you will avoid.",
+        "If you check, you would avoided.",
+        "If you check the source, you will avoid fake news.",
+        "If you will check, you avoid."
+       ],
+       "correctIndex": 2,
+       "explanation": "حالة أولى صحيحة.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0076",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "If I were you, I ______ share that post.",
+       "options": [
+        "won't yesterday",
+        "don't",
+        "not",
+        "wouldn't"
+       ],
+       "correctIndex": 3,
+       "explanation": "نصيحة بالحالة الثانية.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0077",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "If they ______ the truth, they would apologise.",
+       "options": [
+        "knows",
+        "knew",
+        "know tomorrow",
+        "will know"
+       ],
+       "correctIndex": 1,
+       "explanation": "حالة ثانية.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0078",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "You will be deceived if you ______ everything online.",
+       "options": [
+        "believe",
+        "believed yesterday only",
+        "would believe",
+        "believing"
+       ],
+       "correctIndex": 0,
+       "explanation": "حالة أولى.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0079",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "If the news ______ true, newspapers would publish it.",
+       "options": [
+        "will be",
+        "be",
+        "were",
+        "is tomorrow"
+       ],
+       "correctIndex": 2,
+       "explanation": "حالة ثانية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0080",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 3: Digital Deception",
+       "question": "Had she verified the story, she ______ spread it.",
+       "options": [
+        "wouldn't have",
+        "won't",
+        "doesn't",
+        "not"
+       ],
+       "correctIndex": 0,
+       "explanation": "حالة ثالثة بصيغة Had.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 3: Digital Deception",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Writing an Essay Outline",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0081",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "An essay outline helps you:",
+       "options": [
+        "organise ideas before writing",
+        "avoid writing",
+        "copy others",
+        "write randomly"
+       ],
+       "correctIndex": 0,
+       "explanation": "مخطط تنظيم الأفكار.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0082",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "The introduction of an essay should:",
+       "options": [
+        "present the topic and thesis statement",
+        "give all details",
+        "conclude",
+        "list references only"
+       ],
+       "correctIndex": 0,
+       "explanation": "مقدمة تعرض الفكرة الرئيسية.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0083",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "Each body paragraph should focus on:",
+       "options": [
+        "one main idea with supporting details",
+        "many unrelated ideas",
+        "no idea",
+        "the conclusion"
+       ],
+       "correctIndex": 0,
+       "explanation": "فكرة رئيسية لكل فقرة.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0084",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "Which is a thesis statement?",
+       "options": [
+        "News is on TV.",
+        "I like media.",
+        "Yesterday I read news.",
+        "Fake news harms society and must be stopped."
+       ],
+       "correctIndex": 3,
+       "explanation": "جملة رأي رئيسية.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0085",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "Supporting details include:",
+       "options": [
+        "examples, facts and explanations",
+        "opinions only without proof",
+        "repetition",
+        "slang"
+       ],
+       "correctIndex": 0,
+       "explanation": "أدلة داعمة.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0086",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Truth Vs. Lies",
+       "lesson": "Lesson 4: Writing an Essay Outline",
+       "question": "A conclusion should not:",
+       "options": [
+        "summarise",
+        "restate thesis",
+        "give final thought",
+        "introduce a completely new idea"
+       ],
+       "correctIndex": 3,
+       "explanation": "لا فكرة جديدة في الخاتمة.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Truth Vs. Lies",
+        "lesson": "Lesson 4: Writing an Essay Outline",
+        "page": 46
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Save and Shine",
+   "lessons": [
+    {
+     "title": "Lesson 1: Green Manufacturing",
+     "page": 57,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0087",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Green manufacturing aims to:",
+       "options": [
+        "pollute more",
+        "waste energy",
+        "cut all trees",
+        "produce goods with less harm to the environment"
+       ],
+       "correctIndex": 3,
+       "explanation": "تصنيع صديق للبيئة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0088",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Factories should reduce ______ emissions.",
+       "options": [
+        "water",
+        "light",
+        "carbon",
+        "oxygen"
+       ],
+       "correctIndex": 2,
+       "explanation": "تقليل انبعاثات الكربون.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0089",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Recycling helps to:",
+       "options": [
+        "destroy materials",
+        "save resources and reduce waste",
+        "increase pollution",
+        "waste energy"
+       ],
+       "correctIndex": 1,
+       "explanation": "إعادة التدوير توفر الموارد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0090",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Solar energy is a ______ source of power.",
+       "options": [
+        "harmful",
+        "renewable",
+        "polluting",
+        "limited fossil"
+       ],
+       "correctIndex": 1,
+       "explanation": "طاقة متجددة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0091",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "The word 'sustainable' means:",
+       "options": [
+        "temporary",
+        "expensive only",
+        "harmful",
+        "able to continue without harming the future"
+       ],
+       "correctIndex": 3,
+       "explanation": "sustainable مستدام.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0092",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "We should ______ plastic bags and use cloth ones.",
+       "options": [
+        "use more",
+        "throw in rivers",
+        "burn",
+        "avoid"
+       ],
+       "correctIndex": 3,
+       "explanation": "تجنب البلاستيك.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0093",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Climate change is caused mainly by:",
+       "options": [
+        "greenhouse gas emissions",
+        "recycling",
+        "planting trees",
+        "solar energy"
+       ],
+       "correctIndex": 0,
+       "explanation": "غازات دفيئة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0094",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 1: Green Manufacturing",
+       "question": "Industries must treat waste water before ______ it into rivers.",
+       "options": [
+        "hiding",
+        "releasing",
+        "drinking",
+        "selling"
+       ],
+       "correctIndex": 1,
+       "explanation": "معالجة قبل الصرف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 1: Green Manufacturing",
+        "page": 57
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Verbs + Infinitive or -ing",
+     "page": 61,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0095",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "I enjoy ______ books about nature.",
+       "options": [
+        "reads",
+        "reading",
+        "to read yesterday",
+        "read"
+       ],
+       "correctIndex": 1,
+       "explanation": "enjoy + -ing.",
+       "difficulty": "صعب",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0096",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "She decided ______ a tree in the garden.",
+       "options": [
+        "to plant",
+        "planting yesterday",
+        "plant",
+        "plants"
+       ],
+       "correctIndex": 0,
+       "explanation": "decide + to + مصدر.",
+       "difficulty": "سهل",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0097",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "They avoided ______ plastic bottles.",
+       "options": [
+        "to use yesterday",
+        "use",
+        "uses",
+        "using"
+       ],
+       "correctIndex": 3,
+       "explanation": "avoid + -ing.",
+       "difficulty": "سهل",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0098",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "He promised ______ energy at home.",
+       "options": [
+        "saves",
+        "to save",
+        "saving yesterday",
+        "save"
+       ],
+       "correctIndex": 1,
+       "explanation": "promise + to + مصدر.",
+       "difficulty": "متوسط",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0099",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "We finished ______ the project.",
+       "options": [
+        "doing",
+        "to do yesterday",
+        "do",
+        "does"
+       ],
+       "correctIndex": 0,
+       "explanation": "finish + -ing.",
+       "difficulty": "متوسط",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0100",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "She wants ______ an environmental engineer.",
+       "options": [
+        "becomes",
+        "to become",
+        "becoming yesterday",
+        "become"
+       ],
+       "correctIndex": 1,
+       "explanation": "want + to + مصدر.",
+       "difficulty": "صعب",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0101",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "Stop ______ water while brushing your teeth.",
+       "options": [
+        "to waste yesterday",
+        "waste",
+        "wastes",
+        "wasting"
+       ],
+       "correctIndex": 3,
+       "explanation": "stop + -ing بمعنى توقف عن.",
+       "difficulty": "سهل",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0102",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+       "question": "'Suggest' is followed by verb-ing.",
+       "options": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "suggest doing something.",
+       "difficulty": "سهل",
+       "skill": "Verb patterns",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 2: Verbs + Infinitive or -ing",
+        "page": 61
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Protecting the Environment",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0103",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "Choose the correct sentence with look forward to:",
+       "options": [
+        "I look forward to visits.",
+        "I look forward to visiting the recycling plant.",
+        "I look forward to visit.",
+        "I look forward visit."
+       ],
+       "correctIndex": 1,
+       "explanation": "look forward to + -ing.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0104",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "He admitted ______ the window.",
+       "options": [
+        "break",
+        "breaks",
+        "breaking",
+        "to break yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "admit + -ing.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0105",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "She refused ______ the polluted river.",
+       "options": [
+        "swim",
+        "swims",
+        "to swim in",
+        "swimming yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "refuse + to + مصدر.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0106",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "They suggested ______ a clean-up campaign.",
+       "options": [
+        "organising",
+        "to organise yesterday",
+        "organise",
+        "organises"
+       ],
+       "correctIndex": 0,
+       "explanation": "suggest + -ing.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0107",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "I hope ______ a greener city.",
+       "options": [
+        "sees",
+        "to see",
+        "seeing yesterday",
+        "see"
+       ],
+       "correctIndex": 1,
+       "explanation": "hope + to + مصدر.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0108",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 3: Protecting the Environment",
+       "question": "We can't afford ______ more forests.",
+       "options": [
+        "to lose",
+        "losing yesterday",
+        "lose",
+        "loses"
+       ],
+       "correctIndex": 0,
+       "explanation": "afford + to + مصدر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 3: Protecting the Environment",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Writing a Formal Email",
+     "page": 67,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0109",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "A formal email should begin with:",
+       "options": [
+        "Hi buddy,",
+        "Hey!",
+        "Yo,",
+        "Dear Sir/Madam,"
+       ],
+       "correctIndex": 3,
+       "explanation": "تحية رسمية.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0110",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "A formal email ends with:",
+       "options": [
+        "Cheers mate",
+        "Yours faithfully,",
+        "See you!",
+        "Bye bye"
+       ],
+       "correctIndex": 1,
+       "explanation": "خاتمة رسمية.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0111",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "The subject line should be:",
+       "options": [
+        "empty",
+        "very long story",
+        "a joke",
+        "clear and brief"
+       ],
+       "correctIndex": 3,
+       "explanation": "عنوان واضح مختصر.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0112",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "Which sentence is formal for an enquiry email?",
+       "options": [
+        "Hey, what's up?",
+        "I am writing to inquire about the programme.",
+        "I wanna ask stuff.",
+        "Gimme info."
+       ],
+       "correctIndex": 1,
+       "explanation": "أسلوب رسمي.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0113",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "In a formal email, avoid:",
+       "options": [
+        "greeting",
+        "slang and contractions",
+        "polite language",
+        "paragraphs"
+       ],
+       "correctIndex": 1,
+       "explanation": "تجنب العامية.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0114",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Save and Shine",
+       "lesson": "Lesson 4: Writing a Formal Email",
+       "question": "You should state your purpose:",
+       "options": [
+        "in the first paragraph",
+        "at the very end only",
+        "never",
+        "in the subject only"
+       ],
+       "correctIndex": 0,
+       "explanation": "الغرض مبكرًا.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Save and Shine",
+        "lesson": "Lesson 4: Writing a Formal Email",
+        "page": 67
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Using Technology at Schools",
+   "lessons": [
+    {
+     "title": "Lesson 1: Technology and Language Learning",
+     "page": 69,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0115",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "Online learning allows students to study:",
+       "options": [
+        "once a year",
+        "anytime and anywhere",
+        "only at school",
+        "without internet"
+       ],
+       "correctIndex": 1,
+       "explanation": "مرونة التعلم الإلكتروني.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0116",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "An interactive whiteboard helps teachers:",
+       "options": [
+        "cancel classes",
+        "print books only",
+        "present lessons in an engaging way",
+        "hide lessons"
+       ],
+       "correctIndex": 2,
+       "explanation": "سبورة تفاعلية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0117",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "The word 'digital' relates to:",
+       "options": [
+        "computers and electronic technology",
+        "paper only",
+        "handwriting",
+        "nature"
+       ],
+       "correctIndex": 0,
+       "explanation": "رقمي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0118",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "Students can ______ lessons on educational platforms.",
+       "options": [
+        "hide",
+        "delete",
+        "avoid",
+        "access"
+       ],
+       "correctIndex": 3,
+       "explanation": "الوصول للدروس.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0119",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "Artificial intelligence can personalise learning by:",
+       "options": [
+        "giving same lesson to all always",
+        "replacing teachers completely",
+        "stopping learning",
+        "adapting to each student's level"
+       ],
+       "correctIndex": 3,
+       "explanation": "تعلم مخصص.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0120",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "Too much screen time may harm:",
+       "options": [
+        "reading only",
+        "memory always",
+        "health never",
+        "eyesight and sleep"
+       ],
+       "correctIndex": 3,
+       "explanation": "مخاطر الإفراط.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0121",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "A tablet is useful for:",
+       "options": [
+        "planting",
+        "reading e-books and doing research",
+        "cooking",
+        "driving"
+       ],
+       "correctIndex": 1,
+       "explanation": "استخدامات تعليمية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0122",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 1: Technology and Language Learning",
+       "question": "Teachers use quizzes online to ______ students' progress.",
+       "options": [
+        "assess",
+        "ignore",
+        "punish",
+        "hide"
+       ],
+       "correctIndex": 0,
+       "explanation": "تقييم التقدم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 1: Technology and Language Learning",
+        "page": 69
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Countable and Uncountable Nouns",
+     "page": 73,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0123",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "How ______ students are in your class?",
+       "options": [
+        "many",
+        "much",
+        "little",
+        "a little"
+       ],
+       "correctIndex": 0,
+       "explanation": "many مع المعدود الجمع.",
+       "difficulty": "متوسط",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0124",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "How ______ water do you drink daily?",
+       "options": [
+        "many",
+        "few",
+        "several",
+        "much"
+       ],
+       "correctIndex": 3,
+       "explanation": "much مع غير المعدود.",
+       "difficulty": "متوسط",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0125",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "There is ______ information on the website.",
+       "options": [
+        "few",
+        "several",
+        "a lot of",
+        "many"
+       ],
+       "correctIndex": 2,
+       "explanation": "information غير معدود.",
+       "difficulty": "صعب",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0126",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "I have ______ friends at school.",
+       "options": [
+        "little",
+        "many",
+        "much",
+        "a little"
+       ],
+       "correctIndex": 1,
+       "explanation": "friends معدود.",
+       "difficulty": "سهل",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0127",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "She gave me ______ advice about studying.",
+       "options": [
+        "many",
+        "few",
+        "several",
+        "some"
+       ],
+       "correctIndex": 3,
+       "explanation": "advice غير معدود.",
+       "difficulty": "سهل",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0128",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "There are ______ computers in the lab.",
+       "options": [
+        "several",
+        "much",
+        "a little",
+        "little"
+       ],
+       "correctIndex": 0,
+       "explanation": "computers معدود.",
+       "difficulty": "متوسط",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0129",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "He has ______ time to finish; hurry up.",
+       "options": [
+        "little",
+        "few",
+        "many",
+        "several"
+       ],
+       "correctIndex": 0,
+       "explanation": "little لغير المعدود بمعنى قليل لا يكفي.",
+       "difficulty": "متوسط",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0130",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 2: Countable and Uncountable Nouns",
+       "question": "ما الحكم الصحيح على العبارة التالية؟ «'Furniture' is an uncountable noun.»",
+       "options": [
+        "لا يمكن الحكم عليها من الدرس",
+        "عبارة صحيحة",
+        "عبارة خاطئة",
+        "عبارة صحيحة جزئيًا فقط"
+       ],
+       "correctIndex": 1,
+       "explanation": "أثاث غير معدود.",
+       "difficulty": "صعب",
+       "skill": "Nouns and quantifiers",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 2: Countable and Uncountable Nouns",
+        "page": 73
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: AI in Education",
+     "page": 76,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0131",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "Choose the correct sentence with much:",
+       "options": [
+        "There isn't much homework today.",
+        "There aren't much homework.",
+        "There isn't many homework.",
+        "There aren't a little homework."
+       ],
+       "correctIndex": 0,
+       "explanation": "homework غير معدود.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0132",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "I need ______ help with this lesson.",
+       "options": [
+        "several",
+        "some",
+        "many",
+        "few"
+       ],
+       "correctIndex": 1,
+       "explanation": "help غير معدود.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0133",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "Few students ______ the difficult question.",
+       "options": [
+        "answered",
+        "answers yesterday only",
+        "answering",
+        "answer now only"
+       ],
+       "correctIndex": 0,
+       "explanation": "few + جمع + فعل جمع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0134",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "A little knowledge is ______ than none.",
+       "options": [
+        "good yesterday",
+        "well",
+        "better",
+        "best yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "مقارنة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0135",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "How many ______ do you have?",
+       "options": [
+        "furniture",
+        "books",
+        "information",
+        "advice"
+       ],
+       "correctIndex": 1,
+       "explanation": "books معدود.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0136",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 3: AI in Education",
+       "question": "There is ______ sugar in my tea.",
+       "options": [
+        "several",
+        "a little",
+        "many",
+        "few"
+       ],
+       "correctIndex": 1,
+       "explanation": "sugar غير معدود.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 3: AI in Education",
+        "page": 76
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Writing an Informal Email",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0137",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "An informal email to a friend begins with:",
+       "options": [
+        "Dear Ahmed, / Hi Ahmed,",
+        "Dear Sir,",
+        "To whom it may concern,",
+        "Yours faithfully,"
+       ],
+       "correctIndex": 0,
+       "explanation": "تحية غير رسمية.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0138",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "Informal emails may use:",
+       "options": [
+        "very formal language only",
+        "legal terms",
+        "no greeting",
+        "contractions like I'm and don't"
+       ],
+       "correctIndex": 3,
+       "explanation": "اختصارات مقبولة.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0139",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "You write an informal email to:",
+       "options": [
+        "a company manager",
+        "an official",
+        "a stranger formally",
+        "a friend or family member"
+       ],
+       "correctIndex": 3,
+       "explanation": "للمقربين.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0140",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "Which closing is informal?",
+       "options": [
+        "Yours faithfully,",
+        "Respectfully yours,",
+        "Sincerely yours, formal",
+        "Best wishes, / See you soon,"
+       ],
+       "correctIndex": 3,
+       "explanation": "خاتمة ودية.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0141",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "An informal email should sound:",
+       "options": [
+        "angry",
+        "friendly and natural",
+        "cold and official",
+        "legal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نبرة ودية.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0142",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Using Technology at Schools",
+       "lesson": "Lesson 4: Writing an Informal Email",
+       "question": "You can ask questions in an informal email to:",
+       "options": [
+        "hide information",
+        "keep the conversation going",
+        "end friendship",
+        "be rude"
+       ],
+       "correctIndex": 1,
+       "explanation": "تفاعل ودي.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Using Technology at Schools",
+        "lesson": "Lesson 4: Writing an Informal Email",
+        "page": 78
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Job Hunting",
+   "lessons": [
+    {
+     "title": "Lesson 1: Careers and First Impressions",
+     "page": 80,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0143",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "A CV is a document that shows your:",
+       "options": [
+        "education, skills and experience",
+        "hobbies only",
+        "family photos",
+        "secrets"
+       ],
+       "correctIndex": 0,
+       "explanation": "السيرة الذاتية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0144",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "In a job interview, you should:",
+       "options": [
+        "arrive late",
+        "use your phone",
+        "interrupt",
+        "arrive on time and dress smartly"
+       ],
+       "correctIndex": 3,
+       "explanation": "انطباع أول جيد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0145",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "An employer is a person who:",
+       "options": [
+        "studies",
+        "hires workers",
+        "applies for a job",
+        "retires"
+       ],
+       "correctIndex": 1,
+       "explanation": "صاحب العمل.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0146",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "She applied ______ a job at a bank.",
+       "options": [
+        "for",
+        "to",
+        "on",
+        "at"
+       ],
+       "correctIndex": 0,
+       "explanation": "apply for يتقدم لوظيفة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0147",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "Good communication skills are ______ for most jobs.",
+       "options": [
+        "harmful",
+        "rare",
+        "essential",
+        "useless"
+       ],
+       "correctIndex": 2,
+       "explanation": "مهارات تواصل أساسية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0148",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "A career is:",
+       "options": [
+        "a holiday",
+        "a hobby only",
+        "a short visit",
+        "a profession you do for a long time"
+       ],
+       "correctIndex": 3,
+       "explanation": "مسار مهني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0149",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "He has experience ______ teaching children.",
+       "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+       ],
+       "correctIndex": 0,
+       "explanation": "experience in خبرة في.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0150",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 1: Careers and First Impressions",
+       "question": "Teamwork means:",
+       "options": [
+        "working well with others",
+        "working alone always",
+        "competing unfairly",
+        "ignoring colleagues"
+       ],
+       "correctIndex": 0,
+       "explanation": "عمل جماعي.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 1: Careers and First Impressions",
+        "page": 80
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Definite and Indefinite Articles",
+     "page": 84,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0151",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "She is ______ honest person.",
+       "options": [
+        "no article",
+        "an",
+        "a",
+        "the"
+       ],
+       "correctIndex": 1,
+       "explanation": "an قبل صوت متحرك.",
+       "difficulty": "سهل",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0152",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "I saw ______ film last night; ______ film was exciting.",
+       "options": [
+        "the / a",
+        "an / the",
+        "a / a",
+        "a / the"
+       ],
+       "correctIndex": 3,
+       "explanation": "أول ذكر a ثم the.",
+       "difficulty": "سهل",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0153",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "______ Nile is the longest river in the world.",
+       "options": [
+        "The",
+        "A",
+        "An",
+        "No article"
+       ],
+       "correctIndex": 0,
+       "explanation": "أسماء الأنهار مع the.",
+       "difficulty": "متوسط",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0154",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "He plays ______ football every Friday.",
+       "options": [
+        "a",
+        "an",
+        "no article (—)",
+        "the"
+       ],
+       "correctIndex": 2,
+       "explanation": "الرياضات بلا أداة.",
+       "difficulty": "متوسط",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0155",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "She wants to be ______ engineer.",
+       "options": [
+        "no article",
+        "an",
+        "a",
+        "the"
+       ],
+       "correctIndex": 1,
+       "explanation": "مهنة تبدأ بصوت متحرك.",
+       "difficulty": "صعب",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0156",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "______ sun rises in the east.",
+       "options": [
+        "An",
+        "No article",
+        "The",
+        "A"
+       ],
+       "correctIndex": 2,
+       "explanation": "شيء فريد.",
+       "difficulty": "سهل",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0157",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "I have ______ idea.",
+       "options": [
+        "the",
+        "no article",
+        "an",
+        "a"
+       ],
+       "correctIndex": 2,
+       "explanation": "idea تبدأ بصوت متحرك.",
+       "difficulty": "سهل",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0158",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 2: Definite and Indefinite Articles",
+       "question": "We use 'the' before musical instruments: play the piano.",
+       "options": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "الآلات الموسيقية مع the.",
+       "difficulty": "متوسط",
+       "skill": "Articles",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 2: Definite and Indefinite Articles",
+        "page": 84
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Job Interviews",
+     "page": 87,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0159",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "Choose the correct sentence with a superlative:",
+       "options": [
+        "She is an best candidate.",
+        "She is the best candidate for the job.",
+        "She is best candidate.",
+        "She is a best candidate."
+       ],
+       "correctIndex": 1,
+       "explanation": "صيغة تفضيل مع the.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0160",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "He works as ______ teacher.",
+       "options": [
+        "the",
+        "no article",
+        "a",
+        "an"
+       ],
+       "correctIndex": 2,
+       "explanation": "مهنة مفردة.",
+       "difficulty": "صعب",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0161",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "______ honesty is the best policy.",
+       "options": [
+        "A",
+        "An",
+        "No article (—)",
+        "The"
+       ],
+       "correctIndex": 2,
+       "explanation": "مفاهيم مجردة عامة بلا أداة.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0162",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "They stayed at ______ hotel near ______ airport.",
+       "options": [
+        "an / the",
+        "a / a",
+        "a / the",
+        "the / a"
+       ],
+       "correctIndex": 2,
+       "explanation": "ذكر أول ثم محدد.",
+       "difficulty": "سهل",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0163",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "Mount Everest is ______ highest mountain.",
+       "options": [
+        "an",
+        "no article",
+        "the",
+        "a"
+       ],
+       "correctIndex": 2,
+       "explanation": "تفضيل عليا.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0164",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 3: Job Interviews",
+       "question": "I go to ______ school by bus every day.",
+       "options": [
+        "a",
+        "an",
+        "no article (—)",
+        "the"
+       ],
+       "correctIndex": 2,
+       "explanation": "الغرض الأساسي من المكان.",
+       "difficulty": "متوسط",
+       "skill": "Grammar in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 3: Job Interviews",
+        "page": 87
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Writing a CV",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-s1-english-t1-q0165",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "A CV should be:",
+       "options": [
+        "full of jokes",
+        "without contact details",
+        "clear, brief and well organised",
+        "very long and messy"
+       ],
+       "correctIndex": 2,
+       "explanation": "سيرة ذاتية واضحة.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0166",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "In a CV, you list your experience:",
+       "options": [
+        "oldest only",
+        "without dates",
+        "starting with the most recent",
+        "randomly"
+       ],
+       "correctIndex": 2,
+       "explanation": "ترتيب زمني عكسي.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0167",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "Which section belongs in a CV?",
+       "options": [
+        "Family secrets",
+        "Shopping list",
+        "Education and skills",
+        "Daily diary"
+       ],
+       "correctIndex": 2,
+       "explanation": "أقسام السيرة الذاتية.",
+       "difficulty": "سهل",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0168",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "You should tailor your CV to:",
+       "options": [
+        "your hobbies only",
+        "no job",
+        "the job you are applying for",
+        "every job identically"
+       ],
+       "correctIndex": 2,
+       "explanation": "تخصيص للوظيفة.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0169",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "Avoid in a CV:",
+       "options": [
+        "spelling mistakes and false information",
+        "true qualifications",
+        "contact email",
+        "relevant skills"
+       ],
+       "correctIndex": 0,
+       "explanation": "دقة وصدق.",
+       "difficulty": "متوسط",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s1-english-t1-q0170",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الأول الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Job Hunting",
+       "lesson": "Lesson 4: Writing a CV",
+       "question": "A cover letter explains:",
+       "options": [
+        "why you are suitable for the job",
+        "your life story fully",
+        "your salary demands only",
+        "nothing"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطاب تغطية.",
+       "difficulty": "صعب",
+       "skill": "Writing",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Job Hunting",
+        "lesson": "Lesson 4: Writing a CV",
+        "page": 90
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5647 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف السادس الابتدائي",
+  "track": "لغات",
+  "term": 1,
+  "subject": "Math",
+  "sourceBook": "Math-الرياضيات-بالإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-السادس/Math-الرياضيات-بالإنجليزية.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Unit 1: Divisibility, Factors, and Multiples",
+   "lessons": [
+    {
+     "title": "Lesson 1: Divisibility",
+     "page": 1,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "What is the greatest common factor (GCF) of 24 and 12?",
+       "options": [
+        "1",
+        "12",
+        "14",
+        "24"
+       ],
+       "correctIndex": 1,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "Which number is a multiple of 8?",
+       "options": [
+        "49",
+        "47",
+        "57",
+        "48"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 48=8×6.",
+       "difficulty": "سهل",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "Which number is prime?",
+       "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الأولي له عاملان فقط: 1 ونفسه.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الأولية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "What is the greatest common factor (GCF) of 40 and 24?",
+       "options": [
+        "1",
+        "8",
+        "10",
+        "16"
+       ],
+       "correctIndex": 1,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "What is the least common multiple (LCM) of 2 and 7?",
+       "options": [
+        "7",
+        "14",
+        "16",
+        "21"
+       ],
+       "correctIndex": 1,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "صعب",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "Which number is a factor of 36?",
+       "options": [
+        "11",
+        "7",
+        "10",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 36÷4=9 دون باقٍ.",
+       "difficulty": "سهل",
+       "skill": "العوامل",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 1: Divisibility",
+       "question": "Which number is a multiple of 7?",
+       "options": [
+        "43",
+        "41",
+        "50",
+        "42"
+       ],
+       "correctIndex": 3,
+       "explanation": "لأن 42=7×6.",
+       "difficulty": "متوسط",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 1: Divisibility",
+        "page": 1
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Factorizing a Number to Its Prime Factors",
+     "page": 3,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "What is the least common multiple (LCM) of 6 and 9?",
+       "options": [
+        "18",
+        "24",
+        "54",
+        "9"
+       ],
+       "correctIndex": 0,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "Which number is a multiple of 4?",
+       "options": [
+        "25",
+        "20",
+        "21",
+        "19"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 20=4×5.",
+       "difficulty": "متوسط",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "Which number is a factor of 60?",
+       "options": [
+        "11",
+        "6",
+        "7",
+        "13"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 60÷6=10 دون باقٍ.",
+       "difficulty": "متوسط",
+       "skill": "العوامل",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "What is the greatest common factor (GCF) of 36 and 16?",
+       "options": [
+        "4",
+        "6",
+        "8",
+        "1"
+       ],
+       "correctIndex": 0,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "صعب",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "What is the greatest common factor (GCF) of 36 and 30?",
+       "options": [
+        "6",
+        "8",
+        "12",
+        "1"
+       ],
+       "correctIndex": 0,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "Which number is a factor of 40?",
+       "options": [
+        "3",
+        "13",
+        "2",
+        "11"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 40÷2=20 دون باقٍ.",
+       "difficulty": "سهل",
+       "skill": "العوامل",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+       "question": "What is the greatest common factor (GCF) of 24 and 20?",
+       "options": [
+        "6",
+        "8",
+        "1",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "صعب",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 2: Factorizing a Number to Its Prime Factors",
+        "page": 3
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Writing Expressions Using the G.C.F",
+     "page": 5,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "Which number is a multiple of 6?",
+       "options": [
+        "17",
+        "25",
+        "18",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 18=6×3.",
+       "difficulty": "متوسط",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "What is the least common multiple (LCM) of 4 and 3?",
+       "options": [
+        "15",
+        "9",
+        "12",
+        "16"
+       ],
+       "correctIndex": 2,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "What is the least common multiple (LCM) of 7 and 10?",
+       "options": [
+        "80",
+        "60",
+        "70",
+        "77"
+       ],
+       "correctIndex": 2,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "صعب",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "What is the greatest common factor (GCF) of 48 and 20?",
+       "options": [
+        "6",
+        "8",
+        "1",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "What is the least common multiple (LCM) of 7 and 5?",
+       "options": [
+        "40",
+        "30",
+        "35",
+        "42"
+       ],
+       "correctIndex": 2,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+       "question": "What is the greatest common factor (GCF) of 36 and 20?",
+       "options": [
+        "8",
+        "1",
+        "4",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 3: Writing Expressions Using the G.C.F",
+        "page": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Analyzing Least Common Multiples",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "What is the greatest common factor (GCF) of 24 and 16?",
+       "options": [
+        "16",
+        "1",
+        "8",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "Which number is a factor of 12?",
+       "options": [
+        "11",
+        "4",
+        "7",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 12÷4=3 دون باقٍ.",
+       "difficulty": "صعب",
+       "skill": "العوامل",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "Which number is a multiple of 11?",
+       "options": [
+        "76",
+        "89",
+        "77",
+        "78"
+       ],
+       "correctIndex": 2,
+       "explanation": "لأن 77=11×7.",
+       "difficulty": "سهل",
+       "skill": "المضاعفات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "What is the least common multiple (LCM) of 9 and 2?",
+       "options": [
+        "16",
+        "18",
+        "27",
+        "20"
+       ],
+       "correctIndex": 1,
+       "explanation": "أصغر مضاعف مشترك بين العددين.",
+       "difficulty": "سهل",
+       "skill": "المضاعف المشترك الأصغر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "What is the greatest common factor (GCF) of 48 and 12?",
+       "options": [
+        "14",
+        "24",
+        "1",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 1: Divisibility, Factors, and Multiples",
+       "lesson": "Lesson 4: Analyzing Least Common Multiples",
+       "question": "What is the greatest common factor (GCF) of 40 and 20?",
+       "options": [
+        "1",
+        "20",
+        "22",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "أكبر عامل مشترك بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "العامل المشترك الأكبر",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 1: Divisibility, Factors, and Multiples",
+        "lesson": "Lesson 4: Analyzing Least Common Multiples",
+        "page": 8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Rational Numbers",
+   "lessons": [
+    {
+     "title": "Lesson 1: Using a Number Line to Describe Data",
+     "page": 15,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "What is the absolute value of −6?",
+       "options": [
+        "negative 6",
+        "7",
+        "0",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "صعب",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "Which number is greater: -19 or 3?",
+       "options": [
+        "negative 19",
+        "They are equal",
+        "0",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "(negative 13) + (negative 2) = ?",
+       "options": [
+        "15",
+        "negative 15",
+        "negative 14",
+        "negative 11"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع مراعاة الإشارات.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "(14) − (6) = ?",
+       "options": [
+        "9",
+        "7",
+        "8",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "(negative 1) + (12) = ?",
+       "options": [
+        "13",
+        "11",
+        "12",
+        "negative 13"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع مراعاة الإشارات.",
+       "difficulty": "متوسط",
+       "skill": "جمع الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 1: Using a Number Line to Describe Data",
+       "question": "What is the absolute value of −17?",
+       "options": [
+        "negative 17",
+        "18",
+        "0",
+        "17"
+       ],
+       "correctIndex": 3,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "صعب",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 1: Using a Number Line to Describe Data",
+        "page": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+     "page": 19,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "What is the absolute value of −16?",
+       "options": [
+        "negative 16",
+        "17",
+        "0",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "سهل",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "(negative 3) − (negative 6) = ?",
+       "options": [
+        "3",
+        "negative 9",
+        "4",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "(negative 1) − (negative 5) = ?",
+       "options": [
+        "negative 6",
+        "5",
+        "3",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "Which number is greater: -19 or 18?",
+       "options": [
+        "negative 19",
+        "They are equal",
+        "0",
+        "18"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "(12) − (9) = ?",
+       "options": [
+        "4",
+        "2",
+        "3",
+        "21"
+       ],
+       "correctIndex": 2,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "صعب",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+       "question": "Which number is greater: -15 or 18?",
+       "options": [
+        "They are equal",
+        "0",
+        "18",
+        "negative 15"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 2: Using a Number Line and Symbols to Compare Numbers",
+        "page": 19
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Analyzing Rational Numbers by Using Models",
+     "page": 23,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "Which fraction is equivalent to 1/6?",
+       "options": [
+        "1/24",
+        "5/24",
+        "4/24",
+        "4/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 4.",
+       "difficulty": "سهل",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "Subtract: 5/8 − 3/8 = ?",
+       "options": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "A shape is divided into 5 equal parts and 2 parts are shaded. What fraction is shaded?",
+       "options": [
+        "2/6",
+        "3/5",
+        "2/5",
+        "5/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "Which fraction is equivalent to 1/4?",
+       "options": [
+        "1/20",
+        "6/20",
+        "5/20",
+        "5/4"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 5.",
+       "difficulty": "صعب",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "Subtract: 7/8 − 6/8 = ?",
+       "options": [
+        "1/16",
+        "1/4",
+        "0",
+        "1/8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 8.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+       "question": "Subtract: 2/5 − 1/5 = ?",
+       "options": [
+        "0",
+        "1/10",
+        "1/5",
+        "2/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 5.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 3: Analyzing Rational Numbers by Using Models",
+        "page": 23
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Comparing and Ordering Rational Numbers",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "Which number is greater: -12 or 17?",
+       "options": [
+        "17",
+        "negative 12",
+        "They are equal",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "(negative 5) − (negative 3) = ?",
+       "options": [
+        "negative 3",
+        "negative 2",
+        "negative 8",
+        "negative 1"
+       ],
+       "correctIndex": 1,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "متوسط",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "What is the absolute value of −12?",
+       "options": [
+        "12",
+        "negative 12",
+        "13",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "صعب",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "Which number is greater: -5 or 11?",
+       "options": [
+        "0",
+        "11",
+        "negative 5",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "(negative 8) − (8) = ?",
+       "options": [
+        "negative 17",
+        "negative 16",
+        "0",
+        "negative 15"
+       ],
+       "correctIndex": 1,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+       "question": "What is the absolute value of −7?",
+       "options": [
+        "negative 7",
+        "8",
+        "0",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 4: Comparing and Ordering Rational Numbers",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Exploring Absolute Value",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "Which number is greater: -17 or 18?",
+       "options": [
+        "negative 17",
+        "They are equal",
+        "0",
+        "18"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "(15) + (10) = ?",
+       "options": [
+        "24",
+        "25",
+        "26",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع مراعاة الإشارات.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "(20) − (8) = ?",
+       "options": [
+        "28",
+        "13",
+        "11",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "(negative 3) − (7) = ?",
+       "options": [
+        "negative 11",
+        "negative 10",
+        "4",
+        "negative 9"
+       ],
+       "correctIndex": 1,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "What is the absolute value of −10?",
+       "options": [
+        "10",
+        "negative 10",
+        "11",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 5: Exploring Absolute Value",
+       "question": "Which number is greater: -14 or 7?",
+       "options": [
+        "They are equal",
+        "0",
+        "7",
+        "negative 14"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 5: Exploring Absolute Value",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Comparing Absolute Values",
+     "page": 31,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "Which number is greater: -14 or 2?",
+       "options": [
+        "2",
+        "negative 14",
+        "They are equal",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "(negative 7) − (negative 10) = ?",
+       "options": [
+        "3",
+        "negative 17",
+        "4",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "(11) − (negative 5) = ?",
+       "options": [
+        "17",
+        "15",
+        "16",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "سهل",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "What is the absolute value of −2?",
+       "options": [
+        "2",
+        "negative 2",
+        "3",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "Which number is greater: -12 or 8?",
+       "options": [
+        "They are equal",
+        "0",
+        "8",
+        "negative 12"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 2: Rational Numbers",
+       "lesson": "Lesson 6: Comparing Absolute Values",
+       "question": "(negative 9) − (4) = ?",
+       "options": [
+        "negative 12",
+        "negative 14",
+        "negative 13",
+        "negative 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "طرح عدد يعني إضافة عكسه.",
+       "difficulty": "صعب",
+       "skill": "طرح الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 2: Rational Numbers",
+        "lesson": "Lesson 6: Comparing Absolute Values",
+        "page": 31
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Algebraic Expressions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Creating Mathematical Expressions",
+     "page": 35,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "If x = 14, what is the value of 7x + 16?",
+       "options": [
+        "114",
+        "98",
+        "37",
+        "115"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ14: 7×14+16.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "Simplify: 6x + 8x",
+       "options": [
+        "14x",
+        "48x",
+        "14x²",
+        "2x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "Simplify: 2x + 5x",
+       "options": [
+        "7x²",
+        "3x",
+        "7x",
+        "10x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "Which expression means '4 times a number n, increased by 5'?",
+       "options": [
+        "4n plus 5",
+        "4 plus 5n",
+        "4(n plus 5)",
+        "n/4 plus 5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "متوسط",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "Which expression means '3 times a number n, increased by 5'?",
+       "options": [
+        "n/3 plus 5",
+        "3n plus 5",
+        "3 plus 5n",
+        "3(n plus 5)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "صعب",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 1: Creating Mathematical Expressions",
+       "question": "Simplify: 8x + 9x",
+       "options": [
+        "17x²",
+        "1x",
+        "17x",
+        "72x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 1: Creating Mathematical Expressions",
+        "page": 35
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Analyzing Mathematical Expressions",
+     "page": 39,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "Which expression means '8 times a number n, increased by 5'?",
+       "options": [
+        "n/8 plus 5",
+        "8n plus 5",
+        "8 plus 5n",
+        "8(n plus 5)"
+       ],
+       "correctIndex": 1,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "سهل",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "Simplify: 9x + 4x",
+       "options": [
+        "13x²",
+        "5x",
+        "13x",
+        "36x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "Simplify: 9x + 3x",
+       "options": [
+        "27x",
+        "12x²",
+        "6x",
+        "12x"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "If x = 10, what is the value of 2x + 9?",
+       "options": [
+        "20",
+        "21",
+        "30",
+        "29"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ10: 2×10+9.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "If x = 6, what is the value of 5x + 20?",
+       "options": [
+        "51",
+        "50",
+        "30",
+        "31"
+       ],
+       "correctIndex": 1,
+       "explanation": "نعوض عن x بـ6: 5×6+20.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+       "question": "Simplify: 3x + 4x",
+       "options": [
+        "7x²",
+        "1x",
+        "7x",
+        "12x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 2: Analyzing Mathematical Expressions",
+        "page": 39
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Writing Algebraic Expressions",
+     "page": 43,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "Which expression means '6 times a number n, increased by 5'?",
+       "options": [
+        "6 plus 5n",
+        "6(n plus 5)",
+        "n/6 plus 5",
+        "6n plus 5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "متوسط",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "If x = 6, what is the value of 5x + 6?",
+       "options": [
+        "30",
+        "17",
+        "37",
+        "36"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ6: 5×6+6.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "Simplify: 2x + 7x",
+       "options": [
+        "5x",
+        "9x",
+        "14x",
+        "9x²"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "صعب",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "Simplify: 7x + 2x",
+       "options": [
+        "9x²",
+        "5x",
+        "9x",
+        "14x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "Simplify: 7x + 7x",
+       "options": [
+        "14x",
+        "49x",
+        "14x²",
+        "0x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 3: Writing Algebraic Expressions",
+       "question": "If x = 3, what is the value of 6x + 8?",
+       "options": [
+        "17",
+        "27",
+        "26",
+        "18"
+       ],
+       "correctIndex": 2,
+       "explanation": "نعوض عن x بـ3: 6×3+8.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 3: Writing Algebraic Expressions",
+        "page": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Ordering of Operations and Exponents",
+     "page": 47,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Add: 7² + 4 = ?",
+       "options": [
+        "54",
+        "121",
+        "53",
+        "18"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الأس أولًا ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Add: 8² + 8 = ?",
+       "options": [
+        "256",
+        "72",
+        "24",
+        "73"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الأس أولًا ثم نجمع.",
+       "difficulty": "صعب",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Multiply: 7 + 9 × 2 = ?",
+       "options": [
+        "24",
+        "25",
+        "32",
+        "26"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب أولًا ثم نجمع حسب ترتيب العمليات.",
+       "difficulty": "سهل",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Add: 9² + 2 = ?",
+       "options": [
+        "121",
+        "83",
+        "20",
+        "84"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الأس أولًا ثم نجمع.",
+       "difficulty": "سهل",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Add: 8² + 6 = ?",
+       "options": [
+        "196",
+        "70",
+        "22",
+        "71"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الأس أولًا ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 4: Ordering of Operations and Exponents",
+       "question": "Add: 5² + 3 = ?",
+       "options": [
+        "64",
+        "28",
+        "13",
+        "29"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الأس أولًا ثم نجمع.",
+       "difficulty": "متوسط",
+       "skill": "ترتيب العمليات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 4: Ordering of Operations and Exponents",
+        "page": 47
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Evaluating Algebraic Expressions",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "Which expression means '2 times a number n, increased by 5'?",
+       "options": [
+        "2n plus 5",
+        "2 plus 5n",
+        "2(n plus 5)",
+        "n/2 plus 5"
+       ],
+       "correctIndex": 0,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "صعب",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "If x = 6, what is the value of 7x + 11?",
+       "options": [
+        "53",
+        "42",
+        "24",
+        "54"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ6: 7×6+11.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "Simplify: 8x + 3x",
+       "options": [
+        "11x",
+        "24x",
+        "11x²",
+        "5x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "Simplify: 2x + 8x",
+       "options": [
+        "10x",
+        "16x",
+        "10x²",
+        "6x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "Simplify: 8x + 2x",
+       "options": [
+        "6x",
+        "10x",
+        "16x",
+        "10x²"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+       "question": "If x = 3, what is the value of 3x + 18?",
+       "options": [
+        "9",
+        "24",
+        "28",
+        "27"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ3: 3×3+18.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 5: Evaluating Algebraic Expressions",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 6: Applications on Algebraic Expressions",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "If x = 4, what is the value of 7x + 14?",
+       "options": [
+        "43",
+        "42",
+        "28",
+        "25"
+       ],
+       "correctIndex": 1,
+       "explanation": "نعوض عن x بـ4: 7×4+14.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "If x = 4, what is the value of 8x + 16?",
+       "options": [
+        "32",
+        "28",
+        "49",
+        "48"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ4: 8×4+16.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "If x = 14, what is the value of 8x + 7?",
+       "options": [
+        "120",
+        "119",
+        "112",
+        "29"
+       ],
+       "correctIndex": 1,
+       "explanation": "نعوض عن x بـ14: 8×14+7.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "Which expression means '5 times a number n, increased by 5'?",
+       "options": [
+        "5(n plus 5)",
+        "n/5 plus 5",
+        "5n plus 5",
+        "5 plus 5n"
+       ],
+       "correctIndex": 2,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "متوسط",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "If x = 12, what is the value of 9x + 7?",
+       "options": [
+        "115",
+        "108",
+        "28",
+        "116"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ12: 9×12+7.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 6: Applications on Algebraic Expressions",
+       "question": "Which expression means '9 times a number n, increased by 5'?",
+       "options": [
+        "9 plus 5n",
+        "9(n plus 5)",
+        "n/9 plus 5",
+        "9n plus 5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "سهل",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 6: Applications on Algebraic Expressions",
+        "page": 52
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 7: Determining Equivalent Algebraic Expressions",
+     "page": 55,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "Simplify: 3x + 8x",
+       "options": [
+        "11x²",
+        "5x",
+        "11x",
+        "24x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "If x = 12, what is the value of 9x + 19?",
+       "options": [
+        "128",
+        "127",
+        "108",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "نعوض عن x بـ12: 9×12+19.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "If x = 7, what is the value of 3x + 6?",
+       "options": [
+        "21",
+        "16",
+        "28",
+        "27"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ7: 3×7+6.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "If x = 15, what is the value of 5x + 16?",
+       "options": [
+        "91",
+        "75",
+        "36",
+        "92"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ15: 5×15+16.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "Simplify: 7x + 6x",
+       "options": [
+        "1x",
+        "13x",
+        "42x",
+        "13x²"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 3: Algebraic Expressions",
+       "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+       "question": "Simplify: 6x + 4x",
+       "options": [
+        "24x",
+        "10x²",
+        "2x",
+        "10x"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 3: Algebraic Expressions",
+        "lesson": "Lesson 7: Determining Equivalent Algebraic Expressions",
+        "page": 55
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Equations and Inequalities",
+   "lessons": [
+    {
+     "title": "Lesson 1: Solving Algebraic Equations",
+     "page": 59,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If 5x + 10 = 120, what is x?",
+       "options": [
+        "10",
+        "22",
+        "23",
+        "21"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح أولًا ثم نقسم على المعامل.",
+       "difficulty": "متوسط",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If x + 37 = 66, what is x?",
+       "options": [
+        "37",
+        "29",
+        "30",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح من الطرفين العدد نفسه.",
+       "difficulty": "متوسط",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If 11x = 330, what is x?",
+       "options": [
+        "31",
+        "29",
+        "11",
+        "30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم الطرفين على معامل x.",
+       "difficulty": "صعب",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If 3x = 42, what is x?",
+       "options": [
+        "15",
+        "13",
+        "3",
+        "14"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم الطرفين على معامل x.",
+       "difficulty": "سهل",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If 4x + 18 = 70, what is x?",
+       "options": [
+        "14",
+        "12",
+        "18",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح أولًا ثم نقسم على المعامل.",
+       "difficulty": "سهل",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 1: Solving Algebraic Equations",
+       "question": "If 9x = 63, what is x?",
+       "options": [
+        "8",
+        "6",
+        "9",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم الطرفين على معامل x.",
+       "difficulty": "متوسط",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 1: Solving Algebraic Equations",
+        "page": 59
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Exploring Inequalities",
+     "page": 61,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "What is the absolute value of −4?",
+       "options": [
+        "5",
+        "0",
+        "4",
+        "negative 4"
+       ],
+       "correctIndex": 2,
+       "explanation": "القيمة المطلقة هي البعد عن الصفر.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المطلقة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "(negative 12) + (negative 10) = ?",
+       "options": [
+        "negative 2",
+        "22",
+        "negative 22",
+        "negative 21"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع مراعاة الإشارات.",
+       "difficulty": "صعب",
+       "skill": "جمع الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "Which number is greater: -16 or 15?",
+       "options": [
+        "They are equal",
+        "0",
+        "15",
+        "negative 16"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "(1) + (8) = ?",
+       "options": [
+        "8",
+        "9",
+        "10",
+        "negative 7"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع مراعاة الإشارات.",
+       "difficulty": "سهل",
+       "skill": "جمع الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "Which number is greater: -19 or 13?",
+       "options": [
+        "0",
+        "13",
+        "negative 19",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 2: Exploring Inequalities",
+       "question": "Which number is greater: -16 or 7?",
+       "options": [
+        "7",
+        "negative 16",
+        "They are equal",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأعداد الموجبة أكبر من السالبة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد الصحيحة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 2: Exploring Inequalities",
+        "page": 61
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Solving Inequalities",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If 4x = 92, what is x?",
+       "options": [
+        "22",
+        "4",
+        "23",
+        "24"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم الطرفين على معامل x.",
+       "difficulty": "صعب",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If x + 12 = 39, what is x?",
+       "options": [
+        "26",
+        "12",
+        "27",
+        "28"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح من الطرفين العدد نفسه.",
+       "difficulty": "سهل",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If 12x = 180, what is x?",
+       "options": [
+        "16",
+        "14",
+        "12",
+        "15"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم الطرفين على معامل x.",
+       "difficulty": "سهل",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If x − 20 = 14, what is x?",
+       "options": [
+        "35",
+        "34",
+        "14",
+        "15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف العدد نفسه إلى الطرفين.",
+       "difficulty": "متوسط",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If x − 11 = 25, what is x?",
+       "options": [
+        "36",
+        "25",
+        "14",
+        "37"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف العدد نفسه إلى الطرفين.",
+       "difficulty": "متوسط",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 4: Equations and Inequalities",
+       "lesson": "Lesson 3: Solving Inequalities",
+       "question": "If x − 7 = 7, what is x?",
+       "options": [
+        "15",
+        "14",
+        "7",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف العدد نفسه إلى الطرفين.",
+       "difficulty": "صعب",
+       "skill": "حل المعادلات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 4: Equations and Inequalities",
+        "lesson": "Lesson 3: Solving Inequalities",
+        "page": 64
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Dependent and Independent Variables",
+   "lessons": [
+    {
+     "title": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+     "page": 69,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "Simplify: 6x + 2x",
+       "options": [
+        "8x",
+        "12x",
+        "8x²",
+        "4x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "Simplify: 9x + 8x",
+       "options": [
+        "72x",
+        "17x²",
+        "1x",
+        "17x"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "Simplify: 7x + 9x",
+       "options": [
+        "16x²",
+        "2x",
+        "16x",
+        "63x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "Simplify: 6x + 7x",
+       "options": [
+        "13x²",
+        "1x",
+        "13x",
+        "42x"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "متوسط",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "If x = 3, what is the value of 6x + 16?",
+       "options": [
+        "34",
+        "18",
+        "25",
+        "35"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ3: 6×3+16.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+       "question": "Simplify: 3x + 3x",
+       "options": [
+        "6x",
+        "9x",
+        "6x²",
+        "0x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 1: The Relationship Between Dependent and Independent Variables",
+        "page": 69
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Applications on Dependent and Independent Variables",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "If x = 3, what is the value of 6x + 10?",
+       "options": [
+        "28",
+        "18",
+        "19",
+        "29"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ3: 6×3+10.",
+       "difficulty": "سهل",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "If x = 11, what is the value of 5x + 10?",
+       "options": [
+        "65",
+        "55",
+        "26",
+        "66"
+       ],
+       "correctIndex": 0,
+       "explanation": "نعوض عن x بـ11: 5×11+10.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "If x = 11, what is the value of 6x + 2?",
+       "options": [
+        "69",
+        "68",
+        "66",
+        "19"
+       ],
+       "correctIndex": 1,
+       "explanation": "نعوض عن x بـ11: 6×11+2.",
+       "difficulty": "متوسط",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "If x = 11, what is the value of 5x + 14?",
+       "options": [
+        "55",
+        "30",
+        "70",
+        "69"
+       ],
+       "correctIndex": 3,
+       "explanation": "نعوض عن x بـ11: 5×11+14.",
+       "difficulty": "صعب",
+       "skill": "التعويض في العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "Which expression means '7 times a number n, increased by 5'?",
+       "options": [
+        "7 plus 5n",
+        "7(n plus 5)",
+        "n/7 plus 5",
+        "7n plus 5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نترجم العبارة اللفظية إلى جبرية.",
+       "difficulty": "سهل",
+       "skill": "كتابة العبارات الجبرية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+       "question": "Simplify: 6x + 6x",
+       "options": [
+        "12x",
+        "36x",
+        "12x²",
+        "0x"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الحدود المتشابهة.",
+       "difficulty": "سهل",
+       "skill": "تبسيط العبارات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 2: Applications on Dependent and Independent Variables",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+     "page": 74,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What comes next in the pattern 19, 21, 23, 25, ...?",
+       "options": [
+        "27",
+        "28",
+        "25",
+        "23"
+       ],
+       "correctIndex": 0,
+       "explanation": "كل مرة نضيف 2.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What comes next in the pattern 37, 35, 33, 31, ...?",
+       "options": [
+        "33",
+        "29",
+        "30",
+        "31"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What is the missing number? 23, 20, □, 14",
+       "options": [
+        "16",
+        "14",
+        "17",
+        "18"
+       ],
+       "correctIndex": 2,
+       "explanation": "النمط يتغير بمقدار -3 كل مرة.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What is the missing number? 22, 19, □, 13",
+       "options": [
+        "16",
+        "17",
+        "15",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "النمط يتغير بمقدار -3 كل مرة.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What comes next in the pattern 24, 22, 20, 18, ...?",
+       "options": [
+        "17",
+        "18",
+        "20",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+       "question": "What is the missing number? 15, 25, □, 45",
+       "options": [
+        "34",
+        "45",
+        "35",
+        "36"
+       ],
+       "correctIndex": 2,
+       "explanation": "النمط يتغير بمقدار 10 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables",
+        "page": 74
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+     "page": 76,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "What is the distance between the points (1, 5) and (5, 5)?",
+       "options": [
+        "4",
+        "1",
+        "5",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "In the ordered pair (2, negative 3), what is the x-coordinate?",
+       "options": [
+        "negative 2",
+        "2",
+        "negative 3",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "صعب",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "What is the distance between the points (5, 6) and (9, 6)?",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "سهل",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "In the ordered pair (3, 6), what is the x-coordinate?",
+       "options": [
+        "6",
+        "4",
+        "7",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "سهل",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "What is the distance between the points (6, 1) and (10, 1)?",
+       "options": [
+        "4",
+        "6",
+        "1",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "النقطتان على خط أفقي واحد والفرق في السيني 4.",
+       "difficulty": "متوسط",
+       "skill": "المسافة بين نقطتين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 5: Dependent and Independent Variables",
+       "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+       "question": "In the ordered pair (negative 4, 1), what is the x-coordinate?",
+       "options": [
+        "1",
+        "negative 3",
+        "2",
+        "negative 4"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الأول هو الإحداثي السيني.",
+       "difficulty": "متوسط",
+       "skill": "المستوى الإحداثي",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 5: Dependent and Independent Variables",
+        "lesson": "Lesson 4: Graph Representation for Dependent and Independent Variables",
+        "page": 76
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Data Distributions",
+   "lessons": [
+    {
+     "title": "Lesson 1: Data and Statistical Questions",
+     "page": 81,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows — mangoes: 14, grapes: 6, bananas: 2. How many more mangoes than grapes are there?",
+       "options": [
+        "14",
+        "8",
+        "20",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows favourite fruits — apples: 6, bananas: 12, oranges: 7. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "pears",
+        "bananas",
+        "apples"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows favourite fruits — mangoes: 9, grapes: 5, bananas: 7. Which fruit is most popular?",
+       "options": [
+        "grapes",
+        "bananas",
+        "pears",
+        "mangoes"
+       ],
+       "correctIndex": 3,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows — mangoes: 8, grapes: 5, apples: 11. How many items are there in total?",
+       "options": [
+        "25",
+        "23",
+        "11",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 8+5+11=24.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows favourite fruits — oranges: 6, bananas: 2, mangoes: 8. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "pears",
+        "mangoes",
+        "oranges"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 1: Data and Statistical Questions",
+       "question": "A chart shows favourite fruits — apples: 2, mangoes: 3, oranges: 4. Which fruit is most popular?",
+       "options": [
+        "mangoes",
+        "pears",
+        "oranges",
+        "apples"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 1: Data and Statistical Questions",
+        "page": 81
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Exploring the Histogram",
+     "page": 85,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows — apples: 15, mangoes: 12, grapes: 13. How many items are there in total?",
+       "options": [
+        "15",
+        "40",
+        "41",
+        "39"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 15+12+13=40.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows — oranges: 3, apples: 10, grapes: 4. How many fewer oranges than apples are there?",
+       "options": [
+        "10",
+        "7",
+        "13",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows — bananas: 9, oranges: 2, grapes: 4. How many items are there in total?",
+       "options": [
+        "9",
+        "15",
+        "16",
+        "14"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 9+2+4=15.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows favourite fruits — grapes: 15, oranges: 7, mangoes: 7. Which fruit is most popular?",
+       "options": [
+        "grapes",
+        "oranges",
+        "mangoes",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows — bananas: 6, oranges: 4, grapes: 8. How many more bananas than oranges are there?",
+       "options": [
+        "2",
+        "10",
+        "3",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 2: Exploring the Histogram",
+       "question": "A chart shows — oranges: 11, grapes: 4, bananas: 13. How many items are there in total?",
+       "options": [
+        "29",
+        "27",
+        "13",
+        "28"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 11+4+13=28.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 2: Exploring the Histogram",
+        "page": 85
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Representing Data Using Histograms",
+     "page": 88,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows — bananas: 7, grapes: 6, apples: 8. How many items are there in total?",
+       "options": [
+        "21",
+        "22",
+        "20",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 7+6+8=21.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows — grapes: 13, oranges: 4, mangoes: 2. How many items are there in total?",
+       "options": [
+        "13",
+        "19",
+        "20",
+        "18"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 13+4+2=19.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows — apples: 7, grapes: 12, oranges: 15. How many fewer apples than grapes are there?",
+       "options": [
+        "19",
+        "6",
+        "15",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows favourite fruits — bananas: 11, apples: 8, mangoes: 8. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "apples",
+        "mangoes",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows — mangoes: 15, oranges: 14, grapes: 15. How many items are there in total?",
+       "options": [
+        "44",
+        "45",
+        "43",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 15+14+15=44.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 3: Representing Data Using Histograms",
+       "question": "A chart shows favourite fruits — mangoes: 15, bananas: 9, oranges: 4. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "pears",
+        "mangoes",
+        "bananas"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 3: Representing Data Using Histograms",
+        "page": 88
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Exploring Box Plot",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 13, 6, 3, 13, 9?",
+       "options": [
+        "13",
+        "3",
+        "11",
+        "10"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 5, 15, 7, 13, 14?",
+       "options": [
+        "11",
+        "10",
+        "15",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 4, 11, 15, 4, 15?",
+       "options": [
+        "11",
+        "15",
+        "4",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "صعب",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 20, 13, 13, 7, 5?",
+       "options": [
+        "20",
+        "5",
+        "16",
+        "15"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 19, 16, 19, 14, 11?",
+       "options": [
+        "8",
+        "19",
+        "11",
+        "9"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 4: Exploring Box Plot",
+       "question": "What is the range of 4, 6, 7, 20, 14?",
+       "options": [
+        "16",
+        "20",
+        "4",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 4: Exploring Box Plot",
+        "page": 90
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 5: Applications on Data Representations",
+     "page": 94,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the median of 13, 15, 16, 7, 11?",
+       "options": [
+        "11",
+        "15",
+        "12",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "متوسط",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the median of 13, 7, 9, 17, 15?",
+       "options": [
+        "9",
+        "15",
+        "12",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "صعب",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the range of 13, 2, 13, 20, 16?",
+       "options": [
+        "20",
+        "2",
+        "19",
+        "18"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the mean of 16, 5, 15, 16, 13?",
+       "options": [
+        "11",
+        "13",
+        "14",
+        "15"
+       ],
+       "correctIndex": 1,
+       "explanation": "المتوسط = مجموع القيم ÷ عددها.",
+       "difficulty": "سهل",
+       "skill": "المتوسط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the range of 10, 12, 5, 9, 19?",
+       "options": [
+        "5",
+        "15",
+        "14",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 6: Data Distributions",
+       "lesson": "Lesson 5: Applications on Data Representations",
+       "question": "What is the median of 17, 5, 10, 12, 20?",
+       "options": [
+        "13",
+        "12",
+        "10",
+        "17"
+       ],
+       "correctIndex": 1,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "متوسط",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 6: Data Distributions",
+        "lesson": "Lesson 5: Applications on Data Representations",
+        "page": 94
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 7: Measures of Central Tendency and Spread",
+   "lessons": [
+    {
+     "title": "Lesson 1: Exploring the Balance of Data Sets",
+     "page": 99,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 14, 5, 6, 13, 17?",
+       "options": [
+        "13",
+        "12",
+        "17",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "صعب",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 20, 18, 11, 14, 16?",
+       "options": [
+        "9",
+        "20",
+        "11",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 8, 15, 11, 20, 20?",
+       "options": [
+        "8",
+        "13",
+        "12",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 10, 4, 4, 9, 14?",
+       "options": [
+        "14",
+        "4",
+        "11",
+        "10"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 2, 17, 18, 6, 7?",
+       "options": [
+        "16",
+        "18",
+        "2",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+       "question": "What is the range of 3, 17, 11, 11, 6?",
+       "options": [
+        "15",
+        "14",
+        "17",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "صعب",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 1: Exploring the Balance of Data Sets",
+        "page": 99
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 2: Interpreting Mean",
+     "page": 102,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the range of 9, 5, 18, 15, 15?",
+       "options": [
+        "13",
+        "18",
+        "5",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the median of 8, 2, 6, 19, 20?",
+       "options": [
+        "8",
+        "6",
+        "19",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "سهل",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the range of 9, 6, 11, 7, 14?",
+       "options": [
+        "6",
+        "9",
+        "8",
+        "14"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the median of 16, 8, 10, 12, 7?",
+       "options": [
+        "12",
+        "11",
+        "10",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "متوسط",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the range of 17, 13, 15, 14, 14?",
+       "options": [
+        "17",
+        "13",
+        "5",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "صعب",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 2: Interpreting Mean",
+       "question": "What is the median of 17, 4, 12, 3, 20?",
+       "options": [
+        "17",
+        "11",
+        "12",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "سهل",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 2: Interpreting Mean",
+        "page": 102
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 3: Exploring Median, Mode, and Outliers",
+     "page": 105,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the range of 8, 18, 8, 14, 20?",
+       "options": [
+        "12",
+        "20",
+        "8",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the median of 2, 18, 6, 10, 20?",
+       "options": [
+        "18",
+        "11",
+        "10",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "متوسط",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the range of 17, 20, 13, 7, 18?",
+       "options": [
+        "13",
+        "20",
+        "7",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the mean of 2, 19, 14, 19, 6?",
+       "options": [
+        "12",
+        "13",
+        "14",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "المتوسط = مجموع القيم ÷ عددها.",
+       "difficulty": "صعب",
+       "skill": "المتوسط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the range of 2, 19, 7, 14, 8?",
+       "options": [
+        "2",
+        "18",
+        "17",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+       "question": "What is the range of 13, 2, 18, 12, 5?",
+       "options": [
+        "18",
+        "2",
+        "17",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "سهل",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 3: Exploring Median, Mode, and Outliers",
+        "page": 105
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lesson 4: Exploring the Range",
+     "page": 109,
+     "questions": [
+      {
+       "id": "eg-p6-math-lang-t1-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the range of 14, 9, 9, 14, 20?",
+       "options": [
+        "9",
+        "12",
+        "11",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the range of 3, 7, 17, 11, 19?",
+       "options": [
+        "3",
+        "17",
+        "16",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the range of 16, 19, 15, 20, 2?",
+       "options": [
+        "19",
+        "18",
+        "20",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "صعب",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the median of 9, 8, 2, 11, 3?",
+       "options": [
+        "3",
+        "9",
+        "7",
+        "8"
+       ],
+       "correctIndex": 3,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "سهل",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the median of 17, 10, 5, 6, 16?",
+       "options": [
+        "11",
+        "10",
+        "6",
+        "16"
+       ],
+       "correctIndex": 1,
+       "explanation": "الوسيط هو القيمة الوسطى بعد الترتيب.",
+       "difficulty": "سهل",
+       "skill": "الوسيط",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p6-math-lang-t1-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف السادس الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Unit 7: Measures of Central Tendency and Spread",
+       "lesson": "Lesson 4: Exploring the Range",
+       "question": "What is the range of 16, 6, 17, 19, 16?",
+       "options": [
+        "19",
+        "6",
+        "14",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدى = أكبر قيمة − أصغر قيمة.",
+       "difficulty": "متوسط",
+       "skill": "المدى",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Unit 7: Measures of Central Tendency and Spread",
+        "lesson": "Lesson 4: Exploring the Range",
+        "page": 109
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

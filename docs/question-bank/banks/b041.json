@@ -1,0 +1,6560 @@
+{
+ "metadata": {
+  "stage": "المرحلة الإعدادية",
+  "grade": "الصف الثاني الإعدادي",
+  "track": "عربي",
+  "term": 1,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "انجليزي.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الاعدادية/ثانية اعدادي/انجليزي.pdf",
+  "totalQuestions": 240
+ },
+ "units": [
+  {
+   "title": "Unit 1: Gen Alpha",
+   "lessons": [
+    {
+     "title": "Gen Alpha",
+     "page": 13,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0001",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"generation\" mean?",
+       "options": [
+        "اتجاه / موضة",
+        "رمز تعبيري",
+        "جيل",
+        "ابن العصر الرقمي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة generation تعني: جيل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0002",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"digital native\" mean?",
+       "options": [
+        "ابن العصر الرقمي",
+        "اتجاه / موضة",
+        "رمز تعبيري",
+        "صورة ساخرة منتشرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة digital native تعني: ابن العصر الرقمي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0003",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"trend\" mean?",
+       "options": [
+        "رمز تعبيري",
+        "صورة ساخرة منتشرة",
+        "توازن",
+        "اتجاه / موضة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة trend تعني: اتجاه / موضة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0004",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"emoji\" mean?",
+       "options": [
+        "توازن",
+        "شاشة",
+        "رمز تعبيري",
+        "صورة ساخرة منتشرة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة emoji تعني: رمز تعبيري.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0005",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"meme\" mean?",
+       "options": [
+        "شاشة",
+        "حد / يحدد",
+        "صورة ساخرة منتشرة",
+        "توازن"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة meme تعني: صورة ساخرة منتشرة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0006",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"balance\" mean?",
+       "options": [
+        "توازن",
+        "شاشة",
+        "حد / يحدد",
+        "جهاز"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة balance تعني: توازن.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0007",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"screen\" mean?",
+       "options": [
+        "حد / يحدد",
+        "جهاز",
+        "عادة",
+        "شاشة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة screen تعني: شاشة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0008",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"limit\" mean?",
+       "options": [
+        "روتين يومي",
+        "حد / يحدد",
+        "جهاز",
+        "عادة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة limit تعني: حد / يحدد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0009",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"device\" mean?",
+       "options": [
+        "عادة",
+        "روتين يومي",
+        "تكنولوجيا",
+        "جهاز"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة device تعني: جهاز.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0010",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"habit\" mean?",
+       "options": [
+        "تكنولوجيا",
+        "جيل",
+        "عادة",
+        "روتين يومي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة habit تعني: عادة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0011",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"routine\" mean?",
+       "options": [
+        "تكنولوجيا",
+        "جيل",
+        "ابن العصر الرقمي",
+        "روتين يومي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة routine تعني: روتين يومي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0012",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What does the word \"technology\" mean?",
+       "options": [
+        "ابن العصر الرقمي",
+        "اتجاه / موضة",
+        "تكنولوجيا",
+        "جيل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة technology تعني: تكنولوجيا.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0013",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Our ___ grew up with smartphones.",
+       "options": [
+        "digital native",
+        "trend",
+        "emoji",
+        "generation"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي generation ومعناها: جيل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0014",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "A ___ uses technology from a young age.",
+       "options": [
+        "emoji",
+        "meme",
+        "digital native",
+        "trend"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي digital native ومعناها: ابن العصر الرقمي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0015",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "This song is a new ___ on social media.",
+       "options": [
+        "emoji",
+        "meme",
+        "balance",
+        "trend"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي trend ومعناها: اتجاه / موضة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0016",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "She sent a smiling ___ in her message.",
+       "options": [
+        "emoji",
+        "meme",
+        "balance",
+        "screen"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي emoji ومعناها: رمز تعبيري.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0017",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "The funny ___ spread quickly online.",
+       "options": [
+        "meme",
+        "balance",
+        "screen",
+        "limit"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي meme ومعناها: صورة ساخرة منتشرة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0018",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Keep a ___ between study and play.",
+       "options": [
+        "limit",
+        "device",
+        "balance",
+        "screen"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي balance ومعناها: توازن.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0019",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Do not sit close to the TV ___.",
+       "options": [
+        "habit",
+        "screen",
+        "limit",
+        "device"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي screen ومعناها: شاشة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0020",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Set a ___ for your screen time.",
+       "options": [
+        "limit",
+        "device",
+        "habit",
+        "routine"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي limit ومعناها: حد / يحدد.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0021",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "A tablet is a useful electronic ___.",
+       "options": [
+        "device",
+        "habit",
+        "routine",
+        "technology"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي device ومعناها: جهاز.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0022",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Reading daily is a good ___.",
+       "options": [
+        "generation",
+        "habit",
+        "routine",
+        "technology"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي habit ومعناها: عادة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0023",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "My morning ___ starts at six.",
+       "options": [
+        "generation",
+        "digital native",
+        "routine",
+        "technology"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي routine ومعناها: روتين يومي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0024",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "___ changes our lives quickly.",
+       "options": [
+        "generation",
+        "digital native",
+        "trend",
+        "technology"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي technology ومعناها: تكنولوجيا.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0025",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Look! He ___ a video now.",
+       "options": [
+        "watch",
+        "watches",
+        "watched",
+        "is watching"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث جارٍ الآن.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0026",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "They ___ games at the moment.",
+       "options": [
+        "plays",
+        "played",
+        "are playing",
+        "play every day"
+       ],
+       "correctIndex": 2,
+       "explanation": "at the moment.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0027",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "She ___ her phone right now.",
+       "options": [
+        "is using",
+        "use",
+        "uses",
+        "used"
+       ],
+       "correctIndex": 0,
+       "explanation": "مضارع مستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0028",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "I ___ my homework now.",
+       "options": [
+        "did",
+        "am doing",
+        "do every day",
+        "does"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع I نستخدم am.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0029",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "___ you listening to music now?",
+       "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال مستمر.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0030",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "The baby ___ now; be quiet.",
+       "options": [
+        "slept",
+        "is sleeping",
+        "sleep",
+        "sleeps"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث الآن.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0031",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "We ___ a new app this week.",
+       "options": [
+        "try every week",
+        "tries",
+        "tried yesterday",
+        "are trying"
+       ],
+       "correctIndex": 3,
+       "explanation": "فترة حالية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0032",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "He is not ___ attention now.",
+       "options": [
+        "pay",
+        "pays",
+        "paid",
+        "paying"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد is not فعل ing.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0033",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "Listen! The birds ___.",
+       "options": [
+        "sings",
+        "sang",
+        "are singing",
+        "sing every morning"
+       ],
+       "correctIndex": 2,
+       "explanation": "Listen تدل على الآن.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0034",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "My sister ___ a story now.",
+       "options": [
+        "is reading",
+        "read every day",
+        "reads",
+        "read yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "مستمر.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0035",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "What ___ you doing now?",
+       "options": [
+        "does",
+        "is",
+        "are",
+        "do"
+       ],
+       "correctIndex": 2,
+       "explanation": "سؤال مستمر مع you.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0036",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "The students ___ for the test today.",
+       "options": [
+        "study every day",
+        "studies",
+        "studied",
+        "are studying"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث حالي مؤقت.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0037",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "It ___ now, take an umbrella.",
+       "options": [
+        "rains",
+        "rained",
+        "is raining",
+        "rain"
+       ],
+       "correctIndex": 2,
+       "explanation": "حدث جارٍ.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0038",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "She ___ a message at the moment.",
+       "options": [
+        "send",
+        "sends",
+        "sent",
+        "is sending"
+       ],
+       "correctIndex": 3,
+       "explanation": "مستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0039",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "They ___ to school now.",
+       "options": [
+        "walks",
+        "walked",
+        "are walking",
+        "walk every day"
+       ],
+       "correctIndex": 2,
+       "explanation": "حدث الآن.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0040",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Gen Alpha",
+       "lesson": "Gen Alpha",
+       "question": "He ___ a new game these days.",
+       "options": [
+        "is designing",
+        "design every day",
+        "designs",
+        "designed yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "فترة حالية.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Gen Alpha",
+        "lesson": "Gen Alpha",
+        "page": 13
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: My Digital Footprint",
+   "lessons": [
+    {
+     "title": "My Digital Footprint",
+     "page": 27,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0041",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"determine\" mean?",
+       "options": [
+        "آمن",
+        "يحدد",
+        "خصوصية",
+        "بصمة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة determine تعني: يحدد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0042",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"privacy\" mean?",
+       "options": [
+        "آمن",
+        "أثر / يتتبع",
+        "خصوصية",
+        "بصمة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة privacy تعني: خصوصية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0043",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"footprint\" mean?",
+       "options": [
+        "آمن",
+        "أثر / يتتبع",
+        "إعداد",
+        "بصمة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة footprint تعني: بصمة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0044",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"secure\" mean?",
+       "options": [
+        "أثر / يتتبع",
+        "إعداد",
+        "يحدّث",
+        "آمن"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة secure تعني: آمن.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0045",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"trace\" mean?",
+       "options": [
+        "إعداد",
+        "يحدّث",
+        "بيانات",
+        "أثر / يتتبع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة trace تعني: أثر / يتتبع.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0046",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"setting\" mean?",
+       "options": [
+        "دليل / إشارة",
+        "إعداد",
+        "يحدّث",
+        "بيانات"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة setting تعني: إعداد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0047",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"update\" mean?",
+       "options": [
+        "دليل / إشارة",
+        "هوية",
+        "يحدّث",
+        "بيانات"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة update تعني: يحدّث.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0048",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"data\" mean?",
+       "options": [
+        "بيانات",
+        "دليل / إشارة",
+        "هوية",
+        "كلمة مرور"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة data تعني: بيانات.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0049",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"clue\" mean?",
+       "options": [
+        "دليل / إشارة",
+        "هوية",
+        "كلمة مرور",
+        "حساب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة clue تعني: دليل / إشارة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0050",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"identity\" mean?",
+       "options": [
+        "كلمة مرور",
+        "حساب",
+        "يحدد",
+        "هوية"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة identity تعني: هوية.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0051",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"password\" mean?",
+       "options": [
+        "خصوصية",
+        "كلمة مرور",
+        "حساب",
+        "يحدد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة password تعني: كلمة مرور.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0052",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "What does the word \"account\" mean?",
+       "options": [
+        "خصوصية",
+        "بصمة",
+        "حساب",
+        "يحدد"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة account تعني: حساب.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0053",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Your choices ___ your future.",
+       "options": [
+        "determine",
+        "privacy",
+        "footprint",
+        "secure"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي determine ومعناها: يحدد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0054",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Protect your ___ online.",
+       "options": [
+        "privacy",
+        "footprint",
+        "secure",
+        "trace"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي privacy ومعناها: خصوصية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0055",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Your digital ___ shows what you do online.",
+       "options": [
+        "secure",
+        "trace",
+        "setting",
+        "footprint"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي footprint ومعناها: بصمة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0056",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Use a ___ password for your account.",
+       "options": [
+        "update",
+        "secure",
+        "trace",
+        "setting"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي secure ومعناها: آمن.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0057",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Everything online leaves a ___.",
+       "options": [
+        "data",
+        "trace",
+        "setting",
+        "update"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي trace ومعناها: أثر / يتتبع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0058",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Change the privacy ___ on your phone.",
+       "options": [
+        "setting",
+        "update",
+        "data",
+        "clue"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي setting ومعناها: إعداد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0059",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Please ___ your app to the latest version.",
+       "options": [
+        "clue",
+        "identity",
+        "update",
+        "data"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي update ومعناها: يحدّث.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0060",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Companies collect users’ ___.",
+       "options": [
+        "password",
+        "data",
+        "clue",
+        "identity"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي data ومعناها: بيانات.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0061",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "The photo gave a ___ about his place.",
+       "options": [
+        "clue",
+        "identity",
+        "password",
+        "account"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي clue ومعناها: دليل / إشارة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0062",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Do not share your ___ with strangers.",
+       "options": [
+        "identity",
+        "password",
+        "account",
+        "determine"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي identity ومعناها: هوية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0063",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Never tell anyone your ___.",
+       "options": [
+        "password",
+        "account",
+        "determine",
+        "privacy"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي password ومعناها: كلمة مرور.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0064",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "I have an ___ on this website.",
+       "options": [
+        "privacy",
+        "footprint",
+        "account",
+        "determine"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي account ومعناها: حساب.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0065",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "English ___ in many countries.",
+       "options": [
+        "speak",
+        "speaking",
+        "is spoken",
+        "speaks"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول مضارع: is + تصريف ثالث.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0066",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Cars ___ in this factory.",
+       "options": [
+        "make",
+        "makes",
+        "making",
+        "are made"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع الجمع are + تصريف ثالث.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0067",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "The homework ___ every day.",
+       "options": [
+        "doing",
+        "is done",
+        "does",
+        "do"
+       ],
+       "correctIndex": 1,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0068",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Rice ___ in Egypt.",
+       "options": [
+        "grow",
+        "growing",
+        "is grown",
+        "grows"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0069",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Photos ___ on social media every minute.",
+       "options": [
+        "are shared",
+        "share",
+        "shares",
+        "sharing"
+       ],
+       "correctIndex": 0,
+       "explanation": "مبني للمجهول جمع.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0070",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "This book ___ by many students.",
+       "options": [
+        "read yesterday",
+        "reading",
+        "is read",
+        "reads"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0071",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "You ___ share your password.",
+       "options": [
+        "must nots",
+        "must not",
+        "must not to",
+        "musts not"
+       ],
+       "correctIndex": 1,
+       "explanation": "منع بـ must not.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0072",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "We ___ protect our personal data.",
+       "options": [
+        "shoulding",
+        "should",
+        "should to",
+        "shoulds"
+       ],
+       "correctIndex": 1,
+       "explanation": "نصيحة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0073",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "He ___ use a strong password.",
+       "options": [
+        "shoulds",
+        "shoulding",
+        "should",
+        "should to"
+       ],
+       "correctIndex": 2,
+       "explanation": "نصيحة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0074",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "The room ___ every morning.",
+       "options": [
+        "clean",
+        "cleaning",
+        "is cleaned",
+        "cleans"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0075",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Emails ___ quickly online.",
+       "options": [
+        "sends",
+        "sending",
+        "are sent",
+        "send"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول جمع.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0076",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Arabic ___ in Egypt.",
+       "options": [
+        "spoke",
+        "is spoken",
+        "speaks",
+        "speak"
+       ],
+       "correctIndex": 1,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0077",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "You ___ click on strange links.",
+       "options": [
+        "should not to",
+        "shoulds not",
+        "shoulding not",
+        "should not"
+       ],
+       "correctIndex": 3,
+       "explanation": "نصيحة بالمنع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0078",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "The museum ___ at nine every day.",
+       "options": [
+        "opening yesterday",
+        "is opened",
+        "opens yesterday",
+        "open"
+       ],
+       "correctIndex": 1,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0079",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Rules ___ by all students.",
+       "options": [
+        "following",
+        "are followed",
+        "follow",
+        "follows"
+       ],
+       "correctIndex": 1,
+       "explanation": "مبني للمجهول جمع.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0080",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: My Digital Footprint",
+       "lesson": "My Digital Footprint",
+       "question": "Your data ___ by hackers if you are careless.",
+       "options": [
+        "stealing",
+        "is stolen",
+        "steals",
+        "steal"
+       ],
+       "correctIndex": 1,
+       "explanation": "مبني للمجهول.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: My Digital Footprint",
+        "lesson": "My Digital Footprint",
+        "page": 27
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Facing Challenges",
+   "lessons": [
+    {
+     "title": "Facing Challenges",
+     "page": 41,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0081",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"challenge\" mean?",
+       "options": [
+        "تحدٍّ",
+        "محبط",
+        "إصرار",
+        "عقبة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة challenge تعني: تحدٍّ.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0082",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"discouraged\" mean?",
+       "options": [
+        "شجاعة",
+        "محبط",
+        "إصرار",
+        "عقبة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة discouraged تعني: محبط.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0083",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"determination\" mean?",
+       "options": [
+        "شجاعة",
+        "ازدحام مروري",
+        "إصرار",
+        "عقبة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة determination تعني: إصرار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0084",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"obstacle\" mean?",
+       "options": [
+        "متوتر",
+        "عقبة",
+        "شجاعة",
+        "ازدحام مروري"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة obstacle تعني: عقبة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0085",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"courage\" mean?",
+       "options": [
+        "شجاعة",
+        "ازدحام مروري",
+        "متوتر",
+        "قطار أحادي السكة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة courage تعني: شجاعة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0086",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"traffic jam\" mean?",
+       "options": [
+        "متوتر",
+        "قطار أحادي السكة",
+        "إبداع",
+        "ازدحام مروري"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة traffic jam تعني: ازدحام مروري.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0087",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"stressed\" mean?",
+       "options": [
+        "مُلهم",
+        "متوتر",
+        "قطار أحادي السكة",
+        "إبداع"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة stressed تعني: متوتر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0088",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"monorail\" mean?",
+       "options": [
+        "مُلهم",
+        "يعرض",
+        "قطار أحادي السكة",
+        "إبداع"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة monorail تعني: قطار أحادي السكة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0089",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"creativity\" mean?",
+       "options": [
+        "إبداع",
+        "مُلهم",
+        "يعرض",
+        "يتغلب على"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة creativity تعني: إبداع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0090",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"inspired\" mean?",
+       "options": [
+        "تحدٍّ",
+        "مُلهم",
+        "يعرض",
+        "يتغلب على"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة inspired تعني: مُلهم.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0091",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"display\" mean?",
+       "options": [
+        "يعرض",
+        "يتغلب على",
+        "تحدٍّ",
+        "محبط"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة display تعني: يعرض.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0092",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What does the word \"overcome\" mean?",
+       "options": [
+        "تحدٍّ",
+        "محبط",
+        "إصرار",
+        "يتغلب على"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة overcome تعني: يتغلب على.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0093",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "Climbing the mountain was a big ___.",
+       "options": [
+        "determination",
+        "obstacle",
+        "challenge",
+        "discouraged"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي challenge ومعناها: تحدٍّ.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0094",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "Do not feel ___ when you make mistakes.",
+       "options": [
+        "obstacle",
+        "courage",
+        "discouraged",
+        "determination"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي discouraged ومعناها: محبط.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0095",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "With ___ you can reach your goal.",
+       "options": [
+        "obstacle",
+        "courage",
+        "traffic jam",
+        "determination"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي determination ومعناها: إصرار.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0096",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "He overcame every ___ in his way.",
+       "options": [
+        "stressed",
+        "obstacle",
+        "courage",
+        "traffic jam"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي obstacle ومعناها: عقبة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0097",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "It takes ___ to speak in public.",
+       "options": [
+        "monorail",
+        "courage",
+        "traffic jam",
+        "stressed"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي courage ومعناها: شجاعة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0098",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "We were late because of a ___.",
+       "options": [
+        "traffic jam",
+        "stressed",
+        "monorail",
+        "creativity"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي traffic jam ومعناها: ازدحام مروري.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0099",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "She feels ___ before exams.",
+       "options": [
+        "monorail",
+        "creativity",
+        "inspired",
+        "stressed"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي stressed ومعناها: متوتر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0100",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "The ___ is a modern means of transport.",
+       "options": [
+        "display",
+        "monorail",
+        "creativity",
+        "inspired"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي monorail ومعناها: قطار أحادي السكة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0101",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "Art develops children’s ___.",
+       "options": [
+        "inspired",
+        "display",
+        "overcome",
+        "creativity"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي creativity ومعناها: إبداع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0102",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "I felt ___ after reading her story.",
+       "options": [
+        "display",
+        "overcome",
+        "challenge",
+        "inspired"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي inspired ومعناها: مُلهم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0103",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "Museums ___ old objects.",
+       "options": [
+        "display",
+        "overcome",
+        "challenge",
+        "discouraged"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي display ومعناها: يعرض.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0104",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "You can ___ difficulties with patience.",
+       "options": [
+        "challenge",
+        "discouraged",
+        "determination",
+        "overcome"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي overcome ومعناها: يتغلب على.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0105",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "While I ___ home, it started to rain.",
+       "options": [
+        "walk",
+        "walks",
+        "am walking",
+        "was walking"
+       ],
+       "correctIndex": 3,
+       "explanation": "ماضٍ مستمر لحدث طويل قاطعه حدث قصير.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0106",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "She ___ when the phone rang.",
+       "options": [
+        "was sleeping",
+        "sleep",
+        "sleeps",
+        "is sleeping"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضٍ مستمر.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0107",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "They ___ football at five yesterday.",
+       "options": [
+        "were playing",
+        "play",
+        "plays",
+        "are playing"
+       ],
+       "correctIndex": 0,
+       "explanation": "وقت محدد في الماضي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0108",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "He ___ his leg while he was running.",
+       "options": [
+        "is breaking",
+        "broke",
+        "break",
+        "breaks"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث قصير في الماضي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0109",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "We ___ TV when father arrived.",
+       "options": [
+        "watch",
+        "watches",
+        "are watching",
+        "were watching"
+       ],
+       "correctIndex": 3,
+       "explanation": "ماضٍ مستمر.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0110",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "I ___ a book last night.",
+       "options": [
+        "am reading",
+        "read tomorrow",
+        "read",
+        "reads"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضٍ بسيط.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0111",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "She ___ to school by bus yesterday.",
+       "options": [
+        "went",
+        "go",
+        "goes",
+        "is going"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضٍ بسيط.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0112",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "While they ___ dinner, the lights went out.",
+       "options": [
+        "are having",
+        "were having",
+        "have",
+        "has"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضٍ مستمر جمع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0113",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "The baby ___ when I entered the room.",
+       "options": [
+        "is crying",
+        "was crying",
+        "cry",
+        "cries"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضٍ مستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0114",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "He ___ hard and passed the exam.",
+       "options": [
+        "is studying",
+        "studied",
+        "study",
+        "studies"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضٍ بسيط.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0115",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "What ___ you doing at eight last night?",
+       "options": [
+        "was",
+        "are",
+        "do",
+        "were"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال ماضٍ مستمر مع you.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0116",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "She ___ her keys while she was shopping.",
+       "options": [
+        "lost",
+        "lose",
+        "loses",
+        "is losing"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدث ماضٍ قصير.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0117",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "It ___ all day yesterday.",
+       "options": [
+        "rains",
+        "is raining",
+        "was raining",
+        "rain"
+       ],
+       "correctIndex": 2,
+       "explanation": "استمرار في الماضي.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0118",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "They ___ in the garden when it rained.",
+       "options": [
+        "works",
+        "are working",
+        "were working",
+        "work"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضٍ مستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0119",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "I ___ my friend at the station yesterday.",
+       "options": [
+        "meets",
+        "am meeting",
+        "met",
+        "meet"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضٍ بسيط.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0120",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Facing Challenges",
+       "lesson": "Facing Challenges",
+       "question": "While he ___ , his sister was cooking.",
+       "options": [
+        "was studying",
+        "study",
+        "studies",
+        "is studying"
+       ],
+       "correctIndex": 0,
+       "explanation": "حدثان مستمران في الماضي.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Facing Challenges",
+        "lesson": "Facing Challenges",
+        "page": 41
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Art and Expression",
+   "lessons": [
+    {
+     "title": "Art and Expression",
+     "page": 58,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0121",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"artwork\" mean?",
+       "options": [
+        "تمثال / نحت",
+        "مادة / خامة",
+        "خيال",
+        "عمل فني"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة artwork تعني: عمل فني.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0122",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"sculpture\" mean?",
+       "options": [
+        "تمثال / نحت",
+        "مادة / خامة",
+        "خيال",
+        "قيّم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة sculpture تعني: تمثال / نحت.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0123",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"material\" mean?",
+       "options": [
+        "خيال",
+        "قيّم",
+        "أصلي",
+        "مادة / خامة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة material تعني: مادة / خامة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0124",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"imagination\" mean?",
+       "options": [
+        "خيال",
+        "قيّم",
+        "أصلي",
+        "معرض فني"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة imagination تعني: خيال.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0125",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"valuable\" mean?",
+       "options": [
+        "أصلي",
+        "معرض فني",
+        "نحّات",
+        "قيّم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة valuable تعني: قيّم.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0126",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"original\" mean?",
+       "options": [
+        "نحّات",
+        "رمز",
+        "أصلي",
+        "معرض فني"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة original تعني: أصلي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0127",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"gallery\" mean?",
+       "options": [
+        "معرض فني",
+        "نحّات",
+        "رمز",
+        "يروّج / يعزز"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة gallery تعني: معرض فني.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0128",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"sculptor\" mean?",
+       "options": [
+        "رمز",
+        "يروّج / يعزز",
+        "تقدير / اعتراف",
+        "نحّات"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة sculptor تعني: نحّات.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0129",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"symbol\" mean?",
+       "options": [
+        "يروّج / يعزز",
+        "تقدير / اعتراف",
+        "يعبّر",
+        "رمز"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة symbol تعني: رمز.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0130",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"promote\" mean?",
+       "options": [
+        "عمل فني",
+        "يروّج / يعزز",
+        "تقدير / اعتراف",
+        "يعبّر"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة promote تعني: يروّج / يعزز.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0131",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"recognition\" mean?",
+       "options": [
+        "عمل فني",
+        "تمثال / نحت",
+        "تقدير / اعتراف",
+        "يعبّر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة recognition تعني: تقدير / اعتراف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0132",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "What does the word \"express\" mean?",
+       "options": [
+        "مادة / خامة",
+        "يعبّر",
+        "عمل فني",
+        "تمثال / نحت"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة express تعني: يعبّر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0133",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "This ___ was painted by a famous artist.",
+       "options": [
+        "imagination",
+        "artwork",
+        "sculpture",
+        "material"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي artwork ومعناها: عمل فني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0134",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The museum has an ancient ___.",
+       "options": [
+        "valuable",
+        "sculpture",
+        "material",
+        "imagination"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي sculpture ومعناها: تمثال / نحت.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0135",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "Wood is a natural ___.",
+       "options": [
+        "valuable",
+        "original",
+        "material",
+        "imagination"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي material ومعناها: مادة / خامة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0136",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "Children have a wide ___.",
+       "options": [
+        "imagination",
+        "valuable",
+        "original",
+        "gallery"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي imagination ومعناها: خيال.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0137",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "This painting is very ___.",
+       "options": [
+        "gallery",
+        "sculptor",
+        "valuable",
+        "original"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي valuable ومعناها: قيّم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0138",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "This is the ___ painting, not a copy.",
+       "options": [
+        "original",
+        "gallery",
+        "sculptor",
+        "symbol"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي original ومعناها: أصلي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0139",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "We visited an art ___ yesterday.",
+       "options": [
+        "symbol",
+        "promote",
+        "gallery",
+        "sculptor"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي gallery ومعناها: معرض فني.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0140",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The ___ made a statue of marble.",
+       "options": [
+        "recognition",
+        "sculptor",
+        "symbol",
+        "promote"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي sculptor ومعناها: نحّات.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0141",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The dove is a ___ of peace.",
+       "options": [
+        "express",
+        "symbol",
+        "promote",
+        "recognition"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي symbol ومعناها: رمز.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0142",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "Art can ___ peace and understanding.",
+       "options": [
+        "promote",
+        "recognition",
+        "express",
+        "artwork"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي promote ومعناها: يروّج / يعزز.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0143",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The artist received ___ for her work.",
+       "options": [
+        "recognition",
+        "express",
+        "artwork",
+        "sculpture"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي recognition ومعناها: تقدير / اعتراف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0144",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "Music helps us ___ our feelings.",
+       "options": [
+        "sculpture",
+        "material",
+        "express",
+        "artwork"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي express ومعناها: يعبّر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0145",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "He was tired, ___ he went to bed early.",
+       "options": [
+        "although",
+        "so",
+        "because",
+        "but"
+       ],
+       "correctIndex": 1,
+       "explanation": "so للنتيجة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0146",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "She studied hard ___ she wanted to succeed.",
+       "options": [
+        "or",
+        "because",
+        "so",
+        "but"
+       ],
+       "correctIndex": 1,
+       "explanation": "because للسبب.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0147",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "It was raining, ___ we stayed at home.",
+       "options": [
+        "so",
+        "because",
+        "although",
+        "but"
+       ],
+       "correctIndex": 0,
+       "explanation": "نتيجة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0148",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "I like art, ___ my brother prefers music.",
+       "options": [
+        "therefore",
+        "but",
+        "so",
+        "because"
+       ],
+       "correctIndex": 1,
+       "explanation": "but للتناقض.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0149",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "___ he was ill, he went to school.",
+       "options": [
+        "Therefore",
+        "Although",
+        "Because",
+        "So"
+       ],
+       "correctIndex": 1,
+       "explanation": "although للتناقض.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0150",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The painting is beautiful; ___, it is very old.",
+       "options": [
+        "however",
+        "because",
+        "so",
+        "therefore"
+       ],
+       "correctIndex": 0,
+       "explanation": "however للتناقض.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0151",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "She practised daily, ___ she became a great artist.",
+       "options": [
+        "so",
+        "although",
+        "but",
+        "because"
+       ],
+       "correctIndex": 0,
+       "explanation": "نتيجة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0152",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "He missed the bus ___ he woke up late.",
+       "options": [
+        "so",
+        "but",
+        "however",
+        "because"
+       ],
+       "correctIndex": 3,
+       "explanation": "سبب.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0153",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The gallery was crowded, ___ we enjoyed the visit.",
+       "options": [
+        "so",
+        "therefore",
+        "but",
+        "because"
+       ],
+       "correctIndex": 2,
+       "explanation": "تناقض.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0154",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "___ the weather was cold, we went out.",
+       "options": [
+        "Because",
+        "So",
+        "Therefore",
+        "Although"
+       ],
+       "correctIndex": 3,
+       "explanation": "تناقض.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0155",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "He is talented; ___, he is very humble.",
+       "options": [
+        "because",
+        "so",
+        "therefore",
+        "however"
+       ],
+       "correctIndex": 3,
+       "explanation": "تناقض.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0156",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "She saved money ___ she could buy paints.",
+       "options": [
+        "however",
+        "so that",
+        "although",
+        "but"
+       ],
+       "correctIndex": 1,
+       "explanation": "so that للغرض.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0157",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "The sculpture is heavy, ___ we need help to move it.",
+       "options": [
+        "so",
+        "because",
+        "although",
+        "but"
+       ],
+       "correctIndex": 0,
+       "explanation": "نتيجة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0158",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "I stayed home ___ I was tired.",
+       "options": [
+        "because",
+        "so",
+        "but",
+        "however"
+       ],
+       "correctIndex": 0,
+       "explanation": "سبب.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0159",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "He likes drawing, ___ he does not like painting.",
+       "options": [
+        "therefore",
+        "but",
+        "so",
+        "because"
+       ],
+       "correctIndex": 1,
+       "explanation": "تناقض.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0160",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Art and Expression",
+       "lesson": "Art and Expression",
+       "question": "___ she is young, she paints like a professional.",
+       "options": [
+        "Although",
+        "Because",
+        "So",
+        "Therefore"
+       ],
+       "correctIndex": 0,
+       "explanation": "تناقض.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Art and Expression",
+        "lesson": "Art and Expression",
+        "page": 58
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Around the World",
+   "lessons": [
+    {
+     "title": "Around the World",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0161",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"continent\" mean?",
+       "options": [
+        "منظّم",
+        "قارة",
+        "ثقافة",
+        "لا يُنسى"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة continent تعني: قارة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0162",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"culture\" mean?",
+       "options": [
+        "لا يُنسى",
+        "منظّم",
+        "عدد السكان",
+        "ثقافة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة culture تعني: ثقافة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0163",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"unforgettable\" mean?",
+       "options": [
+        "عدد السكان",
+        "احتفال / مراسم",
+        "لا يُنسى",
+        "منظّم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة unforgettable تعني: لا يُنسى.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0164",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"organized\" mean?",
+       "options": [
+        "عدد السكان",
+        "احتفال / مراسم",
+        "تقليد",
+        "منظّم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة organized تعني: منظّم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0165",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"population\" mean?",
+       "options": [
+        "معلم مشهور",
+        "عدد السكان",
+        "احتفال / مراسم",
+        "تقليد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة population تعني: عدد السكان.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0166",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"ceremony\" mean?",
+       "options": [
+        "احتفال / مراسم",
+        "تقليد",
+        "معلم مشهور",
+        "مبهر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة ceremony تعني: احتفال / مراسم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0167",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"tradition\" mean?",
+       "options": [
+        "تقليد",
+        "معلم مشهور",
+        "مبهر",
+        "فضولي / محب للمعرفة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة tradition تعني: تقليد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0168",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"landmark\" mean?",
+       "options": [
+        "معلم مشهور",
+        "مبهر",
+        "فضولي / محب للمعرفة",
+        "وجهة سفر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة landmark تعني: معلم مشهور.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0169",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"impressive\" mean?",
+       "options": [
+        "مبهر",
+        "فضولي / محب للمعرفة",
+        "وجهة سفر",
+        "نهر جليدي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة impressive تعني: مبهر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0170",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"curious\" mean?",
+       "options": [
+        "وجهة سفر",
+        "نهر جليدي",
+        "قارة",
+        "فضولي / محب للمعرفة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة curious تعني: فضولي / محب للمعرفة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0171",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"destination\" mean?",
+       "options": [
+        "قارة",
+        "ثقافة",
+        "وجهة سفر",
+        "نهر جليدي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة destination تعني: وجهة سفر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0172",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "What does the word \"glacier\" mean?",
+       "options": [
+        "ثقافة",
+        "لا يُنسى",
+        "نهر جليدي",
+        "قارة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة glacier تعني: نهر جليدي.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0173",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Africa is a large ___.",
+       "options": [
+        "unforgettable",
+        "organized",
+        "continent",
+        "culture"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي continent ومعناها: قارة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0174",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Every country has its own ___.",
+       "options": [
+        "unforgettable",
+        "organized",
+        "population",
+        "culture"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي culture ومعناها: ثقافة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0175",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Our trip to Luxor was ___.",
+       "options": [
+        "organized",
+        "population",
+        "ceremony",
+        "unforgettable"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي unforgettable ومعناها: لا يُنسى.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0176",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "She is an ___ student.",
+       "options": [
+        "organized",
+        "population",
+        "ceremony",
+        "tradition"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي organized ومعناها: منظّم.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0177",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "The ___ of Egypt is over one hundred million.",
+       "options": [
+        "landmark",
+        "population",
+        "ceremony",
+        "tradition"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي population ومعناها: عدد السكان.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0178",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "We attended the opening ___.",
+       "options": [
+        "impressive",
+        "ceremony",
+        "tradition",
+        "landmark"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي ceremony ومعناها: احتفال / مراسم.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0179",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "It is a ___ to visit family on Eid.",
+       "options": [
+        "impressive",
+        "curious",
+        "tradition",
+        "landmark"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي tradition ومعناها: تقليد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0180",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "The Pyramids are a famous ___.",
+       "options": [
+        "impressive",
+        "curious",
+        "destination",
+        "landmark"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي landmark ومعناها: معلم مشهور.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0181",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "The view from the tower is ___.",
+       "options": [
+        "curious",
+        "destination",
+        "glacier",
+        "impressive"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي impressive ومعناها: مبهر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0182",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "___ children ask many questions.",
+       "options": [
+        "destination",
+        "glacier",
+        "continent",
+        "curious"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي curious ومعناها: فضولي / محب للمعرفة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0183",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Aswan is a popular tourist ___.",
+       "options": [
+        "culture",
+        "destination",
+        "glacier",
+        "continent"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي destination ومعناها: وجهة سفر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0184",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "A ___ is a huge mass of ice.",
+       "options": [
+        "unforgettable",
+        "glacier",
+        "continent",
+        "culture"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي glacier ومعناها: نهر جليدي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0185",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Cairo is ___ than my village.",
+       "options": [
+        "more big",
+        "bigger",
+        "big",
+        "biggest"
+       ],
+       "correctIndex": 1,
+       "explanation": "مقارنة بين اثنين بـ er.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0186",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "The Nile is the ___ river in the world.",
+       "options": [
+        "more long",
+        "longest",
+        "long",
+        "longer"
+       ],
+       "correctIndex": 1,
+       "explanation": "تفضيل بـ est مع the.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0187",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "English is ___ than French for me.",
+       "options": [
+        "easy",
+        "easiest",
+        "more easy",
+        "easier"
+       ],
+       "correctIndex": 3,
+       "explanation": "مقارنة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0188",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "This is the ___ book I have ever read.",
+       "options": [
+        "more interesting",
+        "interestinger",
+        "most interesting",
+        "interesting"
+       ],
+       "correctIndex": 2,
+       "explanation": "تفضيل للصفات الطويلة most.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0189",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "He is ___ than his brother.",
+       "options": [
+        "tall",
+        "tallest",
+        "more tall",
+        "taller"
+       ],
+       "correctIndex": 3,
+       "explanation": "مقارنة.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0190",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Mount Everest is the ___ mountain on Earth.",
+       "options": [
+        "higher",
+        "more high",
+        "highest",
+        "high"
+       ],
+       "correctIndex": 2,
+       "explanation": "تفضيل.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0191",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Today is ___ than yesterday.",
+       "options": [
+        "hotter",
+        "hot",
+        "hottest",
+        "more hot"
+       ],
+       "correctIndex": 0,
+       "explanation": "مضاعفة الحرف الأخير.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0192",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "She is the ___ student in class.",
+       "options": [
+        "good",
+        "better",
+        "most good",
+        "best"
+       ],
+       "correctIndex": 3,
+       "explanation": "تفضيل غير منتظم.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0193",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "This exercise is ___ than that one.",
+       "options": [
+        "difficulter",
+        "more difficult",
+        "difficult",
+        "most difficult"
+       ],
+       "correctIndex": 1,
+       "explanation": "مقارنة صفة طويلة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0194",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Alexandria is ___ than Aswan in summer.",
+       "options": [
+        "coolest",
+        "more cool",
+        "cooler",
+        "cool"
+       ],
+       "correctIndex": 2,
+       "explanation": "مقارنة.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0195",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "He runs ___ than me.",
+       "options": [
+        "more fast",
+        "faster",
+        "fast",
+        "fastest"
+       ],
+       "correctIndex": 1,
+       "explanation": "مقارنة ظرف.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0196",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "This is the ___ day of my life.",
+       "options": [
+        "happier",
+        "most happy",
+        "happiest",
+        "happy"
+       ],
+       "correctIndex": 2,
+       "explanation": "تفضيل مع y تتحول i.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0197",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "Gold is ___ than silver.",
+       "options": [
+        "more expensive",
+        "expensive",
+        "most expensive",
+        "expensiver"
+       ],
+       "correctIndex": 0,
+       "explanation": "مقارنة طويلة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0198",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "My bag is ___ than yours.",
+       "options": [
+        "more heavy",
+        "heavier",
+        "heavy",
+        "heaviest"
+       ],
+       "correctIndex": 1,
+       "explanation": "مقارنة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0199",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "The Sahara is one of the ___ deserts in the world.",
+       "options": [
+        "larger",
+        "more large",
+        "largest",
+        "large"
+       ],
+       "correctIndex": 2,
+       "explanation": "تفضيل.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0200",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Around the World",
+       "lesson": "Around the World",
+       "question": "This road is ___ than that road.",
+       "options": [
+        "safest",
+        "more safe",
+        "safer",
+        "safe"
+       ],
+       "correctIndex": 2,
+       "explanation": "مقارنة.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Around the World",
+        "lesson": "Around the World",
+        "page": 72
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Young Innovators",
+   "lessons": [
+    {
+     "title": "Young Innovators",
+     "page": 87,
+     "questions": [
+      {
+       "id": "eg-prep2-english-t1-q0201",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"inventor\" mean?",
+       "options": [
+        "يعصف ذهنيًا",
+        "نسخة / إصدار",
+        "معقد",
+        "مخترع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة inventor تعني: مخترع.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0202",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"brainstorm\" mean?",
+       "options": [
+        "نسخة / إصدار",
+        "معقد",
+        "تأثير",
+        "يعصف ذهنيًا"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة brainstorm تعني: يعصف ذهنيًا.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0203",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"version\" mean?",
+       "options": [
+        "قيادة",
+        "نسخة / إصدار",
+        "معقد",
+        "تأثير"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة version تعني: نسخة / إصدار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0204",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"complex\" mean?",
+       "options": [
+        "تأثير",
+        "قيادة",
+        "تقدير",
+        "معقد"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة complex تعني: معقد.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0205",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"impact\" mean?",
+       "options": [
+        "تأثير",
+        "قيادة",
+        "تقدير",
+        "عمل جماعي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة impact تعني: تأثير.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0206",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"leadership\" mean?",
+       "options": [
+        "قيادة",
+        "تقدير",
+        "عمل جماعي",
+        "مبتكر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة leadership تعني: قيادة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0207",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"appreciation\" mean?",
+       "options": [
+        "تقدير",
+        "عمل جماعي",
+        "مبتكر",
+        "خطوة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة appreciation تعني: تقدير.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0208",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"teamwork\" mean?",
+       "options": [
+        "خطوة",
+        "فكرة / تفكير",
+        "عمل جماعي",
+        "مبتكر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة teamwork تعني: عمل جماعي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0209",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"innovator\" mean?",
+       "options": [
+        "مبتكر",
+        "خطوة",
+        "فكرة / تفكير",
+        "حل"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة innovator تعني: مبتكر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0210",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"step\" mean?",
+       "options": [
+        "حل",
+        "مخترع",
+        "خطوة",
+        "فكرة / تفكير"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة step تعني: خطوة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0211",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"thought\" mean?",
+       "options": [
+        "مخترع",
+        "يعصف ذهنيًا",
+        "فكرة / تفكير",
+        "حل"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة thought تعني: فكرة / تفكير.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0212",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "What does the word \"solution\" mean?",
+       "options": [
+        "نسخة / إصدار",
+        "حل",
+        "مخترع",
+        "يعصف ذهنيًا"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة solution تعني: حل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0213",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Edison was a famous ___.",
+       "options": [
+        "inventor",
+        "brainstorm",
+        "version",
+        "complex"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي inventor ومعناها: مخترع.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0214",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Let us ___ ideas for the project.",
+       "options": [
+        "impact",
+        "brainstorm",
+        "version",
+        "complex"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي brainstorm ومعناها: يعصف ذهنيًا.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0215",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "This is the latest ___ of the app.",
+       "options": [
+        "version",
+        "complex",
+        "impact",
+        "leadership"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي version ومعناها: نسخة / إصدار.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0216",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "This machine is very ___.",
+       "options": [
+        "appreciation",
+        "complex",
+        "impact",
+        "leadership"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة المناسبة هي complex ومعناها: معقد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0217",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Technology has a big ___ on education.",
+       "options": [
+        "appreciation",
+        "teamwork",
+        "impact",
+        "leadership"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي impact ومعناها: تأثير.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0218",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Good ___ inspires a team.",
+       "options": [
+        "appreciation",
+        "teamwork",
+        "innovator",
+        "leadership"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي leadership ومعناها: قيادة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0219",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Show ___ for your teachers.",
+       "options": [
+        "appreciation",
+        "teamwork",
+        "innovator",
+        "step"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي appreciation ومعناها: تقدير.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0220",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "___ helps us finish faster.",
+       "options": [
+        "teamwork",
+        "innovator",
+        "step",
+        "thought"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة المناسبة هي teamwork ومعناها: عمل جماعي.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0221",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "A young ___ designed a water-saving device.",
+       "options": [
+        "step",
+        "thought",
+        "solution",
+        "innovator"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي innovator ومعناها: مبتكر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0222",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "The first ___ is to plan carefully.",
+       "options": [
+        "thought",
+        "solution",
+        "inventor",
+        "step"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة المناسبة هي step ومعناها: خطوة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0223",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "Share your ___ with the class.",
+       "options": [
+        "inventor",
+        "brainstorm",
+        "thought",
+        "solution"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي thought ومعناها: فكرة / تفكير.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0224",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "We found a ___ to the problem.",
+       "options": [
+        "brainstorm",
+        "version",
+        "solution",
+        "inventor"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة المناسبة هي solution ومعناها: حل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary in context",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0225",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If it ___ tomorrow, we will stay home.",
+       "options": [
+        "rained",
+        "rain yesterday",
+        "rains",
+        "will rain"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحالة الأولى.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0226",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If I ___ rich, I would travel the world.",
+       "options": [
+        "be tomorrow",
+        "were",
+        "am",
+        "will be"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحالة الثانية للخيال.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0227",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If you heat water, it ___.",
+       "options": [
+        "boiled",
+        "boil tomorrow",
+        "boils",
+        "will boil yesterday"
+       ],
+       "correctIndex": 2,
+       "explanation": "حقيقة عامة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0228",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "She will help you if you ___ her.",
+       "options": [
+        "asked",
+        "asks tomorrow",
+        "ask",
+        "will ask"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد if مضارع.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0229",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If he ___ harder, he would pass.",
+       "options": [
+        "studied",
+        "studies",
+        "will study",
+        "study"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحالة الثانية: ماضٍ بسيط + would.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0230",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If they ___ early, they will catch the train.",
+       "options": [
+        "leaves tomorrow",
+        "leave",
+        "will leave",
+        "left"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحالة الأولى.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0231",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "I would buy a car if I ___ enough money.",
+       "options": [
+        "will have",
+        "has",
+        "had",
+        "have"
+       ],
+       "correctIndex": 2,
+       "explanation": "الحالة الثانية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0232",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If she ___ the answer, she would tell us.",
+       "options": [
+        "knows",
+        "will know",
+        "know",
+        "knew"
+       ],
+       "correctIndex": 3,
+       "explanation": "خيال حاضر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0233",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If you ___ ice in the sun, it melts.",
+       "options": [
+        "will put",
+        "put yesterday only",
+        "puts tomorrow",
+        "put"
+       ],
+       "correctIndex": 3,
+       "explanation": "حقيقة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0234",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "We will go out if the weather ___ fine.",
+       "options": [
+        "is",
+        "will be",
+        "was",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحالة الأولى.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0235",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If I ___ you, I would study more.",
+       "options": [
+        "be",
+        "were",
+        "am",
+        "will be"
+       ],
+       "correctIndex": 1,
+       "explanation": "نصيحة خيالية.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0236",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "He would be healthier if he ___ sport.",
+       "options": [
+        "played",
+        "plays",
+        "will play",
+        "play"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحالة الثانية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0237",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If students ___ daily, they will improve.",
+       "options": [
+        "will practise",
+        "practised",
+        "practises tomorrow",
+        "practise"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحالة الأولى.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0238",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "She would travel if she ___ time.",
+       "options": [
+        "have",
+        "had",
+        "has",
+        "will have"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحالة الثانية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0239",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "If you ___ the button, the machine starts.",
+       "options": [
+        "will press",
+        "pressed yesterday only",
+        "presses tomorrow",
+        "press"
+       ],
+       "correctIndex": 3,
+       "explanation": "حقيقة/تعليمات.",
+       "difficulty": "صعب",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      },
+      {
+       "id": "eg-prep2-english-t1-q0240",
+       "stage": "المرحلة الإعدادية",
+       "grade": "الصف الثاني الإعدادي",
+       "track": "عربي",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Young Innovators",
+       "lesson": "Young Innovators",
+       "question": "They will win if they ___ well.",
+       "options": [
+        "will play",
+        "played",
+        "plays",
+        "play"
+       ],
+       "correctIndex": 3,
+       "explanation": "الحالة الأولى.",
+       "difficulty": "سهل",
+       "skill": "Grammar and use",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Young Innovators",
+        "lesson": "Young Innovators",
+        "page": 87
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

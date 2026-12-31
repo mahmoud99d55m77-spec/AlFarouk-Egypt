@@ -1,0 +1,5534 @@
+{
+ "metadata": {
+  "stage": "المرحلة الثانوية",
+  "grade": "الصف الثاني الثانوي",
+  "track": "مشترك",
+  "term": 1,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "انجليزي.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الثانوية/ثانية ثانوي/انجليزي.pdf",
+  "totalQuestions": 198
+ },
+ "units": [
+  {
+   "title": "Unit 1: Egypt-Africa Cooperation",
+   "lessons": [
+    {
+     "title": "Reading: Egypt: Gateway to Africa",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0001",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "Egypt is often called a gateway to Africa because of its ___ position.",
+       "options": [
+        "strategic",
+        "isolated",
+        "northernmost only",
+        "mountainous"
+       ],
+       "correctIndex": 0,
+       "explanation": "موقع استراتيجي يربط أفريقيا بالعالم.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0002",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "The Suez Canal connects the Mediterranean Sea with the ___ Sea.",
+       "options": [
+        "Caspian",
+        "Dead",
+        "Red",
+        "Black"
+       ],
+       "correctIndex": 2,
+       "explanation": "قناة السويس تربط البحرين المتوسط والأحمر.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0003",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "Cooperation between Egypt and African countries includes trade, health and ___.",
+       "options": [
+        "isolation",
+        "conflict",
+        "pollution",
+        "education"
+       ],
+       "correctIndex": 3,
+       "explanation": "تعاون في التجارة والصحة والتعليم.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0004",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "Egypt supports African development through training programmes and ___ projects.",
+       "options": [
+        "secret",
+        "military only",
+        "infrastructure",
+        "private"
+       ],
+       "correctIndex": 2,
+       "explanation": "مشروعات بنية تحتية.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0005",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "The Nile is a vital source of ___ for Egypt and other Nile Basin countries.",
+       "options": [
+        "gold",
+        "salt",
+        "fresh water",
+        "oil"
+       ],
+       "correctIndex": 2,
+       "explanation": "مياه عذبة حيوية.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0006",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "African unity helps countries face challenges such as poverty and ___.",
+       "options": [
+        "climate change",
+        "abundance",
+        "isolation",
+        "silence"
+       ],
+       "correctIndex": 0,
+       "explanation": "تغير المناخ تحدٍ مشترك.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0007",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "Egypt hosted African summits to strengthen ___ among African states.",
+       "options": [
+        "cooperation",
+        "competition only",
+        "division",
+        "secrecy"
+       ],
+       "correctIndex": 0,
+       "explanation": "تعزيز التعاون الأفريقي.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0008",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Reading: Egypt: Gateway to Africa",
+       "question": "Trade between African countries can grow through better roads and ___.",
+       "options": [
+        "deserts",
+        "ports",
+        "walls",
+        "bans"
+       ],
+       "correctIndex": 1,
+       "explanation": "طرق وموانئ أفضل.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Reading: Egypt: Gateway to Africa",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Present Continuous Active and Passive",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0009",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "Look! The workers ___ a new bridge now.",
+       "options": [
+        "has build",
+        "are building",
+        "builds",
+        "built yesterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "مضارع مستمر: are + verb-ing.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0010",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "A new bridge ___ by the workers now.",
+       "options": [
+        "builds",
+        "built",
+        "is being built",
+        "is building"
+       ],
+       "correctIndex": 2,
+       "explanation": "مبني للمجهول مضارع مستمر: is being + p.p.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0011",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "She ___ English at the moment.",
+       "options": [
+        "studies yesterday",
+        "study",
+        "studied",
+        "is studying"
+       ],
+       "correctIndex": 3,
+       "explanation": "is + studying.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0012",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "The report ___ at the moment.",
+       "options": [
+        "is being written",
+        "is writing",
+        "writes",
+        "wrote"
+       ],
+       "correctIndex": 0,
+       "explanation": "تقرير يُكتب الآن.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0013",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "They ___ to Africa next week. (arranged plan)",
+       "options": [
+        "are travelling",
+        "travels",
+        "travelled",
+        "travel"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطة مرتبة بمضارع مستمر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0014",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "The tickets ___ online now.",
+       "options": [
+        "are being sold",
+        "is selling",
+        "sells",
+        "sold yesterday"
+       ],
+       "correctIndex": 0,
+       "explanation": "تذاكر تُباع الآن.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0015",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "I ___ my homework now, please call later.",
+       "options": [
+        "did yesterday",
+        "do",
+        "am doing",
+        "does"
+       ],
+       "correctIndex": 2,
+       "explanation": "am + doing.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0016",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "The classroom ___ at present.",
+       "options": [
+        "is cleaning",
+        "cleans",
+        "cleaned",
+        "is being cleaned"
+       ],
+       "correctIndex": 3,
+       "explanation": "الفصل يُنظف الآن.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0017",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "We ___ a meeting at 5 tomorrow. (fixed arrangement)",
+       "options": [
+        "have yesterday",
+        "are having",
+        "has",
+        "had"
+       ],
+       "correctIndex": 1,
+       "explanation": "ترتيب ثابت مستقبلي.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0018",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Grammar: Present Continuous Active and Passive",
+       "question": "The new road ___ these days.",
+       "options": [
+        "repaired yesterday",
+        "is being repaired",
+        "repairs",
+        "repairing"
+       ],
+       "correctIndex": 1,
+       "explanation": "طريق يُصلح هذه الأيام.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Grammar: Present Continuous Active and Passive",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Cooperation and Development",
+     "page": 12,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0019",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "A ___ is a person or country that works with another.",
+       "options": [
+        "enemy",
+        "partner",
+        "rival only",
+        "stranger"
+       ],
+       "correctIndex": 1,
+       "explanation": "شريك.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0020",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "To ___ means to make something better or larger.",
+       "options": [
+        "hide",
+        "delay",
+        "develop",
+        "destroy"
+       ],
+       "correctIndex": 2,
+       "explanation": "يطوّر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0021",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "___ is the exchange of goods between countries.",
+       "options": [
+        "War",
+        "Silence",
+        "Travel only",
+        "Trade"
+       ],
+       "correctIndex": 3,
+       "explanation": "تجارة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0022",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "A ___ country needs help to improve its economy.",
+       "options": [
+        "developing",
+        "developed only",
+        "isolated",
+        "richest"
+       ],
+       "correctIndex": 0,
+       "explanation": "دولة نامية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0023",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "___ means working together for a common goal.",
+       "options": [
+        "Conflict",
+        "Isolation",
+        "Cooperation",
+        "Competition only"
+       ],
+       "correctIndex": 2,
+       "explanation": "تعاون.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0024",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "Roads, bridges and ports are part of a country's ___.",
+       "options": [
+        "climate",
+        "population",
+        "infrastructure",
+        "culture only"
+       ],
+       "correctIndex": 2,
+       "explanation": "بنية تحتية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0025",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "To ___ in a project means to put money into it hoping for profit.",
+       "options": [
+        "invest",
+        "waste",
+        "borrow only",
+        "hide"
+       ],
+       "correctIndex": 0,
+       "explanation": "يستثمر.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0026",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Vocabulary: Cooperation and Development",
+       "question": "___ resources include water, land and minerals.",
+       "options": [
+        "Natural",
+        "Artificial",
+        "Human only",
+        "Financial only"
+       ],
+       "correctIndex": 0,
+       "explanation": "موارد طبيعية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Vocabulary: Cooperation and Development",
+        "page": 12
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing and Speaking: Formal Email and Discussion",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0027",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "A formal email usually begins with ___",
+       "options": [
+        "Hey!",
+        "Hi there,",
+        "Yo,",
+        "Dear Sir/Madam,"
+       ],
+       "correctIndex": 3,
+       "explanation": "بداية رسمية.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0028",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "Which closing is formal?",
+       "options": [
+        "Bye for now,",
+        "Cheers!",
+        "Yours faithfully,",
+        "See you!"
+       ],
+       "correctIndex": 2,
+       "explanation": "خاتمة رسمية.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0029",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "In a discussion, to agree politely we say: ___",
+       "options": [
+        "You're wrong.",
+        "Shut up.",
+        "Never.",
+        "I completely agree with you."
+       ],
+       "correctIndex": 3,
+       "explanation": "موافقة مهذبة.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0030",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "To give an opinion we say: ___",
+       "options": [
+        "In my opinion, ...",
+        "It is a fact that never...",
+        "Shut...",
+        "No way..."
+       ],
+       "correctIndex": 0,
+       "explanation": "إبداء رأي.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0031",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "A paragraph should start with a ___ sentence.",
+       "options": [
+        "topic",
+        "random",
+        "final only",
+        "question only"
+       ],
+       "correctIndex": 0,
+       "explanation": "جملة رئيسة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0032",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "Which connector shows addition?",
+       "options": [
+        "Unless",
+        "Moreover,",
+        "However,",
+        "Although"
+       ],
+       "correctIndex": 1,
+       "explanation": "علاوة على ذلك.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0033",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 1: Egypt-Africa Cooperation",
+       "lesson": "Writing and Speaking: Formal Email and Discussion",
+       "question": "Which connector shows contrast?",
+       "options": [
+        "Moreover,",
+        "Also,",
+        "In addition,",
+        "However,"
+       ],
+       "correctIndex": 3,
+       "explanation": "لكن/غير أن.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 1: Egypt-Africa Cooperation",
+        "lesson": "Writing and Speaking: Formal Email and Discussion",
+        "page": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Startups and Young Entrepreneurs",
+   "lessons": [
+    {
+     "title": "Reading: Inspiring Entrepreneurs",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0034",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "A startup is a ___ company that aims to grow quickly.",
+       "options": [
+        "government only",
+        "new",
+        "old",
+        "closed"
+       ],
+       "correctIndex": 1,
+       "explanation": "شركة ناشئة جديدة.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0035",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "An entrepreneur is a person who ___ a business and takes risks.",
+       "options": [
+        "inherits only",
+        "starts",
+        "closes",
+        "avoids"
+       ],
+       "correctIndex": 1,
+       "explanation": "رائد أعمال يبدأ مشروعًا.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0036",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "Successful entrepreneurs usually have a clear idea and a good ___ plan.",
+       "options": [
+        "secret",
+        "random",
+        "business",
+        "holiday"
+       ],
+       "correctIndex": 2,
+       "explanation": "خطة عمل.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0037",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "Young entrepreneurs can use technology to reach ___ customers.",
+       "options": [
+        "local only",
+        "more",
+        "fewer only",
+        "no"
+       ],
+       "correctIndex": 1,
+       "explanation": "عملاء أكثر.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0038",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "Failure in business can teach entrepreneurs valuable ___.",
+       "options": [
+        "lessons",
+        "excuses",
+        "fears only",
+        "nothing"
+       ],
+       "correctIndex": 0,
+       "explanation": "دروس قيمة.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0039",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "Funding is money needed to ___ a project.",
+       "options": [
+        "close",
+        "hide",
+        "delay",
+        "start or develop"
+       ],
+       "correctIndex": 3,
+       "explanation": "تمويل لبدء مشروع.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0040",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "A good product should solve a real ___ for customers.",
+       "options": [
+        "problem",
+        "secret",
+        "game",
+        "puzzle only"
+       ],
+       "correctIndex": 0,
+       "explanation": "يحل مشكلة حقيقية.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0041",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Reading: Inspiring Entrepreneurs",
+       "question": "Teamwork is important because no one can do ___ alone.",
+       "options": [
+        "something",
+        "everything",
+        "nothing",
+        "anything"
+       ],
+       "correctIndex": 1,
+       "explanation": "لا أحد يفعل كل شيء وحده.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Reading: Inspiring Entrepreneurs",
+        "page": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Past Perfect Active and Passive",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0042",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "When I arrived, the film ___ already ___.",
+       "options": [
+        "had / started",
+        "has / start",
+        "starts",
+        "start"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي تام قبل حدث ماضٍ.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0043",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "After she ___ her homework, she went out.",
+       "options": [
+        "had finished",
+        "finishes",
+        "finish",
+        "finishing"
+       ],
+       "correctIndex": 0,
+       "explanation": "had + p.p.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0044",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "The house ___ before we bought it.",
+       "options": [
+        "has paint",
+        "paints",
+        "paint",
+        "had been painted"
+       ],
+       "correctIndex": 3,
+       "explanation": "مبني للمجهول ماضي تام.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0045",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "He was tired because he ___ all day.",
+       "options": [
+        "work",
+        "working",
+        "had worked",
+        "works"
+       ],
+       "correctIndex": 2,
+       "explanation": "عمل قبل التعب.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0046",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "By 2020, they ___ the factory.",
+       "options": [
+        "builds",
+        "build",
+        "building",
+        "had built"
+       ],
+       "correctIndex": 3,
+       "explanation": "قبل وقت ماضٍ محدد.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0047",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "The letter ___ before the meeting.",
+       "options": [
+        "send",
+        "sending",
+        "had been sent",
+        "sends"
+       ],
+       "correctIndex": 2,
+       "explanation": "رسالة أُرسلت قبل الاجتماع.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0048",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "She recognised him because she ___ him before.",
+       "options": [
+        "meets",
+        "meet",
+        "meeting",
+        "had met"
+       ],
+       "correctIndex": 3,
+       "explanation": "قابلته من قبل.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0049",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "After the rain ___, we went for a walk.",
+       "options": [
+        "stops",
+        "stop",
+        "stopping",
+        "had stopped"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد توقف المطر.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0050",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "The project ___ by the deadline.",
+       "options": [
+        "complete",
+        "completing",
+        "had been completed",
+        "completes"
+       ],
+       "correctIndex": 2,
+       "explanation": "أُكمل قبل الموعد.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0051",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Grammar: Past Perfect Active and Passive",
+       "question": "I ___ never ___ sushi before that day.",
+       "options": [
+        "eat",
+        "had / eaten",
+        "have / eat",
+        "eats"
+       ],
+       "correctIndex": 1,
+       "explanation": "تجربة قبل يوم ماضٍ.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Grammar: Past Perfect Active and Passive",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Business and Innovation",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0052",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "___ is a new idea or method.",
+       "options": [
+        "Tradition only",
+        "Failure",
+        "Routine",
+        "Innovation"
+       ],
+       "correctIndex": 3,
+       "explanation": "ابتكار.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0053",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "A ___ is someone who buys goods or services.",
+       "options": [
+        "seller only",
+        "manager",
+        "worker",
+        "customer"
+       ],
+       "correctIndex": 3,
+       "explanation": "عميل/زبون.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0054",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "To ___ a company means to establish it.",
+       "options": [
+        "found",
+        "close",
+        "sell only",
+        "hide"
+       ],
+       "correctIndex": 0,
+       "explanation": "يؤسس.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0055",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "___ is money earned from a business.",
+       "options": [
+        "Debt",
+        "Tax only",
+        "Profit",
+        "Loss"
+       ],
+       "correctIndex": 2,
+       "explanation": "ربح.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0056",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "A ___ plan describes goals and how to achieve them.",
+       "options": [
+        "holiday",
+        "secret",
+        "weather",
+        "business"
+       ],
+       "correctIndex": 3,
+       "explanation": "خطة عمل.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0057",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "To ___ means to advertise a product.",
+       "options": [
+        "cancel",
+        "delay",
+        "promote",
+        "hide"
+       ],
+       "correctIndex": 2,
+       "explanation": "يروّج.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0058",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "___ skills include communication and teamwork.",
+       "options": [
+        "Manual",
+        "Soft",
+        "Hard only",
+        "Technical only"
+       ],
+       "correctIndex": 1,
+       "explanation": "مهارات ناعمة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0059",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Vocabulary: Business and Innovation",
+       "question": "An ___ is a person who puts money into a business.",
+       "options": [
+        "employee",
+        "manager only",
+        "investor",
+        "customer"
+       ],
+       "correctIndex": 2,
+       "explanation": "مستثمر.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Vocabulary: Business and Innovation",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing: Article and Presentation",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0060",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "An article should have an interesting ___ to attract readers.",
+       "options": [
+        "title",
+        "ending only",
+        "secret",
+        "number"
+       ],
+       "correctIndex": 0,
+       "explanation": "عنوان جذاب.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0061",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "In a presentation, we should speak ___ and clearly.",
+       "options": [
+        "confidently",
+        "quietly only",
+        "quickly without pause",
+        "angrily"
+       ],
+       "correctIndex": 0,
+       "explanation": "بثقة ووضوح.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0062",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "Which phrase introduces a conclusion?",
+       "options": [
+        "Meanwhile,",
+        "In conclusion,",
+        "Firstly,",
+        "For example,"
+       ],
+       "correctIndex": 1,
+       "explanation": "في الختام.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0063",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "To give an example we say: ___",
+       "options": [
+        "Unless",
+        "Although",
+        "For instance,",
+        "However,"
+       ],
+       "correctIndex": 2,
+       "explanation": "على سبيل المثال.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0064",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "A good presentation uses visuals to ___ ideas.",
+       "options": [
+        "replace speaking",
+        "support",
+        "hide",
+        "confuse"
+       ],
+       "correctIndex": 1,
+       "explanation": "تدعم الأفكار.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0065",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "Which is a linking word for sequence?",
+       "options": [
+        "Then,",
+        "But",
+        "Because",
+        "Although"
+       ],
+       "correctIndex": 0,
+       "explanation": "ثم للتسلسل.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0066",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 2: Startups and Young Entrepreneurs",
+       "lesson": "Writing: Article and Presentation",
+       "question": "We should end a presentation by ___ the audience.",
+       "options": [
+        "leaving suddenly",
+        "shouting at",
+        "thanking",
+        "ignoring"
+       ],
+       "correctIndex": 2,
+       "explanation": "شكر الجمهور.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 2: Startups and Young Entrepreneurs",
+        "lesson": "Writing: Article and Presentation",
+        "page": 30
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Sustainable Development Goals",
+   "lessons": [
+    {
+     "title": "Reading: Egypt Vision 2030 and the SDGs",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0067",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "The Sustainable Development Goals were adopted by the ___ in 2015.",
+       "options": [
+        "FIFA",
+        "UNESCO only",
+        "United Nations",
+        "World Bank only"
+       ],
+       "correctIndex": 2,
+       "explanation": "أهداف أممية 2015.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0068",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "There are ___ Sustainable Development Goals.",
+       "options": [
+        "10",
+        "5",
+        "30",
+        "17"
+       ],
+       "correctIndex": 3,
+       "explanation": "17 هدفًا.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0069",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "SDG 1 aims to end ___.",
+       "options": [
+        "poverty",
+        "hunger only",
+        "education",
+        "climate"
+       ],
+       "correctIndex": 0,
+       "explanation": "القضاء على الفقر.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0070",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "SDG 4 is about quality ___.",
+       "options": [
+        "education",
+        "water",
+        "energy",
+        "cities"
+       ],
+       "correctIndex": 0,
+       "explanation": "تعليم جيد.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0071",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "Clean water and sanitation is SDG ___.",
+       "options": [
+        "1",
+        "4",
+        "13",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "هدف المياه النظيفة.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0072",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "Climate action is SDG ___.",
+       "options": [
+        "6",
+        "3",
+        "8",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "العمل المناخي.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0073",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "Egypt Vision 2030 aims at sustainable development in economy, society and ___.",
+       "options": [
+        "trade only",
+        "environment",
+        "sport only",
+        "tourism only"
+       ],
+       "correctIndex": 1,
+       "explanation": "بيئة أيضًا.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0074",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+       "question": "Sustainable development meets present needs without harming ___ generations.",
+       "options": [
+        "future",
+        "past",
+        "present only",
+        "no"
+       ],
+       "correctIndex": 0,
+       "explanation": "أجيال قادمة.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Reading: Egypt Vision 2030 and the SDGs",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Adjectives and Adverbs",
+     "page": 42,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0075",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "She is a ___ student. (careful)",
+       "options": [
+        "caringly",
+        "careful",
+        "carefully",
+        "care"
+       ],
+       "correctIndex": 1,
+       "explanation": "صفة قبل الاسم.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0076",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "She drives ___. (careful)",
+       "options": [
+        "careful",
+        "care",
+        "carefulness",
+        "carefully"
+       ],
+       "correctIndex": 3,
+       "explanation": "حال يصف الفعل.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0077",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "The soup tastes ___.",
+       "options": [
+        "delicious",
+        "deliciously",
+        "delight",
+        "deliciousness"
+       ],
+       "correctIndex": 0,
+       "explanation": "أفعال الحواس يتبعها صفة.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0078",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "He speaks English ___.",
+       "options": [
+        "fluents",
+        "fluently",
+        "fluent",
+        "fluency"
+       ],
+       "correctIndex": 1,
+       "explanation": "حال.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0079",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "This is an ___ book.",
+       "options": [
+        "interest",
+        "interestedly",
+        "interesting",
+        "interestingly"
+       ],
+       "correctIndex": 2,
+       "explanation": "صفة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0080",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "I am ___ in science.",
+       "options": [
+        "interesting",
+        "interest",
+        "interestingly",
+        "interested"
+       ],
+       "correctIndex": 3,
+       "explanation": "مهتم: interested للشخص.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0081",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "The film was ___.",
+       "options": [
+        "bore",
+        "boringly",
+        "boring",
+        "bored"
+       ],
+       "correctIndex": 2,
+       "explanation": "ممل للشيء.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0082",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "We were ___ by the film.",
+       "options": [
+        "boring",
+        "bore",
+        "boringly",
+        "bored"
+       ],
+       "correctIndex": 3,
+       "explanation": "شعرنا بالملل.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0083",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "She sings ___ than her sister.",
+       "options": [
+        "beautifully more",
+        "most beautiful",
+        "more beautifully",
+        "beautiful"
+       ],
+       "correctIndex": 2,
+       "explanation": "مقارنة حال.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0084",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Grammar: Adjectives and Adverbs",
+       "question": "He arrived ___ than expected.",
+       "options": [
+        "earlier",
+        "early more",
+        "earliest",
+        "early"
+       ],
+       "correctIndex": 0,
+       "explanation": "مقارنة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Grammar: Adjectives and Adverbs",
+        "page": 42
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Environment and Sustainability",
+     "page": 44,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0085",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "___ means able to continue without harming the environment.",
+       "options": [
+        "Wasteful",
+        "Sustainable",
+        "Polluting",
+        "Temporary"
+       ],
+       "correctIndex": 1,
+       "explanation": "مستدام.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0086",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "To ___ waste means to use it again to make new products.",
+       "options": [
+        "waste",
+        "recycle",
+        "burn always",
+        "bury only"
+       ],
+       "correctIndex": 1,
+       "explanation": "يعيد تدوير.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0087",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "___ energy comes from sun, wind and water.",
+       "options": [
+        "Nuclear only",
+        "Coal",
+        "Renewable",
+        "Fossil"
+       ],
+       "correctIndex": 2,
+       "explanation": "طاقة متجددة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0088",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "___ is the variety of living things in an area.",
+       "options": [
+        "Biodiversity",
+        "Pollution",
+        "Climate only",
+        "Population"
+       ],
+       "correctIndex": 0,
+       "explanation": "تنوع بيولوجي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0089",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "To ___ the environment means to protect it.",
+       "options": [
+        "waste",
+        "conserve",
+        "destroy",
+        "pollute"
+       ],
+       "correctIndex": 1,
+       "explanation": "يحافظ على.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0090",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "___ gases trap heat in the atmosphere.",
+       "options": [
+        "Oxygen only",
+        "Nitrogen only",
+        "Clean",
+        "Greenhouse"
+       ],
+       "correctIndex": 3,
+       "explanation": "غازات دفيئة.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0091",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "A ___ is a long period without rain.",
+       "options": [
+        "frost",
+        "drought",
+        "flood",
+        "storm"
+       ],
+       "correctIndex": 1,
+       "explanation": "جفاف.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0092",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Vocabulary: Environment and Sustainability",
+       "question": "___ means cutting down many trees.",
+       "options": [
+        "Deforestation",
+        "Afforestation",
+        "Recycling",
+        "Conservation"
+       ],
+       "correctIndex": 0,
+       "explanation": "إزالة الغابات.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Vocabulary: Environment and Sustainability",
+        "page": 44
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing: Essay and Report",
+     "page": 46,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0093",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "An essay usually has an introduction, body and ___.",
+       "options": [
+        "picture",
+        "list only",
+        "conclusion",
+        "title only"
+       ],
+       "correctIndex": 2,
+       "explanation": "خاتمة.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0094",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "Which phrase shows cause?",
+       "options": [
+        "instead",
+        "because of",
+        "however",
+        "although"
+       ],
+       "correctIndex": 1,
+       "explanation": "بسبب.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0095",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "Which phrase shows result?",
+       "options": [
+        "Meanwhile,",
+        "As a result,",
+        "For example,",
+        "Firstly,"
+       ],
+       "correctIndex": 1,
+       "explanation": "نتيجة لذلك.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0096",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "A report should be ___ and based on facts.",
+       "options": [
+        "emotional only",
+        "fictional",
+        "personal only",
+        "objective"
+       ],
+       "correctIndex": 3,
+       "explanation": "موضوعي.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0097",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "We use ___ to support our opinions in an essay.",
+       "options": [
+        "secrets",
+        "evidence",
+        "rumours",
+        "feelings only"
+       ],
+       "correctIndex": 1,
+       "explanation": "أدلة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0098",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "Which connector shows purpose?",
+       "options": [
+        "however",
+        "although",
+        "but",
+        "in order to"
+       ],
+       "correctIndex": 3,
+       "explanation": "لكي.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0099",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 3: Sustainable Development Goals",
+       "lesson": "Writing: Essay and Report",
+       "question": "A good essay paragraph has one main ___.",
+       "options": [
+        "secret",
+        "word",
+        "question",
+        "idea"
+       ],
+       "correctIndex": 3,
+       "explanation": "فكرة رئيسة.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 3: Sustainable Development Goals",
+        "lesson": "Writing: Essay and Report",
+        "page": 46
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Natural Disasters",
+   "lessons": [
+    {
+     "title": "Reading: Natural Disasters and Preparedness",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0100",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "An earthquake is a sudden shaking of the ___.",
+       "options": [
+        "wind",
+        "ground",
+        "sky",
+        "sea only"
+       ],
+       "correctIndex": 1,
+       "explanation": "زلزال اهتزاز الأرض.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0101",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "A flood happens when water ___ land that is usually dry.",
+       "options": [
+        "dries",
+        "freezes",
+        "covers",
+        "leaves"
+       ],
+       "correctIndex": 2,
+       "explanation": "فيضان يغطي الأرض.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0102",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "A volcano can erupt with lava, ash and ___.",
+       "options": [
+        "gases",
+        "snow only",
+        "rain only",
+        "sand only"
+       ],
+       "correctIndex": 0,
+       "explanation": "غازات بركانية.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0103",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "Preparedness means being ___ before a disaster happens.",
+       "options": [
+        "ready",
+        "surprised",
+        "afraid only",
+        "late"
+       ],
+       "correctIndex": 0,
+       "explanation": "استعداد مسبق.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0104",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "Early warning systems can ___ lives.",
+       "options": [
+        "waste",
+        "hide",
+        "save",
+        "endanger"
+       ],
+       "correctIndex": 2,
+       "explanation": "تنقذ الأرواح.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0105",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "After an earthquake, rescue teams search for ___ under buildings.",
+       "options": [
+        "survivors",
+        "tourists",
+        "students",
+        "workers only"
+       ],
+       "correctIndex": 0,
+       "explanation": "ناجون.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0106",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "Climate change can increase floods and ___.",
+       "options": [
+        "frost only",
+        "droughts",
+        "snow only",
+        "calm weather"
+       ],
+       "correctIndex": 1,
+       "explanation": "جفاف أيضًا.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0107",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Reading: Natural Disasters and Preparedness",
+       "question": "People should keep an emergency kit with water, food and a ___.",
+       "options": [
+        "toy",
+        "book only",
+        "camera",
+        "torch"
+       ],
+       "correctIndex": 3,
+       "explanation": "كشاف للطوارئ.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Reading: Natural Disasters and Preparedness",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Comparative and Superlative Adjectives",
+     "page": 58,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0108",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "Cairo is ___ than Alexandria. (big)",
+       "options": [
+        "biggest",
+        "more big",
+        "big",
+        "bigger"
+       ],
+       "correctIndex": 3,
+       "explanation": "مقارنة صفة قصيرة.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0109",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "The Nile is one of the ___ rivers in the world. (long)",
+       "options": [
+        "longer",
+        "more long",
+        "long",
+        "longest"
+       ],
+       "correctIndex": 3,
+       "explanation": "تفضيل.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0110",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "This book is ___ than that one. (interesting)",
+       "options": [
+        "interesting",
+        "more interesting",
+        "interestinger",
+        "most interesting"
+       ],
+       "correctIndex": 1,
+       "explanation": "صفة طويلة more.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0111",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "She is the ___ student in class. (good)",
+       "options": [
+        "more good",
+        "best",
+        "better",
+        "goodest"
+       ],
+       "correctIndex": 1,
+       "explanation": "تفضيل شاذ.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0112",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "Today is ___ than yesterday. (bad)",
+       "options": [
+        "worse",
+        "badder",
+        "worst",
+        "more bad"
+       ],
+       "correctIndex": 0,
+       "explanation": "مقارنة شاذة.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0113",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "He is ___ than his brother. (tall)",
+       "options": [
+        "taller",
+        "tallest",
+        "more tall",
+        "tall"
+       ],
+       "correctIndex": 0,
+       "explanation": "أطول.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0114",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "This is the ___ day of my life. (happy)",
+       "options": [
+        "happy",
+        "happiest",
+        "happier",
+        "more happy"
+       ],
+       "correctIndex": 1,
+       "explanation": "أسعد يوم.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0115",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "English is ___ than I thought. (easy)",
+       "options": [
+        "easiest",
+        "more easy",
+        "easy",
+        "easier"
+       ],
+       "correctIndex": 3,
+       "explanation": "أسهل.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0116",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "Gold is ___ than silver. (expensive)",
+       "options": [
+        "expensive",
+        "more expensive",
+        "expensiver",
+        "most expensive"
+       ],
+       "correctIndex": 1,
+       "explanation": "أغلى.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0117",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Grammar: Comparative and Superlative Adjectives",
+       "question": "Mount Everest is the ___ mountain in the world. (high)",
+       "options": [
+        "more high",
+        "high",
+        "highest",
+        "higher"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأعلى.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Grammar: Comparative and Superlative Adjectives",
+        "page": 58
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Disasters and Safety",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0118",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "A ___ is a violent storm with strong winds over the sea.",
+       "options": [
+        "drought",
+        "frost",
+        "fog",
+        "hurricane"
+       ],
+       "correctIndex": 3,
+       "explanation": "إعصار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0119",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "___ is molten rock that comes out of a volcano.",
+       "options": [
+        "Smoke only",
+        "Steam only",
+        "Lava",
+        "Ash only"
+       ],
+       "correctIndex": 2,
+       "explanation": "حمم بركانية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0120",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "To ___ means to leave a dangerous place.",
+       "options": [
+        "stay",
+        "hide",
+        "return",
+        "evacuate"
+       ],
+       "correctIndex": 3,
+       "explanation": "يخلي المكان.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0121",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "A ___ is a person who remains alive after a disaster.",
+       "options": [
+        "witness only",
+        "survivor",
+        "victim only",
+        "rescuer"
+       ],
+       "correctIndex": 1,
+       "explanation": "ناجٍ.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0122",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "___ aid is help given to people in need.",
+       "options": [
+        "Secret",
+        "Humanitarian",
+        "Military only",
+        "Private only"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساعدات إنسانية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0123",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "A ___ measures the strength of an earthquake.",
+       "options": [
+        "seismograph",
+        "thermometer",
+        "barometer",
+        "speedometer"
+       ],
+       "correctIndex": 0,
+       "explanation": "جهاز قياس الزلازل.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0124",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "___ means damage or harm.",
+       "options": [
+        "Protection",
+        "Repair",
+        "Destruction",
+        "Construction"
+       ],
+       "correctIndex": 2,
+       "explanation": "دمار.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0125",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Vocabulary: Disasters and Safety",
+       "question": "To ___ means to save someone from danger.",
+       "options": [
+        "delay",
+        "rescue",
+        "abandon",
+        "ignore"
+       ],
+       "correctIndex": 1,
+       "explanation": "ينقذ.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Vocabulary: Disasters and Safety",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing: News Report and Description",
+     "page": 62,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0126",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "A news report answers: who, what, where, when and ___.",
+       "options": [
+        "how much only",
+        "who cares",
+        "never",
+        "why"
+       ],
+       "correctIndex": 3,
+       "explanation": "لماذا أيضًا.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0127",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "Headlines are usually ___ and clear.",
+       "options": [
+        "emotional only",
+        "short",
+        "long",
+        "secret"
+       ],
+       "correctIndex": 1,
+       "explanation": "عناوين قصيرة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0128",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "In a description, we use adjectives to make it ___.",
+       "options": [
+        "boring",
+        "short only",
+        "secret",
+        "vivid"
+       ],
+       "correctIndex": 3,
+       "explanation": "وصف حي.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0129",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "Which tense is common in news reports for past events?",
+       "options": [
+        "Present continuous only",
+        "Imperative",
+        "Past simple",
+        "Future only"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضي بسيط.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0130",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "A good description is organised from general to ___.",
+       "options": [
+        "specific",
+        "random",
+        "secret",
+        "general again"
+       ],
+       "correctIndex": 0,
+       "explanation": "من العام للخاص.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0131",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "Which word is a synonym for 'huge'?",
+       "options": [
+        "enormous",
+        "tiny",
+        "small",
+        "narrow"
+       ],
+       "correctIndex": 0,
+       "explanation": "ضخم.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0132",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 4: Natural Disasters",
+       "lesson": "Writing: News Report and Description",
+       "question": "We should check facts before publishing a ___.",
+       "options": [
+        "story only",
+        "report",
+        "rumour",
+        "joke"
+       ],
+       "correctIndex": 1,
+       "explanation": "تقرير إخباري.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 4: Natural Disasters",
+        "lesson": "Writing: News Report and Description",
+        "page": 62
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Media Manipulation",
+   "lessons": [
+    {
+     "title": "Reading: Anatomy of Fake News",
+     "page": 72,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0133",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Fake news is ___ information presented as real news.",
+       "options": [
+        "official",
+        "false",
+        "true",
+        "scientific"
+       ],
+       "correctIndex": 1,
+       "explanation": "أخبار كاذبة.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0134",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Media manipulation means controlling information to ___ people's opinions.",
+       "options": [
+        "entertain only",
+        "educate only",
+        "influence",
+        "inform only"
+       ],
+       "correctIndex": 2,
+       "explanation": "التأثير في الآراء.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0135",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "We should check the ___ of a news story before believing it.",
+       "options": [
+        "length only",
+        "picture only",
+        "source",
+        "colour"
+       ],
+       "correctIndex": 2,
+       "explanation": "مصدر الخبر.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0136",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Social media can spread fake news very ___.",
+       "options": [
+        "slowly only",
+        "never",
+        "secretly only",
+        "quickly"
+       ],
+       "correctIndex": 3,
+       "explanation": "بسرعة.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0137",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "A headline may be misleading to attract ___.",
+       "options": [
+        "readers' trust only",
+        "facts",
+        "silence",
+        "clicks"
+       ],
+       "correctIndex": 3,
+       "explanation": "جذب النقرات.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0138",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Critical thinking helps us distinguish facts from ___.",
+       "options": [
+        "news",
+        "pictures",
+        "headlines",
+        "opinions"
+       ],
+       "correctIndex": 3,
+       "explanation": "حقائق وآراء.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0139",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Images can be edited to ___ viewers.",
+       "options": [
+        "deceive",
+        "inform only",
+        "help always",
+        "educate"
+       ],
+       "correctIndex": 0,
+       "explanation": "خداع المشاهدين.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0140",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Reading: Anatomy of Fake News",
+       "question": "Reliable news sources usually cite ___ and evidence.",
+       "options": [
+        "facts",
+        "rumours",
+        "emotions only",
+        "secrets"
+       ],
+       "correctIndex": 0,
+       "explanation": "حقائق وأدلة.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Reading: Anatomy of Fake News",
+        "page": 72
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Tag Questions",
+     "page": 74,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0141",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "You are a student, ___?",
+       "options": [
+        "isn't you",
+        "don't you",
+        "aren't you",
+        "are you"
+       ],
+       "correctIndex": 2,
+       "explanation": "سؤال ذيلي منفي بعد مثبت.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0142",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "She doesn't like tea, ___?",
+       "options": [
+        "is she",
+        "do she",
+        "does she",
+        "doesn't she"
+       ],
+       "correctIndex": 2,
+       "explanation": "منفي يقابله مثبت.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0143",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "They went home, ___?",
+       "options": [
+        "didn't they",
+        "don't they",
+        "aren't they",
+        "did they"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي بسيط.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0144",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "He can swim, ___?",
+       "options": [
+        "isn't he",
+        "can't he",
+        "can he",
+        "doesn't he"
+       ],
+       "correctIndex": 1,
+       "explanation": "can يقابلها can't.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0145",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "Let's go, ___?",
+       "options": [
+        "aren't we",
+        "shall we",
+        "will we",
+        "don't we"
+       ],
+       "correctIndex": 1,
+       "explanation": "Let's يقابلها shall we.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0146",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "I am late, ___?",
+       "options": [
+        "aren't I",
+        "amn't I",
+        "isn't I",
+        "don't I"
+       ],
+       "correctIndex": 0,
+       "explanation": "aren't I استثناء.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0147",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "Open the door, ___?",
+       "options": [
+        "are you",
+        "will you",
+        "won't you only in all cases",
+        "do you"
+       ],
+       "correctIndex": 1,
+       "explanation": "طلب يقابله will you.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0148",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "She has finished, ___?",
+       "options": [
+        "doesn't she",
+        "isn't she",
+        "has she",
+        "hasn't she"
+       ],
+       "correctIndex": 3,
+       "explanation": "مضارع تام.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0149",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "You never lie, ___?",
+       "options": [
+        "are you",
+        "didn't you",
+        "do you",
+        "don't you"
+       ],
+       "correctIndex": 2,
+       "explanation": "never منفية المعنى.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0150",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Grammar: Tag Questions",
+       "question": "He is coming, ___?",
+       "options": [
+        "don't he",
+        "isn't he",
+        "is he",
+        "doesn't he"
+       ],
+       "correctIndex": 1,
+       "explanation": "مثبت يقابله منفي.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Grammar: Tag Questions",
+        "page": 74
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Media and Technology",
+     "page": 76,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0151",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "___ media includes newspapers, TV and radio.",
+       "options": [
+        "Secret",
+        "Mass",
+        "Social only",
+        "Private"
+       ],
+       "correctIndex": 1,
+       "explanation": "وسائل إعلام جماهيرية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0152",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "To ___ a story means to make it public.",
+       "options": [
+        "hide",
+        "delete",
+        "delay",
+        "publish"
+       ],
+       "correctIndex": 3,
+       "explanation": "ينشر.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0153",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "A ___ is a person who reports news.",
+       "options": [
+        "journalist",
+        "editor only",
+        "reader",
+        "viewer only"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحفي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0154",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "___ means prejudice in favour of one side.",
+       "options": [
+        "Bias",
+        "Objectivity",
+        "Accuracy",
+        "Balance"
+       ],
+       "correctIndex": 0,
+       "explanation": "تحيز.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0155",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "A ___ is a title of a news article.",
+       "options": [
+        "caption only",
+        "footnote",
+        "headline",
+        "paragraph"
+       ],
+       "correctIndex": 2,
+       "explanation": "عنوان رئيسي.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0156",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "To ___ information means to check it is true.",
+       "options": [
+        "invent",
+        "verify",
+        "spread",
+        "hide"
+       ],
+       "correctIndex": 1,
+       "explanation": "يتحقق.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0157",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "___ literacy means ability to analyse media messages.",
+       "options": [
+        "Reading only",
+        "Writing only",
+        "Media",
+        "Computer only"
+       ],
+       "correctIndex": 2,
+       "explanation": "محو أمية إعلامية.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0158",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Vocabulary: Media and Technology",
+       "question": "A ___ is a false story spread deliberately.",
+       "options": [
+        "rumour",
+        "fact",
+        "report",
+        "evidence"
+       ],
+       "correctIndex": 0,
+       "explanation": "شائعة.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Vocabulary: Media and Technology",
+        "page": 76
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing: Opinion Essay and Debate",
+     "page": 78,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0159",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "In a debate, each side presents ___ to support its view.",
+       "options": [
+        "arguments",
+        "rumours",
+        "secrets",
+        "jokes only"
+       ],
+       "correctIndex": 0,
+       "explanation": "حجج.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0160",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "Which phrase introduces a counter-argument?",
+       "options": [
+        "Firstly,",
+        "For example,",
+        "In conclusion,",
+        "On the other hand,"
+       ],
+       "correctIndex": 3,
+       "explanation": "من ناحية أخرى.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0161",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "We should respect others' opinions even if we ___.",
+       "options": [
+        "speak first",
+        "disagree",
+        "agree",
+        "win"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختلف.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0162",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "An opinion essay should give reasons and ___.",
+       "options": [
+        "examples",
+        "rumours",
+        "secrets",
+        "headlines only"
+       ],
+       "correctIndex": 0,
+       "explanation": "أمثلة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0163",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "Which is a strong argument connector?",
+       "options": [
+        "Unless",
+        "Although",
+        "Furthermore,",
+        "But"
+       ],
+       "correctIndex": 2,
+       "explanation": "علاوة على ذلك.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0164",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "In a debate, we should listen ___ to opponents.",
+       "options": [
+        "never",
+        "angrily",
+        "only to ourselves",
+        "carefully"
+       ],
+       "correctIndex": 3,
+       "explanation": "باهتمام.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0165",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 5: Media Manipulation",
+       "lesson": "Writing: Opinion Essay and Debate",
+       "question": "A conclusion should summarise main ___",
+       "options": [
+        "questions only",
+        "titles",
+        "points",
+        "secrets"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقاط رئيسة.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 5: Media Manipulation",
+        "lesson": "Writing: Opinion Essay and Debate",
+        "page": 78
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Soft Skills vs Hard Skills",
+   "lessons": [
+    {
+     "title": "Reading: Skills for the Future Workplace",
+     "page": 88,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0166",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Hard skills are ___ abilities learned through education or training.",
+       "options": [
+        "technical",
+        "personal only",
+        "social only",
+        "natural only"
+       ],
+       "correctIndex": 0,
+       "explanation": "مهارات تقنية.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0167",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Soft skills include communication, teamwork and ___.",
+       "options": [
+        "leadership",
+        "programming only",
+        "typing only",
+        "accounting only"
+       ],
+       "correctIndex": 0,
+       "explanation": "قيادة أيضًا.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0168",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Employers value soft skills because they help people work ___ with others.",
+       "options": [
+        "slowly",
+        "secretly",
+        "well",
+        "alone only"
+       ],
+       "correctIndex": 2,
+       "explanation": "العمل الجماعي.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0169",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Programming is an example of a ___ skill.",
+       "options": [
+        "personal only",
+        "hard",
+        "soft",
+        "social"
+       ],
+       "correctIndex": 1,
+       "explanation": "مهارة صلبة تقنية.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0170",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Time management is a ___ skill.",
+       "options": [
+        "technical only",
+        "manual",
+        "soft",
+        "hard"
+       ],
+       "correctIndex": 2,
+       "explanation": "مهارة ناعمة.",
+       "difficulty": "صعب",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0171",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Both hard and soft skills are ___ for career success.",
+       "options": [
+        "useless",
+        "optional always",
+        "harmful",
+        "important"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلاهما مهم.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0172",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Adaptability means ability to ___ to new situations.",
+       "options": [
+        "adjust",
+        "refuse",
+        "avoid",
+        "ignore"
+       ],
+       "correctIndex": 0,
+       "explanation": "التكيف.",
+       "difficulty": "سهل",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0173",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Reading: Skills for the Future Workplace",
+       "question": "Problem-solving is valued in almost every ___.",
+       "options": [
+        "secret",
+        "job",
+        "holiday",
+        "game only"
+       ],
+       "correctIndex": 1,
+       "explanation": "وظيفة.",
+       "difficulty": "متوسط",
+       "skill": "Reading",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Reading: Skills for the Future Workplace",
+        "page": 88
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammar: Defining and Non-defining Relative Clauses",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0174",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "The man ___ called you is my uncle.",
+       "options": [
+        "when",
+        "who",
+        "which",
+        "where"
+       ],
+       "correctIndex": 1,
+       "explanation": "who للعاقل.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0175",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "This is the book ___ I bought yesterday.",
+       "options": [
+        "who",
+        "where",
+        "whose",
+        "which/that"
+       ],
+       "correctIndex": 3,
+       "explanation": "which لغير العاقل.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0176",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "Cairo is the city ___ I was born.",
+       "options": [
+        "where",
+        "who",
+        "which person",
+        "whose"
+       ],
+       "correctIndex": 0,
+       "explanation": "where للمكان.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0177",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "My brother, ___ lives in London, is a doctor. (extra information)",
+       "options": [
+        "where",
+        "when",
+        "who",
+        "that only in non-defining"
+       ],
+       "correctIndex": 2,
+       "explanation": "جملة غير محددة بين فاصلتين.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0178",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "The student ___ answer was correct got a prize.",
+       "options": [
+        "which",
+        "where",
+        "whose",
+        "who"
+       ],
+       "correctIndex": 2,
+       "explanation": "whose للملكية.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0179",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "I remember the day ___ we met.",
+       "options": [
+        "who",
+        "whose",
+        "which person",
+        "when"
+       ],
+       "correctIndex": 3,
+       "explanation": "when للزمان.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0180",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "The car, ___ was expensive, broke down. (extra information)",
+       "options": [
+        "where",
+        "which",
+        "that in non-defining clause",
+        "who"
+       ],
+       "correctIndex": 1,
+       "explanation": "which بعد فاصلة.",
+       "difficulty": "صعب",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0181",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "People ___ exercise regularly are healthier.",
+       "options": [
+        "where",
+        "when",
+        "who",
+        "which"
+       ],
+       "correctIndex": 2,
+       "explanation": "who للناس.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0182",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "This is the reason ___ he left.",
+       "options": [
+        "where",
+        "why",
+        "who",
+        "whose"
+       ],
+       "correctIndex": 1,
+       "explanation": "why للسبب.",
+       "difficulty": "سهل",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0183",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+       "question": "The house ___ we live is old. (in which)",
+       "options": [
+        "whose",
+        "when",
+        "where",
+        "who"
+       ],
+       "correctIndex": 2,
+       "explanation": "where للمكان.",
+       "difficulty": "متوسط",
+       "skill": "Grammar",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Grammar: Defining and Non-defining Relative Clauses",
+        "page": 90
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vocabulary: Work and Skills",
+     "page": 92,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0184",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "A ___ is a document listing your education and experience.",
+       "options": [
+        "report",
+        "essay",
+        "CV / résumé",
+        "letter only"
+       ],
+       "correctIndex": 2,
+       "explanation": "سيرة ذاتية.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0185",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "An ___ is a meeting to decide if someone gets a job.",
+       "options": [
+        "exam only",
+        "party",
+        "lecture",
+        "interview"
+       ],
+       "correctIndex": 3,
+       "explanation": "مقابلة عمل.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0186",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "To ___ for a job means to formally ask for it.",
+       "options": [
+        "resign",
+        "retire",
+        "fire",
+        "apply"
+       ],
+       "correctIndex": 3,
+       "explanation": "يتقدم لوظيفة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0187",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "___ means ability to lead a team.",
+       "options": [
+        "Teamwork only",
+        "Patience only",
+        "Creativity only",
+        "Leadership"
+       ],
+       "correctIndex": 3,
+       "explanation": "قيادة.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0188",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "___ is working together to achieve a goal.",
+       "options": [
+        "Teamwork",
+        "Competition only",
+        "Isolation",
+        "Leadership only"
+       ],
+       "correctIndex": 0,
+       "explanation": "عمل جماعي.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0189",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "A ___ is a person who works for a company.",
+       "options": [
+        "employee",
+        "employer",
+        "customer",
+        "manager only"
+       ],
+       "correctIndex": 0,
+       "explanation": "موظف.",
+       "difficulty": "متوسط",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0190",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "___ skills can be transferred between jobs.",
+       "options": [
+        "Manual only",
+        "Secret",
+        "Transferable",
+        "Technical only"
+       ],
+       "correctIndex": 2,
+       "explanation": "مهارات قابلة للنقل.",
+       "difficulty": "صعب",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0191",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Vocabulary: Work and Skills",
+       "question": "To ___ a deadline means to finish work on time.",
+       "options": [
+        "miss",
+        "ignore",
+        "delay",
+        "meet"
+       ],
+       "correctIndex": 3,
+       "explanation": "يلتزم بالموعد.",
+       "difficulty": "سهل",
+       "skill": "Vocabulary",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Vocabulary: Work and Skills",
+        "page": 92
+       }
+      }
+     ]
+    },
+    {
+     "title": "Writing: CV, Cover Letter and Interview Skills",
+     "page": 94,
+     "questions": [
+      {
+       "id": "eg-s2-english-t1-q0192",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "A cover letter should explain why you are ___ for the job.",
+       "options": [
+        "late",
+        "uninterested",
+        "unavailable",
+        "suitable"
+       ],
+       "correctIndex": 3,
+       "explanation": "مناسب للوظيفة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0193",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "In an interview, we should arrive ___",
+       "options": [
+        "early by hours",
+        "never",
+        "on time",
+        "late"
+       ],
+       "correctIndex": 2,
+       "explanation": "في الموعد.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0194",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "Body language in an interview should show ___.",
+       "options": [
+        "fear only",
+        "confidence",
+        "boredom",
+        "anger"
+       ],
+       "correctIndex": 1,
+       "explanation": "ثقة.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0195",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "A CV should be clear, organised and ___",
+       "options": [
+        "long only",
+        "honest",
+        "exaggerated",
+        "secret"
+       ],
+       "correctIndex": 1,
+       "explanation": "صادق.",
+       "difficulty": "صعب",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0196",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "Which phrase is polite in a cover letter?",
+       "options": [
+        "I need money.",
+        "Call me now.",
+        "I would be grateful for the opportunity...",
+        "Give me the job."
+       ],
+       "correctIndex": 2,
+       "explanation": "صيغة مهذبة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0197",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "We should research the ___ before an interview.",
+       "options": [
+        "company",
+        "weather only",
+        "traffic only",
+        "clothes only"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشركة.",
+       "difficulty": "سهل",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      },
+      {
+       "id": "eg-s2-english-t1-q0198",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الإنجليزية",
+       "unit": "Unit 6: Soft Skills vs Hard Skills",
+       "lesson": "Writing: CV, Cover Letter and Interview Skills",
+       "question": "At the end of an interview, we should ___ the interviewer.",
+       "options": [
+        "ignore",
+        "argue with",
+        "leave suddenly",
+        "thank"
+       ],
+       "correctIndex": 3,
+       "explanation": "نشكر المقابل.",
+       "difficulty": "متوسط",
+       "skill": "Writing and skills",
+       "source": {
+        "book": "انجليزي.pdf",
+        "unit": "Unit 6: Soft Skills vs Hard Skills",
+        "lesson": "Writing: CV, Cover Letter and Interview Skills",
+        "page": 94
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

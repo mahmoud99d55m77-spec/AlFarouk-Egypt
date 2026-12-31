@@ -1,0 +1,4083 @@
+{
+ "metadata": {
+  "stage": "المرحلة الثانوية",
+  "grade": "الصف الثاني الثانوي",
+  "track": "مشترك",
+  "term": 1,
+  "subject": "اللغة الفرنسية",
+  "sourceBook": "فرنساوي.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/مناهج اللغة العربية/الفصل الدراسي الاول/المرحلة الثانوية/ثانية ثانوي/فرنساوي.pdf",
+  "totalQuestions": 146
+ },
+ "units": [
+  {
+   "title": "Révisions",
+   "lessons": [
+    {
+     "title": "Révisions: se présenter et la classe",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0001",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Bonjour, je ___ Karim. »",
+       "options": [
+        "nous appelons",
+        "m'appelle",
+        "s'appelle",
+        "t'appelles"
+       ],
+       "correctIndex": 1,
+       "explanation": "أنا اسمي كريم.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0002",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Tu ___ français ? »",
+       "options": [
+        "parlent",
+        "parles",
+        "parle",
+        "parlons"
+       ],
+       "correctIndex": 1,
+       "explanation": "أنت تتكلم الفرنسية؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0003",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Nous ___ élèves. »",
+       "options": [
+        "suis",
+        "sommes",
+        "êtes",
+        "sont"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحن تلاميذ.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0004",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Elle ___ 15 ans. »",
+       "options": [
+        "ont",
+        "a",
+        "est",
+        "as"
+       ],
+       "correctIndex": 1,
+       "explanation": "عمرها 15 سنة بفعل avoir.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0005",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« ___ est ton nom ? »",
+       "options": [
+        "Où",
+        "Quand",
+        "Quel",
+        "Qui"
+       ],
+       "correctIndex": 2,
+       "explanation": "ما اسمك؟",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0006",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Je suis ___ Égypte. »",
+       "options": [
+        "d'",
+        "de la",
+        "du",
+        "des"
+       ],
+       "correctIndex": 0,
+       "explanation": "من مصر: d'Égypte.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0007",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Les livres sont ___ la table. »",
+       "options": [
+        "dans le ciel",
+        "chez",
+        "sur",
+        "sous la chaise seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "على الطاولة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0008",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Révisions",
+       "lesson": "Révisions: se présenter et la classe",
+       "question": "« Merci beaucoup ! — ___ »",
+       "options": [
+        "Au revoir seulement.",
+        "Pardon.",
+        "De rien.",
+        "Bonjour."
+       ],
+       "correctIndex": 2,
+       "explanation": "لا شكر على واجب.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Révisions",
+        "lesson": "Révisions: se présenter et la classe",
+        "page": 6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 1 : Le Club des citoyens",
+   "lessons": [
+    {
+     "title": "Décrire mon quartier et nommer ma ville",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0009",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« J'habite dans un ___ calme. »",
+       "options": [
+        "quartier",
+        "école",
+        "rue seulement au féminin",
+        "maison"
+       ],
+       "correctIndex": 0,
+       "explanation": "حي هادئ.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0010",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« Il y a une ___ près de chez moi. »",
+       "options": [
+        "magasin au masculin",
+        "boulangerie",
+        "boulanger",
+        "pain"
+       ],
+       "correctIndex": 1,
+       "explanation": "مخبز.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0011",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« Ma ville est grande et ___ »",
+       "options": [
+        "animé",
+        "animer",
+        "animation",
+        "animée"
+       ],
+       "correctIndex": 3,
+       "explanation": "مدينة نشيطة/حيوية.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0012",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« Le parc est ___ la bibliothèque. »",
+       "options": [
+        "chez",
+        "à côté de",
+        "loin seulement",
+        "derrière le ciel"
+       ],
+       "correctIndex": 1,
+       "explanation": "بجوار المكتبة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0013",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« Dans mon quartier, il y a beaucoup de ___ »",
+       "options": [
+        "magasin au singulier après beaucoup de",
+        "magasiner",
+        "magasine",
+        "magasins"
+       ],
+       "correctIndex": 3,
+       "explanation": "محلات كثيرة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0014",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« La poste est ___ de la gare. »",
+       "options": [
+        "en face",
+        "à côté seulement sans de",
+        "loin",
+        "près"
+       ],
+       "correctIndex": 0,
+       "explanation": "أمام المحطة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0015",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« Je vais à l'école ___ pied. »",
+       "options": [
+        "au",
+        "du",
+        "à",
+        "en"
+       ],
+       "correctIndex": 2,
+       "explanation": "سيرًا على الأقدام.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0016",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Décrire mon quartier et nommer ma ville",
+       "question": "« C'est une ville ___ »",
+       "options": [
+        "modernité",
+        "moderne",
+        "modernes",
+        "moderniser"
+       ],
+       "correctIndex": 1,
+       "explanation": "مدينة حديثة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Décrire mon quartier et nommer ma ville",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Indiquer un itinéraire et les prépositions de lieu",
+     "page": 13,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0017",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Pour aller à la gare, ___ tout droit. »",
+       "options": [
+        "aller seulement à l'infinitif dans un ordre poli",
+        "allons-nous",
+        "va-t'en",
+        "allez"
+       ],
+       "correctIndex": 3,
+       "explanation": "اذهب مستقيمًا.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0018",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Tournez ___ gauche. »",
+       "options": [
+        "à",
+        "au",
+        "de",
+        "en"
+       ],
+       "correctIndex": 0,
+       "explanation": "انعطف يسارًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0019",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Le musée est ___ la banque et la poste. »",
+       "options": [
+        "chez",
+        "sur",
+        "entre",
+        "parmi les gens seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "بين البنك والبريد.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0020",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Traversez le ___ »",
+       "options": [
+        "pont",
+        "rue au féminin",
+        "place",
+        "avenue"
+       ],
+       "correctIndex": 0,
+       "explanation": "اعبر الجسر.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0021",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« C'est au bout de la ___ »",
+       "options": [
+        "rue",
+        "pont",
+        "parc",
+        "magasin"
+       ],
+       "correctIndex": 0,
+       "explanation": "في نهاية الشارع.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0022",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« La pharmacie est ___ coin de la rue. »",
+       "options": [
+        "au",
+        "à la",
+        "en",
+        "du"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند ناصية الشارع.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0023",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Prenez la première rue à ___ »",
+       "options": [
+        "droiture",
+        "droite",
+        "droit",
+        "droites"
+       ],
+       "correctIndex": 1,
+       "explanation": "أول شارع يمينًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0024",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+       "question": "« Le cinéma est loin ___ ici. »",
+       "options": [
+        "des",
+        "d'",
+        "de la",
+        "du"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعيد من هنا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Indiquer un itinéraire et les prépositions de lieu",
+        "page": 13
+       }
+      }
+     ]
+    },
+    {
+     "title": "Les professions et le féminin des noms de métiers",
+     "page": 16,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0025",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Elle est ___ » (professeur, féminin)",
+       "options": [
+        "professeur au féminin sans changement toujours",
+        "professeuse",
+        "professor",
+        "professeure / professeure"
+       ],
+       "correctIndex": 3,
+       "explanation": "أستاذة.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0026",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Il est ___ » (médecin)",
+       "options": [
+        "médecineuse",
+        "médical",
+        "médecin",
+        "médecine"
+       ],
+       "correctIndex": 2,
+       "explanation": "طبيب.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0027",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Elle est ___ » (acteur)",
+       "options": [
+        "actrice",
+        "acteure",
+        "actriceuse",
+        "acte"
+       ],
+       "correctIndex": 0,
+       "explanation": "ممثلة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0028",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Il travaille comme ___ » (boulanger)",
+       "options": [
+        "boulanger",
+        "boulangerie",
+        "boulangère au masculin",
+        "pain"
+       ],
+       "correctIndex": 0,
+       "explanation": "خباز.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0029",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Elle est ___ » (infirmier)",
+       "options": [
+        "infirmière",
+        "infirmier au féminin",
+        "infirmièreuse",
+        "infirmie"
+       ],
+       "correctIndex": 0,
+       "explanation": "ممرضة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0030",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Mon père est ___ » (ingénieur)",
+       "options": [
+        "ingénier",
+        "ingénieur",
+        "ingénierie",
+        "ingénieuse"
+       ],
+       "correctIndex": 1,
+       "explanation": "مهندس.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0031",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Elle veut devenir ___ » (journaliste)",
+       "options": [
+        "journaliste",
+        "journal",
+        "journalisme",
+        "journalisteuse"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحفية، الاسم لا يتغير.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0032",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Les professions et le féminin des noms de métiers",
+       "question": "« Il est ___ dans un restaurant. » (serveur)",
+       "options": [
+        "serveur",
+        "serveuse au masculin",
+        "service",
+        "servir"
+       ],
+       "correctIndex": 0,
+       "explanation": "نادل.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Les professions et le féminin des noms de métiers",
+        "page": 16
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+     "page": 19,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0033",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Je vais ___ marché. »",
+       "options": [
+        "à le",
+        "à la",
+        "aux",
+        "au"
+       ],
+       "correctIndex": 3,
+       "explanation": "au = à + le.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0034",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Elle parle ___ élèves. »",
+       "options": [
+        "à les",
+        "au",
+        "à la",
+        "aux"
+       ],
+       "correctIndex": 3,
+       "explanation": "aux = à + les.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0035",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« C'est le livre ___ professeur. »",
+       "options": [
+        "de la",
+        "des",
+        "du",
+        "de le"
+       ],
+       "correctIndex": 2,
+       "explanation": "du = de + le.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0036",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« La porte ___ école est ouverte. »",
+       "options": [
+        "du",
+        "des",
+        "au",
+        "de l'"
+       ],
+       "correctIndex": 3,
+       "explanation": "باب المدرسة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0037",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Le ___ étage » (trois)",
+       "options": [
+        "triple",
+        "troisième",
+        "trois",
+        "troisièmes"
+       ],
+       "correctIndex": 1,
+       "explanation": "الثالث ترتيبي.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0038",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Nous ___ le bus. » (prendre)",
+       "options": [
+        "prenez",
+        "prennent",
+        "prends",
+        "prenons"
+       ],
+       "correctIndex": 3,
+       "explanation": "نأخذ الحافلة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0039",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Ils ___ du sport. » (faire)",
+       "options": [
+        "fait",
+        "font",
+        "faites",
+        "faisons"
+       ],
+       "correctIndex": 1,
+       "explanation": "يمارسون الرياضة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0040",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« ___ attention ! » (faire, tu)",
+       "options": [
+        "Faites seulement pour tu",
+        "Faire",
+        "Font",
+        "Fais"
+       ],
+       "correctIndex": 3,
+       "explanation": "انتبه! أمر للمفرد.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0041",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« Ne ___ pas ! » (parler, vous)",
+       "options": [
+        "parler",
+        "parlez",
+        "parle",
+        "parlons"
+       ],
+       "correctIndex": 1,
+       "explanation": "لا تتكلموا! نهي.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0042",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 1 : Le Club des citoyens",
+       "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+       "question": "« C'est la ___ fois. » (un, féminin)",
+       "options": [
+        "premières",
+        "une",
+        "première",
+        "premier"
+       ],
+       "correctIndex": 2,
+       "explanation": "المرة الأولى.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 1 : Le Club des citoyens",
+        "lesson": "Grammaire : articles contractés, ordinaux, prendre/faire, impératif",
+        "page": 19
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 2 : Le Club des photographes",
+   "lessons": [
+    {
+     "title": "La météo et les saisons",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0043",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« En été, il fait ___ »",
+       "options": [
+        "froid",
+        "neige",
+        "pluie",
+        "chaud"
+       ],
+       "correctIndex": 3,
+       "explanation": "الجو حار صيفًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0044",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« En hiver, il ___ »",
+       "options": [
+        "neige",
+        "fait soleil toujours",
+        "pleut du sable",
+        "vente seulement"
+       ],
+       "correctIndex": 0,
+       "explanation": "يتساقط الثلج شتاءً.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0045",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Aujourd'hui, il y a du ___ »",
+       "options": [
+        "soleil",
+        "soleils",
+        "ensoleiller",
+        "solaire"
+       ],
+       "correctIndex": 0,
+       "explanation": "مشمس اليوم.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0046",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Il pleut, prends un ___ »",
+       "options": [
+        "maillot",
+        "éventail",
+        "parapluie",
+        "chapeau de soleil seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "خذ مظلة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0047",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Les quatre saisons sont : le printemps, l'été, l'automne et ___ »",
+       "options": [
+        "l'année",
+        "le mois",
+        "la semaine",
+        "l'hiver"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشتاء.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0048",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Au printemps, les fleurs ___ »",
+       "options": [
+        "tombent seulement",
+        "gèlent",
+        "disparaissent toujours",
+        "poussent"
+       ],
+       "correctIndex": 3,
+       "explanation": "تنمو الأزهار ربيعًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0049",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Il fait ___ degrés. » (30)",
+       "options": [
+        "trois",
+        "trente",
+        "trente degrés au pluriel du nombre",
+        "treize"
+       ],
+       "correctIndex": 1,
+       "explanation": "ثلاثون درجة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0050",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "La météo et les saisons",
+       "question": "« Le ciel est ___ » (nuages)",
+       "options": [
+        "ensoleillé",
+        "clair sans nuages",
+        "chaud",
+        "nuageux"
+       ],
+       "correctIndex": 3,
+       "explanation": "غائم.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "La météo et les saisons",
+        "page": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Identifier des lieux, pays et nationalités",
+     "page": 27,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0051",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Je viens ___ France. »",
+       "options": [
+        "du",
+        "des",
+        "au",
+        "de"
+       ],
+       "correctIndex": 3,
+       "explanation": "من فرنسا.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0052",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Il habite ___ Canada. »",
+       "options": [
+        "en",
+        "à la",
+        "aux",
+        "au"
+       ],
+       "correctIndex": 3,
+       "explanation": "في كندا au.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0053",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Elle habite ___ Égypte. »",
+       "options": [
+        "à le",
+        "en",
+        "au",
+        "aux"
+       ],
+       "correctIndex": 1,
+       "explanation": "في مصر en.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0054",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Ils habitent ___ États-Unis. »",
+       "options": [
+        "au",
+        "en",
+        "à la",
+        "aux"
+       ],
+       "correctIndex": 3,
+       "explanation": "في الولايات المتحدة aux.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0055",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Il est ___ » (Égypte)",
+       "options": [
+        "égyptiens",
+        "égyptien",
+        "égyptienne au masculin",
+        "Égypte"
+       ],
+       "correctIndex": 1,
+       "explanation": "مصري.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0056",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Elle est ___ » (France)",
+       "options": [
+        "française",
+        "français au féminin",
+        "France",
+        "françaises"
+       ],
+       "correctIndex": 0,
+       "explanation": "فرنسية.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0057",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« La capitale de l'Italie est ___ »",
+       "options": [
+        "Rome",
+        "Paris",
+        "Madrid",
+        "Berlin"
+       ],
+       "correctIndex": 0,
+       "explanation": "روما.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0058",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Identifier des lieux, pays et nationalités",
+       "question": "« Le Nil traverse ___ »",
+       "options": [
+        "la France",
+        "le Canada",
+        "l'Espagne",
+        "l'Égypte"
+       ],
+       "correctIndex": 3,
+       "explanation": "النيل يمر بمصر.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Identifier des lieux, pays et nationalités",
+        "page": 27
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0059",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« J'habite ___ Caire. »",
+       "options": [
+        "aux",
+        "au",
+        "en",
+        "à la"
+       ],
+       "correctIndex": 1,
+       "explanation": "في القاهرة au Caire.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0060",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Nous habitons ___ Alexandrie. »",
+       "options": [
+        "en",
+        "aux",
+        "à",
+        "au"
+       ],
+       "correctIndex": 2,
+       "explanation": "في الإسكندرية à + ville.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0061",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Elle ___ de Paris. » (venir)",
+       "options": [
+        "venons",
+        "viennent",
+        "vient",
+        "viens"
+       ],
+       "correctIndex": 2,
+       "explanation": "هي تأتي من باريس.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0062",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Tu ___ avec nous ? » (venir)",
+       "options": [
+        "viens",
+        "vient",
+        "venons",
+        "venez seulement pour tu"
+       ],
+       "correctIndex": 0,
+       "explanation": "هل تأتي معنا؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0063",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Je ___ partir demain. » (futur proche)",
+       "options": [
+        "vais",
+        "vas",
+        "va",
+        "allons"
+       ],
+       "correctIndex": 0,
+       "explanation": "سأغادر غدًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0064",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Ils ___ visiter le musée. »",
+       "options": [
+        "vas",
+        "allons",
+        "vont",
+        "va"
+       ],
+       "correctIndex": 2,
+       "explanation": "سيزورون المتحف.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0065",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Nous ___ étudier ce soir. »",
+       "options": [
+        "va",
+        "vont",
+        "allons",
+        "vais"
+       ],
+       "correctIndex": 2,
+       "explanation": "سندرس الليلة.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0066",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« D'où ___-vous ? » (venir)",
+       "options": [
+        "venez",
+        "viens",
+        "vient",
+        "venons"
+       ],
+       "correctIndex": 0,
+       "explanation": "من أين أنتم؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0067",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Elle va ___ ses devoirs. »",
+       "options": [
+        "faite",
+        "faire",
+        "fait",
+        "faisant"
+       ],
+       "correctIndex": 1,
+       "explanation": "ستعمل واجبها.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0068",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+       "question": "« Vous ___ voyager ? »",
+       "options": [
+        "vont",
+        "allez",
+        "va",
+        "vais"
+       ],
+       "correctIndex": 1,
+       "explanation": "هل ستسافرون؟",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Grammaire : habiter à/en/au/aux, venir, futur proche",
+        "page": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "Annoncer des projets et décrire la nature",
+     "page": 33,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0069",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Demain, je vais ___ à la campagne. »",
+       "options": [
+        "allant",
+        "allez",
+        "aller",
+        "allé"
+       ],
+       "correctIndex": 2,
+       "explanation": "سأذهب للريف.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0070",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« La forêt est pleine d'___ »",
+       "options": [
+        "arbres",
+        "arbre au singulier après d'",
+        "arbreses",
+        "arbrer"
+       ],
+       "correctIndex": 0,
+       "explanation": "غابة مليئة بالأشجار.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0071",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« La rivière coule entre les ___ »",
+       "options": [
+        "montagne au singulier",
+        "montagner",
+        "montagneux",
+        "montagnes"
+       ],
+       "correctIndex": 3,
+       "explanation": "بين الجبال.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0072",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Nous allons prendre des ___ »",
+       "options": [
+        "photos",
+        "photo au singulier après des",
+        "photographier",
+        "photographe"
+       ],
+       "correctIndex": 0,
+       "explanation": "سنلتقط صورًا.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0073",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Le paysage est ___ »",
+       "options": [
+        "magnifique",
+        "magnifiques",
+        "magnifier",
+        "magnificence"
+       ],
+       "correctIndex": 0,
+       "explanation": "منظر رائع.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0074",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Il y a un lac près du ___ »",
+       "options": [
+        "village",
+        "ville au féminin",
+        "campagne",
+        "forêt"
+       ],
+       "correctIndex": 0,
+       "explanation": "قرب القرية.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0075",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Les oiseaux chantent dans les ___ »",
+       "options": [
+        "arbre",
+        "ciel seulement",
+        "eau",
+        "arbres"
+       ],
+       "correctIndex": 3,
+       "explanation": "في الأشجار.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0076",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 2 : Le Club des photographes",
+       "lesson": "Annoncer des projets et décrire la nature",
+       "question": "« Je vais ___ un album de photos. »",
+       "options": [
+        "faite",
+        "faire",
+        "fait",
+        "faisant"
+       ],
+       "correctIndex": 1,
+       "explanation": "سأعمل ألبوم صور.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 2 : Le Club des photographes",
+        "lesson": "Annoncer des projets et décrire la nature",
+        "page": 33
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 3 : Le Club des lookés",
+   "lessons": [
+    {
+     "title": "Les vêtements et les accessoires",
+     "page": 42,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0077",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« En hiver, je porte un ___ »",
+       "options": [
+        "short seulement",
+        "chapeau de paille",
+        "manteau",
+        "maillot de bain"
+       ],
+       "correctIndex": 2,
+       "explanation": "معطف شتاءً.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0078",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Elle porte une ___ rouge. »",
+       "options": [
+        "robe",
+        "pantalon au féminin",
+        "chaussure au singulier pour robe",
+        "chemise au masculin"
+       ],
+       "correctIndex": 0,
+       "explanation": "فستان أحمر.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0079",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Il met ses ___ » (pieds)",
+       "options": [
+        "chaussettes seulement",
+        "gants",
+        "chaussures",
+        "chaussure au singulier après ses"
+       ],
+       "correctIndex": 2,
+       "explanation": "حذاءه.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0080",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Ce pantalon est en ___ » (matière)",
+       "options": [
+        "cotonne",
+        "cotonner",
+        "cotons",
+        "coton"
+       ],
+       "correctIndex": 3,
+       "explanation": "من القطن.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0081",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Elle porte des lunettes de ___ »",
+       "options": [
+        "nuit",
+        "soleil",
+        "lune",
+        "vue seulement"
+       ],
+       "correctIndex": 1,
+       "explanation": "نظارة شمس.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0082",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Un ___ protège du froid au cou. »",
+       "options": [
+        "bonnet seulement",
+        "écharpe au féminin: une écharpe",
+        "écharpe au masculin",
+        "gant"
+       ],
+       "correctIndex": 1,
+       "explanation": "وشاح؛ الصواب une écharpe.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0083",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Je cherche une chemise à ___ »",
+       "options": [
+        "rayure au singulier",
+        "rayer",
+        "rayé seulement",
+        "rayures"
+       ],
+       "correctIndex": 3,
+       "explanation": "قميص مخطط.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0084",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Les vêtements et les accessoires",
+       "question": "« Ces chaussures sont en ___ »",
+       "options": [
+        "cuire",
+        "cuirs",
+        "cuirasse",
+        "cuir"
+       ],
+       "correctIndex": 3,
+       "explanation": "من الجلد.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Les vêtements et les accessoires",
+        "page": 42
+       }
+      }
+     ]
+    },
+    {
+     "title": "Donner son opinion et demander la permission",
+     "page": 45,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0085",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Comment tu trouves cette jupe ? — Elle est ___ »",
+       "options": [
+        "beau",
+        "belles",
+        "beauté",
+        "belle"
+       ],
+       "correctIndex": 3,
+       "explanation": "جميلة.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0086",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Je peux ___ ce pantalon ? » (essayer)",
+       "options": [
+        "essayer",
+        "essaie",
+        "essayant",
+        "essayé"
+       ],
+       "correctIndex": 0,
+       "explanation": "هل أجرب هذا البنطلون؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0087",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Est-ce que je peux ___ ? » (entrer)",
+       "options": [
+        "entré",
+        "entrer",
+        "entre",
+        "entrant"
+       ],
+       "correctIndex": 1,
+       "explanation": "هل يمكنني الدخول؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0088",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Ce chapeau te va ___ »",
+       "options": [
+        "bien",
+        "bon",
+        "bonne",
+        "bienne"
+       ],
+       "correctIndex": 0,
+       "explanation": "يناسبك جيدًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0089",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Je préfère la robe ___ »",
+       "options": [
+        "bleue",
+        "bleu au féminin",
+        "bleues",
+        "bleuir"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفستان الأزرق.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0090",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« Tu veux ___ avec moi ? » (venir)",
+       "options": [
+        "viens",
+        "venant",
+        "venu",
+        "venir"
+       ],
+       "correctIndex": 3,
+       "explanation": "هل تريد المجيء معي؟",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0091",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« On peut ___ ici ? » (s'asseoir)",
+       "options": [
+        "s'asseoir",
+        "s'assied",
+        "assis",
+        "asseyant"
+       ],
+       "correctIndex": 0,
+       "explanation": "هل يمكن الجلوس هنا؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0092",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Donner son opinion et demander la permission",
+       "question": "« C'est trop ___ » (prix)",
+       "options": [
+        "cher",
+        "chère au masculin",
+        "chers",
+        "cherté"
+       ],
+       "correctIndex": 0,
+       "explanation": "غالي جدًا.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Donner son opinion et demander la permission",
+        "page": 45
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : couleurs, démonstratifs, pronoms COD",
+     "page": 48,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0093",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Une robe ___ » (rouge)",
+       "options": [
+        "rouges",
+        "rougir",
+        "rougeuse",
+        "rouge"
+       ],
+       "correctIndex": 3,
+       "explanation": "أحمر لا يتغير مؤنثًا.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0094",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Des chaussures ___ » (noir)",
+       "options": [
+        "noirs",
+        "noires",
+        "noir",
+        "noire"
+       ],
+       "correctIndex": 1,
+       "explanation": "أحذية سوداء.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0095",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« ___ pantalon est beau. » (ce, masculin)",
+       "options": [
+        "Cette",
+        "Ces",
+        "Cet devant consonne",
+        "Ce"
+       ],
+       "correctIndex": 3,
+       "explanation": "هذا البنطلون.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0096",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« ___ robe est belle. » (cette)",
+       "options": [
+        "Ce",
+        "Cet",
+        "Ces au singulier",
+        "Cette"
+       ],
+       "correctIndex": 3,
+       "explanation": "هذا الفستان.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0097",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« ___ chaussures sont neuves. » (ces)",
+       "options": [
+        "Cet",
+        "Ces",
+        "Ce",
+        "Cette"
+       ],
+       "correctIndex": 1,
+       "explanation": "هذه الأحذية.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0098",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Tu aimes ce livre ? — Oui, je ___ aime. »",
+       "options": [
+        "la",
+        "les",
+        "l'",
+        "le seulement devant voyelle"
+       ],
+       "correctIndex": 2,
+       "explanation": "أحبه: l'aime.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0099",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Elle regarde la télé. — Elle ___ regarde. »",
+       "options": [
+        "les",
+        "lui",
+        "la",
+        "le"
+       ],
+       "correctIndex": 2,
+       "explanation": "تشاهدها.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0100",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Nous achetons les livres. — Nous ___ achetons. »",
+       "options": [
+        "la",
+        "leur",
+        "les",
+        "le"
+       ],
+       "correctIndex": 2,
+       "explanation": "نشتريها.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0101",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« Je vois Karim. — Je ___ vois. »",
+       "options": [
+        "la",
+        "les",
+        "lui",
+        "le"
+       ],
+       "correctIndex": 3,
+       "explanation": "أراه.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0102",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+       "question": "« C'est très ___ » (beau)",
+       "options": [
+        "très beaucoup",
+        "beau très",
+        "beau",
+        "beaucoup beau"
+       ],
+       "correctIndex": 2,
+       "explanation": "جميل جدًا؛ très قبل الصفة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : couleurs, démonstratifs, pronoms COD",
+        "page": 48
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+     "page": 51,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0103",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« J'___ ce manteau. » (essayer)",
+       "options": [
+        "essayons",
+        "essayent",
+        "essaie",
+        "essayes"
+       ],
+       "correctIndex": 2,
+       "explanation": "أجرب المعطف.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0104",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Nous ___ des vêtements. » (acheter)",
+       "options": [
+        "achetez seulement pour nous",
+        "achètent",
+        "achetons",
+        "achète"
+       ],
+       "correctIndex": 2,
+       "explanation": "نشتري ملابس.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0105",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Elle ___ une robe rouge. » (mettre)",
+       "options": [
+        "mettent",
+        "met",
+        "mets",
+        "mettons"
+       ],
+       "correctIndex": 1,
+       "explanation": "تلبس فستانًا أحمر.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0106",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Je ___ partir maintenant. » (vouloir)",
+       "options": [
+        "voulez",
+        "veux",
+        "veut",
+        "voulons"
+       ],
+       "correctIndex": 1,
+       "explanation": "أريد المغادرة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0107",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Tu ___ m'aider ? » (pouvoir)",
+       "options": [
+        "peux",
+        "peut",
+        "pouvons",
+        "pouvez seulement pour tu"
+       ],
+       "correctIndex": 0,
+       "explanation": "هل تستطيع مساعدتي؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0108",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Ils ___ venir demain. » (vouloir)",
+       "options": [
+        "veut",
+        "veux",
+        "voulons",
+        "veulent"
+       ],
+       "correctIndex": 3,
+       "explanation": "يريدون المجيء.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0109",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Nous ne ___ pas entrer. » (pouvoir)",
+       "options": [
+        "peux",
+        "peut",
+        "pouvez",
+        "pouvons"
+       ],
+       "correctIndex": 3,
+       "explanation": "لا نستطيع الدخول.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0110",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Vous ___ essayer ? » (vouloir)",
+       "options": [
+        "veut",
+        "voulons",
+        "voulez",
+        "veux"
+       ],
+       "correctIndex": 2,
+       "explanation": "هل تريدون التجربة؟",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0111",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« Il ___ ses chaussures. » (mettre)",
+       "options": [
+        "mets",
+        "mettons",
+        "mettez",
+        "met"
+       ],
+       "correctIndex": 3,
+       "explanation": "يلبس حذاءه.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0112",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 3 : Le Club des lookés",
+       "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+       "question": "« J'aime beaucoup ce ___ »",
+       "options": [
+        "style",
+        "styles",
+        "styler",
+        "stylé"
+       ],
+       "correctIndex": 0,
+       "explanation": "أحب هذا الأسلوب كثيرًا؛ beaucoup بعد الفعل.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 3 : Le Club des lookés",
+        "lesson": "Grammaire : essayer/acheter/mettre, vouloir/pouvoir",
+        "page": 51
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unité 4 : Le Club des décorateurs",
+   "lessons": [
+    {
+     "title": "Les pièces de la maison et les meubles",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0113",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« On dort dans la ___ »",
+       "options": [
+        "cuisine",
+        "salle de bain",
+        "salon",
+        "chambre"
+       ],
+       "correctIndex": 3,
+       "explanation": "غرفة النوم.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0114",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« On prépare les repas dans la ___ »",
+       "options": [
+        "cuisine",
+        "chambre",
+        "entrée",
+        "cave"
+       ],
+       "correctIndex": 0,
+       "explanation": "المطبخ.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0115",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« Il y a un canapé dans le ___ »",
+       "options": [
+        "jardin",
+        "salon",
+        "salon au féminin",
+        "cuisine seulement"
+       ],
+       "correctIndex": 1,
+       "explanation": "غرفة المعيشة.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0116",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« Je mets les livres sur l'___ »",
+       "options": [
+        "étagères",
+        "étager",
+        "étage",
+        "étagère"
+       ],
+       "correctIndex": 3,
+       "explanation": "على الرف.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0117",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« La table est ___ la fenêtre. »",
+       "options": [
+        "chez",
+        "sur le ciel",
+        "près de",
+        "loin seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "قرب النافذة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0118",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« Ma chambre est petite mais ___ »",
+       "options": [
+        "conforter",
+        "confort",
+        "confortable",
+        "confortables"
+       ],
+       "correctIndex": 2,
+       "explanation": "مريحة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0119",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« Il y a un lit, une armoire et un ___ »",
+       "options": [
+        "bure",
+        "bureau",
+        "bureaux",
+        "bureauter"
+       ],
+       "correctIndex": 1,
+       "explanation": "مكتب.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0120",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les pièces de la maison et les meubles",
+       "question": "« On se lave dans la salle de ___ »",
+       "options": [
+        "bain",
+        "bains",
+        "baigner",
+        "baignoire seulement"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحمام.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les pièces de la maison et les meubles",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "Les activités quotidiennes et les verbes pronominaux",
+     "page": 59,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0121",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Je ___ à sept heures. » (se lever)",
+       "options": [
+        "me lève",
+        "te lèves",
+        "se lève pour je",
+        "nous levons"
+       ],
+       "correctIndex": 0,
+       "explanation": "أستيقظ/أنهض السابعة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0122",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Elle ___ les dents. » (se brosser)",
+       "options": [
+        "nous brossons",
+        "se brosse",
+        "me brosse pour elle",
+        "te brosses"
+       ],
+       "correctIndex": 1,
+       "explanation": "تغسل أسنانها.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0123",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Nous ___ à l'école. » (aller, non pronominal)",
+       "options": [
+        "allez",
+        "vont",
+        "allons",
+        "nous allons-nous"
+       ],
+       "correctIndex": 2,
+       "explanation": "نذهب للمدرسة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0124",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Tu ___ tôt ? » (se coucher)",
+       "options": [
+        "se couche pour tu",
+        "vous couchez",
+        "te couches",
+        "me couche"
+       ],
+       "correctIndex": 2,
+       "explanation": "هل تنام مبكرًا؟",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0125",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Ils ___ le matin. » (se réveiller)",
+       "options": [
+        "nous réveillons",
+        "te réveilles",
+        "se réveillent",
+        "se réveille au pluriel"
+       ],
+       "correctIndex": 2,
+       "explanation": "يستيقظون صباحًا.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0126",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Je ___ les mains avant de manger. » (se laver)",
+       "options": [
+        "nous lavons",
+        "me lave",
+        "te laves",
+        "se lave pour je"
+       ],
+       "correctIndex": 1,
+       "explanation": "أغسل يديّ.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0127",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Vous ___ à quelle heure ? » (se lever)",
+       "options": [
+        "me lève",
+        "se lève",
+        "vous levez",
+        "te lèves"
+       ],
+       "correctIndex": 2,
+       "explanation": "متى تنهضون؟",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0128",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Les activités quotidiennes et les verbes pronominaux",
+       "question": "« Elle ___ vite le matin. » (s'habiller)",
+       "options": [
+        "m'habille pour elle",
+        "t'habilles",
+        "nous habillons",
+        "s'habille"
+       ],
+       "correctIndex": 3,
+       "explanation": "ترتدي ملابسها بسرعة.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Les activités quotidiennes et les verbes pronominaux",
+        "page": 59
+       }
+      }
+     ]
+    },
+    {
+     "title": "Grammaire : comparatif, impératif, passé récent",
+     "page": 62,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0129",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Karim est plus grand ___ Omar. »",
+       "options": [
+        "que",
+        "de",
+        "à",
+        "en"
+       ],
+       "correctIndex": 0,
+       "explanation": "أطول من عمر.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0130",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Cette chambre est moins grande ___ l'autre. »",
+       "options": [
+        "par",
+        "que",
+        "de",
+        "à"
+       ],
+       "correctIndex": 1,
+       "explanation": "أصغر من الأخرى.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0131",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Elle est aussi intelligente ___ sa sœur. »",
+       "options": [
+        "que",
+        "de",
+        "à",
+        "en"
+       ],
+       "correctIndex": 0,
+       "explanation": "ذكية مثل أختها.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0132",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« ___ ta chambre ! » (ranger, tu)",
+       "options": [
+        "Ranger",
+        "Rangeons",
+        "Range",
+        "Rangez seulement pour tu"
+       ],
+       "correctIndex": 2,
+       "explanation": "رتب غرفتك!",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0133",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Ne ___ pas de bruit ! » (faire, vous)",
+       "options": [
+        "faites",
+        "fais",
+        "faire",
+        "font"
+       ],
+       "correctIndex": 0,
+       "explanation": "لا تحدثوا ضوضاء!",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0134",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Je viens de ___ » (manger)",
+       "options": [
+        "mangé",
+        "mangeant",
+        "mange",
+        "manger"
+       ],
+       "correctIndex": 3,
+       "explanation": "لقد أكلت للتو: passé récent.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0135",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Elle vient d'___ » (arriver)",
+       "options": [
+        "arrive",
+        "arriver",
+        "arrivée",
+        "arrivant"
+       ],
+       "correctIndex": 1,
+       "explanation": "لقد وصلت للتو.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0136",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« Nous venons de ___ le film. » (voir)",
+       "options": [
+        "voyons",
+        "voir",
+        "vu",
+        "voyant"
+       ],
+       "correctIndex": 1,
+       "explanation": "شاهدنا الفيلم للتو.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0137",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« C'est la ___ belle chambre. » (superlatif)",
+       "options": [
+        "moins",
+        "aussi",
+        "plus",
+        "plus belle que seulement"
+       ],
+       "correctIndex": 2,
+       "explanation": "أجمل غرفة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0138",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Grammaire : comparatif, impératif, passé récent",
+       "question": "« ___ -vous ! » (s'asseoir, vous)",
+       "options": [
+        "Asseyons-nous",
+        "Asseyez",
+        "Assieds seulement pour vous",
+        "Asseoir"
+       ],
+       "correctIndex": 1,
+       "explanation": "اجلسوا!",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Grammaire : comparatif, impératif, passé récent",
+        "page": 62
+       }
+      }
+     ]
+    },
+    {
+     "title": "Décrire ma chambre et comparer les préférences",
+     "page": 65,
+     "questions": [
+      {
+       "id": "eg-s2-french-t1-q0139",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Dans ma chambre, il y a ___ »",
+       "options": [
+        "des lit",
+        "le lits",
+        "un lit",
+        "une lit"
+       ],
+       "correctIndex": 2,
+       "explanation": "يوجد سرير.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0140",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Je préfère le bleu ___ rouge. »",
+       "options": [
+        "du",
+        "en",
+        "au",
+        "à le"
+       ],
+       "correctIndex": 2,
+       "explanation": "أفضل الأزرق على الأحمر.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0141",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Ma chambre est plus ___ que celle de mon frère. »",
+       "options": [
+        "grandes",
+        "grandir",
+        "grande",
+        "grand au féminin"
+       ],
+       "correctIndex": 2,
+       "explanation": "أكبر.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0142",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« J'aime ___ ma chambre. » (décorer)",
+       "options": [
+        "décore",
+        "décorant",
+        "décoré",
+        "décorer"
+       ],
+       "correctIndex": 3,
+       "explanation": "أحب تزيين غرفتي.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0143",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Les murs sont ___ » (blanc, pluriel)",
+       "options": [
+        "blanches au masculin pluriel",
+        "blancs",
+        "blanc",
+        "blanche"
+       ],
+       "correctIndex": 1,
+       "explanation": "جدران بيضاء.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0144",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Il y a des posters ___ mur. »",
+       "options": [
+        "du",
+        "en",
+        "au",
+        "à le"
+       ],
+       "correctIndex": 2,
+       "explanation": "ملصقات على الحائط.",
+       "difficulty": "متوسط",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0145",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« Je range mes affaires dans l'___ »",
+       "options": [
+        "armoir",
+        "armoire",
+        "armoires",
+        "armoirer"
+       ],
+       "correctIndex": 1,
+       "explanation": "في الخزانة.",
+       "difficulty": "صعب",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      },
+      {
+       "id": "eg-s2-french-t1-q0146",
+       "stage": "المرحلة الثانوية",
+       "grade": "الصف الثاني الثانوي",
+       "track": "مشترك",
+       "term": 1,
+       "subject": "اللغة الفرنسية",
+       "unit": "Unité 4 : Le Club des décorateurs",
+       "lesson": "Décrire ma chambre et comparer les préférences",
+       "question": "« C'est ___ chambre préférée. »",
+       "options": [
+        "mes",
+        "me",
+        "ma",
+        "mon au féminin"
+       ],
+       "correctIndex": 2,
+       "explanation": "غرفتي المفضلة.",
+       "difficulty": "سهل",
+       "skill": "Français",
+       "source": {
+        "book": "فرنساوي.pdf",
+        "unit": "Unité 4 : Le Club des décorateurs",
+        "lesson": "Décrire ma chambre et comparer les préférences",
+        "page": 65
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

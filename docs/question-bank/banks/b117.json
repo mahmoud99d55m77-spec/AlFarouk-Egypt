@@ -1,0 +1,5558 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الثاني الابتدائي",
+  "track": "لغات",
+  "term": 2,
+  "subject": "Math",
+  "sourceBook": "Math-Primary2-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary2/Math-Primary2-Term2.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Lessons 61-70: Money and Place Value",
+   "lessons": [
+    {
+     "title": "Lesson 61: Banknotes and Their Values",
+     "page": 1,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "How much money is 9 banknotes of 5 LE?",
+       "options": [
+        "5 LE",
+        "45 LE",
+        "14 LE",
+        "50 LE"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 9×5=45.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "An item costs 96 LE. You pay with 100 LE. How much change do you get?",
+       "options": [
+        "196 LE",
+        "4 LE",
+        "9 LE",
+        "96 LE"
+       ],
+       "correctIndex": 1,
+       "explanation": "الباقي = 100-96=4.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "What is the total value of banknotes of 200 LE, 5 LE and 20 LE?",
+       "options": [
+        "235 LE",
+        "220 LE",
+        "200 LE",
+        "225 LE"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع القيم: 200+5+20=225.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "How much money is 7 banknotes of 50 LE?",
+       "options": [
+        "350 LE",
+        "57 LE",
+        "400 LE",
+        "50 LE"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 7×50=350.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "An item costs 154 LE. You pay with 200 LE. How much change do you get?",
+       "options": [
+        "354 LE",
+        "46 LE",
+        "51 LE",
+        "154 LE"
+       ],
+       "correctIndex": 1,
+       "explanation": "الباقي = 200-154=46.",
+       "difficulty": "صعب",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "An item costs 48 LE. You pay with 50 LE. How much change do you get?",
+       "options": [
+        "48 LE",
+        "98 LE",
+        "2 LE",
+        "7 LE"
+       ],
+       "correctIndex": 2,
+       "explanation": "الباقي = 50-48=2.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "What is the total value of banknotes of 10 LE, 200 LE and 20 LE?",
+       "options": [
+        "240 LE",
+        "225 LE",
+        "200 LE",
+        "230 LE"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع القيم: 10+200+20=230.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lesson 61: Banknotes and Their Values",
+       "question": "An item costs 127 LE. You pay with 200 LE. How much change do you get?",
+       "options": [
+        "78 LE",
+        "127 LE",
+        "327 LE",
+        "73 LE"
+       ],
+       "correctIndex": 3,
+       "explanation": "الباقي = 200-127=73.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lesson 61: Banknotes and Their Values",
+        "page": 1
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 62-64: Making Amounts with Banknotes",
+     "page": 3,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "How much money is 6 banknotes of 20 LE?",
+       "options": [
+        "20 LE",
+        "120 LE",
+        "26 LE",
+        "140 LE"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 6×20=120.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "An item costs 171 LE. You pay with 200 LE. How much change do you get?",
+       "options": [
+        "371 LE",
+        "29 LE",
+        "34 LE",
+        "171 LE"
+       ],
+       "correctIndex": 1,
+       "explanation": "الباقي = 200-171=29.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "How much money is 5 banknotes of 5 LE?",
+       "options": [
+        "25 LE",
+        "10 LE",
+        "30 LE",
+        "5 LE"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 5×5=25.",
+       "difficulty": "صعب",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "An item costs 81 LE. You pay with 200 LE. How much change do you get?",
+       "options": [
+        "124 LE",
+        "81 LE",
+        "281 LE",
+        "119 LE"
+       ],
+       "correctIndex": 3,
+       "explanation": "الباقي = 200-81=119.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "An item costs 71 LE. You pay with 100 LE. How much change do you get?",
+       "options": [
+        "71 LE",
+        "171 LE",
+        "29 LE",
+        "34 LE"
+       ],
+       "correctIndex": 2,
+       "explanation": "الباقي = 100-71=29.",
+       "difficulty": "سهل",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+       "question": "What is the total value of banknotes of 100 LE, 10 LE and 1 LE?",
+       "options": [
+        "106 LE",
+        "100 LE",
+        "111 LE",
+        "121 LE"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع القيم: 100+10+1=111.",
+       "difficulty": "متوسط",
+       "skill": "النقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 62-64: Making Amounts with Banknotes",
+        "page": 3
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 65-67: Place Value to 1,000",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "In the number 420, what is the value of the digit 4 in the hundreds place?",
+       "options": [
+        "300",
+        "400",
+        "4",
+        "4,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 4 في منزلة hundreds هي 400.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 348 or 448?",
+       "options": [
+        "348",
+        "They are equal",
+        "796",
+        "448"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 360 or 370?",
+       "options": [
+        "370",
+        "360",
+        "They are equal",
+        "730"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "In the number 199, what is the value of the digit 1 in the hundreds place?",
+       "options": [
+        "1",
+        "1,000",
+        "0",
+        "100"
+       ],
+       "correctIndex": 3,
+       "explanation": "قيمة الرقم 1 في منزلة hundreds هي 100.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which is the expanded form of 282?",
+       "options": [
+        "200 plus 80 plus 3",
+        "2 plus 8 plus 2",
+        "292",
+        "200 plus 80 plus 2"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 821 or 721?",
+       "options": [
+        "1,542",
+        "821",
+        "721",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 580 or 590?",
+       "options": [
+        "590",
+        "580",
+        "They are equal",
+        "1,170"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "In the number 873, what is the value of the digit 8 in the hundreds place?",
+       "options": [
+        "8",
+        "8,000",
+        "700",
+        "800"
+       ],
+       "correctIndex": 3,
+       "explanation": "قيمة الرقم 8 في منزلة hundreds هي 800.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 435 or 445?",
+       "options": [
+        "445",
+        "435",
+        "They are equal",
+        "880"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "Which number is greater: 924 or 934?",
+       "options": [
+        "They are equal",
+        "1,858",
+        "934",
+        "924"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 65-67: Place Value to 1,000",
+       "question": "In the number 507, what is the value of the digit 5 in the hundreds place?",
+       "options": [
+        "5,000",
+        "400",
+        "500",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "قيمة الرقم 5 في منزلة hundreds هي 500.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 65-67: Place Value to 1,000",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 68-70: Comparing Numbers to 1,000",
+     "page": 16,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which number is between 634 and 898?",
+       "options": [
+        "635",
+        "633",
+        "899",
+        "900"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which number is between 56 and 396?",
+       "options": [
+        "398",
+        "57",
+        "55",
+        "397"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which number is between 374 and 863?",
+       "options": [
+        "864",
+        "865",
+        "375",
+        "373"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "صعب",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 104, 521, 822 from smallest to greatest?",
+       "options": [
+        "521, 104, 822",
+        "104, 822, 521",
+        "104, 521, 822",
+        "822, 521, 104"
+       ],
+       "correctIndex": 2,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which number is between 868 and 955?",
+       "options": [
+        "869",
+        "867",
+        "956",
+        "957"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 825, 425, 466 from smallest to greatest?",
+       "options": [
+        "425, 466, 825",
+        "825, 466, 425",
+        "466, 425, 825",
+        "425, 825, 466"
+       ],
+       "correctIndex": 0,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which number is between 244 and 532?",
+       "options": [
+        "245",
+        "243",
+        "533",
+        "534"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 689, 452, 71 from smallest to greatest?",
+       "options": [
+        "452, 71, 689",
+        "71, 689, 452",
+        "71, 452, 689",
+        "689, 452, 71"
+       ],
+       "correctIndex": 2,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "صعب",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 145, 341, 570 from smallest to greatest?",
+       "options": [
+        "145, 570, 341",
+        "145, 341, 570",
+        "570, 341, 145",
+        "341, 145, 570"
+       ],
+       "correctIndex": 1,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 610, 931, 750 from smallest to greatest?",
+       "options": [
+        "610, 750, 931",
+        "931, 750, 610",
+        "750, 610, 931",
+        "610, 931, 750"
+       ],
+       "correctIndex": 0,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 61-70: Money and Place Value",
+       "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+       "question": "Which list shows the numbers 940, 727, 413 from smallest to greatest?",
+       "options": [
+        "940, 727, 413",
+        "727, 413, 940",
+        "413, 940, 727",
+        "413, 727, 940"
+       ],
+       "correctIndex": 3,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 61-70: Money and Place Value",
+        "lesson": "Lessons 68-70: Comparing Numbers to 1,000",
+        "page": 16
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lessons 71-80: Even, Odd and Arrays",
+   "lessons": [
+    {
+     "title": "Lessons 71-73: Even and Odd Numbers",
+     "page": 23,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 13 even or odd?",
+       "options": [
+        "odd",
+        "even",
+        "both",
+        "neither"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "38 counters are put into pairs. How many pairs are there?",
+       "options": [
+        "20",
+        "36",
+        "18",
+        "19"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقسم على 2: 38÷2=19.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الزوجية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 198 even or odd?",
+       "options": [
+        "even",
+        "odd",
+        "both",
+        "neither"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "28 counters are put into pairs. How many pairs are there?",
+       "options": [
+        "13",
+        "14",
+        "15",
+        "26"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقسم على 2: 28÷2=14.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الزوجية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "52 counters are put into pairs. How many pairs are there?",
+       "options": [
+        "26",
+        "27",
+        "50",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقسم على 2: 52÷2=26.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الزوجية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "88 counters are put into pairs. How many pairs are there?",
+       "options": [
+        "86",
+        "43",
+        "44",
+        "45"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم على 2: 88÷2=44.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الزوجية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Which of these numbers is even?",
+       "options": [
+        "88",
+        "65",
+        "89",
+        "71"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الزوجي آحاده 0 أو 2 أو 4 أو 6 أو 8.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 100 even or odd?",
+       "options": [
+        "both",
+        "neither",
+        "even",
+        "odd"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "صعب",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 56 even or odd?",
+       "options": [
+        "both",
+        "neither",
+        "even",
+        "odd"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 115 even or odd?",
+       "options": [
+        "odd",
+        "even",
+        "both",
+        "neither"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 71-73: Even and Odd Numbers",
+       "question": "Is 187 even or odd?",
+       "options": [
+        "odd",
+        "even",
+        "both",
+        "neither"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الزوجي يقبل القسمة على 2 دون باقٍ.",
+       "difficulty": "سهل",
+       "skill": "الأعداد الزوجية والفردية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 71-73: Even and Odd Numbers",
+        "page": 23
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 74-77: Patterns with Even and Odd Numbers",
+     "page": 28,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 13, 18, 23, 28, ...?",
+       "options": [
+        "23",
+        "33",
+        "34",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نضيف 5.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 8, 11, 14, 17, ...?",
+       "options": [
+        "14",
+        "20",
+        "21",
+        "17"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نضيف 3.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 36, 34, 32, 30, ...?",
+       "options": [
+        "29",
+        "30",
+        "32",
+        "28"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 7, 10, 13, 16, ...?",
+       "options": [
+        "13",
+        "19",
+        "20",
+        "16"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نضيف 3.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What is the missing number? 2, 7, □, 17",
+       "options": [
+        "12",
+        "13",
+        "11",
+        "17"
+       ],
+       "correctIndex": 0,
+       "explanation": "النمط يتغير بمقدار 5 كل مرة.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What is the missing number? 9, 14, □, 24",
+       "options": [
+        "20",
+        "18",
+        "24",
+        "19"
+       ],
+       "correctIndex": 3,
+       "explanation": "النمط يتغير بمقدار 5 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What is the missing number? 9, 19, □, 39",
+       "options": [
+        "29",
+        "30",
+        "28",
+        "39"
+       ],
+       "correctIndex": 0,
+       "explanation": "النمط يتغير بمقدار 10 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What is the missing number? 9, 11, □, 15",
+       "options": [
+        "15",
+        "13",
+        "14",
+        "12"
+       ],
+       "correctIndex": 1,
+       "explanation": "النمط يتغير بمقدار 2 كل مرة.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What is the missing number? 20, 23, □, 29",
+       "options": [
+        "25",
+        "29",
+        "26",
+        "27"
+       ],
+       "correctIndex": 2,
+       "explanation": "النمط يتغير بمقدار 3 كل مرة.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 45, 43, 41, 39, ...?",
+       "options": [
+        "38",
+        "39",
+        "41",
+        "37"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+       "question": "What comes next in the pattern 35, 32, 29, 26, ...?",
+       "options": [
+        "24",
+        "26",
+        "29",
+        "23"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نطرح 3.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 74-77: Patterns with Even and Odd Numbers",
+        "page": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 78-80: Arrays, Rows and Columns",
+     "page": 35,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "There are 2 boxes with 4 crayons in each box. How many crayons are there in all?",
+       "options": [
+        "6",
+        "12",
+        "4",
+        "8"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 2×4=8.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "There are 2 boxes with 4 oranges in each box. How many oranges are there in all?",
+       "options": [
+        "8",
+        "6",
+        "12",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضرب 2×4=8.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Multiply: 4 × 2 is how much more than 4 × 1?",
+       "options": [
+        "1",
+        "4",
+        "2",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 4.",
+       "difficulty": "صعب",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Multiply: 5 × 4 = ?",
+       "options": [
+        "9",
+        "20",
+        "25",
+        "15"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 مجموعات في كل منها 4 تساوي 20.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Which is equal to 5 × 5?",
+       "options": [
+        "5 times 6",
+        "6 times 5",
+        "5 times 5",
+        "5 plus 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Which is equal to 4 × 5?",
+       "options": [
+        "4 times 6",
+        "5 times 5",
+        "5 times 4",
+        "4 plus 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "There are 4 boxes with 3 cupcakes in each box. How many cupcakes are there in all?",
+       "options": [
+        "7",
+        "15",
+        "9",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضرب 4×3=12.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Multiply: 3 × 2 is how much more than 3 × 1?",
+       "options": [
+        "6",
+        "1",
+        "3",
+        "2"
+       ],
+       "correctIndex": 2,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 3.",
+       "difficulty": "صعب",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Which is equal to 4 × 4?",
+       "options": [
+        "4 times 4",
+        "4 plus 4",
+        "4 times 5",
+        "5 times 4"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Multiply: 2 × 3 = ?",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "2 مجموعات في كل منها 3 تساوي 6.",
+       "difficulty": "سهل",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 71-80: Even, Odd and Arrays",
+       "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+       "question": "Which is equal to 3 × 5?",
+       "options": [
+        "5 times 3",
+        "3 plus 5",
+        "3 times 6",
+        "4 times 5"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 71-80: Even, Odd and Arrays",
+        "lesson": "Lessons 78-80: Arrays, Rows and Columns",
+        "page": 35
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lessons 81-90: Addition with Regrouping",
+   "lessons": [
+    {
+     "title": "Lessons 81-84: Adding Two-Digit Numbers",
+     "page": 40,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "A school library has 86 books. It buys 10 new books. How many books are there now?",
+       "options": [
+        "96",
+        "76",
+        "196",
+        "86"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 86+10=96.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Sara had 58 pounds and spent 45 pounds. How much money is left?",
+       "options": [
+        "103",
+        "23",
+        "3",
+        "13"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 58-45=13.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Add: 41 + 23 = ?",
+       "options": [
+        "54",
+        "164",
+        "64",
+        "74"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 41+23=64.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Hana had 65 pounds and spent 13 pounds. How much money is left?",
+       "options": [
+        "78",
+        "62",
+        "42",
+        "52"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 65-13=52.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Add: 93 + 40 = ?",
+       "options": [
+        "233",
+        "133",
+        "143",
+        "123"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 93+40=133.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Ali had 80 pounds and spent 29 pounds. How much money is left?",
+       "options": [
+        "51",
+        "109",
+        "61",
+        "41"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 80-29=51.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Add: 33 + 17 = ?",
+       "options": [
+        "60",
+        "40",
+        "150",
+        "50"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 33+17=50.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Subtract: 55 − 33 = ?",
+       "options": [
+        "88",
+        "22",
+        "32",
+        "12"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 55-33=22.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "A school library has 37 books. It buys 12 new books. How many books are there now?",
+       "options": [
+        "39",
+        "49",
+        "25",
+        "149"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 37+12=49.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Nour had 57 pounds and spent 31 pounds. How much money is left?",
+       "options": [
+        "26",
+        "88",
+        "36",
+        "16"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 57-31=26.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+       "question": "Add: 25 + 20 = ?",
+       "options": [
+        "35",
+        "145",
+        "45",
+        "55"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 25+20=45.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 81-84: Adding Two-Digit Numbers",
+        "page": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 85-87: Addition with Regrouping",
+     "page": 47,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Add: 63 + 72 = ?",
+       "options": [
+        "135",
+        "145",
+        "125",
+        "235"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 63+72=135.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Add: 117 + 36 = ?",
+       "options": [
+        "153",
+        "163",
+        "143",
+        "253"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 117+36=153.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Add: 249 + 31 = ?",
+       "options": [
+        "270",
+        "380",
+        "280",
+        "290"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 249+31=280.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Hana had 135 pounds and spent 31 pounds. How much money is left?",
+       "options": [
+        "166",
+        "114",
+        "94",
+        "104"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 135-31=104.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "A school library has 163 books. It buys 124 new books. How many books are there now?",
+       "options": [
+        "387",
+        "277",
+        "287",
+        "39"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 163+124=287.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Hana had 123 pounds and spent 80 pounds. How much money is left?",
+       "options": [
+        "53",
+        "33",
+        "43",
+        "203"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 123-80=43.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Hana had 179 pounds and spent 67 pounds. How much money is left?",
+       "options": [
+        "246",
+        "122",
+        "102",
+        "112"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 179-67=112.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Omar had 299 pounds and spent 97 pounds. How much money is left?",
+       "options": [
+        "212",
+        "192",
+        "202",
+        "396"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 299-97=202.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "Mona had 135 pounds and spent 111 pounds. How much money is left?",
+       "options": [
+        "14",
+        "24",
+        "246",
+        "34"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 135-111=24.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "A school library has 66 books. It buys 142 new books. How many books are there now?",
+       "options": [
+        "218",
+        "308",
+        "198",
+        "208"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 66+142=208.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 85-87: Addition with Regrouping",
+       "question": "A school library has 150 books. It buys 110 new books. How many books are there now?",
+       "options": [
+        "250",
+        "260",
+        "40",
+        "360"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 150+110=260.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 85-87: Addition with Regrouping",
+        "page": 47
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 88-90: Adding Three-Digit Numbers",
+     "page": 54,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Add: 398 + 196 = ?",
+       "options": [
+        "604",
+        "584",
+        "694",
+        "594"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 398+196=594.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "A school library has 495 books. It buys 154 new books. How many books are there now?",
+       "options": [
+        "639",
+        "649",
+        "341",
+        "749"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 495+154=649.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Layla had 226 pounds and spent 160 pounds. How much money is left?",
+       "options": [
+        "386",
+        "76",
+        "56",
+        "66"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 226-160=66.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Subtract: 850 − 432 = ?",
+       "options": [
+        "408",
+        "1,282",
+        "418",
+        "428"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 850-432=418.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Subtract: 440 − 253 = ?",
+       "options": [
+        "177",
+        "693",
+        "187",
+        "197"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 440-253=187.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Hana had 256 pounds and spent 216 pounds. How much money is left?",
+       "options": [
+        "30",
+        "40",
+        "472",
+        "50"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 256-216=40.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Nour had 998 pounds and spent 272 pounds. How much money is left?",
+       "options": [
+        "1,270",
+        "736",
+        "716",
+        "726"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 998-272=726.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "A school library has 828 books. It buys 412 new books. How many books are there now?",
+       "options": [
+        "1,240",
+        "416",
+        "1,340",
+        "1,230"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 828+412=1,240.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "A school library has 601 books. It buys 196 new books. How many books are there now?",
+       "options": [
+        "787",
+        "797",
+        "405",
+        "897"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 601+196=797.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Subtract: 320 − 245 = ?",
+       "options": [
+        "85",
+        "65",
+        "565",
+        "75"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 320-245=75.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 81-90: Addition with Regrouping",
+       "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+       "question": "Subtract: 785 − 234 = ?",
+       "options": [
+        "561",
+        "541",
+        "1,019",
+        "551"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 785-234=551.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 81-90: Addition with Regrouping",
+        "lesson": "Lessons 88-90: Adding Three-Digit Numbers",
+        "page": 54
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lessons 91-100: Subtraction and Fact Families",
+   "lessons": [
+    {
+     "title": "Lesson 91: Fact Families",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Which addition sentence makes 54?",
+       "options": [
+        "38 plus 17",
+        "39 plus 16",
+        "38 plus 18",
+        "38 plus 16"
+       ],
+       "correctIndex": 3,
+       "explanation": "38+16=54.",
+       "difficulty": "متوسط",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: 8 + 39 = ?",
+       "options": [
+        "46",
+        "31",
+        "47",
+        "48"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع 8 و39 فيكون الناتج 47.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Youssef has 15 crayons. Youssef gets 45 more. How many crayons does Youssef have now?",
+       "options": [
+        "62",
+        "60",
+        "61",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "15+45=60.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Layla has 11 balloons. Layla gets 29 more. How many balloons does Layla have now?",
+       "options": [
+        "41",
+        "18",
+        "42",
+        "40"
+       ],
+       "correctIndex": 3,
+       "explanation": "11+29=40.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: □ + 46 = 48. What is the missing number?",
+       "options": [
+        "1",
+        "48",
+        "2",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح 46 من 48 فيتبقى 2.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: 20 + 6 = ?",
+       "options": [
+        "25",
+        "14",
+        "26",
+        "27"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع 20 و6 فيكون الناتج 26.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: □ + 50 = 83. What is the missing number?",
+       "options": [
+        "34",
+        "32",
+        "83",
+        "33"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 50 من 83 فيتبقى 33.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: 31 + 30 = ?",
+       "options": [
+        "1",
+        "61",
+        "62",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع 31 و30 فيكون الناتج 61.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Youssef has 13 balloons. Youssef gets 9 more. How many balloons does Youssef have now?",
+       "options": [
+        "4",
+        "24",
+        "22",
+        "23"
+       ],
+       "correctIndex": 2,
+       "explanation": "13+9=22.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Add: □ + 42 = 67. What is the missing number?",
+       "options": [
+        "67",
+        "25",
+        "26",
+        "24"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 42 من 67 فيتبقى 25.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lesson 91: Fact Families",
+       "question": "Karim has 16 stickers. Karim gets 34 more. How many stickers does Karim have now?",
+       "options": [
+        "50",
+        "51",
+        "18",
+        "52"
+       ],
+       "correctIndex": 0,
+       "explanation": "16+34=50.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lesson 91: Fact Families",
+        "page": 64
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 92-95: Subtracting Two-Digit Numbers",
+     "page": 67,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 82 + 22 = ?",
+       "options": [
+        "104",
+        "114",
+        "94",
+        "204"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 82+22=104.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 53 + 25 = ?",
+       "options": [
+        "78",
+        "88",
+        "68",
+        "178"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 53+25=78.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 53 + 17 = ?",
+       "options": [
+        "80",
+        "60",
+        "170",
+        "70"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 53+17=70.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Hana had 27 pounds and spent 12 pounds. How much money is left?",
+       "options": [
+        "5",
+        "15",
+        "39",
+        "25"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 27-12=15.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Adam had 52 pounds and spent 19 pounds. How much money is left?",
+       "options": [
+        "71",
+        "43",
+        "23",
+        "33"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 52-19=33.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 66 + 15 = ?",
+       "options": [
+        "81",
+        "91",
+        "71",
+        "181"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 66+15=81.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Sara had 56 pounds and spent 23 pounds. How much money is left?",
+       "options": [
+        "43",
+        "23",
+        "33",
+        "79"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 56-23=33.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "A school library has 54 books. It buys 16 new books. How many books are there now?",
+       "options": [
+        "70",
+        "38",
+        "170",
+        "60"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 54+16=70.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 96 + 49 = ?",
+       "options": [
+        "145",
+        "155",
+        "135",
+        "245"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 96+49=145.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 28 + 36 = ?",
+       "options": [
+        "74",
+        "54",
+        "164",
+        "64"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 28+36=64.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+       "question": "Add: 66 + 20 = ?",
+       "options": [
+        "186",
+        "86",
+        "96",
+        "76"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 66+20=86.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 92-95: Subtracting Two-Digit Numbers",
+        "page": 67
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 96-100: Subtraction with Regrouping",
+     "page": 75,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Subtract: 522 − 381 = ?",
+       "options": [
+        "151",
+        "131",
+        "903",
+        "141"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 522-381=141.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 521 + 116 = ?",
+       "options": [
+        "627",
+        "737",
+        "637",
+        "647"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 521+116=637.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Omar had 899 pounds and spent 292 pounds. How much money is left?",
+       "options": [
+        "617",
+        "597",
+        "607",
+        "1,191"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 899-292=607.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Subtract: 704 − 182 = ?",
+       "options": [
+        "512",
+        "886",
+        "522",
+        "532"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 704-182=522.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 521 + 232 = ?",
+       "options": [
+        "743",
+        "853",
+        "753",
+        "763"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 521+232=753.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Sara had 722 pounds and spent 315 pounds. How much money is left?",
+       "options": [
+        "407",
+        "1,037",
+        "417",
+        "397"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 722-315=407.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 598 + 409 = ?",
+       "options": [
+        "997",
+        "1,107",
+        "1,007",
+        "1,017"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 598+409=1,007.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 442 + 401 = ?",
+       "options": [
+        "943",
+        "843",
+        "853",
+        "833"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 442+401=843.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 506 + 449 = ?",
+       "options": [
+        "945",
+        "1,055",
+        "955",
+        "965"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 506+449=955.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Subtract: 989 − 492 = ?",
+       "options": [
+        "487",
+        "1,481",
+        "497",
+        "507"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 989-492=497.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 91-100: Subtraction and Fact Families",
+       "lesson": "Lessons 96-100: Subtraction with Regrouping",
+       "question": "Add: 830 + 214 = ?",
+       "options": [
+        "1,144",
+        "1,044",
+        "1,054",
+        "1,034"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 830+214=1,044.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 91-100: Subtraction and Fact Families",
+        "lesson": "Lessons 96-100: Subtraction with Regrouping",
+        "page": 75
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lessons 101-110: Fractions and Measurement",
+   "lessons": [
+    {
+     "title": "Lessons 101-103: Equal Parts and Fractions",
+     "page": 84,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Which fraction is equivalent to 1/6?",
+       "options": [
+        "1/18",
+        "4/18",
+        "3/18",
+        "3/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضرب البسط والمقام في 3.",
+       "difficulty": "متوسط",
+       "skill": "الكسور المتكافئة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "A shape is divided into 4 equal parts and 2 parts are shaded. What fraction is shaded?",
+       "options": [
+        "3/4",
+        "2/4",
+        "4/2",
+        "2/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Subtract: 10/12 − 2/12 = ?",
+       "options": [
+        "1 1/3",
+        "2/3",
+        "1/3",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "صعب",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Add: 4/12 + 7/12 = ?",
+       "options": [
+        "1 5/6",
+        "11/12",
+        "1",
+        "5/6"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 12.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Subtract: 5/6 − 3/6 = ?",
+       "options": [
+        "2/3",
+        "0",
+        "1/6",
+        "1/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح البسطين ويبقى المقام 6.",
+       "difficulty": "سهل",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "A shape is divided into 8 equal parts and 5 parts are shaded. What fraction is shaded?",
+       "options": [
+        "5/8",
+        "8/5",
+        "5/9",
+        "6/8"
+       ],
+       "correctIndex": 0,
+       "explanation": "البسط هو الأجزاء المظللة والمقام كل الأجزاء المتساوية.",
+       "difficulty": "متوسط",
+       "skill": "الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Subtract: 2/12 − 1/12 = ?",
+       "options": [
+        "0",
+        "1/6",
+        "1/12",
+        "1/24"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح البسطين ويبقى المقام 12.",
+       "difficulty": "متوسط",
+       "skill": "طرح الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Which fraction is greater: 4/8 or 7/8?",
+       "options": [
+        "7/9",
+        "7/8",
+        "4/8",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Which fraction is greater: 1/3 or 2/3?",
+       "options": [
+        "1/3",
+        "They are equal",
+        "2/4",
+        "2/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Which fraction is greater: 2/4 or 3/4?",
+       "options": [
+        "3/4",
+        "2/4",
+        "They are equal",
+        "3/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "عند تساوي المقامين الأكبر هو الأكبر بسطًا.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 101-103: Equal Parts and Fractions",
+       "question": "Add: 3/5 + 1/5 = ?",
+       "options": [
+        "1 3/5",
+        "4/5",
+        "1",
+        "3/5"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع البسطين ويبقى المقام 5.",
+       "difficulty": "سهل",
+       "skill": "جمع الكسور",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 101-103: Equal Parts and Fractions",
+        "page": 84
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 104-107: Measuring Length",
+     "page": 90,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many metres are in 12 kilometres?",
+       "options": [
+        "12,000",
+        "1,200",
+        "120",
+        "1,012"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "A ribbon is 36 cm long. 27 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "10 cm",
+        "27 cm",
+        "9 cm",
+        "63 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح 36-27=9 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "A ribbon is 29 cm long. 6 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "35 cm",
+        "24 cm",
+        "6 cm",
+        "23 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 29-6=23 سم.",
+       "difficulty": "صعب",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many grams are in 9 kilograms?",
+       "options": [
+        "1,009",
+        "9,000",
+        "900",
+        "90"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "سهل",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many metres are in 8 kilometres?",
+       "options": [
+        "800",
+        "80",
+        "1,008",
+        "8,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many millilitres are in 6 litres?",
+       "options": [
+        "1,006",
+        "6,000",
+        "600",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many grams are in 4 kilograms?",
+       "options": [
+        "400",
+        "40",
+        "1,004",
+        "4,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "A ribbon is 39 cm long. 35 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "35 cm",
+        "4 cm",
+        "74 cm",
+        "5 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 39-35=4 سم.",
+       "difficulty": "صعب",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many millilitres are in 2 litres?",
+       "options": [
+        "2,000",
+        "200",
+        "20",
+        "1,002"
+       ],
+       "correctIndex": 0,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many metres are in 4 kilometres?",
+       "options": [
+        "4,000",
+        "400",
+        "40",
+        "1,004"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 104-107: Measuring Length",
+       "question": "How many centimetres are in 10 metres?",
+       "options": [
+        "1000",
+        "100",
+        "10000",
+        "110"
+       ],
+       "correctIndex": 0,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 104-107: Measuring Length",
+        "page": 90
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 108-110: Time and Data",
+     "page": 97,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "The hour hand points at 7 and the minute hand points at 12. What time is it?",
+       "options": [
+        "7:30",
+        "8:00",
+        "12:00",
+        "7:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 7.",
+       "difficulty": "متوسط",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "How many minutes are in 2 hour(s)?",
+       "options": [
+        "150",
+        "90",
+        "60",
+        "120"
+       ],
+       "correctIndex": 3,
+       "explanation": "الساعة الواحدة 60 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "How many days are in 8 weeks?",
+       "options": [
+        "57",
+        "40",
+        "15",
+        "56"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "صعب",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "What time is half an hour after 2:00?",
+       "options": [
+        "3:00",
+        "2:15",
+        "2:45",
+        "2:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "What time is half an hour after 11:00?",
+       "options": [
+        "11:45",
+        "11:30",
+        "12:00",
+        "11:15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "How many days are in 2 weeks?",
+       "options": [
+        "14",
+        "15",
+        "10",
+        "9"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "A lesson starts at 7:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "10:30",
+        "7:30",
+        "11:00",
+        "10:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 3 ساعة إلى 7:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "How many days are in 4 weeks?",
+       "options": [
+        "29",
+        "20",
+        "11",
+        "28"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "صعب",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "A lesson starts at 2:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "2:30",
+        "4:00",
+        "3:00",
+        "3:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 1 ساعة إلى 2:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "What time is half an hour after 7:00?",
+       "options": [
+        "7:15",
+        "7:45",
+        "7:30",
+        "8:00"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 101-110: Fractions and Measurement",
+       "lesson": "Lessons 108-110: Time and Data",
+       "question": "The hour hand points at 10 and the minute hand points at 12. What time is it?",
+       "options": [
+        "10:00",
+        "10:30",
+        "11:00",
+        "12:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 10.",
+       "difficulty": "متوسط",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 101-110: Fractions and Measurement",
+        "lesson": "Lessons 108-110: Time and Data",
+        "page": 97
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lessons 111-120: Graphs, Arrays and Review",
+   "lessons": [
+    {
+     "title": "Lessons 111-114: Bar Graphs and Pictographs",
+     "page": 104,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — grapes: 2, mangoes: 9, bananas: 6. How many items are there in total?",
+       "options": [
+        "9",
+        "17",
+        "18",
+        "16"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 2+9+6=17.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — apples: 10, bananas: 14, grapes: 4. How many fewer apples than bananas are there?",
+       "options": [
+        "4",
+        "24",
+        "5",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows favourite fruits — apples: 15, mangoes: 3, bananas: 9. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "pears",
+        "apples",
+        "mangoes"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows favourite fruits — mangoes: 2, bananas: 14, grapes: 9. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "bananas",
+        "mangoes",
+        "grapes"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — oranges: 7, bananas: 11, apples: 4. How many items are there in total?",
+       "options": [
+        "21",
+        "11",
+        "22",
+        "23"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 7+11+4=22.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — bananas: 13, grapes: 9, mangoes: 13. How many items are there in total?",
+       "options": [
+        "34",
+        "13",
+        "35",
+        "36"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 13+9+13=35.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — grapes: 14, mangoes: 2, oranges: 5. How many more grapes than mangoes are there?",
+       "options": [
+        "16",
+        "13",
+        "14",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — grapes: 13, apples: 2, oranges: 9. How many items are there in total?",
+       "options": [
+        "24",
+        "25",
+        "23",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 13+2+9=24.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — apples: 14, grapes: 15, mangoes: 4. How many fewer apples than grapes are there?",
+       "options": [
+        "2",
+        "15",
+        "1",
+        "29"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — grapes: 15, mangoes: 7, bananas: 7. How many more grapes than mangoes are there?",
+       "options": [
+        "15",
+        "8",
+        "22",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+       "question": "A chart shows — oranges: 2, mangoes: 8, bananas: 13. How many fewer oranges than mangoes are there?",
+       "options": [
+        "7",
+        "13",
+        "6",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 111-114: Bar Graphs and Pictographs",
+        "page": 104
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 115-117: Arrays and Multiplication",
+     "page": 112,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Multiply: 4 × 6 = ?",
+       "options": [
+        "10",
+        "24",
+        "28",
+        "20"
+       ],
+       "correctIndex": 1,
+       "explanation": "4 مجموعات في كل منها 6 تساوي 24.",
+       "difficulty": "متوسط",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Which is equal to 5 × 6?",
+       "options": [
+        "5 plus 6",
+        "5 times 7",
+        "6 times 6",
+        "6 times 5"
+       ],
+       "correctIndex": 3,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "متوسط",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Multiply: 3 × 6 is how much more than 3 × 5?",
+       "options": [
+        "6",
+        "18",
+        "1",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 3.",
+       "difficulty": "صعب",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Which is equal to 2 × 6?",
+       "options": [
+        "3 times 6",
+        "6 times 2",
+        "2 plus 6",
+        "2 times 7"
+       ],
+       "correctIndex": 1,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Which is equal to 2 × 4?",
+       "options": [
+        "3 times 4",
+        "4 times 2",
+        "2 plus 4",
+        "2 times 5"
+       ],
+       "correctIndex": 1,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Multiply: □ × 2 = 8. What is the missing number?",
+       "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "لأن 4×2=8.",
+       "difficulty": "متوسط",
+       "skill": "العامل المفقود",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "There are 4 boxes with 4 crayons in each box. How many crayons are there in all?",
+       "options": [
+        "12",
+        "16",
+        "8",
+        "20"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 4×4=16.",
+       "difficulty": "متوسط",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Multiply: 6 × 4 is how much more than 6 × 3?",
+       "options": [
+        "6",
+        "4",
+        "24",
+        "1"
+       ],
+       "correctIndex": 0,
+       "explanation": "زيادة العامل الثاني بواحد تزيد الناتج بمقدار 6.",
+       "difficulty": "صعب",
+       "skill": "خواص الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Which is equal to 4 × 6?",
+       "options": [
+        "4 plus 6",
+        "4 times 7",
+        "5 times 6",
+        "6 times 4"
+       ],
+       "correctIndex": 3,
+       "explanation": "تبديل ترتيب العاملين لا يغير الناتج.",
+       "difficulty": "سهل",
+       "skill": "خاصية الإبدال",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "There are 3 boxes with 6 books in each box. How many books are there in all?",
+       "options": [
+        "12",
+        "18",
+        "9",
+        "24"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضرب 3×6=18.",
+       "difficulty": "سهل",
+       "skill": "مسألة ضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 115-117: Arrays and Multiplication",
+       "question": "Multiply: 3 × 4 = ?",
+       "options": [
+        "7",
+        "12",
+        "15",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "3 مجموعات في كل منها 4 تساوي 12.",
+       "difficulty": "صعب",
+       "skill": "الضرب",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 115-117: Arrays and Multiplication",
+        "page": 112
+       }
+      }
+     ]
+    },
+    {
+     "title": "Lessons 118-120: Review of the Year",
+     "page": 118,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Layla had 497 pounds and spent 186 pounds. How much money is left?",
+       "options": [
+        "683",
+        "321",
+        "301",
+        "311"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 497-186=311.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Subtract: 213 − 99 = ?",
+       "options": [
+        "114",
+        "124",
+        "104",
+        "312"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 213-99=114.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Layla had 262 pounds and spent 97 pounds. How much money is left?",
+       "options": [
+        "175",
+        "155",
+        "165",
+        "359"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 262-97=165.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "A school library has 277 books. It buys 141 new books. How many books are there now?",
+       "options": [
+        "518",
+        "408",
+        "418",
+        "136"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 277+141=418.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Subtract: 293 − 139 = ?",
+       "options": [
+        "154",
+        "164",
+        "144",
+        "432"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 293-139=154.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Add: 490 + 150 = ?",
+       "options": [
+        "640",
+        "650",
+        "630",
+        "740"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 490+150=640.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Layla had 405 pounds and spent 91 pounds. How much money is left?",
+       "options": [
+        "314",
+        "496",
+        "324",
+        "304"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 405-91=314.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "A school library has 321 books. It buys 180 new books. How many books are there now?",
+       "options": [
+        "601",
+        "491",
+        "501",
+        "141"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 321+180=501.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Add: 157 + 165 = ?",
+       "options": [
+        "312",
+        "422",
+        "322",
+        "332"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 157+165=322.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Lessons 111-120: Graphs, Arrays and Review",
+       "lesson": "Lessons 118-120: Review of the Year",
+       "question": "Subtract: 499 − 153 = ?",
+       "options": [
+        "346",
+        "356",
+        "336",
+        "652"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 499-153=346.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary2-Term2.pdf",
+        "unit": "Lessons 111-120: Graphs, Arrays and Review",
+        "lesson": "Lessons 118-120: Review of the Year",
+        "page": 118
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

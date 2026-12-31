@@ -1,0 +1,5561 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الأول الابتدائي",
+  "track": "لغات",
+  "term": 2,
+  "subject": "Math",
+  "sourceBook": "Math-Primary1-Term2.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الثاني/المرحلة الابتدائية/Primary1/Math-Primary1-Term2.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Chapter 10: Different Shapes",
+   "lessons": [
+    {
+     "title": "10-1 Different Shapes (Part 1)",
+     "page": 6,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which shape has no sides and no corners?",
+       "options": [
+        "rectangle",
+        "circle",
+        "square",
+        "triangle"
+       ],
+       "correctIndex": 1,
+       "explanation": "الدائرة ليس لها أضلاع ولا رؤوس.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "How many vertices (corners) does a pentagon have?",
+       "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 5.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "How many sides does a hexagon have?",
+       "options": [
+        "5",
+        "8",
+        "6",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "للشكل hexagon عدد 6 من الأضلاع.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which solid shape is a football most like?",
+       "options": [
+        "sphere",
+        "cylinder",
+        "cube",
+        "cuboid"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشكل الأقرب هو sphere.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which solid shape is an ice-cream cone most like?",
+       "options": [
+        "cylinder",
+        "cube",
+        "cone",
+        "sphere"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشكل الأقرب هو cone.",
+       "difficulty": "صعب",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "How many sides does a pentagon have?",
+       "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "للشكل pentagon عدد 5 من الأضلاع.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which solid shape is a shoe box most like?",
+       "options": [
+        "cuboid",
+        "sphere",
+        "cylinder",
+        "cube"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشكل الأقرب هو cuboid.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which solid shape is a can of juice most like?",
+       "options": [
+        "sphere",
+        "cube",
+        "cuboid",
+        "cylinder"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشكل الأقرب هو cylinder.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "Which shape has 4 equal sides and 4 right angles?",
+       "options": [
+        "square",
+        "rectangle",
+        "triangle",
+        "circle"
+       ],
+       "correctIndex": 0,
+       "explanation": "المربع له 4 أضلاع متساوية و4 زوايا قائمة.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "How many vertices (corners) does a rectangle have?",
+       "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 4.",
+       "difficulty": "صعب",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-1 Different Shapes (Part 1)",
+       "question": "How many faces does a square pyramid have?",
+       "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمجسم square pyramid عدد 5 من الأوجه.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-1 Different Shapes (Part 1)",
+        "page": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "10-2 Different Shapes (Part 2)",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "Which solid shape is a dice most like?",
+       "options": [
+        "cylinder",
+        "cuboid",
+        "cube",
+        "sphere"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشكل الأقرب هو cube.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many vertices (corners) does a square have?",
+       "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 4.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many faces does a cube have?",
+       "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "للمجسم cube عدد 6 من الأوجه.",
+       "difficulty": "متوسط",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many vertices (corners) does a hexagon have?",
+       "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 6.",
+       "difficulty": "صعب",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many faces does a triangular prism have?",
+       "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمجسم triangular prism عدد 5 من الأوجه.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many sides does a octagon have?",
+       "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+       ],
+       "correctIndex": 2,
+       "explanation": "للشكل octagon عدد 8 من الأضلاع.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many sides does a rectangle have?",
+       "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "للشكل rectangle عدد 4 من الأضلاع.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many sides does a square have?",
+       "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "للشكل square عدد 4 من الأضلاع.",
+       "difficulty": "متوسط",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many vertices (corners) does a triangle have?",
+       "options": [
+        "3",
+        "4",
+        "2",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "عدد الرؤوس يساوي عدد الأضلاع وهو 3.",
+       "difficulty": "صعب",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many sides does a triangle have?",
+       "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "للشكل triangle عدد 3 من الأضلاع.",
+       "difficulty": "سهل",
+       "skill": "الأشكال الهندسية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 10: Different Shapes",
+       "lesson": "10-2 Different Shapes (Part 2)",
+       "question": "How many faces does a cuboid have?",
+       "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "للمجسم cuboid عدد 6 من الأوجه.",
+       "difficulty": "سهل",
+       "skill": "المجسمات",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 10: Different Shapes",
+        "lesson": "10-2 Different Shapes (Part 2)",
+        "page": 8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11: How to Compare",
+   "lessons": [
+    {
+     "title": "11-1 Comparing Lengths and Heights",
+     "page": 10,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 25 cm or 7 cm?",
+       "options": [
+        "7 cm",
+        "They are equal",
+        "32 cm",
+        "25 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 45 cm or 25 cm?",
+       "options": [
+        "They are equal",
+        "70 cm",
+        "45 cm",
+        "25 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 1 m or 115 cm?",
+       "options": [
+        "They are equal",
+        "15 cm",
+        "115 cm",
+        "1 m"
+       ],
+       "correctIndex": 2,
+       "explanation": "1 متر = 100 سم، وهو أقل من 115 سم.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 32 cm or 41 cm?",
+       "options": [
+        "They are equal",
+        "73 cm",
+        "41 cm",
+        "32 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 21 cm or 28 cm?",
+       "options": [
+        "49 cm",
+        "28 cm",
+        "21 cm",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 20 cm or 37 cm?",
+       "options": [
+        "20 cm",
+        "They are equal",
+        "57 cm",
+        "37 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 22 cm or 32 cm?",
+       "options": [
+        "54 cm",
+        "32 cm",
+        "22 cm",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 31 cm or 9 cm?",
+       "options": [
+        "They are equal",
+        "40 cm",
+        "31 cm",
+        "9 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 3 m or 330 cm?",
+       "options": [
+        "330 cm",
+        "3 m",
+        "They are equal",
+        "30 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "3 متر = 300 سم، وهو أقل من 330 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 22 cm or 27 cm?",
+       "options": [
+        "They are equal",
+        "49 cm",
+        "27 cm",
+        "22 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 37 cm or 16 cm?",
+       "options": [
+        "16 cm",
+        "They are equal",
+        "53 cm",
+        "37 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 5 m or 533 cm?",
+       "options": [
+        "533 cm",
+        "5 m",
+        "They are equal",
+        "33 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "5 متر = 500 سم، وهو أقل من 533 سم.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-1 Comparing Lengths and Heights",
+       "question": "Which is longer: 45 cm or 41 cm?",
+       "options": [
+        "They are equal",
+        "86 cm",
+        "45 cm",
+        "41 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-1 Comparing Lengths and Heights",
+        "page": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "11-2 Comparing Capacity",
+     "page": 14,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 7 litres. How many millilitres is that?",
+       "options": [
+        "70",
+        "691",
+        "7000",
+        "700"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 4 litres. How many millilitres is that?",
+       "options": [
+        "218",
+        "4000",
+        "400",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "صعب",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 8 litres. How many millilitres is that?",
+       "options": [
+        "384",
+        "8000",
+        "800",
+        "80"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 5 litres. How many millilitres is that?",
+       "options": [
+        "50",
+        "520",
+        "5000",
+        "500"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 3 litres. How many millilitres is that?",
+       "options": [
+        "30",
+        "713",
+        "3000",
+        "300"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 9 litres. How many millilitres is that?",
+       "options": [
+        "90",
+        "894",
+        "9000",
+        "900"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 2 litres. How many millilitres is that?",
+       "options": [
+        "200",
+        "20",
+        "696",
+        "2000"
+       ],
+       "correctIndex": 3,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "صعب",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 11: How to Compare",
+       "lesson": "11-2 Comparing Capacity",
+       "question": "A bottle holds 6 litres. How many millilitres is that?",
+       "options": [
+        "452",
+        "6000",
+        "600",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 11: How to Compare",
+        "lesson": "11-2 Comparing Capacity",
+        "page": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12: Addition by Making 10",
+   "lessons": [
+    {
+     "title": "12-1 Addition by Making 10",
+     "page": 18,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Which addition sentence makes 10?",
+       "options": [
+        "7 plus 3",
+        "7 plus 4",
+        "8 plus 3",
+        "7 plus 5"
+       ],
+       "correctIndex": 0,
+       "explanation": "7+3=10.",
+       "difficulty": "سهل",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: 2 + 5 = ?",
+       "options": [
+        "8",
+        "6",
+        "3",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 2 و5 فيكون الناتج 7.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Which addition sentence makes 11?",
+       "options": [
+        "7 plus 4",
+        "7 plus 5",
+        "8 plus 4",
+        "7 plus 6"
+       ],
+       "correctIndex": 0,
+       "explanation": "7+4=11.",
+       "difficulty": "متوسط",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: □ + 4 = 4. What is the missing number?",
+       "options": [
+        "1",
+        "2",
+        "4",
+        "0"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 4 من 4 فيتبقى 0.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Which addition sentence makes 17?",
+       "options": [
+        "9 plus 10",
+        "9 plus 8",
+        "9 plus 9",
+        "10 plus 8"
+       ],
+       "correctIndex": 1,
+       "explanation": "9+8=17.",
+       "difficulty": "سهل",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Mona has 8 seashells. Mona gets 8 more. How many seashells does Mona have now?",
+       "options": [
+        "16",
+        "17",
+        "0",
+        "18"
+       ],
+       "correctIndex": 0,
+       "explanation": "8+8=16.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Which addition sentence makes 13?",
+       "options": [
+        "6 plus 8",
+        "7 plus 7",
+        "6 plus 9",
+        "6 plus 7"
+       ],
+       "correctIndex": 3,
+       "explanation": "6+7=13.",
+       "difficulty": "متوسط",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: 4 + 6 = ?",
+       "options": [
+        "10",
+        "11",
+        "9",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع 4 و6 فيكون الناتج 10.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: 5 + 1 = ?",
+       "options": [
+        "7",
+        "5",
+        "4",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 5 و1 فيكون الناتج 6.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: □ + 4 = 6. What is the missing number?",
+       "options": [
+        "3",
+        "1",
+        "6",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 4 من 6 فيتبقى 2.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: 8 + 3 = ?",
+       "options": [
+        "10",
+        "5",
+        "11",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع 8 و3 فيكون الناتج 11.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Add: 2 + 2 = ?",
+       "options": [
+        "5",
+        "3",
+        "0",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 2 و2 فيكون الناتج 4.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-1 Addition by Making 10",
+       "question": "Mona has 9 pencils. Mona gets 5 more. How many pencils does Mona have now?",
+       "options": [
+        "4",
+        "16",
+        "14",
+        "15"
+       ],
+       "correctIndex": 2,
+       "explanation": "9+5=14.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-1 Addition by Making 10",
+        "page": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "12-2 More Addition by Making 10",
+     "page": 20,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Add: 4 + 10 = ?",
+       "options": [
+        "15",
+        "13",
+        "6",
+        "14"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 4 و10 فيكون الناتج 14.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Which addition sentence makes 6?",
+       "options": [
+        "3 plus 4",
+        "2 plus 6",
+        "2 plus 4",
+        "2 plus 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "2+4=6.",
+       "difficulty": "متوسط",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Hana has 6 balloons. Hana gets 3 more. How many balloons does Hana have now?",
+       "options": [
+        "11",
+        "9",
+        "10",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "6+3=9.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Ali has 10 crayons. Ali gets 1 more. How many crayons does Ali have now?",
+       "options": [
+        "13",
+        "11",
+        "12",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "10+1=11.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Nour has 4 coins. Nour gets 7 more. How many coins does Nour have now?",
+       "options": [
+        "3",
+        "13",
+        "11",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "4+7=11.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Add: □ + 9 = 16. What is the missing number?",
+       "options": [
+        "8",
+        "6",
+        "16",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 9 من 16 فيتبقى 7.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Sara has 9 apples. Sara gets 7 more. How many apples does Sara have now?",
+       "options": [
+        "2",
+        "18",
+        "16",
+        "17"
+       ],
+       "correctIndex": 2,
+       "explanation": "9+7=16.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Add: □ + 6 = 15. What is the missing number?",
+       "options": [
+        "10",
+        "8",
+        "15",
+        "9"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 6 من 15 فيتبقى 9.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Add: 3 + 6 = ?",
+       "options": [
+        "10",
+        "8",
+        "3",
+        "9"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 3 و6 فيكون الناتج 9.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Add: □ + 8 = 13. What is the missing number?",
+       "options": [
+        "13",
+        "5",
+        "6",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 8 من 13 فيتبقى 5.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Which addition sentence makes 16?",
+       "options": [
+        "10 plus 6",
+        "10 plus 7",
+        "11 plus 6",
+        "10 plus 8"
+       ],
+       "correctIndex": 0,
+       "explanation": "10+6=16.",
+       "difficulty": "متوسط",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 12: Addition by Making 10",
+       "lesson": "12-2 More Addition by Making 10",
+       "question": "Which addition sentence makes 8?",
+       "options": [
+        "2 plus 8",
+        "2 plus 6",
+        "2 plus 7",
+        "3 plus 6"
+       ],
+       "correctIndex": 1,
+       "explanation": "2+6=8.",
+       "difficulty": "سهل",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 12: Addition by Making 10",
+        "lesson": "12-2 More Addition by Making 10",
+        "page": 20
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13: Subtraction by Using 10",
+   "lessons": [
+    {
+     "title": "13-1 Subtraction by Using 10",
+     "page": 22,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Nour has 9 cupcakes. Nour gives 5 to a friend. How many are left?",
+       "options": [
+        "6",
+        "4",
+        "14",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "9−5=4.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Subtract: 10 − □ = 6. What is the missing number?",
+       "options": [
+        "4",
+        "5",
+        "3",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفرق بين 10 و6 هو 4.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "How many more is 7 than 3?",
+       "options": [
+        "4",
+        "10",
+        "5",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق: 7−3=4.",
+       "difficulty": "سهل",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "How many more is 14 than 13?",
+       "options": [
+        "2",
+        "13",
+        "1",
+        "27"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق: 14−13=1.",
+       "difficulty": "سهل",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Subtract: 6 − 5 = ?",
+       "options": [
+        "1",
+        "2",
+        "0",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 5 من 6 فيتبقى 1.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "How many more is 12 than 9?",
+       "options": [
+        "4",
+        "9",
+        "3",
+        "21"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق: 12−9=3.",
+       "difficulty": "متوسط",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Subtract: 16 − 13 = ?",
+       "options": [
+        "3",
+        "4",
+        "2",
+        "29"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 13 من 16 فيتبقى 3.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Subtract: 15 − 11 = ?",
+       "options": [
+        "26",
+        "4",
+        "5",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 11 من 15 فيتبقى 4.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Mariam has 10 cards. Mariam gives 3 to a friend. How many are left?",
+       "options": [
+        "13",
+        "8",
+        "9",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "10−3=7.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Subtract: 14 − □ = 5. What is the missing number?",
+       "options": [
+        "14",
+        "9",
+        "10",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "الفرق بين 14 و5 هو 9.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "How many more is 14 than 8?",
+       "options": [
+        "7",
+        "8",
+        "6",
+        "22"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق: 14−8=6.",
+       "difficulty": "متوسط",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-1 Subtraction by Using 10",
+       "question": "Youssef has 15 marbles. Youssef gives 6 to a friend. How many are left?",
+       "options": [
+        "21",
+        "10",
+        "11",
+        "9"
+       ],
+       "correctIndex": 3,
+       "explanation": "15−6=9.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-1 Subtraction by Using 10",
+        "page": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "13-2 More Subtraction by Using 10",
+     "page": 24,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Subtract: 17 − □ = 11. What is the missing number?",
+       "options": [
+        "5",
+        "17",
+        "6",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "الفرق بين 17 و11 هو 6.",
+       "difficulty": "صعب",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "How many more is 7 than 7?",
+       "options": [
+        "7",
+        "0",
+        "14",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق: 7−7=0.",
+       "difficulty": "سهل",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "How many more is 17 than 3?",
+       "options": [
+        "15",
+        "3",
+        "14",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق: 17−3=14.",
+       "difficulty": "سهل",
+       "skill": "المقارنة بالطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Mona has 3 apples. Mona gives 3 to a friend. How many are left?",
+       "options": [
+        "2",
+        "0",
+        "6",
+        "1"
+       ],
+       "correctIndex": 1,
+       "explanation": "3−3=0.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Subtract: 8 − 3 = ?",
+       "options": [
+        "6",
+        "4",
+        "11",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 3 من 8 فيتبقى 5.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Ali has 13 cupcakes. Ali gives 3 to a friend. How many are left?",
+       "options": [
+        "11",
+        "12",
+        "10",
+        "16"
+       ],
+       "correctIndex": 2,
+       "explanation": "13−3=10.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Subtract: 20 − □ = 14. What is the missing number?",
+       "options": [
+        "5",
+        "20",
+        "6",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "الفرق بين 20 و14 هو 6.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Youssef has 7 cupcakes. Youssef gives 4 to a friend. How many are left?",
+       "options": [
+        "5",
+        "3",
+        "11",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "7−4=3.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Subtract: 8 − □ = 2. What is the missing number?",
+       "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "الفرق بين 8 و2 هو 6.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Subtract: 3 − □ = 2. What is the missing number?",
+       "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفرق بين 3 و2 هو 1.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Mona has 8 cards. Mona gives 7 to a friend. How many are left?",
+       "options": [
+        "3",
+        "1",
+        "15",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "8−7=1.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 13: Subtraction by Using 10",
+       "lesson": "13-2 More Subtraction by Using 10",
+       "question": "Mona has 19 cards. Mona gives 2 to a friend. How many are left?",
+       "options": [
+        "17",
+        "21",
+        "18",
+        "19"
+       ],
+       "correctIndex": 0,
+       "explanation": "19−2=17.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 13: Subtraction by Using 10",
+        "lesson": "13-2 More Subtraction by Using 10",
+        "page": 24
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14: Ones, Tens, and Hundreds",
+   "lessons": [
+    {
+     "title": "14-1 Numbers to 100",
+     "page": 26,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 56 or 66?",
+       "options": [
+        "66",
+        "56",
+        "They are equal",
+        "122"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "In the number 57, what is the value of the digit 5 in the tens place?",
+       "options": [
+        "500",
+        "40",
+        "50",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "قيمة الرقم 5 في منزلة tens هي 50.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "In the number 53, what is the value of the digit 5 in the tens place?",
+       "options": [
+        "40",
+        "50",
+        "5",
+        "500"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 5 في منزلة tens هي 50.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "In the number 23, what is the value of the digit 2 in the tens place?",
+       "options": [
+        "20",
+        "2",
+        "200",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "قيمة الرقم 2 في منزلة tens هي 20.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "In the number 88, what is the value of the digit 8 in the tens place?",
+       "options": [
+        "70",
+        "80",
+        "8",
+        "800"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 8 في منزلة tens هي 80.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 18 or 8?",
+       "options": [
+        "26",
+        "18",
+        "8",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 85 or 185?",
+       "options": [
+        "85",
+        "They are equal",
+        "270",
+        "185"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 13 or 1,013?",
+       "options": [
+        "1,013",
+        "13",
+        "They are equal",
+        "1,026"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 70 or 60?",
+       "options": [
+        "70",
+        "60",
+        "They are equal",
+        "130"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which is the expanded form of 23?",
+       "options": [
+        "2 plus 3",
+        "33",
+        "20 plus 3",
+        "20 plus 4"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "صعب",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which number is greater: 86 or 96?",
+       "options": [
+        "86",
+        "They are equal",
+        "182",
+        "96"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-1 Numbers to 100",
+       "question": "Which is the expanded form of 60?",
+       "options": [
+        "60 plus 1",
+        "6 plus 0",
+        "70",
+        "60 plus 0"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "صعب",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-1 Numbers to 100",
+        "page": 26
+       }
+      }
+     ]
+    },
+    {
+     "title": "14-2 Numbers to 120",
+     "page": 32,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which number is between 49 and 107?",
+       "options": [
+        "48",
+        "108",
+        "109",
+        "50"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which list shows the numbers 105, 41, 24 from smallest to greatest?",
+       "options": [
+        "24, 41, 105",
+        "105, 41, 24",
+        "41, 24, 105",
+        "24, 105, 41"
+       ],
+       "correctIndex": 0,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which list shows the numbers 90, 44, 97 from smallest to greatest?",
+       "options": [
+        "44, 90, 97",
+        "97, 90, 44",
+        "90, 44, 97",
+        "44, 97, 90"
+       ],
+       "correctIndex": 0,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which list shows the numbers 60, 50, 41 from smallest to greatest?",
+       "options": [
+        "60, 50, 41",
+        "50, 41, 60",
+        "41, 60, 50",
+        "41, 50, 60"
+       ],
+       "correctIndex": 3,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "صعب",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which number is between 25 and 95?",
+       "options": [
+        "97",
+        "26",
+        "24",
+        "96"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which number is between 15 and 101?",
+       "options": [
+        "103",
+        "16",
+        "14",
+        "102"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which list shows the numbers 18, 30, 108 from smallest to greatest?",
+       "options": [
+        "108, 30, 18",
+        "30, 18, 108",
+        "18, 108, 30",
+        "18, 30, 108"
+       ],
+       "correctIndex": 3,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which sign makes the sentence true? 41 □ 28",
+       "options": [
+        "greater than (>)",
+        "less than (<)",
+        "equal to (=)",
+        "plus (+)"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد 41 أكبر من 28.",
+       "difficulty": "متوسط",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which sign makes the sentence true? 76 □ 35",
+       "options": [
+        "plus (+)",
+        "greater than (>)",
+        "less than (<)",
+        "equal to (=)"
+       ],
+       "correctIndex": 1,
+       "explanation": "العدد 76 أكبر من 35.",
+       "difficulty": "صعب",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which number is between 47 and 66?",
+       "options": [
+        "46",
+        "67",
+        "68",
+        "48"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which number is between 29 and 48?",
+       "options": [
+        "28",
+        "49",
+        "50",
+        "30"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-2 Numbers to 120",
+       "question": "Which sign makes the sentence true? 111 □ 59",
+       "options": [
+        "greater than (>)",
+        "less than (<)",
+        "equal to (=)",
+        "plus (+)"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد 111 أكبر من 59.",
+       "difficulty": "سهل",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-2 Numbers to 120",
+        "page": 32
+       }
+      }
+     ]
+    },
+    {
+     "title": "14-3 Hundreds",
+     "page": 38,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which number is greater: 316 or 326?",
+       "options": [
+        "326",
+        "316",
+        "They are equal",
+        "642"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which number is greater: 288 or 298?",
+       "options": [
+        "298",
+        "288",
+        "They are equal",
+        "586"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which is the expanded form of 926?",
+       "options": [
+        "900 plus 20 plus 6",
+        "900 plus 20 plus 7",
+        "9 plus 2 plus 6",
+        "936"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "صعب",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "How many tens are in 737 altogether?",
+       "options": [
+        "7",
+        "737",
+        "73",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقسم على 10 فيكون العدد 73.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which is the expanded form of 968?",
+       "options": [
+        "900 plus 60 plus 9",
+        "9 plus 6 plus 8",
+        "978",
+        "900 plus 60 plus 8"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "In the number 657, what is the value of the digit 5 in the tens place?",
+       "options": [
+        "40",
+        "50",
+        "5",
+        "500"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 5 في منزلة tens هي 50.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which number is greater: 418 or 518?",
+       "options": [
+        "418",
+        "They are equal",
+        "936",
+        "518"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which is the expanded form of 815?",
+       "options": [
+        "800 plus 10 plus 5",
+        "800 plus 10 plus 6",
+        "8 plus 1 plus 5",
+        "825"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "صعب",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "In the number 944, what is the value of the digit 4 in the tens place?",
+       "options": [
+        "30",
+        "40",
+        "4",
+        "400"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 4 في منزلة tens هي 40.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which is the expanded form of 521?",
+       "options": [
+        "5 plus 2 plus 1",
+        "531",
+        "500 plus 20 plus 1",
+        "500 plus 20 plus 2"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which number is greater: 561 or 1,561?",
+       "options": [
+        "561",
+        "They are equal",
+        "2,122",
+        "1,561"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 14: Ones, Tens, and Hundreds",
+       "lesson": "14-3 Hundreds",
+       "question": "Which is the expanded form of 550?",
+       "options": [
+        "5 plus 5 plus 0",
+        "560",
+        "500 plus 50 plus 0",
+        "500 plus 50 plus 1"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 14: Ones, Tens, and Hundreds",
+        "lesson": "14-3 Hundreds",
+        "page": 38
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15: Making Shapes",
+   "lessons": [
+    {
+     "title": "15-1 Making Shapes",
+     "page": 44,
+     "questions": []
+    },
+    {
+     "title": "15-2 Shapes and Patterns",
+     "page": 47,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 7, 17, 27, 37, ...?",
+       "options": [
+        "27",
+        "47",
+        "48",
+        "37"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نضيف 10.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What is the missing number? 32, 30, □, 26",
+       "options": [
+        "28",
+        "29",
+        "27",
+        "26"
+       ],
+       "correctIndex": 0,
+       "explanation": "النمط يتغير بمقدار -2 كل مرة.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 2, 7, 12, 17, ...?",
+       "options": [
+        "23",
+        "17",
+        "12",
+        "22"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نضيف 5.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What is the missing number? 19, 21, □, 25",
+       "options": [
+        "24",
+        "22",
+        "25",
+        "23"
+       ],
+       "correctIndex": 3,
+       "explanation": "النمط يتغير بمقدار 2 كل مرة.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What is the missing number? 29, 27, □, 23",
+       "options": [
+        "23",
+        "25",
+        "26",
+        "24"
+       ],
+       "correctIndex": 1,
+       "explanation": "النمط يتغير بمقدار -2 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 37, 34, 31, 28, ...?",
+       "options": [
+        "25",
+        "26",
+        "28",
+        "31"
+       ],
+       "correctIndex": 0,
+       "explanation": "كل مرة نطرح 3.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 36, 34, 32, 30, ...?",
+       "options": [
+        "32",
+        "28",
+        "29",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "صعب",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 14, 17, 20, 23, ...?",
+       "options": [
+        "20",
+        "26",
+        "27",
+        "23"
+       ],
+       "correctIndex": 1,
+       "explanation": "كل مرة نضيف 3.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 46, 44, 42, 40, ...?",
+       "options": [
+        "39",
+        "40",
+        "42",
+        "38"
+       ],
+       "correctIndex": 3,
+       "explanation": "كل مرة نطرح 2.",
+       "difficulty": "سهل",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 9, 19, 29, 39, ...?",
+       "options": [
+        "49",
+        "50",
+        "39",
+        "29"
+       ],
+       "correctIndex": 0,
+       "explanation": "كل مرة نضيف 10.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What is the missing number? 41, 38, □, 32",
+       "options": [
+        "32",
+        "35",
+        "36",
+        "34"
+       ],
+       "correctIndex": 1,
+       "explanation": "النمط يتغير بمقدار -3 كل مرة.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 15: Making Shapes",
+       "lesson": "15-2 Shapes and Patterns",
+       "question": "What comes next in the pattern 10, 15, 20, 25, ...?",
+       "options": [
+        "25",
+        "20",
+        "30",
+        "31"
+       ],
+       "correctIndex": 2,
+       "explanation": "كل مرة نضيف 5.",
+       "difficulty": "متوسط",
+       "skill": "الأنماط",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 15: Making Shapes",
+        "lesson": "15-2 Shapes and Patterns",
+        "page": 47
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16: What Time Is It?",
+   "lessons": [
+    {
+     "title": "16-1 Reading the Clock",
+     "page": 50,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "A lesson starts at 9:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "11:00",
+        "10:00",
+        "10:30",
+        "9:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 1 ساعة إلى 9:00.",
+       "difficulty": "صعب",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "A lesson starts at 2:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "2:30",
+        "6:00",
+        "5:00",
+        "5:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 3 ساعة إلى 2:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "How many minutes are in 3 hour(s)?",
+       "options": [
+        "210",
+        "150",
+        "60",
+        "180"
+       ],
+       "correctIndex": 3,
+       "explanation": "الساعة الواحدة 60 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "What time is half an hour after 1:00?",
+       "options": [
+        "1:30",
+        "2:00",
+        "1:15",
+        "1:45"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "What time is half an hour after 10:00?",
+       "options": [
+        "10:15",
+        "10:45",
+        "10:30",
+        "11:00"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "What time is half an hour after 11:00?",
+       "options": [
+        "11:30",
+        "12:00",
+        "11:15",
+        "11:45"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "صعب",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "The hour hand points at 5 and the minute hand points at 12. What time is it?",
+       "options": [
+        "6:00",
+        "12:00",
+        "5:00",
+        "5:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 5.",
+       "difficulty": "سهل",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "What time is half an hour after 8:00?",
+       "options": [
+        "8:15",
+        "8:45",
+        "8:30",
+        "9:00"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "How many days are in 3 weeks?",
+       "options": [
+        "15",
+        "10",
+        "21",
+        "22"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "What time is half an hour after 2:00?",
+       "options": [
+        "2:45",
+        "2:30",
+        "3:00",
+        "2:15"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "The hour hand points at 6 and the minute hand points at 12. What time is it?",
+       "options": [
+        "6:00",
+        "6:30",
+        "7:00",
+        "12:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 6.",
+       "difficulty": "صعب",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-1 Reading the Clock",
+       "question": "A lesson starts at 5:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "8:30",
+        "5:30",
+        "9:00",
+        "8:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 3 ساعة إلى 5:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-1 Reading the Clock",
+        "page": 50
+       }
+      }
+     ]
+    },
+    {
+     "title": "16-2 Half Past",
+     "page": 53,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 3:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "5:00",
+        "4:00",
+        "4:30",
+        "3:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 1 ساعة إلى 3:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "How many minutes are in 2 hour(s)?",
+       "options": [
+        "60",
+        "120",
+        "150",
+        "90"
+       ],
+       "correctIndex": 1,
+       "explanation": "الساعة الواحدة 60 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 2:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "2:30",
+        "5:00",
+        "4:00",
+        "4:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 2:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 4:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "5:30",
+        "4:30",
+        "6:00",
+        "5:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 1 ساعة إلى 4:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "The hour hand points at 3 and the minute hand points at 12. What time is it?",
+       "options": [
+        "4:00",
+        "12:00",
+        "3:00",
+        "3:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 3.",
+       "difficulty": "صعب",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "How many days are in 9 weeks?",
+       "options": [
+        "45",
+        "16",
+        "63",
+        "64"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "The hour hand points at 1 and the minute hand points at 12. What time is it?",
+       "options": [
+        "12:00",
+        "1:00",
+        "1:30",
+        "2:00"
+       ],
+       "correctIndex": 1,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 1.",
+       "difficulty": "سهل",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 5:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "5:30",
+        "8:00",
+        "7:00",
+        "7:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 5:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "How many days are in 6 weeks?",
+       "options": [
+        "42",
+        "43",
+        "30",
+        "13"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "What time is half an hour after 7:00?",
+       "options": [
+        "8:00",
+        "7:15",
+        "7:45",
+        "7:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "صعب",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 7:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "9:30",
+        "7:30",
+        "10:00",
+        "9:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 2 ساعة إلى 7:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 16: What Time Is It?",
+       "lesson": "16-2 Half Past",
+       "question": "A lesson starts at 1:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "4:00",
+        "3:00",
+        "3:30",
+        "1:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 2 ساعة إلى 1:00.",
+       "difficulty": "صعب",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 16: What Time Is It?",
+        "lesson": "16-2 Half Past",
+        "page": 53
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 17: Addition and Subtraction",
+   "lessons": [
+    {
+     "title": "17-1 Adding Two-Digit Numbers",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 24 − 18 = ?",
+       "options": [
+        "6",
+        "16",
+        "7",
+        "42"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 24-18=6.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 47 − 40 = ?",
+       "options": [
+        "7",
+        "17",
+        "8",
+        "87"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 47-40=7.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Add: 82 + 21 = ?",
+       "options": [
+        "113",
+        "93",
+        "203",
+        "103"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 82+21=103.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Add: 22 + 19 = ?",
+       "options": [
+        "51",
+        "31",
+        "141",
+        "41"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 22+19=41.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Layla had 68 pounds and spent 34 pounds. How much money is left?",
+       "options": [
+        "102",
+        "44",
+        "24",
+        "34"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 68-34=34.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 36 − 32 = ?",
+       "options": [
+        "5",
+        "68",
+        "4",
+        "14"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 36-32=4.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 66 − 42 = ?",
+       "options": [
+        "24",
+        "34",
+        "14",
+        "108"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 66-42=24.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Sara had 75 pounds and spent 23 pounds. How much money is left?",
+       "options": [
+        "62",
+        "42",
+        "52",
+        "98"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 75-23=52.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 44 − 11 = ?",
+       "options": [
+        "33",
+        "43",
+        "23",
+        "55"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 44-11=33.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Add: 33 + 10 = ?",
+       "options": [
+        "53",
+        "33",
+        "143",
+        "43"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 33+10=43.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "Add: 65 + 45 = ?",
+       "options": [
+        "110",
+        "120",
+        "100",
+        "210"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 65+45=110.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-1 Adding Two-Digit Numbers",
+       "question": "A school library has 82 books. It buys 43 new books. How many books are there now?",
+       "options": [
+        "225",
+        "115",
+        "125",
+        "39"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 82+43=125.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-1 Adding Two-Digit Numbers",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "17-2 Subtracting Two-Digit Numbers",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "A school library has 62 books. It buys 25 new books. How many books are there now?",
+       "options": [
+        "77",
+        "87",
+        "37",
+        "187"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 62+25=87.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Subtract: 47 − 23 = ?",
+       "options": [
+        "70",
+        "24",
+        "34",
+        "14"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 47-23=24.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Add: 28 + 24 = ?",
+       "options": [
+        "52",
+        "62",
+        "42",
+        "152"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 28+24=52.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Subtract: 59 − 42 = ?",
+       "options": [
+        "101",
+        "17",
+        "27",
+        "7"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 59-42=17.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "A school library has 35 books. It buys 38 new books. How many books are there now?",
+       "options": [
+        "173",
+        "63",
+        "73",
+        "83"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 35+38=73.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Ali had 47 pounds and spent 44 pounds. How much money is left?",
+       "options": [
+        "91",
+        "13",
+        "4",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 47-44=3.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Subtract: 97 − 47 = ?",
+       "options": [
+        "144",
+        "50",
+        "60",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 97-47=50.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "A school library has 88 books. It buys 29 new books. How many books are there now?",
+       "options": [
+        "107",
+        "117",
+        "59",
+        "217"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 88+29=117.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Sara had 43 pounds and spent 21 pounds. How much money is left?",
+       "options": [
+        "22",
+        "64",
+        "32",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 43-21=22.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Add: 85 + 12 = ?",
+       "options": [
+        "197",
+        "97",
+        "107",
+        "87"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 85+12=97.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Adam had 42 pounds and spent 32 pounds. How much money is left?",
+       "options": [
+        "10",
+        "74",
+        "20",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 42-32=10.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-2 Subtracting Two-Digit Numbers",
+       "question": "Sara had 45 pounds and spent 21 pounds. How much money is left?",
+       "options": [
+        "66",
+        "34",
+        "14",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 45-21=24.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-2 Subtracting Two-Digit Numbers",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "17-3 Story Problems",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p1-math-lang-t2-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: 9 + 3 = ?",
+       "options": [
+        "13",
+        "11",
+        "6",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 9 و3 فيكون الناتج 12.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: 9 + 9 = ?",
+       "options": [
+        "17",
+        "0",
+        "18",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع 9 و9 فيكون الناتج 18.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: □ + 2 = 5. What is the missing number?",
+       "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 2 من 5 فيتبقى 3.",
+       "difficulty": "سهل",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Which addition sentence makes 18?",
+       "options": [
+        "7 plus 12",
+        "8 plus 11",
+        "7 plus 13",
+        "7 plus 11"
+       ],
+       "correctIndex": 3,
+       "explanation": "7+11=18.",
+       "difficulty": "سهل",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Omar has 17 cupcakes. Omar gets 5 more. How many cupcakes does Omar have now?",
+       "options": [
+        "24",
+        "22",
+        "23",
+        "12"
+       ],
+       "correctIndex": 1,
+       "explanation": "17+5=22.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Layla has 15 oranges. Layla gets 12 more. How many oranges does Layla have now?",
+       "options": [
+        "3",
+        "29",
+        "27",
+        "28"
+       ],
+       "correctIndex": 2,
+       "explanation": "15+12=27.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Which addition sentence makes 19?",
+       "options": [
+        "4 plus 15",
+        "4 plus 16",
+        "5 plus 15",
+        "4 plus 17"
+       ],
+       "correctIndex": 0,
+       "explanation": "4+15=19.",
+       "difficulty": "صعب",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: 1 + 3 = ?",
+       "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع 1 و3 فيكون الناتج 4.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Which addition sentence makes 20?",
+       "options": [
+        "0 plus 21",
+        "1 plus 20",
+        "0 plus 22",
+        "0 plus 20"
+       ],
+       "correctIndex": 3,
+       "explanation": "0+20=20.",
+       "difficulty": "سهل",
+       "skill": "حقائق الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: □ + 19 = 33. What is the missing number?",
+       "options": [
+        "13",
+        "33",
+        "14",
+        "15"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح 19 من 33 فيتبقى 14.",
+       "difficulty": "متوسط",
+       "skill": "العدد المفقود",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Ahmed has 17 books. Ahmed gets 2 more. How many books does Ahmed have now?",
+       "options": [
+        "21",
+        "19",
+        "20",
+        "15"
+       ],
+       "correctIndex": 1,
+       "explanation": "17+2=19.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p1-math-lang-t2-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الأول الابتدائي",
+       "track": "لغات",
+       "term": 2,
+       "subject": "Math",
+       "unit": "Chapter 17: Addition and Subtraction",
+       "lesson": "17-3 Story Problems",
+       "question": "Add: 13 + 1 = ?",
+       "options": [
+        "15",
+        "13",
+        "12",
+        "14"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع 13 و1 فيكون الناتج 14.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-Primary1-Term2.pdf",
+        "unit": "Chapter 17: Addition and Subtraction",
+        "lesson": "17-3 Story Problems",
+        "page": 64
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

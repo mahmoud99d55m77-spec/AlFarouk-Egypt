@@ -1,0 +1,5609 @@
+{
+ "metadata": {
+  "stage": "المرحلة الابتدائية",
+  "grade": "الصف الثاني الابتدائي",
+  "track": "لغات",
+  "term": 1,
+  "subject": "Math",
+  "sourceBook": "Math-الرياضيات-بالإنجليزية.pdf",
+  "sourcePath": "مناهج مصر/مناهج مصرية مضغوطة/لغات/الفصل الدراسي الاول/المرحلة الابتدائية/الصف-الثاني/Math-الرياضيات-بالإنجليزية.pdf",
+  "totalQuestions": 200
+ },
+ "units": [
+  {
+   "title": "Chapter 1: Graphs and Charts",
+   "lessons": [
+    {
+     "title": "1-1 Graphs and Charts",
+     "page": 4,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0001",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows — bananas: 3, oranges: 14, grapes: 12. How many items are there in total?",
+       "options": [
+        "14",
+        "29",
+        "30",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 3+14+12=29.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0002",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows favourite fruits — oranges: 11, apples: 4, mangoes: 13. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "apples",
+        "pears",
+        "mangoes"
+       ],
+       "correctIndex": 3,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0003",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows — bananas: 5, grapes: 15, mangoes: 9. How many items are there in total?",
+       "options": [
+        "30",
+        "28",
+        "15",
+        "29"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 5+15+9=29.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0004",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows — oranges: 12, apples: 14, mangoes: 11. How many fewer oranges than apples are there?",
+       "options": [
+        "26",
+        "3",
+        "14",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0005",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows — oranges: 3, apples: 2, grapes: 14. How many more oranges than apples are there?",
+       "options": [
+        "1",
+        "5",
+        "2",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0006",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows favourite fruits — oranges: 4, bananas: 7, grapes: 15. Which fruit is most popular?",
+       "options": [
+        "grapes",
+        "oranges",
+        "bananas",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0007",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows — apples: 15, bananas: 7, grapes: 12. How many items are there in total?",
+       "options": [
+        "33",
+        "15",
+        "34",
+        "35"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 15+7+12=34.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0008",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-1 Graphs and Charts",
+       "question": "A chart shows favourite fruits — oranges: 15, bananas: 13, grapes: 8. Which fruit is most popular?",
+       "options": [
+        "grapes",
+        "pears",
+        "oranges",
+        "bananas"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-1 Graphs and Charts",
+        "page": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-2 Reading Charts",
+     "page": 8,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0009",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows — oranges: 11, grapes: 2, mangoes: 3. How many items are there in total?",
+       "options": [
+        "16",
+        "17",
+        "15",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع الأعداد: 11+2+3=16.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0010",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows — bananas: 15, apples: 10, mangoes: 3. How many more bananas than apples are there?",
+       "options": [
+        "5",
+        "25",
+        "6",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0011",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows — grapes: 4, bananas: 12, oranges: 14. How many items are there in total?",
+       "options": [
+        "29",
+        "14",
+        "30",
+        "31"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع الأعداد: 4+12+14=30.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0012",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows favourite fruits — bananas: 14, oranges: 9, grapes: 8. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "oranges",
+        "grapes",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0013",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows favourite fruits — mangoes: 14, oranges: 14, bananas: 2. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "mangoes",
+        "oranges",
+        "bananas"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0014",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows — mangoes: 9, oranges: 10, bananas: 4. How many items are there in total?",
+       "options": [
+        "24",
+        "22",
+        "10",
+        "23"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع الأعداد: 9+10+4=23.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0015",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows favourite fruits — bananas: 15, oranges: 3, apples: 15. Which fruit is most popular?",
+       "options": [
+        "bananas",
+        "oranges",
+        "apples",
+        "pears"
+       ],
+       "correctIndex": 0,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0016",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-2 Reading Charts",
+       "question": "A chart shows — apples: 14, mangoes: 9, grapes: 2. How many more apples than mangoes are there?",
+       "options": [
+        "5",
+        "23",
+        "6",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-2 Reading Charts",
+        "page": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "1-3 Making Graphs",
+     "page": 12,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0017",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — grapes: 2, apples: 13, oranges: 6. How many fewer grapes than apples are there?",
+       "options": [
+        "13",
+        "11",
+        "15",
+        "12"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0018",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — apples: 12, grapes: 4, mangoes: 9. How many more apples than grapes are there?",
+       "options": [
+        "9",
+        "12",
+        "8",
+        "16"
+       ],
+       "correctIndex": 2,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0019",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows favourite fruits — mangoes: 5, oranges: 10, bananas: 13. Which fruit is most popular?",
+       "options": [
+        "oranges",
+        "pears",
+        "bananas",
+        "mangoes"
+       ],
+       "correctIndex": 2,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0020",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — oranges: 6, grapes: 9, mangoes: 8. How many fewer oranges than grapes are there?",
+       "options": [
+        "15",
+        "4",
+        "9",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "صعب",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0021",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — mangoes: 9, oranges: 10, bananas: 11. How many fewer mangoes than oranges are there?",
+       "options": [
+        "11",
+        "1",
+        "19",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0022",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — grapes: 12, apples: 10, bananas: 4. How many items are there in total?",
+       "options": [
+        "12",
+        "26",
+        "27",
+        "25"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع الأعداد: 12+10+4=26.",
+       "difficulty": "سهل",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0023",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows — mangoes: 3, bananas: 5, grapes: 10. How many fewer mangoes than bananas are there?",
+       "options": [
+        "2",
+        "8",
+        "3",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "نحسب الفرق بين العددين.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0024",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 1: Graphs and Charts",
+       "lesson": "1-3 Making Graphs",
+       "question": "A chart shows favourite fruits — mangoes: 11, apples: 5, bananas: 4. Which fruit is most popular?",
+       "options": [
+        "pears",
+        "mangoes",
+        "apples",
+        "bananas"
+       ],
+       "correctIndex": 1,
+       "explanation": "نختار الفاكهة ذات العدد الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "قراءة البيانات",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 1: Graphs and Charts",
+        "lesson": "1-3 Making Graphs",
+        "page": 12
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2: Vertical Addition",
+   "lessons": [
+    {
+     "title": "2-1 Adding Two-Digit Numbers",
+     "page": 16,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0025",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Adam had 78 pounds and spent 48 pounds. How much money is left?",
+       "options": [
+        "40",
+        "20",
+        "30",
+        "126"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 78-48=30.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0026",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Add: 38 + 31 = ?",
+       "options": [
+        "169",
+        "69",
+        "79",
+        "59"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 38+31=69.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0027",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 28 − 21 = ?",
+       "options": [
+        "17",
+        "8",
+        "49",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 28-21=7.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0028",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Add: 33 + 47 = ?",
+       "options": [
+        "180",
+        "80",
+        "90",
+        "70"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 33+47=80.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0029",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "A school library has 62 books. It buys 31 new books. How many books are there now?",
+       "options": [
+        "193",
+        "83",
+        "93",
+        "31"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 62+31=93.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0030",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "A school library has 91 books. It buys 15 new books. How many books are there now?",
+       "options": [
+        "76",
+        "206",
+        "96",
+        "106"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 91+15=106.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0031",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Add: 67 + 23 = ?",
+       "options": [
+        "80",
+        "190",
+        "90",
+        "100"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 67+23=90.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0032",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-1 Adding Two-Digit Numbers",
+       "question": "Subtract: 62 − 26 = ?",
+       "options": [
+        "88",
+        "36",
+        "46",
+        "26"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 62-26=36.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-1 Adding Two-Digit Numbers",
+        "page": 16
+       }
+      }
+     ]
+    },
+    {
+     "title": "2-2 Addition with Regrouping",
+     "page": 20,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0033",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "A school library has 139 books. It buys 66 new books. How many books are there now?",
+       "options": [
+        "305",
+        "195",
+        "205",
+        "73"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 139+66=205.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0034",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Ali had 173 pounds and spent 90 pounds. How much money is left?",
+       "options": [
+        "263",
+        "93",
+        "73",
+        "83"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 173-90=83.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0035",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Ali had 156 pounds and spent 27 pounds. How much money is left?",
+       "options": [
+        "139",
+        "119",
+        "129",
+        "183"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 156-27=129.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0036",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Add: 102 + 33 = ?",
+       "options": [
+        "235",
+        "135",
+        "145",
+        "125"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 102+33=135.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0037",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Add: 195 + 43 = ?",
+       "options": [
+        "228",
+        "338",
+        "238",
+        "248"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 195+43=238.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0038",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Add: 153 + 28 = ?",
+       "options": [
+        "181",
+        "191",
+        "171",
+        "281"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 153+28=181.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0039",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "A school library has 70 books. It buys 87 new books. How many books are there now?",
+       "options": [
+        "167",
+        "257",
+        "147",
+        "157"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 70+87=157.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0040",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-2 Addition with Regrouping",
+       "question": "Subtract: 134 − 38 = ?",
+       "options": [
+        "106",
+        "86",
+        "172",
+        "96"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 134-38=96.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-2 Addition with Regrouping",
+        "page": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "2-3 Adding Three-Digit Numbers",
+     "page": 25,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0041",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "Subtract: 526 − 268 = ?",
+       "options": [
+        "794",
+        "258",
+        "268",
+        "248"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 526-268=258.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0042",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "Subtract: 293 − 153 = ?",
+       "options": [
+        "140",
+        "150",
+        "130",
+        "446"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 293-153=140.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0043",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "Subtract: 420 − 272 = ?",
+       "options": [
+        "138",
+        "692",
+        "148",
+        "158"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 420-272=148.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0044",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "A school library has 634 books. It buys 196 new books. How many books are there now?",
+       "options": [
+        "830",
+        "438",
+        "930",
+        "820"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 634+196=830.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0045",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "A school library has 715 books. It buys 242 new books. How many books are there now?",
+       "options": [
+        "947",
+        "957",
+        "473",
+        "1,057"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 715+242=957.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0046",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "Add: 971 + 182 = ?",
+       "options": [
+        "1,253",
+        "1,153",
+        "1,163",
+        "1,143"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 971+182=1,153.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0047",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "Add: 958 + 248 = ?",
+       "options": [
+        "1,196",
+        "1,306",
+        "1,206",
+        "1,216"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 958+248=1,206.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0048",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 2: Vertical Addition",
+       "lesson": "2-3 Adding Three-Digit Numbers",
+       "question": "A school library has 305 books. It buys 282 new books. How many books are there now?",
+       "options": [
+        "587",
+        "23",
+        "687",
+        "577"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 305+282=587.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 2: Vertical Addition",
+        "lesson": "2-3 Adding Three-Digit Numbers",
+        "page": 25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3: Vertical Subtraction",
+   "lessons": [
+    {
+     "title": "3-1 Subtracting Two-Digit Numbers",
+     "page": 30,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0049",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Mariam had 47 pounds and spent 22 pounds. How much money is left?",
+       "options": [
+        "69",
+        "35",
+        "15",
+        "25"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 47-22=25.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0050",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Add: 33 + 16 = ?",
+       "options": [
+        "149",
+        "49",
+        "59",
+        "39"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 33+16=49.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0051",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Add: 60 + 21 = ?",
+       "options": [
+        "181",
+        "81",
+        "91",
+        "71"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 60+21=81.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0052",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Add: 98 + 46 = ?",
+       "options": [
+        "154",
+        "134",
+        "244",
+        "144"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 98+46=144.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0053",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Layla had 25 pounds and spent 9 pounds. How much money is left?",
+       "options": [
+        "34",
+        "26",
+        "6",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 25-9=16.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0054",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Add: 36 + 35 = ?",
+       "options": [
+        "61",
+        "171",
+        "71",
+        "81"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 36+35=71.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0055",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "Subtract: 31 − 20 = ?",
+       "options": [
+        "11",
+        "21",
+        "1",
+        "51"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 31-20=11.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0056",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-1 Subtracting Two-Digit Numbers",
+       "question": "A school library has 52 books. It buys 23 new books. How many books are there now?",
+       "options": [
+        "29",
+        "175",
+        "65",
+        "75"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 52+23=75.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-1 Subtracting Two-Digit Numbers",
+        "page": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "3-2 Subtraction with Regrouping",
+     "page": 35,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0057",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Subtract: 145 − 72 = ?",
+       "options": [
+        "63",
+        "217",
+        "73",
+        "83"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 145-72=73.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0058",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Add: 64 + 23 = ?",
+       "options": [
+        "187",
+        "87",
+        "97",
+        "77"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 64+23=87.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0059",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Adam had 117 pounds and spent 35 pounds. How much money is left?",
+       "options": [
+        "82",
+        "152",
+        "92",
+        "72"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 117-35=82.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0060",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Add: 44 + 55 = ?",
+       "options": [
+        "99",
+        "109",
+        "89",
+        "199"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 44+55=99.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0061",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "A school library has 90 books. It buys 79 new books. How many books are there now?",
+       "options": [
+        "169",
+        "11",
+        "269",
+        "159"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 90+79=169.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0062",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "A school library has 134 books. It buys 57 new books. How many books are there now?",
+       "options": [
+        "191",
+        "77",
+        "291",
+        "181"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع: 134+57=191.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0063",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Adam had 90 pounds and spent 58 pounds. How much money is left?",
+       "options": [
+        "22",
+        "32",
+        "148",
+        "42"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 90-58=32.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0064",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-2 Subtraction with Regrouping",
+       "question": "Add: 114 + 74 = ?",
+       "options": [
+        "188",
+        "198",
+        "178",
+        "288"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 114+74=188.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-2 Subtraction with Regrouping",
+        "page": 35
+       }
+      }
+     ]
+    },
+    {
+     "title": "3-3 Subtracting Three-Digit Numbers",
+     "page": 41,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0065",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Subtract: 939 − 193 = ?",
+       "options": [
+        "756",
+        "736",
+        "1,132",
+        "746"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 939-193=746.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0066",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "A school library has 741 books. It buys 276 new books. How many books are there now?",
+       "options": [
+        "1,117",
+        "1,007",
+        "1,017",
+        "465"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 741+276=1,017.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0067",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Add: 633 + 284 = ?",
+       "options": [
+        "927",
+        "907",
+        "1,017",
+        "917"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 633+284=917.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0068",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Subtract: 222 − 220 = ?",
+       "options": [
+        "2",
+        "12",
+        "3",
+        "442"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 222-220=2.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0069",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Mona had 387 pounds and spent 376 pounds. How much money is left?",
+       "options": [
+        "1",
+        "11",
+        "763",
+        "21"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 387-376=11.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0070",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Karim had 525 pounds and spent 376 pounds. How much money is left?",
+       "options": [
+        "901",
+        "159",
+        "139",
+        "149"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح: 525-376=149.",
+       "difficulty": "صعب",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0071",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Add: 266 + 125 = ?",
+       "options": [
+        "491",
+        "391",
+        "401",
+        "381"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 266+125=391.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0072",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 3: Vertical Subtraction",
+       "lesson": "3-3 Subtracting Three-Digit Numbers",
+       "question": "Add: 885 + 108 = ?",
+       "options": [
+        "1,093",
+        "993",
+        "1,003",
+        "983"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 885+108=993.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 3: Vertical Subtraction",
+        "lesson": "3-3 Subtracting Three-Digit Numbers",
+        "page": 41
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4: Time and Duration",
+   "lessons": [
+    {
+     "title": "4-1 Reading Time",
+     "page": 48,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0073",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "How many days are in 3 weeks?",
+       "options": [
+        "22",
+        "15",
+        "10",
+        "21"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0074",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "What time is half an hour after 8:00?",
+       "options": [
+        "8:30",
+        "9:00",
+        "8:15",
+        "8:45"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0075",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "What time is half an hour after 9:00?",
+       "options": [
+        "9:15",
+        "9:45",
+        "9:30",
+        "10:00"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "صعب",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0076",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "A lesson starts at 5:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "5:30",
+        "8:00",
+        "7:00",
+        "7:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 5:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0077",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "A lesson starts at 10:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "11:30",
+        "10:30",
+        "12:00",
+        "11:00"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 1 ساعة إلى 10:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0078",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "A lesson starts at 5:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "9:00",
+        "8:00",
+        "8:30",
+        "5:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 3 ساعة إلى 5:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0079",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "A lesson starts at 1:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "4:00",
+        "4:30",
+        "1:30",
+        "5:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 3 ساعة إلى 1:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0080",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-1 Reading Time",
+       "question": "A lesson starts at 10:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "10:30",
+        "13:00",
+        "12:00",
+        "12:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 10:00.",
+       "difficulty": "صعب",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-1 Reading Time",
+        "page": 48
+       }
+      }
+     ]
+    },
+    {
+     "title": "4-2 Duration",
+     "page": 52,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0081",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "A lesson starts at 8:00 and lasts 2 hour(s). When does it end?",
+       "options": [
+        "8:30",
+        "11:00",
+        "10:00",
+        "10:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 2 ساعة إلى 8:00.",
+       "difficulty": "سهل",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0082",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "How many days are in 5 weeks?",
+       "options": [
+        "36",
+        "25",
+        "12",
+        "35"
+       ],
+       "correctIndex": 3,
+       "explanation": "الأسبوع 7 أيام، فنضرب في 7.",
+       "difficulty": "سهل",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0083",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "A lesson starts at 5:00 and lasts 1 hour(s). When does it end?",
+       "options": [
+        "7:00",
+        "6:00",
+        "6:30",
+        "5:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 1 ساعة إلى 5:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0084",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "How many minutes are in 3 hour(s)?",
+       "options": [
+        "150",
+        "60",
+        "180",
+        "210"
+       ],
+       "correctIndex": 2,
+       "explanation": "الساعة الواحدة 60 دقيقة.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0085",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "What time is half an hour after 1:00?",
+       "options": [
+        "2:00",
+        "1:15",
+        "1:45",
+        "1:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "صعب",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0086",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "The hour hand points at 4 and the minute hand points at 12. What time is it?",
+       "options": [
+        "4:00",
+        "4:30",
+        "5:00",
+        "12:00"
+       ],
+       "correctIndex": 0,
+       "explanation": "عقرب الدقائق على 12 يعني تمام الساعة 4.",
+       "difficulty": "سهل",
+       "skill": "قراءة الساعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0087",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "What time is half an hour after 5:00?",
+       "options": [
+        "6:00",
+        "5:15",
+        "5:45",
+        "5:30"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 دقيقة.",
+       "difficulty": "سهل",
+       "skill": "الوقت",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0088",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 4: Time and Duration",
+       "lesson": "4-2 Duration",
+       "question": "A lesson starts at 3:00 and lasts 3 hour(s). When does it end?",
+       "options": [
+        "3:30",
+        "7:00",
+        "6:00",
+        "6:30"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضيف 3 ساعة إلى 3:00.",
+       "difficulty": "متوسط",
+       "skill": "المدة الزمنية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 4: Time and Duration",
+        "lesson": "4-2 Duration",
+        "page": 52
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5: Units of Length",
+   "lessons": [
+    {
+     "title": "5-1 Centimetres and Millimetres",
+     "page": 56,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0089",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many grams are in 6 kilograms?",
+       "options": [
+        "6,000",
+        "600",
+        "60",
+        "1,006"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0090",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many grams are in 5 kilograms?",
+       "options": [
+        "500",
+        "50",
+        "1,005",
+        "5,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "صعب",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0091",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many millilitres are in 8 litres?",
+       "options": [
+        "80",
+        "1,008",
+        "8,000",
+        "800"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0092",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many metres are in 13 kilometres?",
+       "options": [
+        "13,000",
+        "1,300",
+        "130",
+        "1,013"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0093",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many centimetres are in 6 metres?",
+       "options": [
+        "60",
+        "6000",
+        "106",
+        "600"
+       ],
+       "correctIndex": 3,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0094",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many metres are in 4 kilometres?",
+       "options": [
+        "4,000",
+        "400",
+        "40",
+        "1,004"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0095",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many metres are in 2 kilometres?",
+       "options": [
+        "2,000",
+        "200",
+        "20",
+        "1,002"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "صعب",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0096",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-1 Centimetres and Millimetres",
+       "question": "How many metres are in 14 kilometres?",
+       "options": [
+        "140",
+        "1,014",
+        "14,000",
+        "1,400"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-1 Centimetres and Millimetres",
+        "page": 56
+       }
+      }
+     ]
+    },
+    {
+     "title": "5-2 Metres",
+     "page": 60,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0097",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "How many millilitres are in 7 litres?",
+       "options": [
+        "70",
+        "1,007",
+        "7,000",
+        "700"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0098",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "How many centimetres are in 9 metres?",
+       "options": [
+        "9000",
+        "109",
+        "900",
+        "90"
+       ],
+       "correctIndex": 2,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0099",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "How many millilitres are in 4 litres?",
+       "options": [
+        "1,004",
+        "4,000",
+        "400",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0100",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "How many metres are in 6 kilometres?",
+       "options": [
+        "600",
+        "60",
+        "1,006",
+        "6,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "صعب",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0101",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "A ribbon is 87 cm long. 36 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "51 cm",
+        "123 cm",
+        "52 cm",
+        "36 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 87-36=51 سم.",
+       "difficulty": "سهل",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0102",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "A ribbon is 82 cm long. 18 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "64 cm",
+        "100 cm",
+        "65 cm",
+        "18 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح 82-18=64 سم.",
+       "difficulty": "سهل",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0103",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "A ribbon is 81 cm long. 40 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "40 cm",
+        "41 cm",
+        "121 cm",
+        "42 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح 81-40=41 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0104",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-2 Metres",
+       "question": "How many centimetres are in 19 metres?",
+       "options": [
+        "19000",
+        "119",
+        "1900",
+        "190"
+       ],
+       "correctIndex": 2,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-2 Metres",
+        "page": 60
+       }
+      }
+     ]
+    },
+    {
+     "title": "5-3 Comparing Lengths",
+     "page": 64,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0105",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 1 m or 172 cm?",
+       "options": [
+        "72 cm",
+        "172 cm",
+        "1 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 متر = 100 سم، وهو أقل من 172 سم.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0106",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 5 m or 583 cm?",
+       "options": [
+        "83 cm",
+        "583 cm",
+        "5 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 متر = 500 سم، وهو أقل من 583 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0107",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 3 m or 345 cm?",
+       "options": [
+        "3 m",
+        "They are equal",
+        "45 cm",
+        "345 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "3 متر = 300 سم، وهو أقل من 345 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0108",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 12 cm or 22 cm?",
+       "options": [
+        "12 cm",
+        "They are equal",
+        "34 cm",
+        "22 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0109",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 2 m or 281 cm?",
+       "options": [
+        "They are equal",
+        "81 cm",
+        "281 cm",
+        "2 m"
+       ],
+       "correctIndex": 2,
+       "explanation": "2 متر = 200 سم، وهو أقل من 281 سم.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0110",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 4 m or 468 cm?",
+       "options": [
+        "They are equal",
+        "68 cm",
+        "468 cm",
+        "4 m"
+       ],
+       "correctIndex": 2,
+       "explanation": "4 متر = 400 سم، وهو أقل من 468 سم.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0111",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 7 cm or 26 cm?",
+       "options": [
+        "7 cm",
+        "They are equal",
+        "33 cm",
+        "26 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن العددين بالوحدة نفسها.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0112",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 5: Units of Length",
+       "lesson": "5-3 Comparing Lengths",
+       "question": "Which is longer: 2 m or 262 cm?",
+       "options": [
+        "62 cm",
+        "262 cm",
+        "2 m",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "2 متر = 200 سم، وهو أقل من 262 سم.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأطوال",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 5: Units of Length",
+        "lesson": "5-3 Comparing Lengths",
+        "page": 64
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6: Numbers Bigger than 100",
+   "lessons": [
+    {
+     "title": "6-1 Numbers to 1,000",
+     "page": 68,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0113",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which is the expanded form of 176?",
+       "options": [
+        "186",
+        "100 plus 70 plus 6",
+        "100 plus 70 plus 7",
+        "1 plus 7 plus 6"
+       ],
+       "correctIndex": 1,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "متوسط",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0114",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "In the number 138, what is the value of the digit 1 in the hundreds place?",
+       "options": [
+        "0",
+        "100",
+        "1",
+        "1,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "قيمة الرقم 1 في منزلة hundreds هي 100.",
+       "difficulty": "متوسط",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0115",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which number is greater: 747 or 847?",
+       "options": [
+        "747",
+        "They are equal",
+        "1,594",
+        "847"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0116",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which number is greater: 161 or 261?",
+       "options": [
+        "261",
+        "161",
+        "They are equal",
+        "422"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0117",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which number is greater: 987 or 997?",
+       "options": [
+        "997",
+        "987",
+        "They are equal",
+        "1,984"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "سهل",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0118",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which is the expanded form of 512?",
+       "options": [
+        "5 plus 1 plus 2",
+        "522",
+        "500 plus 10 plus 2",
+        "500 plus 10 plus 3"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "متوسط",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0119",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which is the expanded form of 548?",
+       "options": [
+        "500 plus 40 plus 9",
+        "5 plus 4 plus 8",
+        "558",
+        "500 plus 40 plus 8"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "متوسط",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0120",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-1 Numbers to 1,000",
+       "question": "Which number is greater: 452 or 462?",
+       "options": [
+        "462",
+        "452",
+        "They are equal",
+        "914"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "صعب",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-1 Numbers to 1,000",
+        "page": 68
+       }
+      }
+     ]
+    },
+    {
+     "title": "6-2 Comparing Big Numbers",
+     "page": 76,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0121",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which list shows the numbers 65, 222, 439 from smallest to greatest?",
+       "options": [
+        "439, 222, 65",
+        "222, 65, 439",
+        "65, 439, 222",
+        "65, 222, 439"
+       ],
+       "correctIndex": 3,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0122",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which number is between 669 and 990?",
+       "options": [
+        "670",
+        "668",
+        "991",
+        "992"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0123",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which number is between 148 and 273?",
+       "options": [
+        "147",
+        "274",
+        "275",
+        "149"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0124",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which sign makes the sentence true? 760 □ 618",
+       "options": [
+        "greater than (>)",
+        "less than (<)",
+        "equal to (=)",
+        "plus (+)"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد 760 أكبر من 618.",
+       "difficulty": "متوسط",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0125",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which number is between 777 and 989?",
+       "options": [
+        "778",
+        "776",
+        "990",
+        "991"
+       ],
+       "correctIndex": 0,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "صعب",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0126",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which number is between 97 and 115?",
+       "options": [
+        "96",
+        "116",
+        "117",
+        "98"
+       ],
+       "correctIndex": 3,
+       "explanation": "العدد الواقع بينهما أكبر من الأصغر وأصغر من الأكبر.",
+       "difficulty": "سهل",
+       "skill": "الأعداد بين عددين",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0127",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which sign makes the sentence true? 67 □ 84",
+       "options": [
+        "equal to (=)",
+        "plus (+)",
+        "less than (<)",
+        "greater than (>)"
+       ],
+       "correctIndex": 2,
+       "explanation": "العدد 84 أكبر من 67.",
+       "difficulty": "سهل",
+       "skill": "المقارنة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0128",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-2 Comparing Big Numbers",
+       "question": "Which list shows the numbers 560, 187, 281 from smallest to greatest?",
+       "options": [
+        "281, 187, 560",
+        "187, 560, 281",
+        "187, 281, 560",
+        "560, 281, 187"
+       ],
+       "correctIndex": 2,
+       "explanation": "نرتب من الأصغر إلى الأكبر.",
+       "difficulty": "متوسط",
+       "skill": "الترتيب",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-2 Comparing Big Numbers",
+        "page": 76
+       }
+      }
+     ]
+    },
+    {
+     "title": "6-3 Numbers to 10,000",
+     "page": 84,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0129",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "Which is the expanded form of 7,856?",
+       "options": [
+        "7,000 plus 800 plus 50 plus 7",
+        "7 plus 8 plus 5 plus 6",
+        "7,866",
+        "7,000 plus 800 plus 50 plus 6"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "متوسط",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0130",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "In the number 4,176, what is the value of the digit 1 in the hundreds place?",
+       "options": [
+        "1",
+        "1,000",
+        "0",
+        "100"
+       ],
+       "correctIndex": 3,
+       "explanation": "قيمة الرقم 1 في منزلة hundreds هي 100.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0131",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "Which is the expanded form of 7,364?",
+       "options": [
+        "7,000 plus 300 plus 60 plus 5",
+        "7 plus 3 plus 6 plus 4",
+        "7,374",
+        "7,000 plus 300 plus 60 plus 4"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0132",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "Which is the expanded form of 7,283?",
+       "options": [
+        "7 plus 2 plus 8 plus 3",
+        "7,293",
+        "7,000 plus 200 plus 80 plus 3",
+        "7,000 plus 200 plus 80 plus 4"
+       ],
+       "correctIndex": 2,
+       "explanation": "الصورة الممتدة تجمع قيمة كل رقم حسب منزلته.",
+       "difficulty": "سهل",
+       "skill": "الصورة الممتدة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0133",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "Which number is greater: 2,540 or 1,540?",
+       "options": [
+        "1,540",
+        "They are equal",
+        "4,080",
+        "2,540"
+       ],
+       "correctIndex": 3,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0134",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "Which number is greater: 7,619 or 7,719?",
+       "options": [
+        "15,338",
+        "7,719",
+        "7,619",
+        "They are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "نقارن من أكبر منزلة.",
+       "difficulty": "متوسط",
+       "skill": "مقارنة الأعداد",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0135",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "In the number 8,151, what is the value of the digit 5 in the tens place?",
+       "options": [
+        "5",
+        "500",
+        "40",
+        "50"
+       ],
+       "correctIndex": 3,
+       "explanation": "قيمة الرقم 5 في منزلة tens هي 50.",
+       "difficulty": "صعب",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0136",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-3 Numbers to 10,000",
+       "question": "In the number 4,175, what is the value of the digit 4 in the thousands place?",
+       "options": [
+        "40,000",
+        "3,000",
+        "4,000",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "قيمة الرقم 4 في منزلة thousands هي 4,000.",
+       "difficulty": "سهل",
+       "skill": "القيمة المكانية",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-3 Numbers to 10,000",
+        "page": 84
+       }
+      }
+     ]
+    },
+    {
+     "title": "6-4 Adding and Subtracting Big Numbers",
+     "page": 92,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0137",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Omar had 7,655 pounds and spent 1,881 pounds. How much money is left?",
+       "options": [
+        "5,774",
+        "9,536",
+        "5,784",
+        "5,764"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 7,655-1,881=5,774.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0138",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "A school library has 2,607 books. It buys 1,392 new books. How many books are there now?",
+       "options": [
+        "4,099",
+        "3,989",
+        "3,999",
+        "1,215"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 2,607+1,392=3,999.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0139",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Add: 6,571 + 3,613 = ?",
+       "options": [
+        "10,184",
+        "10,194",
+        "10,174",
+        "10,284"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 6,571+3,613=10,184.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0140",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Subtract: 6,725 − 3,183 = ?",
+       "options": [
+        "3,552",
+        "3,532",
+        "9,908",
+        "3,542"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 6,725-3,183=3,542.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0141",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Subtract: 6,142 − 3,478 = ?",
+       "options": [
+        "2,664",
+        "2,674",
+        "2,654",
+        "9,620"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 6,142-3,478=2,664.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0142",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Subtract: 3,771 − 3,175 = ?",
+       "options": [
+        "6,946",
+        "596",
+        "606",
+        "586"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 3,771-3,175=596.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0143",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "Adam had 4,446 pounds and spent 2,648 pounds. How much money is left?",
+       "options": [
+        "1,798",
+        "7,094",
+        "1,808",
+        "1,788"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 4,446-2,648=1,798.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0144",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 6: Numbers Bigger than 100",
+       "lesson": "6-4 Adding and Subtracting Big Numbers",
+       "question": "A school library has 4,090 books. It buys 3,965 new books. How many books are there now?",
+       "options": [
+        "8,155",
+        "8,045",
+        "8,055",
+        "125"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع: 4,090+3,965=8,055.",
+       "difficulty": "متوسط",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 6: Numbers Bigger than 100",
+        "lesson": "6-4 Adding and Subtracting Big Numbers",
+        "page": 92
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7: Units of Capacity",
+   "lessons": [
+    {
+     "title": "7-1 Litres and Millilitres",
+     "page": 98,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0145",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 3 litres. How many millilitres is that?",
+       "options": [
+        "866",
+        "3000",
+        "300",
+        "30"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "صعب",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0146",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 5 litres. How many millilitres is that?",
+       "options": [
+        "50",
+        "626",
+        "5000",
+        "500"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0147",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 6 litres. How many millilitres is that?",
+       "options": [
+        "6000",
+        "600",
+        "60",
+        "528"
+       ],
+       "correctIndex": 0,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0148",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 7 litres. How many millilitres is that?",
+       "options": [
+        "761",
+        "7000",
+        "700",
+        "70"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0149",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 8 litres. How many millilitres is that?",
+       "options": [
+        "80",
+        "666",
+        "8000",
+        "800"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0150",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 2 litres. How many millilitres is that?",
+       "options": [
+        "20",
+        "665",
+        "2000",
+        "200"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "صعب",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0151",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 4 litres. How many millilitres is that?",
+       "options": [
+        "490",
+        "4000",
+        "400",
+        "40"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0152",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-1 Litres and Millilitres",
+       "question": "A bottle holds 9 litres. How many millilitres is that?",
+       "options": [
+        "9000",
+        "900",
+        "90",
+        "330"
+       ],
+       "correctIndex": 0,
+       "explanation": "اللتر 1000 ملليلتر.",
+       "difficulty": "سهل",
+       "skill": "السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-1 Litres and Millilitres",
+        "page": 98
+       }
+      }
+     ]
+    },
+    {
+     "title": "7-2 Comparing Capacity",
+     "page": 101,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0153",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many millilitres are in 5 litres?",
+       "options": [
+        "50",
+        "1,005",
+        "5,000",
+        "500"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللتر الواحد 1000 ملليلتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات السعة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0154",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many centimetres are in 20 metres?",
+       "options": [
+        "20000",
+        "120",
+        "2000",
+        "200"
+       ],
+       "correctIndex": 2,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0155",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many centimetres are in 14 metres?",
+       "options": [
+        "114",
+        "1400",
+        "140",
+        "14000"
+       ],
+       "correctIndex": 1,
+       "explanation": "المتر الواحد 100 سنتيمتر.",
+       "difficulty": "صعب",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0156",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "A ribbon is 89 cm long. 56 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "145 cm",
+        "34 cm",
+        "56 cm",
+        "33 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 89-56=33 سم.",
+       "difficulty": "سهل",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0157",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many metres are in 10 kilometres?",
+       "options": [
+        "1,000",
+        "100",
+        "1,010",
+        "10,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكيلومتر الواحد 1000 متر.",
+       "difficulty": "سهل",
+       "skill": "وحدات الطول",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0158",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many grams are in 11 kilograms?",
+       "options": [
+        "1,011",
+        "11,000",
+        "1,100",
+        "110"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "متوسط",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0159",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "A ribbon is 88 cm long. 29 cm is cut off. How long is the ribbon now?",
+       "options": [
+        "117 cm",
+        "60 cm",
+        "29 cm",
+        "59 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح 88-29=59 سم.",
+       "difficulty": "متوسط",
+       "skill": "مسألة قياس",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0160",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 7: Units of Capacity",
+       "lesson": "7-2 Comparing Capacity",
+       "question": "How many grams are in 10 kilograms?",
+       "options": [
+        "1,010",
+        "10,000",
+        "1,000",
+        "100"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكيلوجرام الواحد 1000 جرام.",
+       "difficulty": "صعب",
+       "skill": "وحدات الكتلة",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 7: Units of Capacity",
+        "lesson": "7-2 Comparing Capacity",
+        "page": 101
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8: Vertical Addition and Subtraction",
+   "lessons": [
+    {
+     "title": "8-1 Vertical Addition",
+     "page": 104,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0161",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Add: 353 + 498 = ?",
+       "options": [
+        "841",
+        "951",
+        "851",
+        "861"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 353+498=851.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0162",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Add: 332 + 331 = ?",
+       "options": [
+        "673",
+        "653",
+        "763",
+        "663"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 332+331=663.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0163",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Mariam had 836 pounds and spent 388 pounds. How much money is left?",
+       "options": [
+        "448",
+        "1,224",
+        "458",
+        "438"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 836-388=448.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0164",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Subtract: 671 − 466 = ?",
+       "options": [
+        "1,137",
+        "205",
+        "215",
+        "195"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 671-466=205.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0165",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Add: 594 + 450 = ?",
+       "options": [
+        "1,054",
+        "1,034",
+        "1,144",
+        "1,044"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 594+450=1,044.",
+       "difficulty": "صعب",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0166",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Subtract: 943 − 362 = ?",
+       "options": [
+        "591",
+        "571",
+        "1,305",
+        "581"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 943-362=581.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0167",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Nour had 756 pounds and spent 148 pounds. How much money is left?",
+       "options": [
+        "608",
+        "904",
+        "618",
+        "598"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 756-148=608.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0168",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-1 Vertical Addition",
+       "question": "Nour had 465 pounds and spent 411 pounds. How much money is left?",
+       "options": [
+        "44",
+        "54",
+        "876",
+        "64"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 465-411=54.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-1 Vertical Addition",
+        "page": 104
+       }
+      }
+     ]
+    },
+    {
+     "title": "8-2 Vertical Subtraction",
+     "page": 109,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0169",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Add: 766 + 408 = ?",
+       "options": [
+        "1,174",
+        "1,184",
+        "1,164",
+        "1,274"
+       ],
+       "correctIndex": 0,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 766+408=1,174.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0170",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Subtract: 352 − 329 = ?",
+       "options": [
+        "23",
+        "33",
+        "13",
+        "681"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 352-329=23.",
+       "difficulty": "صعب",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0171",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Subtract: 644 − 404 = ?",
+       "options": [
+        "250",
+        "230",
+        "1,048",
+        "240"
+       ],
+       "correctIndex": 3,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 644-404=240.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0172",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Add: 935 + 242 = ?",
+       "options": [
+        "1,277",
+        "1,177",
+        "1,187",
+        "1,167"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 935+242=1,177.",
+       "difficulty": "سهل",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0173",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Subtract: 990 − 163 = ?",
+       "options": [
+        "817",
+        "1,153",
+        "827",
+        "837"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 990-163=827.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0174",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Omar had 405 pounds and spent 320 pounds. How much money is left?",
+       "options": [
+        "85",
+        "725",
+        "95",
+        "75"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح: 405-320=85.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0175",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "A school library has 264 books. It buys 283 new books. How many books are there now?",
+       "options": [
+        "557",
+        "647",
+        "537",
+        "547"
+       ],
+       "correctIndex": 3,
+       "explanation": "نجمع: 264+283=547.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0176",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-2 Vertical Subtraction",
+       "question": "Subtract: 973 − 455 = ?",
+       "options": [
+        "518",
+        "528",
+        "508",
+        "1,428"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 973-455=518.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-2 Vertical Subtraction",
+        "page": 109
+       }
+      }
+     ]
+    },
+    {
+     "title": "8-3 Story Problems",
+     "page": 114,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0177",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "A school library has 188 books. It buys 191 new books. How many books are there now?",
+       "options": [
+        "369",
+        "379",
+        "389",
+        "479"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 188+191=379.",
+       "difficulty": "سهل",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0178",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Add: 283 + 214 = ?",
+       "options": [
+        "487",
+        "597",
+        "497",
+        "507"
+       ],
+       "correctIndex": 2,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 283+214=497.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0179",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Subtract: 238 − 207 = ?",
+       "options": [
+        "31",
+        "41",
+        "21",
+        "445"
+       ],
+       "correctIndex": 0,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 238-207=31.",
+       "difficulty": "متوسط",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0180",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "A school library has 451 books. It buys 94 new books. How many books are there now?",
+       "options": [
+        "535",
+        "545",
+        "357",
+        "645"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع: 451+94=545.",
+       "difficulty": "صعب",
+       "skill": "مسألة جمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0181",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Ali had 181 pounds and spent 67 pounds. How much money is left?",
+       "options": [
+        "124",
+        "104",
+        "114",
+        "248"
+       ],
+       "correctIndex": 2,
+       "explanation": "نطرح: 181-67=114.",
+       "difficulty": "سهل",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0182",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Subtract: 452 − 140 = ?",
+       "options": [
+        "592",
+        "312",
+        "322",
+        "302"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح مع الاستلاف عند الحاجة: 452-140=312.",
+       "difficulty": "سهل",
+       "skill": "الطرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0183",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Add: 297 + 204 = ?",
+       "options": [
+        "601",
+        "501",
+        "511",
+        "491"
+       ],
+       "correctIndex": 1,
+       "explanation": "نجمع مع إعادة التجميع عند الحاجة: 297+204=501.",
+       "difficulty": "متوسط",
+       "skill": "الجمع",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0184",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 8: Vertical Addition and Subtraction",
+       "lesson": "8-3 Story Problems",
+       "question": "Nour had 458 pounds and spent 141 pounds. How much money is left?",
+       "options": [
+        "307",
+        "317",
+        "599",
+        "327"
+       ],
+       "correctIndex": 1,
+       "explanation": "نطرح: 458-141=317.",
+       "difficulty": "متوسط",
+       "skill": "مسألة طرح",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 8: Vertical Addition and Subtraction",
+        "lesson": "8-3 Story Problems",
+        "page": 114
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9: Mental Math Strategies",
+   "lessons": [
+    {
+     "title": "9-1 Mental Addition",
+     "page": 118,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0185",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Using a mental strategy, 35 + 19 = ?",
+       "options": [
+        "64",
+        "54",
+        "55",
+        "53"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 20 ثم نطرح 1.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0186",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Multiply: 4 × 10 = ?",
+       "options": [
+        "50",
+        "40",
+        "400",
+        "14"
+       ],
+       "correctIndex": 1,
+       "explanation": "الضرب في 10 يضيف صفرًا.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0187",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Multiply: 80 × 2 = ?",
+       "options": [
+        "162",
+        "82",
+        "158",
+        "160"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0188",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Using a mental strategy, 82 + 99 = ?",
+       "options": [
+        "191",
+        "181",
+        "182",
+        "180"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 100 ثم نطرح 1.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0189",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Multiply: 25 × 2 = ?",
+       "options": [
+        "50",
+        "52",
+        "27",
+        "48"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0190",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Using a mental strategy, 28 + 29 = ?",
+       "options": [
+        "57",
+        "58",
+        "56",
+        "67"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضيف 30 ثم نطرح 1.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0191",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Multiply: 7 × 10 = ?",
+       "options": [
+        "17",
+        "80",
+        "70",
+        "700"
+       ],
+       "correctIndex": 2,
+       "explanation": "الضرب في 10 يضيف صفرًا.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0192",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-1 Mental Addition",
+       "question": "Multiply: 59 × 2 = ?",
+       "options": [
+        "116",
+        "118",
+        "120",
+        "61"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-1 Mental Addition",
+        "page": 118
+       }
+      }
+     ]
+    },
+    {
+     "title": "9-2 Mental Subtraction",
+     "page": 122,
+     "questions": [
+      {
+       "id": "eg-p2-math-lang-t1-q0193",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Using a mental strategy, 33 + 29 = ?",
+       "options": [
+        "63",
+        "61",
+        "72",
+        "62"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 30 ثم نطرح 1.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0194",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Using a mental strategy, 32 + 19 = ?",
+       "options": [
+        "52",
+        "50",
+        "61",
+        "51"
+       ],
+       "correctIndex": 3,
+       "explanation": "نضيف 20 ثم نطرح 1.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0195",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Using a mental strategy, 29 + 19 = ?",
+       "options": [
+        "58",
+        "48",
+        "49",
+        "47"
+       ],
+       "correctIndex": 1,
+       "explanation": "نضيف 20 ثم نطرح 1.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0196",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Multiply: 29 × 2 = ?",
+       "options": [
+        "31",
+        "56",
+        "58",
+        "60"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0197",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Multiply: 44 × 2 = ?",
+       "options": [
+        "88",
+        "90",
+        "46",
+        "86"
+       ],
+       "correctIndex": 0,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "سهل",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0198",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Multiply: 91 × 2 = ?",
+       "options": [
+        "93",
+        "180",
+        "182",
+        "184"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0199",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Multiply: 72 × 2 = ?",
+       "options": [
+        "74",
+        "142",
+        "144",
+        "146"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "متوسط",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      },
+      {
+       "id": "eg-p2-math-lang-t1-q0200",
+       "stage": "المرحلة الابتدائية",
+       "grade": "الصف الثاني الابتدائي",
+       "track": "لغات",
+       "term": 1,
+       "subject": "Math",
+       "unit": "Chapter 9: Mental Math Strategies",
+       "lesson": "9-2 Mental Subtraction",
+       "question": "Multiply: 33 × 2 = ?",
+       "options": [
+        "35",
+        "64",
+        "66",
+        "68"
+       ],
+       "correctIndex": 2,
+       "explanation": "نضاعف العدد.",
+       "difficulty": "صعب",
+       "skill": "الحساب الذهني",
+       "source": {
+        "book": "Math-الرياضيات-بالإنجليزية.pdf",
+        "unit": "Chapter 9: Mental Math Strategies",
+        "lesson": "9-2 Mental Subtraction",
+        "page": 122
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
