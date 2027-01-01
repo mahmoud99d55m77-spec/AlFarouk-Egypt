@@ -1,4 +1,4 @@
-const CACHE_NAME = "alfarouk-edu-v6";
+const CACHE_NAME = "alfarouk-edu-v7";
 const APP_SHELL = [
   "./",
   "./index.html",

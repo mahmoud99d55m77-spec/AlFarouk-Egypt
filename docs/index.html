@@ -7411,15 +7411,19 @@ function doPost(e) {
     function shuffleQuestionOptionsCopy(q) {
       const opts = Array.isArray(q.options) ? q.options : [];
       if (opts.length < 2 || typeof q.answer !== "number" || q.answer < 0 || q.answer >= opts.length) return q;
-      const indexed = opts.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
-      for (let i = indexed.length - 1; i > 0; i--) {
+      const pinRe = /(كل\s+ما\s+سبق|جميع\s+ما\s+سبق|لا\s+شيء\s+مما\s+سبق|كل\s+الخيارات|جميع\s+الخيارات|all\s+of\s+the\s+above|none\s+of\s+the\s+above)/i;
+      const indexed = opts.map((text, idx) => ({ text, isCorrect: idx === q.answer, pinLast: pinRe.test(String(text || "")) }));
+      const movable = indexed.filter((x) => !x.pinLast);
+      const pinned = indexed.filter((x) => x.pinLast);
+      for (let i = movable.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        [movable[i], movable[j]] = [movable[j], movable[i]];
       }
+      const finalList = [...movable, ...pinned];
       return {
         ...q,
-        options: indexed.map((x) => x.text),
-        answer: indexed.findIndex((x) => x.isCorrect)
+        options: finalList.map((x) => x.text),
+        answer: finalList.findIndex((x) => x.isCorrect)
       };
     }
 
