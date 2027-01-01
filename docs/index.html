@@ -9,6 +9,17 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="منصة الفاروق" />
   <link rel="manifest" href="./manifest.webmanifest" />
+  <script>
+    window.__AF_INSTALL_PROMPT__ = null;
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      window.__AF_INSTALL_PROMPT__ = e;
+      if (typeof window.__onAfInstallPromptReady === "function") window.__onAfInstallPromptReady(e);
+    });
+    if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    }
+  </script>
   <link rel="icon" type="image/png" href="./icon-192.png" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
   <title>منصة الفاروق المصرية التعليمية</title>
@@ -11309,7 +11320,7 @@ function doPost(e) {
       });
     }
 
-    let deferredInstallPrompt = null;
+    let deferredInstallPrompt = window.__AF_INSTALL_PROMPT__ || null;
     function isAppRunningStandalone() {
       return Boolean(
         (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
@@ -11335,10 +11346,28 @@ function doPost(e) {
         showToast("✅ تطبيق منصة الفاروق المصرية مثبت ويعمل بالفعل على جهازك");
         return;
       }
-      if (deferredInstallPrompt) {
+      let promptEvt = deferredInstallPrompt || window.__AF_INSTALL_PROMPT__;
+      if (!promptEvt) {
+        // Wait briefly in case Chrome fires beforeinstallprompt right after SW activation
+        promptEvt = await new Promise((resolve) => {
+          let done = false;
+          const finish = (ev) => {
+            if (done) return;
+            done = true;
+            resolve(ev || null);
+          };
+          const prevCb = window.__onAfInstallPromptReady;
+          window.__onAfInstallPromptReady = (ev) => {
+            if (prevCb) prevCb(ev);
+            finish(ev);
+          };
+          setTimeout(() => finish(window.__AF_INSTALL_PROMPT__ || deferredInstallPrompt || null), 1200);
+        });
+      }
+      if (promptEvt) {
         try {
-          const promptEvt = deferredInstallPrompt;
           deferredInstallPrompt = null;
+          window.__AF_INSTALL_PROMPT__ = null;
           await promptEvt.prompt();
           const res = await promptEvt.userChoice;
           if ($("install-android-direct")) $("install-android-direct").classList.add("hidden");
@@ -11354,8 +11383,7 @@ function doPost(e) {
       }
       openInstallFallbackModal();
     }
-    window.addEventListener("beforeinstallprompt", (e) => {
-      e.preventDefault();
+    window.__onAfInstallPromptReady = (e) => {
       deferredInstallPrompt = e;
       const box = $("install-android-direct");
       if (box) box.classList.remove("hidden");
@@ -11364,6 +11392,14 @@ function doPost(e) {
         navInst.classList.remove("hidden", "btn-outline");
         navInst.classList.add("btn-primary");
       }
+    };
+    if (window.__AF_INSTALL_PROMPT__) {
+      window.__onAfInstallPromptReady(window.__AF_INSTALL_PROMPT__);
+    }
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      window.__AF_INSTALL_PROMPT__ = e;
+      window.__onAfInstallPromptReady(e);
     });
     window.addEventListener("appinstalled", () => {
       deferredInstallPrompt = null;

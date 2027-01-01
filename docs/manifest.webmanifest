@@ -5,7 +5,7 @@
   "description": "منصة الفاروق المصرية للتعليم عن بُعد لجميع المراحل التعليمية المصرية (التأسيس • الابتدائي عربي ولغات • الإعدادي • الثانوي بشُعبه) مع الكتب الرقمية والسبورة التفاعلية وبنك الأسئلة الموثق.",
   "dir": "rtl",
   "lang": "ar-EG",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
@@ -16,13 +16,25 @@
       "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

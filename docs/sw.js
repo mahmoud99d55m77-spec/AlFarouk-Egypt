@@ -1,21 +1,12 @@
-const CACHE_NAME = "alfarouk-edu-v4";
+const CACHE_NAME = "alfarouk-edu-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./assets/founder.jpg",
-  "./seed_foundation.js",
-  "./seed_foundation_audio.js",
-  "./seed_primary_ar.js",
-  "./seed_primary_lang.js",
-  "./seed_prep.js",
-  "./seed_secondary.js",
-  "./books/foundation_arabic.html",
-  "./books/foundation_math.html",
-  "./books/foundation_english.html",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
-  "./apple-touch-icon.png"
+  "./apple-touch-icon.png",
+  "./assets/founder.jpg"
 ];
 
 self.addEventListener("install", (event) => {
