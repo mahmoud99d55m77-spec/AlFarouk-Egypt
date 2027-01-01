@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1e3a8a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -6022,13 +6023,73 @@ function doPost(e) {
 
     let _activeAudioEl = null;
 
-    function speakAlFaroukText(text, forceLang = null, clipKey = null) {
+    let _afSpeechToken = 0;
+    let _afActiveUtter = null;
+    if ("speechSynthesis" in window && typeof window.speechSynthesis.getVoices === "function") {
+      try {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.onvoiceschanged = () => {
+          try { window.speechSynthesis.getVoices(); } catch {}
+        };
+      } catch {}
+    }
+
+    function stopAlFaroukSpeech() {
+      _afSpeechToken += 1;
       try {
         if (_activeAudioEl) {
+          _activeAudioEl.onended = null;
+          _activeAudioEl.onerror = null;
           _activeAudioEl.pause();
           _activeAudioEl.currentTime = 0;
           _activeAudioEl = null;
         }
+      } catch {}
+      try {
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+      } catch {}
+      _afActiveUtter = null;
+    }
+
+    function splitTtsChunks(text, maxLen = 155) {
+      const cleaned = String(text || "").replace(/\s+/g, " ").trim();
+      if (!cleaned) return [];
+      if (cleaned.length <= maxLen) return [cleaned];
+      const parts = cleaned.split(/(?<=[.!?؟،؛:])\s+/);
+      const chunks = [];
+      let buf = "";
+      for (const p of parts) {
+        if ((buf + " " + p).trim().length <= maxLen) {
+          buf = (buf + " " + p).trim();
+        } else {
+          if (buf) chunks.push(buf);
+          if (p.length <= maxLen) {
+            buf = p;
+          } else {
+            const words = p.split(" ");
+            buf = "";
+            for (const w of words) {
+              if ((buf + " " + w).trim().length <= maxLen) {
+                buf = (buf + " " + w).trim();
+              } else {
+                if (buf) chunks.push(buf);
+                buf = w;
+              }
+            }
+          }
+        }
+      }
+      if (buf) chunks.push(buf);
+      return chunks;
+    }
+
+    function speakAlFaroukText(text, forceLang = null, clipKey = null) {
+      try {
+        stopAlFaroukSpeech();
+        const myToken = _afSpeechToken;
+
         const clips = window.__ALFAROUK_FOUNDATION_AUDIO__;
         if (clipKey && clips && clips[clipKey]) {
           const aud = new Audio(clips[clipKey]);
@@ -6036,51 +6097,106 @@ function doPost(e) {
           aud.play().catch(() => {});
           return;
         }
-        const clean = String(text || "").replace(/[🏆🎬📺📘🗂️💡✅❌🎮🔊🔒🌐🕒📝🎹🐇🦆🍎🦊🐪🐴🐑🐓🌽🍇🦒🐟☀️🦅🐸✈️✉️🍯🌙📘🍋🕌🐝🌹✋]/g, "").trim();
-        if (!clean) return;
-        const isEng = forceLang === "en" || (!forceLang && /[A-Za-z]/.test(clean) && !/[\u0600-\u06FF]/.test(clean));
-        const targetLang = isEng ? "en-US" : "ar-SA";
 
-        const playOnlineTtsFallback = () => {
-          try {
-            const tl = isEng ? "en" : "ar";
-            const snippet = clean.slice(0, 180);
-            const ttsUrl = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${tl}&q=${encodeURIComponent(snippet)}`;
-            const aud = new Audio();
-            aud.referrerPolicy = "no-referrer";
-            aud.src = ttsUrl;
-            _activeAudioEl = aud;
-            aud.play().catch(() => {});
-          } catch {}
+        const clean = String(text || "")
+          .replace(/[🏆🎬📺📘🗂️💡✅❌🎮🔊🔒🌐🕒📝🎹🐇🦆🍎🦊🐪🐴🐑🐓🌽🍇🦒🐟☀️🦅🐸✈️✉️🍯🌙🍋🕌🐝🌹✋⭐🟢🟡🔴📖⏳]/g, "")
+          .replace(/\s+/g, " ")
+          .trim();
+        if (!clean) return;
+
+        const hasArabic = /[\u0600-\u06FF]/.test(clean);
+        const hasFrenchAccent = /[éèêëàâçùûüîïôœ]/i.test(clean);
+        const langPrefix = forceLang === "en"
+          ? "en"
+          : (forceLang === "fr"
+            ? "fr"
+            : (!hasArabic && hasFrenchAccent ? "fr" : (!hasArabic && /[A-Za-z]/.test(clean) ? "en" : "ar")));
+        const targetLang = langPrefix === "en" ? "en-US" : (langPrefix === "fr" ? "fr-FR" : "ar-EG");
+
+        const playOnlineTtsChunks = (chunks, idx = 0, useGtx = false) => {
+          if (myToken !== _afSpeechToken || idx >= chunks.length) {
+            _activeAudioEl = null;
+            return;
+          }
+          const q = encodeURIComponent(chunks[idx]);
+          const url = useGtx
+            ? `https://translate.google.com/translate_tts?ie=UTF-8&client=gtx&tl=${langPrefix}&q=${q}`
+            : `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${langPrefix}&q=${q}`;
+          const aud = new Audio();
+          aud.preload = "auto";
+          aud.src = url;
+          _activeAudioEl = aud;
+          aud.onended = () => {
+            if (myToken === _afSpeechToken) {
+              playOnlineTtsChunks(chunks, idx + 1, useGtx);
+            }
+          };
+          aud.onerror = () => {
+            if (myToken !== _afSpeechToken) return;
+            if (!useGtx) {
+              playOnlineTtsChunks(chunks, idx, true);
+            } else {
+              showToast("تعذر تشغيل الصوت — تأكد من الاتصال بالإنترنت وصوت الجهاز", true);
+            }
+          };
+          const playPromise = aud.play();
+          if (playPromise && typeof playPromise.catch === "function") {
+            playPromise.catch(() => {
+              if (myToken !== _afSpeechToken) return;
+              if (!useGtx) {
+                playOnlineTtsChunks(chunks, idx, true);
+              } else {
+                showToast("تعذر تشغيل الصوت — تأكد من الاتصال بالإنترنت وصوت الجهاز", true);
+              }
+            });
+          }
         };
 
+        const chunks = splitTtsChunks(clean, 155);
+        showToast("🔊 جاري قراءة النص...");
+
         if (!("speechSynthesis" in window)) {
-          playOnlineTtsFallback();
+          playOnlineTtsChunks(chunks, 0, false);
           return;
         }
         const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
-        const langPrefix = isEng ? "en" : "ar";
         const matchedVoice = voices.find((v) => String(v.lang || "").toLowerCase().startsWith(langPrefix));
-        if (voices.length > 0 && !matchedVoice) {
-          // Device (e.g. Huawei tablet) lacks Arabic/English system TTS voice -> use audio TTS fallback directly
-          playOnlineTtsFallback();
+        if (!matchedVoice) {
+          // Windows Chrome / tablets without Arabic TTS voice -> play crisp online audio immediately!
+          playOnlineTtsChunks(chunks, 0, false);
           return;
         }
-        const runUtter = () => {
-          const utter = new SpeechSynthesisUtterance(clean);
-          if (matchedVoice) utter.voice = matchedVoice;
-          utter.lang = targetLang;
-          utter.rate = isEng ? 0.85 : 0.9;
-          utter.onerror = () => playOnlineTtsFallback();
-          window.speechSynthesis.speak(utter);
+
+        let started = false;
+        let fallbackTriggered = false;
+        const triggerFallback = () => {
+          if (fallbackTriggered || myToken !== _afSpeechToken) return;
+          fallbackTriggered = true;
+          try { window.speechSynthesis.cancel(); } catch {}
+          playOnlineTtsChunks(chunks, 0, false);
         };
-        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
-          window.speechSynthesis.cancel();
-          setTimeout(runUtter, 45);
-        } else {
-          runUtter();
-        }
-      } catch {}
+
+        const utter = new SpeechSynthesisUtterance(clean);
+        _afActiveUtter = utter;
+        utter.voice = matchedVoice;
+        utter.lang = matchedVoice.lang || targetLang;
+        utter.rate = langPrefix === "en" ? 0.9 : 0.95;
+        utter.onstart = () => { started = true; };
+        utter.onend = () => { if (myToken === _afSpeechToken) _afActiveUtter = null; };
+        utter.onerror = () => triggerFallback();
+
+        try { window.speechSynthesis.resume(); } catch {}
+        window.speechSynthesis.speak(utter);
+
+        // Watchdog: if Chrome speechSynthesis stalls silently without starting within 1.4s, switch to audio TTS!
+        setTimeout(() => {
+          if (!started && myToken === _afSpeechToken) {
+            triggerFallback();
+          }
+        }, 1400);
+      } catch {
+        showToast("تعذر تشغيل الصوت على هذا المتصفح", true);
+      }
     }
 
     function renderFoundationSoundboard(subjectId) {
